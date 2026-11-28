@@ -178598,5 +178598,1220 @@
     ],
     "timeOfDay": "night",
     "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Matiere-Premiere/Neroli-Oranger-59058.html",
+    "extractedAt": "2026-11-28T18:35:11.797Z",
+    "name": "Neroli Oranger",
+    "brand": "Matière Première",
+    "family": "Floral",
+    "gender": "women and men",
+    "year": 2019,
+    "perfumer": "Aurélien Guichard",
+    "topNotes": [
+      "Neroli",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Tunisian Orange Blossom"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Ylang-Ylang"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.59058.jpg",
+    "rating": 4.2,
+    "ratingVotes": 1491,
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 91
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 35
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 30
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 26
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 25
+      },
+      {
+        "nameEn": "soapy",
+        "nameFa": "صابونی",
+        "percent": 23
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 20
+      }
+    ],
+    "fragranticaId": 59058,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Neroli Oranger",
+    "brandFa": "Matière Première",
+    "nameFa": "Neroli Oranger",
+    "familyFa": "گلی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Aurélien Guichard",
+    "topNotesFa": [
+      "نرولی",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "Tunisian Orange Blossom"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "ایلنگ‌ایلنگ"
+    ],
+    "seasons": [
+      "summer",
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Bon-Parfumeur/401-cedar-candied-plum-vanilla-51006.html",
+    "extractedAt": "2026-11-28T18:35:16.822Z",
+    "name": "401 cedar, candied plum, vanilla",
+    "brand": "Bon Parfumeur",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2017,
+    "perfumer": null,
+    "topNotes": [
+      "Incense",
+      "elemi",
+      "Cypress",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Plum",
+      "Cedar",
+      "Cinnamon",
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Labdanum",
+      "Sandalwood",
+      "Musk"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.51006.jpg",
+    "rating": 3.96,
+    "ratingVotes": 611,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 67
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 63
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 54
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 49
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 46
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 40
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 36
+      }
+    ],
+    "fragranticaId": 51006,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "401 cedar, candied plum, vanilla",
+    "brandFa": "Bon Parfumeur",
+    "nameFa": "401 cedar, candied plum, vanilla",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "عود بخور",
+      "elemi",
+      "سرو کوهی",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "آلو",
+      "سرو",
+      "دارچین",
+      "پچولی"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "لابدانوم",
+      "چوب صندل",
+      "موش"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Scentologia/Obsidian-102448.html",
+    "extractedAt": "2026-11-28T18:35:20.524Z",
+    "name": "Obsidian",
+    "brand": "Scentologia",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2024,
+    "perfumer": "Théo Belmas and Thomas Obroki",
+    "topNotes": [
+      "Rosemary",
+      "Saffron",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Orris",
+      "Violet",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Cashmere Wood",
+      "Tonka Bean",
+      "Patchouli",
+      "Amber",
+      "Vanilla"
+    ],
+    "description": "Obsidian by Scentologia is an Ambery Woody Extrait de Parfum that offers a mysterious and sophisticated journey. The fragrance opens with a fresh burst of rosemary and saffron, leading to a floral heart of violet and rose. The base is a sensuous blend of vanilla, tonka bean, and cashmere woods, providing a warm and enchanting finish.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.102448.jpg",
+    "rating": 3.88,
+    "ratingVotes": 75,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 65
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 56
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 45
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 43
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 40
+      },
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 36
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 33
+      }
+    ],
+    "fragranticaId": 102448,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Obsidian",
+    "brandFa": "Scentologia",
+    "nameFa": "Obsidian",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Théo Belmas and Thomas Obroki",
+    "topNotesFa": [
+      "رزماری",
+      "زعفران",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "ریشه زنبق",
+      "بنفشه",
+      "گل رز"
+    ],
+    "baseNotesFa": [
+      "Cashmere Wood",
+      "لوبیا تونکا",
+      "پچولی",
+      "کهربا",
+      "وانیل"
+    ],
+    "descriptionFa": "Obsidian از برند Scentologia یک اکستریت دو پرفیوم کهربایی و چوبی است که سفری اسرارآمیز و پیچیده را ارائه می‌دهد. این عطر با انفجاری تازه از رایحه رزماری و زعفران آغاز می‌شود و به قلب گل‌فام متشکل از بنفشه و گل رز می‌رسد. رایحه پایه ترکیبی حسی از وانیل، دانه‌های تونکا و چوب کشمیر است که پایانی گرم و مسحورکننده را ارائه می‌دهد.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Khadlaj-Perfumes/Musk-Ice-125046.html",
+    "extractedAt": "2026-11-28T18:35:27.520Z",
+    "name": "Musk Ice",
+    "brand": "Khadlaj Perfumes",
+    "family": "Floral Woody Musk",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Bergamot",
+      "Mandarin"
+    ],
+    "middleNotes": [
+      "Orange Blossom",
+      "Peach",
+      "Lily of the Valley"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Vetiver",
+      "Moss"
+    ],
+    "description": "Musk Ice by Khadlaj is a fresher take on a musky composition, structured around bright citrus, soft florals and a gently earthy base. It opens with bergamot and mandarin, giving a clean, sparkling start before moving into a floral-fruity heart where lily of the valley, peach and orange blossom add a light, soft sweetness and a touch of creaminess. In the drydown, musk is combined with moss and vetiver, creating a smooth, slightly green and earthy base that contrasts with the airy top and heart notes for a balanced everyday wear.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.125046.jpg",
+    "rating": 4.18,
+    "ratingVotes": 91,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 90
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 68
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 57
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 34
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 32
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 29
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 26
+      }
+    ],
+    "fragranticaId": 125046,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Musk Ice",
+    "brandFa": "Khadlaj Perfumes",
+    "nameFa": "Musk Ice",
+    "familyFa": "Floral Woody Musk",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "برگاموت",
+      "Mandarin"
+    ],
+    "middleNotesFa": [
+      "گل پرتقال",
+      "هلو",
+      "لاله سفید"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "وتیور",
+      "خزه"
+    ],
+    "descriptionFa": "Musk Ice از برند Khadlaj تفسیر تازه‌تری از یک ترکیب مشکی است که بر پایه مرکبات درخشان، رایحه‌های ملایم گل‌ها و یک پایه ملایم خاکی شکل گرفته است. این عطر با رایحه ترنج و نارنگی آغاز می‌شود و شروعی تمیز و درخشان را ارائه می‌دهد، سپس به رایحه میانی گل‌دار-میوه‌ای می‌رسد که در آن گل‌مریم، هلو و شکوفه پرتقال شیرینی ملایم و لطیفی و کمی حس کرمی بودن را به آن اضافه می‌کنند. در رایحه پایه، مشک با خزه و وتیور ترکیب می‌شود و رایحه‌ای ملایم، کمی سبز و خاکی ایجاد می‌کند.",
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Dior/Sauvage-31861.html",
+    "extractedAt": "2026-11-28T18:35:34.514Z",
+    "name": "Sauvage",
+    "brand": "Dior",
+    "family": "Aromatic Fougere",
+    "gender": "men",
+    "year": 2015,
+    "perfumer": "François Demachy",
+    "topNotes": [
+      "Calabrian bergamot",
+      "Pepper"
+    ],
+    "middleNotes": [
+      "Sichuan Pepper",
+      "Lavender",
+      "Pink Pepper",
+      "Vetiver",
+      "Patchouli",
+      "Geranium",
+      "elemi"
+    ],
+    "baseNotes": [
+      "Ambroxan",
+      "Cedar",
+      "Labdanum"
+    ],
+    "description": "Dior launches its new fragrance Sauvage, with the name originating from the fragrance Eau Sauvage from 1966, although the two don’t belong to the same collection. Sauvage is inspired by wild, open spaces; blue sky that covers rocky landscapes, hot under the desert sun.</p> <p>Dior in-house perfumer, François Demachy, signed this creation. The fragrance is announced as radically fresh, raw and noble at the same time. The composition is reportedly prevalent with carefully selected natural ingredients. Fresh top notes of Calabria bergamot encounter ambroxan, obtained from precious ambergris, and its woody trail.</p> <p>Dior Sauvage comes out in September 2015, advertised by actor Johnny Depp. It is available as 60 and 100 ml Eau de Toilette.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.31861.jpg",
+    "rating": 3.84,
+    "ratingVotes": 35226,
+    "accords": [
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 58
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 56
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 48
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 39
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 35
+      },
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 24
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 22
+      }
+    ],
+    "fragranticaId": 31861,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Sauvage",
+    "brandFa": "دیور",
+    "nameFa": "Sauvage",
+    "familyFa": "Aromatic Fougere",
+    "genderFa": "مردانه",
+    "perfumerFa": "François Demachy",
+    "topNotesFa": [
+      "Calabrian bergamot",
+      "فلفل"
+    ],
+    "middleNotesFa": [
+      "فلفل سیچوان",
+      "اسطوخودوس",
+      "فلفل صورتی",
+      "وتیور",
+      "پچولی",
+      "گل جعفری",
+      "elemi"
+    ],
+    "baseNotesFa": [
+      "آمبروکسان",
+      "سرو",
+      "لابدانوم"
+    ],
+    "descriptionFa": "Dior عطر جدید خود، Sauvage، را عرضه می‌کند. نام این عطر از عطر Eau Sauvage که در سال 1966 عرضه شده بود گرفته شده است، اگرچه این دو عطر متعلق به یک مجموعه نیستند. Sauvage از فضاهای باز و وحشی الهام گرفته است؛ آسمان آبی که مناظر صخره‌ای را می‌پوشاند، داغ زیر آفتاب صحرا.</p> <p>این عطر توسط عطرساز داخلی دیور، فرانسوا دماشی، ساخته شده است. این عطر به عنوان عطری کاملاً تازه، خام و در عین حال باشکوه معرفی شده است. گفته می‌شود که این ترکیب",
+    "seasons": [
+      "winter",
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "زمستان",
+      "بهار",
+      "تابستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Amouage/Decision-103892.html",
+    "extractedAt": "2026-11-28T18:35:40.593Z",
+    "name": "Decision",
+    "brand": "Amouage",
+    "family": "Woody Aromatic",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": "Quentin Bisch",
+    "topNotes": [
+      "Cardamom",
+      "Bergamot",
+      "Pink Pepper"
+    ],
+    "middleNotes": [
+      "Frankincense",
+      "Myrrh",
+      "Juniper Berries"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Cedarwood",
+      "Patchouli"
+    ],
+    "description": "Starting with an olfactory bolt of lightning, Decision banishes the darkness of uncertainty – an effect achieved through a combination of the cool woodiness and citrus-mineralic sparkle of Frankincense, Bergamot, Myrrh and Juniper Berries. After this striking opening, the light spreads further, aided by the gleaming sheen of Atlas Cedarwood. Finally, a warm Vanilla in the base conveys the profoundly liberating effect of acceptance.</p> <p>Uncompromising, distinctive and incandescent, Decision captures the paradox that lies at the core of all of life’s most powerful decisions: it is focused on its goal while remaining open to countless possibilities.</p> <p>33% oil concentration, 5 weeks ageing: 3 weeks maceration, 2 weeks maturation",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.103892.jpg",
+    "rating": 4.31,
+    "ratingVotes": 3209,
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 82
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 77
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 71
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 67
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 37
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 36
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 28
+      }
+    ],
+    "fragranticaId": 103892,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Decision",
+    "brandFa": "آموژ",
+    "nameFa": "Decision",
+    "familyFa": "چوبی معطر",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Quentin Bisch",
+    "topNotesFa": [
+      "هل",
+      "برگاموت",
+      "فلفل صورتی"
+    ],
+    "middleNotesFa": [
+      "کندر",
+      "مور",
+      "زغالک عرعر"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "چوب سرو",
+      "پچولی"
+    ],
+    "descriptionFa": "Decision با یک جرقه بویایی شروع می‌شود و تاریکی عدم اطمینان را از بین می‌برد - اثری که از طریق ترکیبی از رایحه چوبی خنک و درخشش مرکباتی-معدنی کندر، ترنج، مر و دانه‌های عرعر حاصل می‌شود. پس از این شروع چشمگیر، نور با کمک درخشش خیره‌کننده چوب سدر اطلس بیشتر گسترش می‌یابد. در نهایت، رایحه گرم وانیل در نت پایه، اثر عمیقاً رهایی‌بخش پذیرش را منتقل می‌کند.</p> <p>بدون سازش",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Byredo/Black-Saffron-Absolu-121649.html",
+    "extractedAt": "2026-11-28T18:35:46.143Z",
+    "name": "Black Saffron Absolu",
+    "brand": "Byredo",
+    "family": "Oriental Spicy",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Saffron",
+      "Pomelo",
+      "Juniper Berries"
+    ],
+    "middleNotes": [
+      "Leather",
+      "Rose",
+      "Black Violet"
+    ],
+    "baseNotes": [
+      "Raspberry",
+      "Blonde Woods",
+      "Vetiver"
+    ],
+    "description": "Black Saffron Absolu by Byredo is described as a more concentrated interpretation of the original Black Saffron composition. The fragrance opens with juniper berries and bright pomelo, coloured by a pronounced saffron note that gives the top an aromatic, spicy character. The heart combines black violet and Cristal Rose with a leather accord, introducing a floral-leathery facet that leads into a warm, woody base. Blonde woods, vetiver and a touch of raspberry round out the drydown, creating a unisex scent that moves from citrus and spice to floral leather and soft woods in an intensified absolu de parfum concentration.</p> <p>",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.121649.jpg",
+    "rating": 4.13,
+    "ratingVotes": 196,
+    "accords": [
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 100
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 56
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 45
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 37
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 36
+      },
+      {
+        "nameEn": "metallic",
+        "nameFa": "فلزی",
+        "percent": 33
+      },
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 28
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 27
+      }
+    ],
+    "fragranticaId": 121649,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Absolu",
+    "baseName": "Black Saffron",
+    "brandFa": "بایردو",
+    "nameFa": "Black Saffron Absolu",
+    "concentrationFa": "ابسولو",
+    "familyFa": "شرقی ادویه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "زعفران",
+      "پوملو",
+      "زغالک عرعر"
+    ],
+    "middleNotesFa": [
+      "چرم",
+      "گل رز",
+      "Black Violet"
+    ],
+    "baseNotesFa": [
+      "تمشک",
+      "Blonde Woods",
+      "وتیور"
+    ],
+    "descriptionFa": "Black Saffron Absolu از برند Byredo به عنوان تفسیر غلیظ‌تر ترکیب اصلی Black Saffron توصیف می‌شود. این عطر با رایحه دانه‌های عرعر و گریپ‌فروت روشن آغاز می‌شود که با نت غالب زعفران آمیخته شده و به نت اولیه عطر، شخصیتی معطر و تند می‌بخشد. نت میانی ترکیبی از بنفشه سیاه و گل رز کریستال با آکورد چرم است که جنبه‌ای گل‌-چرمی را ایجاد می‌کند که به نت پایه گرم و چوبی منتهی می‌شود. چوب‌های روشن، وتیور و کمی",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Rayhaan/Rayhaan-Divine-123640.html",
+    "extractedAt": "2026-11-28T18:35:52.807Z",
+    "name": "Rayhaan Divine",
+    "brand": "Rayhaan",
+    "family": "Floral",
+    "gender": "women",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Litchi",
+      "Bergamot",
+      "Ginger"
+    ],
+    "middleNotes": [
+      "Peony",
+      "Rose",
+      "Vanilla"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Chocolate"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.123640.jpg",
+    "rating": 4.09,
+    "ratingVotes": 453,
+    "accords": [
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 100
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 80
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 74
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 64
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 63
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 62
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 60
+      },
+      {
+        "nameEn": "tropical",
+        "nameFa": "استوایی",
+        "percent": 48
+      }
+    ],
+    "fragranticaId": 123640,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Rayhaan Divine",
+    "brandFa": "Rayhaan",
+    "nameFa": "Rayhaan Divine",
+    "familyFa": "گلی",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "Litchi",
+      "برگاموت",
+      "زنجبیل"
+    ],
+    "middleNotesFa": [
+      "گل داوودی",
+      "گل رز",
+      "وانیل"
+    ],
+    "baseNotesFa": [
+      "پچولی",
+      "شکلات"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Niche-Emarati-Antique-100143.html",
+    "extractedAt": "2026-11-28T18:35:57.455Z",
+    "name": "Niche Emarati Antique",
+    "brand": "Lattafa Perfumes",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2024,
+    "perfumer": null,
+    "topNotes": [
+      "Fig",
+      "Black Tea",
+      "Cardamom",
+      "Milk",
+      "Coconut"
+    ],
+    "middleNotes": [
+      "Iris",
+      "Vetiver",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Tonka Bean",
+      "Musk",
+      "Amber",
+      "Caramel"
+    ],
+    "description": "Niche Emarati Antique by Lattafa is a unisex fragrance that captures the essence of the Middle East. This Eau de Parfum belongs to the Amber Woody fragrance family, featuring top notes of cardamom, fig, coconut, milk, and black tea. The heart notes include iris, vetiver, and jasmine, while the base notes consist of amber, sandalwood, tonka bean, caramel, and musk. It is crafted to provide a rich and warm scent experience.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.100143.jpg",
+    "rating": 4.21,
+    "ratingVotes": 457,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 77
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 75
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 68
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 56
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 55
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 50
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 39
+      }
+    ],
+    "fragranticaId": 100143,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Niche Emarati Antique",
+    "brandFa": "Lattafa Perfumes",
+    "nameFa": "Niche Emarati Antique",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "انجیر",
+      "چای سیاه",
+      "هل",
+      "شیر",
+      "نارگیل"
+    ],
+    "middleNotesFa": [
+      "زنبق",
+      "وتیور",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "چوب صندل",
+      "لوبیا تونکا",
+      "موش",
+      "کهربا",
+      "کارامل"
+    ],
+    "descriptionFa": "Niche Emarati Antique از برند Lattafa یک عطر یونیسکس است که ماهیت خاورمیانه را در خود جای داده است. این ادو پرفیوم متعلق به خانواده رایحه‌های چوبی کهربایی است و نت‌های بالای آن شامل هل، انجیر، نارگیل، شیر و چای سیاه است. نت‌های میانی شامل زنبق، وتیور و یاس هستند، در حالی که نت‌های پایه شامل عنبر، چوب صندل، دانه‌ی تونکا، کارامل و مشک هستند. این عطر برای ایجاد یک تجربه رایحه‌ای غنی و گرم ساخته شده است.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Aerin/Tuberose-Le-Soir-46107.html",
+    "extractedAt": "2026-11-28T18:36:02.995Z",
+    "name": "Tuberose Le Soir",
+    "brand": "Aerin",
+    "family": "Floral",
+    "gender": "women",
+    "year": 2017,
+    "perfumer": null,
+    "topNotes": [
+      "Mandarin Orange",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Tuberose",
+      "Ylang-Ylang"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Vanilla",
+      "Sandalwood"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.46107.jpg",
+    "rating": 4.03,
+    "ratingVotes": 185,
+    "accords": [
+      {
+        "nameEn": "tuberose",
+        "nameFa": "گل شیپوری",
+        "percent": 100
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 80
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 74
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 72
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 49
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 48
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 46
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 44
+      }
+    ],
+    "fragranticaId": 46107,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Tuberose Le Soir",
+    "brandFa": "Aerin",
+    "nameFa": "Tuberose Le Soir",
+    "familyFa": "گلی",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "نارنگی",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "گل شیپور",
+      "ایلنگ‌ایلنگ"
+    ],
+    "baseNotesFa": [
+      "کهربا",
+      "وانیل",
+      "چوب صندل"
+    ],
+    "seasons": [
+      "winter",
+      "spring",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "زمستان",
+      "بهار",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Zara/Oro-di-Roma-135158.html",
+    "extractedAt": "2026-11-28T18:36:07.711Z",
+    "name": "Oro di Roma",
+    "brand": "Zara",
+    "family": "Oriental Woody",
+    "gender": "women and men. This is a new fragrance. <b>Oro di Roma</b> was launched in 2026. The fragrance features Woody Notes, Vanilla, Honey and Saffron",
+    "year": 2026,
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.135158.jpg",
+    "rating": 4.39,
+    "ratingVotes": 95,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 89
+      },
+      {
+        "nameEn": "honey",
+        "nameFa": "عسلی",
+        "percent": 70
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 55
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 53
+      },
+      {
+        "nameEn": "metallic",
+        "nameFa": "فلزی",
+        "percent": 33
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 30
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 26
+      }
+    ],
+    "fragranticaId": 135158,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Oro di Roma",
+    "brandFa": "Zara",
+    "nameFa": "Oro di Roma",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "women and men. This is a new fragrance. <b>Oro di Roma</b> was launched in 2026. The fragrance features Woody Notes, Vanilla, Honey and Saffron",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
   }
 ]
