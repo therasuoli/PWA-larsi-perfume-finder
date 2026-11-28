@@ -179813,5 +179813,1325 @@
     ],
     "timeOfDay": "night",
     "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Bath-Body-Works/Matcha-Milk-148953.html",
+    "extractedAt": "2026-11-28T19:43:18.997Z",
+    "name": "Matcha Milk",
+    "brand": "Bath & Body Works",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women and men. This is a new fragrance. <b>Matcha Milk</b> was launched in 2026. The fragrance features Matcha Tea, Cream, Strawberry and Rice",
+    "year": 2026,
+    "description": "Earthy, sweet, and soothing. A warm cup of rich green tea and fresh berries topped with creamy froth.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148953.jpg",
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 71
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 43
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 43
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 36
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 29
+      }
+    ],
+    "fragranticaId": 148953,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Matcha Milk",
+    "brandFa": "Bath & Body Works",
+    "nameFa": "Matcha Milk",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "women and men. This is a new fragrance. <b>Matcha Milk</b> was launched in 2026. The fragrance features Matcha Tea, Cream, Strawberry and Rice",
+    "descriptionFa": "خاکی، شیرین و آرام‌بخش. یک فنجان چای سبز غلیظ و گرم با توت‌های تازه که روی آن با کف خامه‌ای تزئین شده است.",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Al-Haramain-Perfumes/Firdous-19949.html",
+    "extractedAt": "2026-11-28T19:43:24.808Z",
+    "name": "Firdous",
+    "brand": "Al Haramain Perfumes",
+    "family": "Chypre",
+    "gender": "women and men. The fragrance features Moss, Lily-of-the-Valley, Lily, Musk and Sandalwood",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.19949.jpg",
+    "rating": 3.86,
+    "ratingVotes": 147,
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 68
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 59
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 47
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 44
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 41
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 33
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 26
+      }
+    ],
+    "fragranticaId": 19949,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Firdous",
+    "brandFa": "Al Haramain Perfumes",
+    "nameFa": "Firdous",
+    "familyFa": "شیپر",
+    "genderFa": "women and men. The fragrance features Moss, Lily-of-the-Valley, Lily, Musk and Sandalwood",
+    "seasons": [
+      "spring",
+      "autumn",
+      "summer",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "تابستان",
+      "زمستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Victoria-s-Secret/Bare-75277.html",
+    "extractedAt": "2026-11-28T19:43:28.542Z",
+    "name": "Bare",
+    "brand": "Victoria's Secret",
+    "family": "Woody Floral Musk",
+    "gender": "women. <b>Bare</b> was launched in 2022. Bare was created by Nathalie Benareau and Carlos Viñals. The fragrance features Australian Sandalwood, Violet and Mandarin Orange",
+    "year": 2022,
+    "perfumer": "Nathalie Benareau and Carlos Viñals",
+    "description": "\"This fragrance becomes you. Authentic and true, Bare mixes with your unique body chemistry to reveal the perfect signature scent. Created with a proprietary blend of musks, this exclusive Eau de Parfum opens with an effervescent freshness of mandarins from Madagascar, softens into a dewy, floral heart of Egyptian violet petals, and lingers with a warm, cocooning base of Australian sandalwood. It’s truly our most personal fragrance yet.\" -Brand website.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.75277.jpg",
+    "rating": 4.18,
+    "ratingVotes": 1702,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 89
+      },
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 62
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 51
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 36
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 19
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 18
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 12
+      }
+    ],
+    "fragranticaId": 75277,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Bare",
+    "brandFa": "Victoria's Secret",
+    "nameFa": "Bare",
+    "familyFa": "Woody Floral Musk",
+    "genderFa": "women. <b>Bare</b> was launched in 2022. Bare was created by Nathalie Benareau and Carlos Viñals. The fragrance features Australian Sandalwood, Violet and Mandarin Orange",
+    "perfumerFa": "Nathalie Benareau and Carlos Viñals",
+    "descriptionFa": "«این عطر با شما یکی می‌شود. Bare که اصیل و واقعی است، با شیمی منحصر به فرد بدن شما ترکیب می‌شود تا رایحه امضای عالی را آشکار کند. این ادو پرفیوم منحصر به فرد که با ترکیبی اختصاصی از مشک‌ها ساخته شده است، با طراوت درخشان نارنگی‌های ماداگاسکار آغاز می‌شود، به رایحه‌ای ملایم و گل‌دار از گلبرگ‌های بنفشه مصری تبدیل می‌شود و با رایحه پایه گرم و آرامش‌بخش چوب صندل استرالیایی باقی می‌ماند. این واقعاً شخصی‌ترین عطر ما تاکنون است.» -برند w",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Al-Ambra/Hypertension-by-Rico-Fragrance-144297.html",
+    "extractedAt": "2026-11-28T19:43:35.105Z",
+    "name": "Hypertension by Rico Fragrance",
+    "brand": "Al Ambra",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Abdul Rahiman Mugarithottam",
+    "topNotes": [
+      "Grapefruit",
+      "Basil",
+      "Raspberry",
+      "Lychee",
+      "Saffron",
+      "Coriander"
+    ],
+    "middleNotes": [
+      "Orange Blossom",
+      "Ginger",
+      "Rose",
+      "Osmanthus",
+      "Tonka Bean",
+      "Cardamom"
+    ],
+    "baseNotes": [
+      "Tobacco",
+      "Leather",
+      "Amberwood",
+      "Amber",
+      "Cedar",
+      "Oud"
+    ],
+    "description": "Hypertension was done in collaboration with Rico Fragrance. It brings together vivid fruit, aromatic spices and a substantial base of leather, oud and tobacco. Raspberry and lychee give the opening a juicy sweetness, sharpened by grapefruit. Saffron adds a dry, textured warmth, while coriander and basil introduce an herbal freshness.</p> <p>Rose and osmanthus carry the fruity character into the heart, adding floral depth and a subtle apricot nuance. Orange blossom lends brightness, with cardamom and ginger keeping the composition lively. Tonka bean introduces a softer warmth that connects the florals to the richer base.</p> <p>Leather, oud and tobacco give the fragrance its darker character, supported by the dry grain of cedar. Amber and amberwood round out the composition with warmth and depth, setting the sweeter fruit and floral notes against a firm woody foundation.</p> <p><strong>Top notes:</strong> Raspberry, Lychee, Saffron, Grapefruit, Coriander, Basil<br /> <strong>Heart notes:</strong> Rose, Osmanthus, Tonka Bean, Cardamom, Ginger, Orange Blossom<br /> <strong>Base notes:</strong> Leather, Oud, Amberwood, Amber, Tobacco, Cedar",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.144297.jpg",
+    "rating": 3.86,
+    "ratingVotes": 7,
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 95
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 91
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 85
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 84
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 71
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 65
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 64
+      }
+    ],
+    "fragranticaId": 144297,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Hypertension by Rico Fragrance",
+    "brandFa": "Al Ambra",
+    "nameFa": "Hypertension by Rico Fragrance",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Abdul Rahiman Mugarithottam",
+    "topNotesFa": [
+      "گریپ‌فروت",
+      "ریحان",
+      "تمشک",
+      "لیچی",
+      "زعفران",
+      "گشنیز"
+    ],
+    "middleNotesFa": [
+      "گل پرتقال",
+      "زنجبیل",
+      "گل رز",
+      "اسمانتوس",
+      "لوبیا تونکا",
+      "هل"
+    ],
+    "baseNotesFa": [
+      "تنباکو",
+      "چرم",
+      "چوب کهربایی",
+      "کهربا",
+      "سرو",
+      "عود"
+    ],
+    "descriptionFa": "Hypertension با همکاری Rico Fragrance ساخته شده است. این عطر ترکیبی از میوه‌های پرطراوت، ادویه‌های معطر و رایحه‌های قوی چرم، عود و تنباکو است. تمشک و لیچی به نت ابتدایی شیرینی آبداری می‌بخشند که با گریپ‌فروت تندتر می‌شود. زعفران گرما و لطافتی خشک و بافت‌دار ایجاد می‌کند، در حالی که گشنیز و ریحان طراوتی گیاهی به عطر می‌بخشند.</p> <p>گل رز و اوسمانتوس رایحه میوه‌ای را به نت میانی منتقل می‌کنند و عمق رایحه گل‌ها و طعم ظریف زردآلو را به آن اضافه می‌کنند.",
+    "seasons": [
+      "winter",
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "زمستان",
+      "بهار",
+      "تابستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Byredo/Gypsy-Water-3575.html",
+    "extractedAt": "2026-11-28T19:43:40.646Z",
+    "name": "Gypsy Water",
+    "brand": "Byredo",
+    "family": "Woody Aromatic",
+    "gender": "women and men",
+    "year": 2008,
+    "perfumer": null,
+    "topNotes": [
+      "Juniper",
+      "Lemon",
+      "Bergamot",
+      "Pepper"
+    ],
+    "middleNotes": [
+      "Pine needles",
+      "Incense",
+      "Orris Root"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Sandalwood",
+      "Amber"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.3575.jpg",
+    "rating": 3.98,
+    "ratingVotes": 11862,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 87
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 63
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 60
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 44
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 40
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 37
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 35
+      }
+    ],
+    "fragranticaId": 3575,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Gypsy Water",
+    "brandFa": "بایردو",
+    "nameFa": "Gypsy Water",
+    "familyFa": "چوبی معطر",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "عرعر",
+      "لیمو",
+      "برگاموت",
+      "فلفل"
+    ],
+    "middleNotesFa": [
+      "Pine needles",
+      "عود بخور",
+      "ریشه زنبق"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "چوب صندل",
+      "کهربا"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Pisello-Parfum/Goku-93350.html",
+    "extractedAt": "2026-11-28T19:43:44.399Z",
+    "name": "Goku",
+    "brand": "Pisello Parfum",
+    "family": "Woody Aromatic",
+    "gender": "men",
+    "year": 2024,
+    "perfumer": "Manuel Alejandro Bojorquez Segovia",
+    "topNotes": [
+      "Sea Notes",
+      "Tequila",
+      "White Wine",
+      "Passionfruit",
+      "Ginger",
+      "Coconut",
+      "Lime",
+      "Oud",
+      "Mandarin",
+      "Mango",
+      "Caramel",
+      "Litchi",
+      "Grapefruit",
+      "Cardamom",
+      "Oak",
+      "Bergamot",
+      "Marigold"
+    ],
+    "middleNotes": [
+      "Coral Reef",
+      "Starfish",
+      "Seashells",
+      "Ink",
+      "Rain Notes",
+      "Indian Oud",
+      "Blue Lotus",
+      "Cherry Blossom",
+      "Green Apple",
+      "Iris",
+      "Guava",
+      "Leather",
+      "Incense",
+      "Hibiscus",
+      "Amberwood",
+      "Palm Leaf",
+      "Cinnamon",
+      "Marigold",
+      "Jasmine",
+      "Tuberose",
+      "Rose",
+      "Green Notes",
+      "Lavender",
+      "Violet",
+      "Ylang Ylang"
+    ],
+    "baseNotes": [
+      "Marine notes",
+      "Jackfruit",
+      "Sand",
+      "Seaweed",
+      "Red Algae",
+      "Vanilla",
+      "Rum",
+      "Ambroxan",
+      "Ambergris",
+      "Salt",
+      "Copal",
+      "Musk",
+      "Sandalwood",
+      "African Marigold",
+      "Palm Leaf",
+      "Cedar",
+      "Patchouli",
+      "Oakmoss"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.93350.jpg",
+    "rating": 2.83,
+    "ratingVotes": 125,
+    "accords": [
+      {
+        "nameEn": "marine",
+        "nameFa": "دریایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 63
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 59
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 58
+      },
+      {
+        "nameEn": "tropical",
+        "nameFa": "استوایی",
+        "percent": 57
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 49
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 46
+      },
+      {
+        "nameEn": "aquatic",
+        "nameFa": "آبی",
+        "percent": 44
+      }
+    ],
+    "fragranticaId": 93350,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Goku",
+    "brandFa": "Pisello Parfum",
+    "nameFa": "Goku",
+    "familyFa": "چوبی معطر",
+    "genderFa": "مردانه",
+    "perfumerFa": "Manuel Alejandro Bojorquez Segovia",
+    "topNotesFa": [
+      "Sea Notes",
+      "Tequila",
+      "White Wine",
+      "Passionfruit",
+      "زنجبیل",
+      "نارگیل",
+      "لیمو سبز",
+      "عود",
+      "Mandarin",
+      "مانگو",
+      "کارامل",
+      "Litchi",
+      "گریپ‌فروت",
+      "هل",
+      "Oak",
+      "برگاموت",
+      "گل داودی"
+    ],
+    "middleNotesFa": [
+      "Coral Reef",
+      "Starfish",
+      "Seashells",
+      "Ink",
+      "Rain Notes",
+      "Indian Oud",
+      "نیلوفر آبی",
+      "Cherry Blossom",
+      "سیب سبز",
+      "زنبق",
+      "گواوا",
+      "چرم",
+      "عود بخور",
+      "گل رز",
+      "چوب کهربایی",
+      "Palm Leaf",
+      "دارچین",
+      "گل داودی",
+      "یاسمن",
+      "گل شیپور",
+      "گل رز",
+      "نت‌های سبز",
+      "اسطوخودوس",
+      "بنفشه",
+      "Ylang Ylang"
+    ],
+    "baseNotesFa": [
+      "Marine notes",
+      "Jackfruit",
+      "Sand",
+      "جلبک دریایی",
+      "Red Algae",
+      "وانیل",
+      "رام",
+      "آمبروکسان",
+      "کهربا خاکستری",
+      "نمک",
+      "کوپال",
+      "موش",
+      "چوب صندل",
+      "African Marigold",
+      "Palm Leaf",
+      "سرو",
+      "پچولی",
+      "خزه بلوط"
+    ],
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Zara/Sacred-Hinoki-144990.html",
+    "extractedAt": "2026-11-28T19:43:47.704Z",
+    "name": "Sacred Hinoki",
+    "brand": "Zara",
+    "family": "Woody Spicy",
+    "gender": "women and men. This is a new fragrance. <b>Sacred Hinoki</b> was launched in 2026. The fragrance features Suede, Hinoki Wood, Juniper, Passionfruit, Rum and Saffron",
+    "year": 2026,
+    "description": "Sacred Hinoki by Zara is an eau de parfum that combines the aromatic freshness of juniper with warm rum and saffron. Hinoki wood and soft suede form a woody, enveloping accord, while passionfruit adds a fresh, energetic accent.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.144990.jpg",
+    "rating": 4.21,
+    "ratingVotes": 38,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 89
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 68
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 66
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 48
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 29
+      },
+      {
+        "nameEn": "tropical",
+        "nameFa": "استوایی",
+        "percent": 23
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 19
+      }
+    ],
+    "fragranticaId": 144990,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Sacred Hinoki",
+    "brandFa": "Zara",
+    "nameFa": "Sacred Hinoki",
+    "familyFa": "چوبی ادویه‌ای",
+    "genderFa": "women and men. This is a new fragrance. <b>Sacred Hinoki</b> was launched in 2026. The fragrance features Suede, Hinoki Wood, Juniper, Passionfruit, Rum and Saffron",
+    "descriptionFa": "Sacred Hinoki از برند Zara یک ادو پرفیوم است که طراوت معطر عرعر را با رایحه گرم رام و زعفران ترکیب می‌کند. چوب هینوکی و جیر نرم یک ترکیب چوبی و فراگیر را تشکیل می‌دهند، در حالی که میوه گل‌شور یک حس تازه و پرانرژی به آن می‌افزاید.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Lancome/La-Vie-est-Belle-L-Elixir-95856.html",
+    "extractedAt": "2026-11-28T19:43:53.507Z",
+    "name": "La Vie est Belle L'Elixir",
+    "brand": "Lancôme",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women",
+    "year": 2024,
+    "perfumer": "Antoine Maisondieu and Christophe Raynaud",
+    "topNotes": [
+      "Raspberry",
+      "Liquor",
+      "Calabrian bergamot"
+    ],
+    "middleNotes": [
+      "Violet Leaf",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Cacao Butter",
+      "Cedarwood"
+    ],
+    "description": "La Vie est Belle L'Elixir by Lancôme is a floral, fruity, gourmand fragrance designed to evoke a deep sense of liberation and self-confidence. This Eau de Parfum opens with sparkling notes of raspberry accord and Calabrian bergamot, leading to a heart of violet leaf absolute and rose heart absolute. The base features the rich scents of cocoa butter absolute, leather accord, and Virginia cedarwood.</p> <p>Reimagined by Suzanne Dalton - a renowned glass designer - the iconic La Vie Est Belle smile is taken to the pinnacle of craftsmanship, where the iconic La Vie Est Belle smile is etched into the glass.</p> <p>Available in 30, 50 and 100 ml Eau de Parfum.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.95856.jpg",
+    "rating": 3.99,
+    "ratingVotes": 3851,
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "ozonic",
+        "nameFa": "اوزونی",
+        "percent": 70
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 70
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 56
+      },
+      {
+        "nameEn": "aquatic",
+        "nameFa": "آبی",
+        "percent": 52
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 45
+      },
+      {
+        "nameEn": "alcohol",
+        "nameFa": "alcohol",
+        "percent": 27
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 24
+      }
+    ],
+    "fragranticaId": 95856,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Elixir",
+    "baseName": "La Vie est Belle L'",
+    "brandFa": "لانکوم",
+    "nameFa": "La Vie est Belle L'Elixir",
+    "concentrationFa": "اکسیر",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "زنانه",
+    "perfumerFa": "Antoine Maisondieu and Christophe Raynaud",
+    "topNotesFa": [
+      "تمشک",
+      "مشروب",
+      "Calabrian bergamot"
+    ],
+    "middleNotesFa": [
+      "برگ بنفشه",
+      "گل رز"
+    ],
+    "baseNotesFa": [
+      "چرم",
+      "Cacao Butter",
+      "چوب سرو"
+    ],
+    "descriptionFa": "La Vie est Belle L'Elixir از برند لانکوم یک عطر گلی، میوه‌ای و گورماند است که برای برانگیختن احساس عمیق رهایی و اعتماد به نفس طراحی شده است. این ادو پرفیوم با نت‌های درخشان ترکیبات تمشک و ترنج کالابریایی آغاز می‌شود و به نت‌های میانی شامل عصاره خالص برگ بنفشه و عصاره خالص گل رز می‌رسد. رایحه پایه شامل عطر غنی عصاره خالص کره کاکائو، ترکیب چرم و چوب سدر ویرجینیا است.</p> <p>تفسیر مجدد توسط سوزان دالتون - یک",
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Ephemeral-Dyadic/Missing-Feeling-83127.html",
+    "extractedAt": "2026-11-28T19:43:59.337Z",
+    "name": "Missing Feeling",
+    "brand": "Ephemeral Dyadic",
+    "family": "Woody Floral Musk",
+    "gender": "women and men",
+    "year": 2023,
+    "perfumer": null,
+    "topNotes": [
+      "Peach"
+    ],
+    "middleNotes": [
+      "White Musk"
+    ],
+    "baseNotes": [
+      "Champagne"
+    ],
+    "description": "SCENT MOOD:Missing Feeling is an enticing blend of peach, white musk and champagne.</p> <p>''AN AUGUST BREEZE, UNDER PEACH TREES AND MEDITERRANEAN DAYDREAMS ''",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83127.jpg",
+    "rating": 4.03,
+    "ratingVotes": 91,
+    "accords": [
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 86
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 74
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 47
+      },
+      {
+        "nameEn": "Champagne",
+        "nameFa": "Champagne",
+        "percent": 43
+      },
+      {
+        "nameEn": "aldehydic",
+        "nameFa": "آلدهیدی",
+        "percent": 31
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 18
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 15
+      }
+    ],
+    "fragranticaId": 83127,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Missing Feeling",
+    "brandFa": "Ephemeral Dyadic",
+    "nameFa": "Missing Feeling",
+    "familyFa": "Woody Floral Musk",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "هلو"
+    ],
+    "middleNotesFa": [
+      "موش سفید"
+    ],
+    "baseNotesFa": [
+      "شامپاین"
+    ],
+    "descriptionFa": "حس و حال رایحه: Missing Feeling ترکیبی جذاب از هلو، مشک سفید و شامپاین است.</p> <p>«نسیمی در ماه آگوست، زیر درختان هلو و رویاهای مدیترانه‌ای»",
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Bade-e-Al-Oud-Black-Exposed-138398.html",
+    "extractedAt": "2026-11-28T19:44:04.024Z",
+    "name": "Bade'e Al Oud Black Exposed",
+    "brand": "Lattafa Perfumes",
+    "family": "Oriental Vanilla",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Toffee",
+      "Olibanum",
+      "Pink Pepper"
+    ],
+    "middleNotes": [
+      "Cocoa",
+      "Orris",
+      "Healingwood"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Labdanum"
+    ],
+    "description": "Bade’e Al Oud Black Exposed is all about what you don’t usually show, that deeper, more mysterious side, a little darker, a little more real. It plays with contrast, where shadow meets warmth and nothing feels filtered or held back.<br /> Smooth, warm, and quietly addictive, it opens with a mix of smoky depth and soft sweetness that pulls you in right away. It settles into something richer, more enveloping, almost skin-like, the kind of scent that stays close and lingers without trying too hard.<br /> Bade’e Al Oud Black Exposed is for those who lean into their depth, who don’t hide the contrast but own it. Strong, soft, shadowy, and warm, all at once.<br /> The fragrance opens with a striking contrast. Olibanum brings a smoky, resinous depth, lifted by the subtle brightness of Pink Pepper. This is softened by a smooth touch of Toffee, adding a warm, addictive sweetness that feels both unexpected and subtly indulgent.<br /> At the heart, the scent becomes richer and more textured. Orris adds a soft, almost powdery elegance, blending seamlessly with the dark warmth of Cocoa. A woody note enhances the composition, bringing depth and a quiet, intimate intensity.<br /> In the base, the fragrance settles into something warmer and more enveloping. Vanilla creates a smooth, comforting sweetness, layered with the ambery depth of Labdanum. The result is intimate, leaving a refined trail that feels both exposed and softly lingering.<br /> <br /> Top<br /> Olibanum, Toffee, Pink Pepper<br /> Heart<br /> Orris, Cocoa, Healingwood<br /> Base<br /> Vanilla, Edenolide, Labdanum",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.138398.jpg",
+    "rating": 4.2,
+    "ratingVotes": 193,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 90
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 69
+      },
+      {
+        "nameEn": "cacao",
+        "nameFa": "cacao",
+        "percent": 62
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 53
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 49
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 48
+      },
+      {
+        "nameEn": "caramel",
+        "nameFa": "کاراملی",
+        "percent": 32
+      }
+    ],
+    "fragranticaId": 138398,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Bade'e Al Oud Black Exposed",
+    "brandFa": "Lattafa Perfumes",
+    "nameFa": "Bade'e Al Oud Black Exposed",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "تافی",
+      "کندر",
+      "فلفل صورتی"
+    ],
+    "middleNotesFa": [
+      "کاکائو",
+      "ریشه زنبق",
+      "Healingwood"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "لابدانوم"
+    ],
+    "descriptionFa": "Bade’e Al Oud Black Exposed تماماً درباره‌ی چیزی است که معمولاً نشان نمی‌دهید، آن جنبه عمیق‌تر و مرموزتر، کمی تیره‌تر، کمی واقعی‌تر. این عطر با تضاد بازی می‌کند، جایی که سایه با گرما رو‌به‌رو می‌شود و هیچ چیز فیلتر شده یا پنهان‌شده به نظر نمی‌رسد.<br /> این عطر که ملایم، گرم و به آرامی اعتیادآور است، با ترکیبی از عمق دودی و شیرینی ملایم آغاز می‌شود که بلافاصله شما را جذب می‌کند. سپس به رایحه‌ای غنی‌تر، فراگیرتر و تقریباً شبیه به پوست تبدیل می‌شود، همان رایحه‌ای که",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Yves-Saint-Laurent/Babycat-Raw-Bourbon-104191.html",
+    "extractedAt": "2026-11-28T19:44:09.851Z",
+    "name": "Babycat Raw Bourbon",
+    "brand": "Yves Saint Laurent",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": "Dominique Ropion",
+    "topNotes": [
+      "Black Pepper",
+      "Pink Pepper"
+    ],
+    "middleNotes": [
+      "Olibanum",
+      "Saffron",
+      "Resins"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Suede",
+      "Cedarwood"
+    ],
+    "description": "Babycat Raw Bourbon by Yves Saint Laurent is a powerful fragrance, part of the Le Vestiaire des Parfums collection. This unisex scent draws inspiration from Saint Laurent’s signature couture pattern, known for its seduction. The fragrance is animalic, adaptable, and timelessly elegant.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.104191.jpg",
+    "rating": 4.53,
+    "ratingVotes": 1916,
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 86
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 74
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 71
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 71
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 60
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 51
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 48
+      }
+    ],
+    "fragranticaId": 104191,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Babycat Raw Bourbon",
+    "brandFa": "ایو سن لوران",
+    "nameFa": "Babycat Raw Bourbon",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Dominique Ropion",
+    "topNotesFa": [
+      "فلفل سیاه",
+      "فلفل صورتی"
+    ],
+    "middleNotesFa": [
+      "کندر",
+      "زعفران",
+      "رزین‌ها"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "چرم جیر",
+      "چوب سرو"
+    ],
+    "descriptionFa": "Babycat Raw Bourbon از Yves Saint Laurent یک عطر قوی است که بخشی از مجموعه Le Vestiaire des Parfums است. این عطر یونیسکس از الگوی کوتور خاص Saint Laurent که به خاطر جذابیتش شناخته می‌شود، الهام گرفته است. این عطر حیوانی، سازگار و دارای ظرافتی جاودانه است.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Creed/Oud-Zarian-111224.html",
+    "extractedAt": "2026-11-28T19:44:15.259Z",
+    "name": "Oud Zarian",
+    "brand": "Creed",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Spices",
+      "Frankincense",
+      "Ginger",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "May Rose"
+    ],
+    "baseNotes": [
+      "Licorice",
+      "Myrrh",
+      "Oud",
+      "Tonka Bean",
+      "Sandalwood",
+      "Patchouli"
+    ],
+    "description": "Oud Zarian by Creed is a 2025 unisex fragrance that blends spicy, woody, and amber accords. A luminous opening of <strong>bergamot, frankincense, ginger, and warm spice accords</strong> awakens the senses with a radiant yet mystical energy. At its heart, a singular bloom of <strong>rose centifolia</strong> unfurls—velvety and regal, adding depth and elegance. The fragrance settles into an opulent base, where the rare richness of <strong>80-year-aged oud</strong> intertwines with <strong>patchouli, sandalwood, and myrrh</strong>, grounded by the subtle sweetness of <strong>liquorice root and tonka bean</strong>. The result is a composition that is both ancient and modern—mysterious, intoxicating, and profoundly enduring.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.111224.jpg",
+    "rating": 3.83,
+    "ratingVotes": 1732,
+    "accords": [
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 96
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 47
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 46
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 46
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 45
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 37
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 33
+      }
+    ],
+    "fragranticaId": 111224,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Oud Zarian",
+    "brandFa": "کريد",
+    "nameFa": "Oud Zarian",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "Spices",
+      "کندر",
+      "زنجبیل",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "گل رز میانی"
+    ],
+    "baseNotesFa": [
+      "شیرین‌بیان",
+      "مور",
+      "عود",
+      "لوبیا تونکا",
+      "چوب صندل",
+      "پچولی"
+    ],
+    "descriptionFa": "Oud Zarian از برند Creed یک عطر یونیسکس محصول سال 2025 است که ترکیبی از رایحه‌های تند، چوبی و کهربایی است. ترکیب درخشان <strong>ترنج، کندر، زنجبیل و نت‌های ادویه‌ای گرم</strong>، حواس را با انرژی‌ای درخشان و در عین حال اسرارآمیز بیدار می‌کند. در نت میانی، شکوفه‌ای منحصربه‌فرد از گل <strong>رز سنتی‌فولیا</strong> نمایان می‌شود—مخملی و باشکوه، که عمق و ظرافت به عطر می‌بخشد. این عطر در یک رایحه پایه باشکوه قرار می‌گیرد، جایی که غنای کمیاب <strong>عود ۸۰ ساله",
+    "seasons": [
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
   }
 ]
