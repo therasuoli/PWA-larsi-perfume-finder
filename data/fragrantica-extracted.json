@@ -181133,5 +181133,1363 @@
     ],
     "timeOfDay": "night",
     "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/INVERSO-PROFUMI/Masis-148955.html",
+    "extractedAt": "2026-11-28T20:38:37.869Z",
+    "name": "Masis",
+    "brand": "INVERSO PROFUMI",
+    "family": "Chypre",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Pink Pepper",
+      "Mandarin"
+    ],
+    "middleNotes": [
+      "Solar Notes",
+      "Cinnamon",
+      "Palisander Rosewood"
+    ],
+    "baseNotes": [
+      "Ambergris",
+      "Moss",
+      "Musk"
+    ],
+    "description": "\"Masis is the color of distance made visible, where the world beneath it softens into atmosphere and the horizon gives way to something greater. It carries the melancholic light of a Manganese Blue sky that has forgotten the sun, yet still remembers how to glow, suspended in that fleeting hours of dawn. There is the stillness of clear mountain water beneath its surface that shimmers a every glance. A presence both near and impossibly far, it rises beyond the veil of air, its foundations hidden, its summit untouched. It does not arrive with force, but with the quiet certainty of something always known, lingering on the skin like a memory of a place seen from afar, yet never truly left behind.</p> <p>Masis is the traditional Armenian name of Mt. Ararat.\" -Inverso Profumi.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148955.jpg",
+    "accords": [
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 100
+      },
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 77
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 77
+      },
+      {
+        "nameEn": "cinnamon",
+        "nameFa": "دارچینی",
+        "percent": 77
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 77
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 62
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 58
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 54
+      }
+    ],
+    "fragranticaId": 148955,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Masis",
+    "brandFa": "INVERSO PROFUMI",
+    "nameFa": "Masis",
+    "familyFa": "شیپر",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "فلفل صورتی",
+      "Mandarin"
+    ],
+    "middleNotesFa": [
+      "Solar Notes",
+      "دارچین",
+      "Palisander Rosewood"
+    ],
+    "baseNotesFa": [
+      "کهربا خاکستری",
+      "خزه",
+      "موش"
+    ],
+    "descriptionFa": "«ماسیس رنگ فاصله‌ای است که قابل مشاهده شده است، جایی که دنیای زیر آن به جو تبدیل می‌شود و افق جای خود را به چیزی بزرگ‌تر می‌دهد. این رنگ، نور ملال‌آور آسمانی به رنگ آبی منگنز را در خود دارد که خورشید را فراموش کرده است، اما هنوز به یاد دارد که چگونه در آن ساعات زودگذر سپیده‌دم بدرخشد. در زیر سطح آن، سکون آب زلال کوهستانی وجود دارد که با هر نگاهی می‌درخشد. حضوری که هم نزدیک است و هم به‌طور غیرممکنی دور، اوج می‌گیرد",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/INVERSO-PROFUMI/Eterea-148954.html",
+    "extractedAt": "2026-11-28T20:38:43.407Z",
+    "name": "Etérea",
+    "brand": "INVERSO PROFUMI",
+    "family": "Floral",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Passion Flower",
+      "Pink Pepper",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Hibiscus",
+      "Jasmine Sambac",
+      "Damask Rose"
+    ],
+    "baseNotes": [
+      "Ambrette",
+      "Musk",
+      "Sandalwood"
+    ],
+    "description": "In Italian, Eterea means “ethereal” – something delicate, light, and otherworldly, almost intangible. Bright bergamot, pink pepper, and passion fruit open the scent, leading to a rich heart of hibiscus, jasmine, and Rose of Damascus. A warm base of musk, sandalwood, and ambrette seeds adds depth and elegance. If Eterea were a color, it would be an iridescent, saturated coral-fuchsia—vibrant, luminous, and unforgettable.\" -Inverso Profumi.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148954.jpg",
+    "accords": [
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 63
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 25
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 23
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 19
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 19
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 14
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 14
+      }
+    ],
+    "fragranticaId": 148954,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Etérea",
+    "brandFa": "INVERSO PROFUMI",
+    "nameFa": "Etérea",
+    "familyFa": "گلی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "Passion Flower",
+      "فلفل صورتی",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "گل رز",
+      "Jasmine Sambac",
+      "گل رز دمشقی"
+    ],
+    "baseNotesFa": [
+      "دانه ابرکفش",
+      "موش",
+      "چوب صندل"
+    ],
+    "descriptionFa": "در زبان ایتالیایی، Eterea به معنای «اثیری» است – چیزی ظریف، سبک و ماورایی، تقریباً غیرقابل لمس. ترنج هندی درخشان، فلفل صورتی و میوه گل‌ساعتی رایحه را آغاز می‌کنند و به قلب غنی از هیبیسکوس، یاسمن و گل رز دمشق منتهی می‌شوند. یک رایحه پایه گرم از مشک، چوب صندل و دانه‌های آمبرت، عمق و ظرافت به عطر می‌بخشد. اگر Eterea یک رنگ بود، یک رنگ مرجانی-فوشیا درخشان و اشباع‌شده می‌بود—پر جنب‌و‌جوش، درخشان و فراموش‌نشدنی.» -Inverso Profumi.",
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Zoologist-Perfumes/Penguin-88917.html",
+    "extractedAt": "2026-11-28T20:38:49.693Z",
+    "name": "Penguin",
+    "brand": "Zoologist Perfumes",
+    "family": "Leather",
+    "gender": "women and men",
+    "year": 2024,
+    "perfumer": "Chiaki Nomura",
+    "topNotes": [
+      "Ozonic notes",
+      "Ice",
+      "juniper berry"
+    ],
+    "middleNotes": [
+      "Pink Pepper",
+      "Saffron",
+      "Labdanum"
+    ],
+    "baseNotes": [
+      "Suede",
+      "Moss",
+      "Musk",
+      "Sandalwood"
+    ],
+    "description": "Zoologist Penguin by Chiaki Nomura</p> <p>Top Notes: Antarctic Air, Ice Accord, Juniper Berry<br /> Heart Notes: Pink Pepper, Saffron, Ciste Absolute<br /> Base Notes: Sandalwood, Musks, Seamoss, Suede</p> <p>Emperors they may be, but when a massive cyclone unleashes its merciless austral winds, the colony of penguins bow to its power. It's from such extremes that the male penguin must guard his precious bundle. Passed tenderly from mother to father, the egg is their shared purpose. She embarks on a perilous odyssey to the sea for food. He begins his own monotonous march, packed tightly in a circle of trudging penguins. So intent is he on protecting his egg that even the dazzling aurora australis against a lonely night sky escapes his notice.</p> <p>Zoologist Penguin opens with saffron caught upon a salty blast of crisp antarctic air. Against the cool desolation, anticipation glimmers as lively aromas of pink pepper and sea moss swirl over musks, suede and sandalwood. Brace yourself for a vibrant scent that Is always invigorating, a reminder of nature’s harsh reality in a welcome blast.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88917.jpg",
+    "rating": 3.83,
+    "ratingVotes": 1381,
+    "accords": [
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 100
+      },
+      {
+        "nameEn": "ozonic",
+        "nameFa": "اوزونی",
+        "percent": 99
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 93
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 93
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 83
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 60
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 56
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 56
+      }
+    ],
+    "fragranticaId": 88917,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Penguin",
+    "brandFa": "Zoologist Perfumes",
+    "nameFa": "Penguin",
+    "familyFa": "چرمی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Chiaki Nomura",
+    "topNotesFa": [
+      "Ozonic notes",
+      "Ice",
+      "juniper berry"
+    ],
+    "middleNotesFa": [
+      "فلفل صورتی",
+      "زعفران",
+      "لابدانوم"
+    ],
+    "baseNotesFa": [
+      "چرم جیر",
+      "خزه",
+      "موش",
+      "چوب صندل"
+    ],
+    "descriptionFa": "Zoologist Penguin اثر چیاکی نومورا</p> <p>نت‌های اولیه: هوای قطب جنوب، رایحه یخ، توت عرعر<br /> نت‌های میانی: فلفل صورتی، زعفران، عصاره لادن<br /> نت‌های پایه: چوب صندل، مشک، جلبک دریایی، جیر</p> <p>شاید امپراتور باشند، اما وقتی یک گردباد عظیم بادهای بی‌رحمانه جنوبی خود را آزاد می‌کند، کلونی پنگوئن‌ها در برابر قدرت آن سر تعظیم فرود می‌آورند. این در چنین شرایط سخت و طاقت‌فرسایی است که پنگوئن نر باید از تخم‌های ارزشمند خود محافظت کند. این تخم از مادر به پدر منتقل می‌شود",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Kerosene/Sweetly-Known-64644.html",
+    "extractedAt": "2026-11-28T20:38:54.558Z",
+    "name": "Sweetly Known",
+    "brand": "Kerosene",
+    "family": "Oriental Spicy",
+    "gender": "women and men. <b>Sweetly Known</b> was launched in 2020. The nose behind this fragrance is John Pegg. The fragrance features Cardamom, Caramel, Vanilla, Cacao Pod, Burnt Sugar and Musk",
+    "year": 2020,
+    "perfumer": "John Pe",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64644.jpg",
+    "rating": 3.86,
+    "ratingVotes": 927,
+    "accords": [
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 100
+      },
+      {
+        "nameEn": "caramel",
+        "nameFa": "کاراملی",
+        "percent": 66
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 47
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 44
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 41
+      },
+      {
+        "nameEn": "cacao",
+        "nameFa": "cacao",
+        "percent": 31
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 25
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 21
+      }
+    ],
+    "fragranticaId": 64644,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Sweetly Known",
+    "brandFa": "Kerosene",
+    "nameFa": "Sweetly Known",
+    "familyFa": "شرقی ادویه‌ای",
+    "genderFa": "women and men. <b>Sweetly Known</b> was launched in 2020. The nose behind this fragrance is John Pegg. The fragrance features Cardamom, Caramel, Vanilla, Cacao Pod, Burnt Sugar and Musk",
+    "perfumerFa": "John Pe",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Sospiro-Perfumes/Basso-75927.html",
+    "extractedAt": "2026-11-28T20:38:58.890Z",
+    "name": "Basso",
+    "brand": "Sospiro Perfumes",
+    "family": null,
+    "gender": "women and men",
+    "year": 2022,
+    "perfumer": "Christian Provenzano",
+    "topNotes": [
+      "Grapefruit"
+    ],
+    "middleNotes": [
+      "Carnation",
+      "Labdanum",
+      "Mayflower"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Cedar",
+      "Black Pepper",
+      "Oakmoss",
+      "Pink Pepper",
+      "Sandalwood",
+      "Guaiac Wood",
+      "Nutmeg",
+      "Celery Seeds",
+      "Galbanum"
+    ],
+    "description": "The lights dim, the red curtains open, and the orchestra begins to play. The world stops breathing for a moment as the powerful basso profondo voice emerges and fills the air with commanding splendor. A powerful combination of a sharp, aromatic top note of Grapefruit entwined around a heart made of deep and leathery Labdanum, the Spicy floral aroma of Carnation accent, and hints of Mayflower. Smothering and suave base notes of Sandalwood, Vetiver, Celery Seeds, Black and Pink Pepper, Galbanum, Nutmeg, Guaiac, Wood, Oakmoss, and Cedar fairly ooze a pleasant struggle between power and passion.</p> <p>Top Notes: Grapefruit.<br /> Heart Notes: Mayflower, Carnation, Labdanum<br /> Base Notes: Sandalwood, Vetiver, Celery Seeds, Black and Pink Pepper, Galbanum, Nutmeg, Guaiac Wood, Oakmoss, Cedar",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.75927.jpg",
+    "rating": 4.4,
+    "ratingVotes": 1334,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 66
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 55
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 51
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 45
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 26
+      },
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 23
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 23
+      }
+    ],
+    "fragranticaId": 75927,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Basso",
+    "brandFa": "Sospiro Perfumes",
+    "nameFa": "Basso",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Christian Provenzano",
+    "topNotesFa": [
+      "گریپ‌فروت"
+    ],
+    "middleNotesFa": [
+      "میخک",
+      "لابدانوم",
+      "Mayflower"
+    ],
+    "baseNotesFa": [
+      "وتیور",
+      "سرو",
+      "فلفل سیاه",
+      "خزه بلوط",
+      "فلفل صورتی",
+      "چوب صندل",
+      "چوب گوئیک",
+      "جوز هندی",
+      "Celery Seeds",
+      "گلبانوم"
+    ],
+    "descriptionFa": "چراغ‌ها کم‌نور می‌شوند، پرده‌های قرمز کنار می‌روند و ارکستر شروع به نواختن می‌کند. وقتی صدای قدرتمند باس پروفوندو طنین‌انداز می‌شود و فضا را با شکوهی تحسین‌برانگیز پر می‌کند، دنیا برای لحظه‌ای نفسش بند می‌آید. ترکیبی قدرتمند از نت بالای تند و معطر گریپ‌فروت که در هم تنیده با رایحه میانی لادن عمیق و چرمی، رایحه گل‌دار تند میخک به عنوان رایحه برجسته و رایحه‌های خفیف گل مِی‌فلاور است. نت‌های پایه خفه‌کننده و دلپذیر چوب صندل، خس‌خس",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/MAISON-ASRAR/Vanilla-Voyage-101562.html",
+    "extractedAt": "2026-11-28T20:39:05.148Z",
+    "name": "Vanilla Voyage",
+    "brand": "MAISON ASRAR",
+    "family": "Oriental Vanilla",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Caramel",
+      "Butter"
+    ],
+    "middleNotes": [
+      "Tonka",
+      "Honey",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Amber",
+      "Musk"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101562.jpg",
+    "rating": 4.11,
+    "ratingVotes": 1717,
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 75
+      },
+      {
+        "nameEn": "caramel",
+        "nameFa": "کاراملی",
+        "percent": 63
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 50
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 42
+      },
+      {
+        "nameEn": "honey",
+        "nameFa": "عسلی",
+        "percent": 32
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 31
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 24
+      }
+    ],
+    "fragranticaId": 101562,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Vanilla Voyage",
+    "brandFa": "MAISON ASRAR",
+    "nameFa": "Vanilla Voyage",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "کارامل",
+      "کره"
+    ],
+    "middleNotesFa": [
+      "Tonka",
+      "عسل",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "کهربا",
+      "موش"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Argos/Odyssey-The-Legend-Returns-139108.html",
+    "extractedAt": "2026-11-28T20:39:08.416Z",
+    "name": "Odyssey The Legend Returns",
+    "brand": "Argos",
+    "family": "Oriental Floral",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Christian Petrovich",
+    "topNotes": [
+      "Clary Sage",
+      "Bergamot",
+      "Lemon"
+    ],
+    "middleNotes": [
+      "Tuberose",
+      "Orange Blossom",
+      "Lily of the Valley"
+    ],
+    "baseNotes": [
+      "Guaiac Wood",
+      "Musk",
+      "Vanilla",
+      "Vetiver"
+    ],
+    "description": "\"Argos' Odyssey The Legend Returns Extrait de Parfum is a luminous and adventurous composition inspired by the epic voyage of Odysseus, the cunning hero of Homer's Odyssey. This extrait concentration delivers a radiant, fresh, and deeply sophisticated interpretation of the eternal journey home, capturing the spirit of perseverance, temptation, and triumphant return in a bottle.</p> <p>Inspired by the work of <strong>Léon Belly</strong>, the celebrated 19th-century French painter who portrayed the epic struggle of Odysseus against the endless seas, this fragrance draws from the evocative imagery of a hero bound to destiny, braving the wrath of Poseidon and journeying across peril and exile toward the long-awaited shores of Ithaca.\" -Argos",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.139108.jpg",
+    "rating": 4.94,
+    "ratingVotes": 17,
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 56
+      },
+      {
+        "nameEn": "tuberose",
+        "nameFa": "گل شیپوری",
+        "percent": 51
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 50
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 42
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 39
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 37
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 34
+      }
+    ],
+    "fragranticaId": 139108,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Odyssey The Legend Returns",
+    "brandFa": "Argos",
+    "nameFa": "Odyssey The Legend Returns",
+    "familyFa": "Oriental Floral",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Christian Petrovich",
+    "topNotesFa": [
+      "مریم‌گلی",
+      "برگاموت",
+      "لیمو"
+    ],
+    "middleNotesFa": [
+      "گل شیپور",
+      "گل پرتقال",
+      "لاله سفید"
+    ],
+    "baseNotesFa": [
+      "چوب گوئیک",
+      "موش",
+      "وانیل",
+      "وتیور"
+    ],
+    "descriptionFa": "«Argos' Odyssey The Legend Returns Extrait de Parfum» ترکیبی درخشان و ماجراجویانه است که از سفر حماسی اودیسئوس، قهرمان زیرک اودیسه اثر هومر، الهام گرفته شده است. این عطر با غلظت اکستریت، تفسیری درخشان، تازه و بسیار پیچیده از سفر ابدی بازگشت به خانه ارائه می‌دهد و روحیه پشتکار، وسوسه و بازگشت پیروزمندانه را در یک شیشه به تصویر می‌کشد.</p> <p>الهام‌گرفته از آثار <strong>لئون بلی</strong>، هنرمند مشهور",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/PARIS-CORNER/Minya-Coco-Lush-110588.html",
+    "extractedAt": "2026-11-28T20:39:13.928Z",
+    "name": "Minya Coco Lush",
+    "brand": "PARIS CORNER",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women and men",
+    "year": 2024,
+    "perfumer": null,
+    "topNotes": [
+      "Coconut Water",
+      "Raspberry",
+      "Pear"
+    ],
+    "middleNotes": [
+      "Freesia",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Macarons",
+      "Musk",
+      "Amber"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.110588.jpg",
+    "rating": 3.73,
+    "ratingVotes": 213,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 67
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 37
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 29
+      },
+      {
+        "nameEn": "almond",
+        "nameFa": "بادامی",
+        "percent": 20
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 18
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 17
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 17
+      }
+    ],
+    "fragranticaId": 110588,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Minya Coco Lush",
+    "brandFa": "PARIS CORNER",
+    "nameFa": "Minya Coco Lush",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "Coconut Water",
+      "تمشک",
+      "گلابی"
+    ],
+    "middleNotesFa": [
+      "فریزیا",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "Macarons",
+      "موش",
+      "کهربا"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/BDK-Parfums/Oud-Abramad-39472.html",
+    "extractedAt": "2026-11-28T20:39:17.846Z",
+    "name": "Oud Abramad",
+    "brand": "BDK Parfums",
+    "family": "Oriental",
+    "gender": "women and men",
+    "year": 2016,
+    "perfumer": "Mathilde Bijaoui",
+    "topNotes": [
+      "Saffron",
+      "Ginger"
+    ],
+    "middleNotes": [
+      "Cumin",
+      "Turkish Rose"
+    ],
+    "baseNotes": [
+      "Agarwood (Oud)",
+      "Incense",
+      "Guaiac Wood",
+      "Labdanum",
+      "Patchouli",
+      "Castoreum",
+      "Ambroxan"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.39472.jpg",
+    "rating": 3.68,
+    "ratingVotes": 546,
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 87
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 72
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 70
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 69
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 61
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 41
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 40
+      }
+    ],
+    "fragranticaId": 39472,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Oud Abramad",
+    "brandFa": "BDK Parfums",
+    "nameFa": "Oud Abramad",
+    "familyFa": "شرقی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Mathilde Bijaoui",
+    "topNotesFa": [
+      "زعفران",
+      "زنجبیل"
+    ],
+    "middleNotesFa": [
+      "زیره",
+      "گل رز ترکی"
+    ],
+    "baseNotesFa": [
+      "Agarwood (Oud)",
+      "عود بخور",
+      "چوب گوئیک",
+      "لابدانوم",
+      "پچولی",
+      "کاستوریوم",
+      "آمبروکسان"
+    ],
+    "seasons": [
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Nishane/Fan-Your-Flames-37603.html",
+    "extractedAt": "2026-11-28T20:39:21.961Z",
+    "name": "Fan Your Flames",
+    "brand": "Nishane",
+    "family": null,
+    "gender": "women and men",
+    "year": 2016,
+    "perfumer": "Jorge Lee",
+    "topNotes": [
+      "Coconut",
+      "Rum"
+    ],
+    "middleNotes": [
+      "Tobacco",
+      "Tonka Bean"
+    ],
+    "baseNotes": [
+      "Chinese Cedar",
+      "Oakmoss"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.37603.jpg",
+    "rating": 4.01,
+    "ratingVotes": 3877,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "coconut",
+        "nameFa": "نارگیلی",
+        "percent": 84
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 80
+      },
+      {
+        "nameEn": "tobacco",
+        "nameFa": "تنباکویی",
+        "percent": 78
+      },
+      {
+        "nameEn": "rum",
+        "nameFa": "rum",
+        "percent": 63
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 59
+      },
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 37
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 29
+      }
+    ],
+    "fragranticaId": 37603,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Fan Your Flames",
+    "brandFa": "نیشانه",
+    "nameFa": "Fan Your Flames",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Jorge Lee",
+    "topNotesFa": [
+      "نارگیل",
+      "رام"
+    ],
+    "middleNotesFa": [
+      "تنباکو",
+      "لوبیا تونکا"
+    ],
+    "baseNotesFa": [
+      "Chinese Cedar",
+      "خزه بلوط"
+    ],
+    "seasons": [
+      "autumn",
+      "winter",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "autumn",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "پاییز",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "پاییز",
+      "زمستان",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Zoologist-Perfumes/Moth-49270.html",
+    "extractedAt": "2026-11-28T20:39:25.958Z",
+    "name": "Moth",
+    "brand": "Zoologist Perfumes",
+    "family": "Floral Woody Musk",
+    "gender": "women and men",
+    "year": 2018,
+    "perfumer": "Tomoo Inaba",
+    "topNotes": [
+      "Clove",
+      "Black Pepper",
+      "Saffron",
+      "Cumin",
+      "Nutmeg",
+      "Cinnamon",
+      "Lemon"
+    ],
+    "middleNotes": [
+      "Heliotrope",
+      "Iris",
+      "Mimosa",
+      "Rose",
+      "Jasmine",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Honey",
+      "Smoke",
+      "Agarwood (Oud)",
+      "Resins",
+      "Musk",
+      "Guaiac Wood",
+      "Cypriol Oil or Nagarmotha",
+      "Ambergris",
+      "Patchouli",
+      "Vetiver"
+    ],
+    "description": "\"Their days are spent secluded in camouflage, the intricate pattern of their wings disguising them against a coarse backdrop of barks and rocks. When they finally stir, even their flight is concealed, shrouded beneath the cover of night. Moonlight ripples off a delicate coating of tiny hairs as their feathered antennae guide them in their search for a mate. Only one temptation can lure them from their quest. Should they succumb to the attraction of the flame, their urge to procreate may be quashed in a wisp of smoke and a smattering of ashes.</p> <p>At first encounter, the rich, gothic scent of Zoologist Moth may surprise but soon it hypnotizes. A heavy dose of dark spices jolts your senses before settling into a dusting of honey-sweet rose and powdery florals. Slowly, it tests its wings, taking flight on an exotic journey of nagarmotha, guaiac wood and patchouli. Beneath it all lingers a smoky undertone that serves as a constant reminder of the danger within the tantalizing flame.\" - Zoologist",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.49270.jpg",
+    "rating": 3.85,
+    "ratingVotes": 2474,
+    "accords": [
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 96
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 92
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 87
+      },
+      {
+        "nameEn": "honey",
+        "nameFa": "عسلی",
+        "percent": 76
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 73
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 64
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 62
+      }
+    ],
+    "fragranticaId": 49270,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Moth",
+    "brandFa": "Zoologist Perfumes",
+    "nameFa": "Moth",
+    "familyFa": "Floral Woody Musk",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Tomoo Inaba",
+    "topNotesFa": [
+      "میخک",
+      "فلفل سیاه",
+      "زعفران",
+      "زیره",
+      "جوز هندی",
+      "دارچین",
+      "لیمو"
+    ],
+    "middleNotesFa": [
+      "گل هلیوتروپ",
+      "زنبق",
+      "میموزا",
+      "گل رز",
+      "یاسمن",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotesFa": [
+      "عسل",
+      "دود",
+      "Agarwood (Oud)",
+      "رزین‌ها",
+      "موش",
+      "چوب گوئیک",
+      "Cypriol Oil or Nagarmotha",
+      "کهربا خاکستری",
+      "پچولی",
+      "وتیور"
+    ],
+    "descriptionFa": "«آنها روزهای خود را در خلوت و در حالت استتار می‌گذرانند؛ الگوی پیچیده بال‌هایشان آنها را در پس‌زمینه ناهموار پوست درختان و سنگ‌ها پنهان می‌کند. وقتی بالاخره از جا بلند می‌شوند، حتی پروازشان هم پنهان است و در تاریکی شب پوشیده می‌شود. نور ماه از روی لایه‌ای ظریف از تارهای ریز منعکس می‌شود، در حالی که شاخک‌های پردار آنها را در جستجوی جفت هدایت می‌کنند. فقط یک وسوسه می‌تواند آنها را از جستجویشان منحرف کند. اگر تسلیم این جاذبه شوند",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Francesca-Bianchi/The-Lover-s-Tale-51499.html",
+    "extractedAt": "2026-11-28T20:39:30.927Z",
+    "name": "The Lover's Tale",
+    "brand": "Francesca Bianchi",
+    "family": "Leather",
+    "gender": "women and men",
+    "year": 2018,
+    "perfumer": "Francesca Bianchi",
+    "topNotes": [
+      "Honey",
+      "Mimosa",
+      "Aldehydes",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Orris",
+      "Peach",
+      "Heliotrope",
+      "Egyptian Jasmine",
+      "Bulgarian Rose"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Castoreum",
+      "Musk",
+      "Labdanum",
+      "Oakmoss",
+      "Sandalwood",
+      "Vetiver"
+    ],
+    "description": "The Lover's Tale is a \"naughty leathery jasmin.\"</p> <p>\"This is a story of by-gone times about a secret encounter of lovers. It represents the contradictions between sense and sensibility, pruderie and passion. The lovers are full of desire but their education holds them back.\" - Francesca Bianchi.</p> <p>NOTES: bergamot, honey, mimosa, aldehydes Egyptian jasmin, Bulgarian rose, heliotrope, peach, iris butter, leather, musk, castoreum, labdanum, sandalwood, vetiver, oakmoss.</p> <p>Available as a 30 ml Extrait.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.51499.jpg",
+    "rating": 3.97,
+    "ratingVotes": 1650,
+    "accords": [
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 100
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 67
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 56
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 53
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 50
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 48
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 35
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 30
+      }
+    ],
+    "fragranticaId": 51499,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "The Lover's Tale",
+    "brandFa": "Francesca Bianchi",
+    "nameFa": "The Lover's Tale",
+    "familyFa": "چرمی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Francesca Bianchi",
+    "topNotesFa": [
+      "عسل",
+      "میموزا",
+      "آلدهیدها",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "ریشه زنبق",
+      "هلو",
+      "گل هلیوتروپ",
+      "Egyptian Jasmine",
+      "گل رز بلغاری"
+    ],
+    "baseNotesFa": [
+      "چرم",
+      "کاستوریوم",
+      "موش",
+      "لابدانوم",
+      "خزه بلوط",
+      "چوب صندل",
+      "وتیور"
+    ],
+    "descriptionFa": "The Lover's Tale یک «یاس چرمی شرور» است.</p> <p>«این داستان مربوط به دوران گذشته و دربارهٔ ملاقات مخفیانهٔ دو عاشق است. این عطر نشان‌دهنده تضاد بین عقل و احساس، عفت و شور است. عاشقان سرشار از میل هستند اما تربیت آنها مانعشان می‌شود.» - فرانچسکا بیانکی.</p> <p>نت‌ها: ترنج، عسل، میموزا، آلدئیدها، یاس مصری، گل رز بلغاری، هلیوتروپ، هلو، کره زنبق، چرم، مشک، کاستوریوم، لادن،",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
   }
 ]
