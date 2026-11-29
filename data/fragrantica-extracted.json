@@ -213903,5 +213903,1083 @@
     ],
     "timeOfDay": "day",
     "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Incarna-parfums/Emperor-149010.html",
+    "extractedAt": "2026-11-29T20:39:52.459Z",
+    "name": "Emperor",
+    "brand": "Incarna parfums",
+    "family": "Leather",
+    "gender": "women and men. This is a new fragrance. <b>Emperor</b> was launched in 2026. The nose behind this fragrance is Natalia Vitkovskaya. The fragrance features Leather, Tobacco, Tar, Rum, Castoreum, Tolu Balsam, Peru Balsam, Incense, Amber, Suede, Black Pepper and Cinnamon",
+    "year": 2026,
+    "perfumer": "Natalia Vitkovskaya",
+    "description": "Emperor by Incarna Parfums is a leather fragrance for women and men, launched in 2026. Created by Natalia Vitkovskaya, it features leather, tobacco, tar, rum, castoreum, tolu balsam, Peru balsam, incense, amber, suede, black pepper and cinnamon.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149010.jpg",
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 73
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 62
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 51
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 50
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 35
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 31
+      },
+      {
+        "nameEn": "tobacco",
+        "nameFa": "تنباکویی",
+        "percent": 27
+      }
+    ],
+    "fragranticaId": 149010,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Emperor",
+    "brandFa": "Incarna parfums",
+    "nameFa": "Emperor",
+    "familyFa": "چرمی",
+    "genderFa": "women and men. This is a new fragrance. <b>Emperor</b> was launched in 2026. The nose behind this fragrance is Natalia Vitkovskaya. The fragrance features Leather, Tobacco, Tar, Rum, Castoreum, Tolu Balsam, Peru Balsam, Incense, Amber, Suede, Black Pepper and Cinnamon",
+    "perfumerFa": "Natalia Vitkovskaya",
+    "descriptionFa": "Emperor از برند Incarna Parfums یک عطر چرمی برای خانم‌ها و آقایان است که در سال 2026 عرضه شد. این عطر که توسط ناتالیا ویتکوفسکایا ساخته شده است، دارای رایحه‌های چرم، تنباکو، قیر، رام، کاستوریوم، بلسان تولو، بلسان پرو، بخور، عنبر، جیر، فلفل سیاه و دارچین است.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Incarna-parfums/Lunar-Cassis-149009.html",
+    "extractedAt": "2026-11-29T20:39:57.889Z",
+    "name": "Lunar Cassis",
+    "brand": "Incarna parfums",
+    "family": "Oriental",
+    "gender": "women and men. This is a new fragrance. <b>Lunar Cassis</b> was launched in 2026. The nose behind this fragrance is Natalia Vitkovskaya. The fragrance features Black Currant, Davana, Benzoin, Pink Pepper, Trat Oud and Amber",
+    "year": 2026,
+    "perfumer": "Natalia Vitkovskaya",
+    "description": "Lunar Cassis by Incarna Parfums is an oriental fruity fragrance for women and men, launched in 2026. Created by Natalia Vitkovskaya, it combines black currant and black currant juice with liqueur, davana, benzoin, pink pepper, Trat oud and amber.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149009.jpg",
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 75
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 58
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 48
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 40
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 30
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 28
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 25
+      }
+    ],
+    "fragranticaId": 149009,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Lunar Cassis",
+    "brandFa": "Incarna parfums",
+    "nameFa": "Lunar Cassis",
+    "familyFa": "شرقی",
+    "genderFa": "women and men. This is a new fragrance. <b>Lunar Cassis</b> was launched in 2026. The nose behind this fragrance is Natalia Vitkovskaya. The fragrance features Black Currant, Davana, Benzoin, Pink Pepper, Trat Oud and Amber",
+    "perfumerFa": "Natalia Vitkovskaya",
+    "descriptionFa": "Lunar Cassis از برند Incarna Parfums یک عطر میوه‌ای شرقی برای خانم‌ها و آقایان است که در سال ۲۰۲۶ عرضه شد. این عطر که توسط ناتالیا ویتکوفسکایا ساخته شده است، ترکیبی از انگور فرنگی سیاه و آب انگور فرنگی سیاه با لیکور، داوانا، بنزوئین، فلفل صورتی، عود تریت و عنبر است.",
+    "seasons": [
+      "winter",
+      "spring",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "زمستان",
+      "بهار",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/M-Micallef/Purple-Love-125556.html",
+    "extractedAt": "2026-11-29T20:40:02.651Z",
+    "name": "Purple Love",
+    "brand": "M. Micallef",
+    "family": "Oriental Vanilla",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "David Chieze",
+    "topNotes": [
+      "Almond",
+      "Bergamot",
+      "Pink Pepper"
+    ],
+    "middleNotes": [
+      "Chocolate",
+      "Orange Blossom",
+      "Ylang Ylang",
+      "Madeleine",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Vanilla"
+    ],
+    "description": "Purple Love by M. Micallef is a limited-edition fragrance in the Secrets of Love collection, conceived as an olfactory exploration of enduring and intense affection. The scent is presented in a deep purple, jewel-like bottle with golden details, reflecting the artisanal and jewellery-inspired aesthetics of the house.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.125556.jpg",
+    "rating": 3.75,
+    "ratingVotes": 67,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "almond",
+        "nameFa": "بادامی",
+        "percent": 65
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 61
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 55
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 55
+      },
+      {
+        "nameEn": "chocolate",
+        "nameFa": "شکلاتی",
+        "percent": 45
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 45
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 39
+      }
+    ],
+    "fragranticaId": 125556,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Purple Love",
+    "brandFa": "M. Micallef",
+    "nameFa": "Purple Love",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "David Chieze",
+    "topNotesFa": [
+      "بادام",
+      "برگاموت",
+      "فلفل صورتی"
+    ],
+    "middleNotesFa": [
+      "شکلات",
+      "گل پرتقال",
+      "Ylang Ylang",
+      "Madeleine",
+      "گل رز"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "وانیل"
+    ],
+    "descriptionFa": "Purple Love از M. Micallef یک عطر با تیراژ محدود از مجموعه Secrets of Love است که به عنوان یک کاوش بویایی از عاطفه‌ای پایدار و شدید طراحی شده است. این عطر در یک بطری بنفش تیره و جواهر مانند با تزئینات طلایی عرضه می‌شود که نشان‌دهنده زیبایی‌شناسی هنری و الهام‌گرفته از جواهرات این برند است.",
+    "seasons": [
+      "spring",
+      "winter",
+      "summer",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "تابستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Ex-Nihilo/Outcast-Blue-Extrait-de-Parfum-75062.html",
+    "extractedAt": "2026-11-29T20:40:08.854Z",
+    "name": "Outcast Blue Extrait de Parfum",
+    "brand": "Ex Nihilo",
+    "family": "Aromatic Spicy",
+    "gender": "women and men",
+    "year": 2022,
+    "perfumer": "Jordi Fernández",
+    "topNotes": [
+      "Saffron",
+      "Black Pepper"
+    ],
+    "middleNotes": [
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Agarwood (Oud)",
+      "Tobacco",
+      "Vetiver",
+      "Moss",
+      "Sandalwood"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.75062.jpg",
+    "rating": 4.33,
+    "ratingVotes": 472,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 90
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 88
+      },
+      {
+        "nameEn": "tobacco",
+        "nameFa": "تنباکویی",
+        "percent": 85
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 73
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 67
+      },
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 50
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 48
+      }
+    ],
+    "fragranticaId": 75062,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Extrait de Parfum",
+    "baseName": "Outcast Blue",
+    "brandFa": "اِکس نیهیلو",
+    "nameFa": "Outcast Blue Extrait de Parfum",
+    "concentrationFa": "اکستره پرفیوم",
+    "familyFa": "Aromatic Spicy",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Jordi Fernández",
+    "topNotesFa": [
+      "زعفران",
+      "فلفل سیاه"
+    ],
+    "middleNotesFa": [
+      "Lily-of-the-Valley"
+    ],
+    "baseNotesFa": [
+      "Agarwood (Oud)",
+      "تنباکو",
+      "وتیور",
+      "خزه",
+      "چوب صندل"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Afnan/Supremacy-Not-Only-Intense-68271.html",
+    "extractedAt": "2026-11-29T20:40:13.503Z",
+    "name": "Supremacy Not Only Intense",
+    "brand": "Afnan",
+    "family": "Oriental Spicy",
+    "gender": "men",
+    "year": 2021,
+    "perfumer": "Imran Fazlani",
+    "topNotes": [
+      "Black Currant",
+      "Bergamot",
+      "Apple"
+    ],
+    "middleNotes": [
+      "Oakmoss",
+      "Patchouli",
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Ambergris",
+      "Musk",
+      "Saffron"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68271.jpg",
+    "rating": 4.33,
+    "ratingVotes": 5431,
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 81
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 73
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 72
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 60
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 48
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 42
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 42
+      }
+    ],
+    "fragranticaId": 68271,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Intense",
+    "baseName": "Supremacy Not Only",
+    "brandFa": "افنان",
+    "nameFa": "Supremacy Not Only Intense",
+    "concentrationFa": "انتنس",
+    "familyFa": "شرقی ادویه‌ای",
+    "genderFa": "مردانه",
+    "perfumerFa": "Imran Fazlani",
+    "topNotesFa": [
+      "توت سیاه",
+      "برگاموت",
+      "سیب"
+    ],
+    "middleNotesFa": [
+      "خزه بلوط",
+      "پچولی",
+      "اسطوخودوس"
+    ],
+    "baseNotesFa": [
+      "کهربا خاکستری",
+      "موش",
+      "زعفران"
+    ],
+    "seasons": [
+      "autumn",
+      "winter",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "autumn",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "پاییز",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "پاییز",
+      "زمستان",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Ellis-Brooklyn/Queens-Caramel-111892.html",
+    "extractedAt": "2026-11-29T20:40:17.093Z",
+    "name": "Queens Caramel",
+    "brand": "Ellis Brooklyn",
+    "family": "Oriental Vanilla",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": "Gabriela Chelariu",
+    "topNotes": [
+      "Caramel",
+      "Maple",
+      "Sugar",
+      "Honey",
+      "Salt"
+    ],
+    "middleNotes": [
+      "White Chocolate",
+      "Coconut",
+      "Vanilla Orchid",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Tonka Bean",
+      "Amber",
+      "Musk"
+    ],
+    "description": "Queens Caramel by Ellis Brooklyn is a fragrance scheduled for release in 2025. This scent features a blend of gourmand and woody notes, including caramel, maple sugar, wild honey, pink salt, and white chocolate, complemented by floral and musky undertones. The composition is designed to evoke a sense of indulgence and comfort.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.111892.jpg",
+    "rating": 4.05,
+    "ratingVotes": 437,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "caramel",
+        "nameFa": "کاراملی",
+        "percent": 53
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 50
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 36
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 27
+      },
+      {
+        "nameEn": "honey",
+        "nameFa": "عسلی",
+        "percent": 20
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 17
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 11
+      }
+    ],
+    "fragranticaId": 111892,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Queens Caramel",
+    "brandFa": "Ellis Brooklyn",
+    "nameFa": "Queens Caramel",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Gabriela Chelariu",
+    "topNotesFa": [
+      "کارامل",
+      "Maple",
+      "شکر",
+      "عسل",
+      "نمک"
+    ],
+    "middleNotesFa": [
+      "White Chocolate",
+      "نارگیل",
+      "Vanilla Orchid",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "لوبیا تونکا",
+      "کهربا",
+      "موش"
+    ],
+    "descriptionFa": "Queens Caramel از برند Ellis Brooklyn عطری است که قرار است در سال 2025 عرضه شود. این عطر ترکیبی از نت‌های گُرماند و چوبی، از جمله کارامل، شکر افرا، عسل وحشی، نمک صورتی و شکلات سفید است که با زیرنوت‌های گل‌دار و مشکی تکمیل می‌شود. این ترکیب به گونه‌ای طراحی شده است که حس لذت و آرامش را برانگیزد.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Horace/Vintage-Vanilla-Extrait-de-Parfum-143297.html",
+    "extractedAt": "2026-11-29T20:40:23.702Z",
+    "name": "Vintage Vanilla Extrait de Parfum",
+    "brand": "Horace",
+    "family": "Leather",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Caroline Dumur",
+    "topNotes": [
+      "Nutmeg",
+      "Pink Pepper"
+    ],
+    "middleNotes": [
+      "Tobacco",
+      "Coconut",
+      "Saffron",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Vanilla",
+      "Isobutyl Quinoline",
+      "Labdanum"
+    ],
+    "description": "Vintage Vanilla by Horace is an extrait de parfum launched in 2026 and created by Caroline Dumur. Made in Grasse at a concentration of 33%, it combines nutmeg and pink pepper with a heart of saffron, coconut, violet and tobacco over vanilla, leather, labdanum and isobutyl quinoline.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.143297.jpg",
+    "rating": 4.16,
+    "ratingVotes": 32,
+    "accords": [
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 100
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 76
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 41
+      },
+      {
+        "nameEn": "tobacco",
+        "nameFa": "تنباکویی",
+        "percent": 38
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 37
+      },
+      {
+        "nameEn": "coconut",
+        "nameFa": "نارگیلی",
+        "percent": 27
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 26
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 22
+      }
+    ],
+    "fragranticaId": 143297,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Extrait de Parfum",
+    "baseName": "Vintage Vanilla",
+    "brandFa": "Horace",
+    "nameFa": "Vintage Vanilla Extrait de Parfum",
+    "concentrationFa": "اکستره پرفیوم",
+    "familyFa": "چرمی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Caroline Dumur",
+    "topNotesFa": [
+      "جوز هندی",
+      "فلفل صورتی"
+    ],
+    "middleNotesFa": [
+      "تنباکو",
+      "نارگیل",
+      "زعفران",
+      "بنفشه"
+    ],
+    "baseNotesFa": [
+      "چرم",
+      "وانیل",
+      "Isobutyl Quinoline",
+      "لابدانوم"
+    ],
+    "descriptionFa": "Vintage Vanilla از برند Horace یک عصاره عطر است که در سال 2026 عرضه شده و توسط کارولین دومور ساخته شده است. این عطر که در گراس با غلظت 33% ساخته شده است، جوز هندی و فلفل صورتی را با رایحه اصلی زعفران، نارگیل، بنفشه و تنباکو بر پایه وانیل، چرم، لادن و ایزوبوتیل کوئینولین ترکیب می‌کند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Solferino-Paris/07-Minuit-Rue-Princesse-111755.html",
+    "extractedAt": "2026-11-29T20:40:29.292Z",
+    "name": "07 - Minuit Rue Princesse",
+    "brand": "Solférino Paris",
+    "family": "Oriental Woody",
+    "gender": "women and men. This is a new fragrance. <b>07 - Minuit Rue Princesse</b> was launched in 2025. 07 - Minuit Rue Princesse was created by Coralie Spicher and Fabrice Pellegrin. Top notes are Dates, Raspberry and Saffron; middle notes are Davana, Oud and Vanilla; base notes are Indonesian Patchouli Leaf, Australian Sandalwood and Cachalox",
+    "year": 2025,
+    "perfumer": "Coralie Spicher and Fabrice Pellegrin",
+    "topNotes": [
+      "Dates",
+      "Raspberry",
+      "Saffron"
+    ],
+    "middleNotes": [
+      "Davana",
+      "Oud",
+      "Vanilla"
+    ],
+    "baseNotes": [
+      "Indonesian Patchouli Leaf",
+      "Australian Sandalwood",
+      "Cachalox"
+    ],
+    "description": "Quiet and discreet, Rue Princesse winds through the heart of Saint-Germain-des-Prés like a hidden secret. As night falls, the street awakens beneath the golden glow of streetlamps. Café doors open wide, releasing bursts of music and laughter that mingle with the warm evening air. As the hours grow deeper, the rhythm builds, and Saint-Germain pulses with energy. Rue Princesse becomes a swirl of life and celebration, carried by the intoxicating scent of freedom. Here, every moment feels alive—like a vivid dream unfolding in the heart of Paris.</p> <p>“This sumptuous fragrance is the essence of a party venue, where dance steps echo on the noble wooden floors of the grand apartments.”<br /> — <em>Coralie Spicher and Fabrice Pellegrin, DSM Firmenich</em></p> <p>Composed like a woody liqueur, this fragrance reimagines one of perfumery’s most luxurious ingredients. The opulent depth of oud is revealed, softened by the velvety sweetness of dates. Its sensuality beats in harmony with the fiery warmth of saffron and the syrupy allure of davana. Precious woods and vanilla amplify this magnetic character, conjuring the promise of a sensational soirée in the heart of Saint-Germain-des-Prés.</p> <p><strong>Top Notes: Date Accord / Saffron / Raspberry</strong></p> <p><strong>Middle Notes: Indian Davana Essential Oil / Madagascar Planifolia Vanilla Infusion / Oud NP</strong></p> <p><strong>Base Notes: Australian Sandalwood (Santal Album) FIRABS / Indonesian Patchouli Essential Oil / Cachalox</strong></p> <p><br /> 07 - Minuit Rue Princesse is available as 70ml and 125ml Eau de Parfum.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.111755.jpg",
+    "rating": 3.64,
+    "ratingVotes": 22,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 98
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 55
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 46
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 41
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 40
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 33
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 28
+      }
+    ],
+    "fragranticaId": 111755,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "07 - Minuit Rue Princesse",
+    "brandFa": "Solférino Paris",
+    "nameFa": "07 - Minuit Rue Princesse",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "women and men. This is a new fragrance. <b>07 - Minuit Rue Princesse</b> was launched in 2025. 07 - Minuit Rue Princesse was created by Coralie Spicher and Fabrice Pellegrin. Top notes are Dates, Raspberry and Saffron; middle notes are Davana, Oud and Vanilla; base notes are Indonesian Patchouli Leaf, Australian Sandalwood and Cachalox",
+    "perfumerFa": "Coralie Spicher and Fabrice Pellegrin",
+    "topNotesFa": [
+      "Dates",
+      "تمشک",
+      "زعفران"
+    ],
+    "middleNotesFa": [
+      "Davana",
+      "عود",
+      "وانیل"
+    ],
+    "baseNotesFa": [
+      "Indonesian Patchouli Leaf",
+      "Australian Sandalwood",
+      "Cachalox"
+    ],
+    "descriptionFa": "خیابان پرنسس، آرام و دور از چشم، مانند رازی پنهان در قلب سن ژرمن ده‌प्रे می‌پیچد. با فرارسیدن شب، خیابان زیر درخشش طلایی چراغ‌های خیابان بیدار می‌شود. درب‌های کافه‌ها کاملاً باز می‌شوند و موج‌هایی از موسیقی و خنده به بیرون سرازیر می‌شوند که با هوای گرم شبانه در هم می‌آمیزند. با گذشت زمان، ریتم تندتر می‌شود و سن-ژرمن از انرژی سرشار می‌شود. خیابان پرنسس به گردبادی از زندگی و جشن تبدیل می‌شود که با صحنه‌های مست‌کننده همراه است.",
+    "seasons": [
+      "spring",
+      "winter",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Ex-Nihilo/Outcast-Blue-60373.html",
+    "extractedAt": "2026-11-29T20:40:35.403Z",
+    "name": "Outcast Blue",
+    "brand": "Ex Nihilo",
+    "family": "Woody Spicy",
+    "gender": "women and men",
+    "year": 2019,
+    "perfumer": "Jordi Fernández",
+    "topNotes": [
+      "Saffron",
+      "Black Pepper",
+      "Pink Pepper"
+    ],
+    "middleNotes": [
+      "Cedar",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Tobacco",
+      "Vetiver",
+      "Oakmoss",
+      "Sandalwood",
+      "Patchouli"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.60373.jpg",
+    "rating": 3.98,
+    "ratingVotes": 306,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 82
+      },
+      {
+        "nameEn": "tobacco",
+        "nameFa": "تنباکویی",
+        "percent": 61
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 58
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 35
+      },
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 33
+      },
+      {
+        "nameEn": "metallic",
+        "nameFa": "فلزی",
+        "percent": 32
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 30
+      }
+    ],
+    "fragranticaId": 60373,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Outcast Blue",
+    "brandFa": "اِکس نیهیلو",
+    "nameFa": "Outcast Blue",
+    "familyFa": "چوبی ادویه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Jordi Fernández",
+    "topNotesFa": [
+      "زعفران",
+      "فلفل سیاه",
+      "فلفل صورتی"
+    ],
+    "middleNotesFa": [
+      "سرو",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotesFa": [
+      "تنباکو",
+      "وتیور",
+      "خزه بلوط",
+      "چوب صندل",
+      "پچولی"
+    ],
+    "seasons": [
+      "autumn",
+      "winter",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "autumn",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "پاییز",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "پاییز",
+      "زمستان",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Hajine/Golden-Gallop-118833.html",
+    "extractedAt": "2026-11-29T20:40:38.721Z",
+    "name": "Golden Gallop",
+    "brand": "Hajine",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2023,
+    "perfumer": null,
+    "topNotes": [
+      "Fir",
+      "elemi"
+    ],
+    "middleNotes": [
+      "Oud",
+      "Raspberry",
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "Praline",
+      "Amber",
+      "Sandalwood"
+    ],
+    "description": "Golden Gallop by Hajine is an oriental woody fragrance inspired by the majestic grace of Arabian horses. The fragrance opens with bright elemi and fir balsam, transitioning into a heart of patchouli, raspberry, and oud, before settling into a warm base of sandalwood, praline, and amber.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.118833.jpg",
+    "rating": 4.33,
+    "ratingVotes": 3,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 88
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 77
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 67
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 63
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 58
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 53
+      },
+      {
+        "nameEn": "conifer",
+        "nameFa": "conifer",
+        "percent": 47
+      }
+    ],
+    "fragranticaId": 118833,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Golden Gallop",
+    "brandFa": "Hajine",
+    "nameFa": "Golden Gallop",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "نراد",
+      "elemi"
+    ],
+    "middleNotesFa": [
+      "عود",
+      "تمشک",
+      "پچولی"
+    ],
+    "baseNotesFa": [
+      "پرالین",
+      "کهربا",
+      "چوب صندل"
+    ],
+    "descriptionFa": "Golden Gallop از برند Hajine یک عطر شرقی چوبی است که از شکوه باشکوه اسب‌های عربی الهام گرفته شده است. این عطر با رایحه درخشان المی و صمغ درخت صنوبر آغاز می‌شود و سپس به رایحه میانی نعناع هندی، تمشک و عود تبدیل می‌شود و در نهایت به رایحه پایه گرم چوب صندل، پرالین و عنبر می‌رسد.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
   }
 ]
