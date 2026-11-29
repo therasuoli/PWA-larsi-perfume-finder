@@ -214981,5 +214981,1162 @@
     ],
     "timeOfDay": "night",
     "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Creed/Himalaya-465.html",
+    "extractedAt": "2026-11-29T21:38:06.699Z",
+    "name": "Himalaya",
+    "brand": "Creed",
+    "family": "Oriental Woody",
+    "gender": "men",
+    "year": 2002,
+    "perfumer": "Olivier Creed and Erwin Creed",
+    "topNotes": [
+      "Calabrian bergamot",
+      "Grapefruit",
+      "Sicilian Lemon"
+    ],
+    "middleNotes": [
+      "Sandalwood"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Ambergris",
+      "Cedar"
+    ],
+    "description": "Oliver Creed created this masculine fragrance in remembrance of his Tibetan mountain-climbing expedition. Himalaya conveys the magnificence, beauty, power and eternity of the unapproachable mountains with snow-covered peaks.</p> <p>The flacon for Himalaya is unique among the Creed collection for its metallic exterior, which resembles both a mountaineer's canteen as well as the shiny surface of ice on mountain rocks.</p> <p>The fresh, citrusy opening offers notes of grapcefruit, bergamot and lemon. The fragrance takes an oriental turn with a heart featuring sandalwood, all on a base of musk, ambergris and cedarwood.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.465.jpg",
+    "rating": 4.07,
+    "ratingVotes": 3482,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 79
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 59
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 53
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 38
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 34
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 30
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 29
+      }
+    ],
+    "fragranticaId": 465,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Himalaya",
+    "brandFa": "کريد",
+    "nameFa": "Himalaya",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه",
+    "perfumerFa": "Olivier Creed and Erwin Creed",
+    "topNotesFa": [
+      "Calabrian bergamot",
+      "گریپ‌فروت",
+      "Sicilian Lemon"
+    ],
+    "middleNotesFa": [
+      "چوب صندل"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "کهربا خاکستری",
+      "سرو"
+    ],
+    "descriptionFa": "الیور کرید این عطر مردانه را به یاد سفر کوهنوردی خود به تبت خلق کرد. Himalaya شکوه، زیبایی، قدرت و جاودانگی کوه‌های دست‌نیافتنی با قله‌های پوشیده از برف را القا می‌کند.</p> <p>بطری Himalaya در میان مجموعه Creed به دلیل بدنه فلزی‌اش که هم شبیه قمقمه کوهنوردان است و هم سطح براق یخ روی صخره‌های کوهستانی، منحصر‌به‌فرد است.</p> <p>رایحه اولیه مرکباتی و تازه",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Amouage/Enclave-62856.html",
+    "extractedAt": "2026-11-29T21:38:13.928Z",
+    "name": "Enclave",
+    "brand": "Amouage",
+    "family": "Oriental Fougere",
+    "gender": "women and men",
+    "year": 2020,
+    "perfumer": "Julien Rasquinet",
+    "topNotes": [
+      "Peppermint",
+      "Cardamom",
+      "Cinnamon",
+      "Pink Pepper",
+      "Spearmint"
+    ],
+    "middleNotes": [
+      "Olibanum",
+      "Patchouli",
+      "Vetiver",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Amber Xtreme",
+      "Labdanum",
+      "Leather"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.62856.jpg",
+    "rating": 4.15,
+    "ratingVotes": 2733,
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 81
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 79
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 76
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 62
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 52
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 35
+      },
+      {
+        "nameEn": "cinnamon",
+        "nameFa": "دارچینی",
+        "percent": 29
+      }
+    ],
+    "fragranticaId": 62856,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Enclave",
+    "brandFa": "آموژ",
+    "nameFa": "Enclave",
+    "familyFa": "شرقی فرگر",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Julien Rasquinet",
+    "topNotesFa": [
+      "نعناع فلفلی",
+      "هل",
+      "دارچین",
+      "فلفل صورتی",
+      "نعناع سبز"
+    ],
+    "middleNotesFa": [
+      "کندر",
+      "پچولی",
+      "وتیور",
+      "گل رز"
+    ],
+    "baseNotesFa": [
+      "Amber Xtreme",
+      "لابدانوم",
+      "چرم"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Victoria-s-Secret/Mirrored-Pom-106164.html",
+    "extractedAt": "2026-11-29T21:38:18.291Z",
+    "name": "Mirrored Pom",
+    "brand": "Victoria's Secret",
+    "family": null,
+    "gender": "women. This is a new fragrance. <b>Mirrored Pom</b> was launched in 2024. Top note is Pomegranate; middle note is Rose; </p><div v-pre class='fragrantica-blockquote'><p>A warm, fruity-floral fragrance blending bright pomegranate with velvety rose and woody undertones. Designed for evening wear, it combines sweet depth with refined complexity through its contrast of sparkling fruits and lush florals. The composition leans toward a modern gourmand interpretation with its rich syrup-like fruit qualities balanced by earthy wood notes",
+    "year": 2024,
+    "description": "A warm, fruity-floral fragrance blending bright pomegranate with velvety rose and woody undertones. Designed for evening wear, it combines sweet depth with refined complexity through its contrast of sparkling fruits and lush florals. The composition leans toward a modern gourmand interpretation with its rich syrup-like fruit qualities balanced by earthy wood notes.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.106164.jpg",
+    "rating": 4.35,
+    "ratingVotes": 17,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 62
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 57
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 50
+      },
+      {
+        "nameEn": "sour",
+        "nameFa": "ترش",
+        "percent": 36
+      },
+      {
+        "nameEn": "bitter",
+        "nameFa": "تلخ",
+        "percent": 25
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 19
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 17
+      }
+    ],
+    "fragranticaId": 106164,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Mirrored Pom",
+    "brandFa": "Victoria's Secret",
+    "nameFa": "Mirrored Pom",
+    "genderFa": "women. This is a new fragrance. <b>Mirrored Pom</b> was launched in 2024. Top note is Pomegranate; middle note is Rose; </p><div v-pre class='fragrantica-blockquote'><p>A warm, fruity-floral fragrance blending bright pomegranate with velvety rose and woody undertones. Designed for evening wear, it combines sweet depth with refined complexity through its contrast of sparkling fruits and lush florals. The composition leans toward a modern gourmand interpretation with its rich syrup-like fruit qualities balanced by earthy wood notes",
+    "descriptionFa": "یک رایحه گرم، میوه‌ای-گل‌دار که ترکیبی از انار شاداب با گل رز مخملی و زیررایحه‌های چوبی است. این عطر که برای استفاده در شب طراحی شده است، عمق شیرین را با پیچیدگی ظریف از طریق تضاد میوه‌های درخشان و رایحه‌های گل‌دار سرسبز ترکیب می‌کند. این ترکیب با ویژگی‌های میوه‌ای غنی و شربت‌مانندش که با نت‌های چوبی خاکی متعادل شده است، به سمت یک تفسیر مدرن از رایحه‌های گورماند متمایل می‌شود.",
+    "seasons": [
+      "spring",
+      "winter",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Dolce-Gabbana/Velvet-Crystal-Smoke-125240.html",
+    "extractedAt": "2026-11-29T21:38:23.255Z",
+    "name": "Velvet Crystal Smoke",
+    "brand": "Dolce&Gabbana",
+    "family": null,
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Alienor Massenet",
+    "topNotes": [
+      "Star Anise",
+      "Incense"
+    ],
+    "middleNotes": [
+      "Mineral notes",
+      "Woodsy Notes",
+      "Ambergris"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Balsam Fir"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.125240.jpg",
+    "rating": 4.09,
+    "ratingVotes": 32,
+    "accords": [
+      {
+        "nameEn": "anis",
+        "nameFa": "anis",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 91
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 90
+      },
+      {
+        "nameEn": "mineral",
+        "nameFa": "معدنی",
+        "percent": 89
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 80
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 71
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 68
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 63
+      }
+    ],
+    "fragranticaId": 125240,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Velvet Crystal Smoke",
+    "brandFa": "Dolce&Gabbana",
+    "nameFa": "Velvet Crystal Smoke",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Alienor Massenet",
+    "topNotesFa": [
+      "انیسون ستاره‌ای",
+      "عود بخور"
+    ],
+    "middleNotesFa": [
+      "Mineral notes",
+      "Woodsy Notes",
+      "کهربا خاکستری"
+    ],
+    "baseNotesFa": [
+      "پچولی",
+      "نراد بلسام"
+    ],
+    "seasons": [
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Issey-Miyake/L-Eau-d-Issey-Pour-Homme-Intense-1998.html",
+    "extractedAt": "2026-11-29T21:38:26.929Z",
+    "name": "L'Eau d'Issey Pour Homme Intense",
+    "brand": "Issey Miyake",
+    "family": "Woody",
+    "gender": "men",
+    "year": 2007,
+    "perfumer": "Jacques Cavallier Belletrud",
+    "topNotes": [
+      "Yuzu",
+      "Bergamot",
+      "Sweet Orange",
+      "Mandarin Orange"
+    ],
+    "middleNotes": [
+      "Nutmeg",
+      "Lotus",
+      "Cardamom",
+      "Cinnamon",
+      "Saffron"
+    ],
+    "baseNotes": [
+      "Incense",
+      "Papyrus",
+      "Ambergris",
+      "Benzoin",
+      "Amber"
+    ],
+    "description": "Intense is an edition introduced in 2007 in woody composition, designed by Jacques Cavallier. Top notes bring sweet and fresh waves of tangerine, bergamot, yuzu and orange. Heart notes create rhythm of blue lotus, camphor, cardamom, cinnamon and saffron, together with nutmeg, while base notes finish the composition with accords of incense, amber, benzoin, papyrus and grey amber. It available as 75 and 125 ml edt. </p> <p>Two editions in new flacons but with the same compositions were introduced in 2009 - L\\'Eau d\\'Issey Pour Homme and L\\'Eau d\\'Issey Pour Homme Intense. Colours of the flacons - light grey and dark grey colour of asphalt make an impression of a union of water and concrete.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.1998.jpg",
+    "rating": 4.13,
+    "ratingVotes": 4791,
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 91
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 71
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 49
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 46
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 37
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 36
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 33
+      }
+    ],
+    "fragranticaId": 1998,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Intense",
+    "baseName": "L'Eau d'Issey Pour Homme",
+    "brandFa": "Issey Miyake",
+    "nameFa": "L'Eau d'Issey Pour Homme Intense",
+    "concentrationFa": "انتنس",
+    "familyFa": "چوبی",
+    "genderFa": "مردانه",
+    "perfumerFa": "Jacques Cavallier Belletrud",
+    "topNotesFa": [
+      "یوزو",
+      "برگاموت",
+      "Sweet Orange",
+      "نارنگی"
+    ],
+    "middleNotesFa": [
+      "جوز هندی",
+      "نیلوفر آبی",
+      "هل",
+      "دارچین",
+      "زعفران"
+    ],
+    "baseNotesFa": [
+      "عود بخور",
+      "پاپیروس",
+      "کهربا خاکستری",
+      "بنزوئین",
+      "کهربا"
+    ],
+    "descriptionFa": "Intense نسخه‌ای است که در سال 2007 با ترکیبی چوبی و طراحی ژاک کاوالیه عرضه شد. نت‌های اولیه امواج شیرین و تازه‌ای از نارنگی، ترنج، یوزو و پرتقال را به ارمغان می‌آورند. نت‌های میانی ریتمی از نیلوفر آبی، کافور، هل، دارچین و زعفران را همراه با جوز هندی ایجاد می‌کنند، در حالی که نت‌های پایه ترکیب را با آکوردهایی از بخور، عنبر، بنزوئین، پاپیروس و عنبر خاکستری تکمیل می‌کنند. این عطر به صورت ادوتویلت در بسته‌های 75 و 125 میلی‌لیتری عرضه می‌شود. </p> <p>دو نسخه در بطری جدید",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Jorum-Studio/Vernus-107929.html",
+    "extractedAt": "2026-11-29T21:38:32.403Z",
+    "name": "Vernus",
+    "brand": "Jorum Studio",
+    "family": "Floral",
+    "gender": "women and men. This is a new fragrance. <b>Vernus</b> was launched in 2025. The nose behind this fragrance is Euan McCall. The fragrance features Quince, Narcissus, Hay, Petitgrain, Woodsy Notes, Bigarade, Marigold, Paprika, Jonquille, Magnolia, Goldenrod, Sunflower and Jasmine",
+    "year": 2025,
+    "perfumer": "Euan McCall",
+    "description": "Nothing signals spring like the first signs of narcissus piercing through soil.</p> <p>Growing up in rural Scotland was, in hindsight, an absolute gift. Some of my fondest childhood memories involve springtime wandering. The seasonal shift bringing a new aromatic scentscape with it. I remember spending most of my youthful years in one of the woodlands in my village, a simply magical place especially in spring – muscari, hyacinth, bluebells, snowdrops and millions of narcissus rioting mostly undisturbed beneath ancient chestnuts, oaks and peculiar hickory trees planted by my friends family decades ago. The scene cut by a picturesque <em>burn </em>which seemed to have only two settings, raging or nearly still. Of all the wildflowers growing in this woodland meadow, narcissus were the most memorable for me, radiating their weirdly wonderful aroma in a low-lying carpet of sun dappled warmth. The jonquil were and still are my favourite of the genus.</p> <p>The woodland in question was flanked on all sides by hay fields making for a more immersive experience that grew incredibly powerful as the spring faded to summer and, eventually, the start of the harvest.</p> <p>I would take books and magazines into the woods and sit under the trees for hours, lost in pages, aromas and shifts in sunlight and temperature. So vivid and formative are these memories, they informed a large part of our perfume Athenaeum as well as Vernus.</p> <p>Scent memories are such astounding phenomena. On a trip to the Auvergne in my late teens we happened upon the most amazing narcissus meadow growing into a hay field. I was instantly transported to my pre-teen years building gang-huts and tree swings shooting over the <em>burn</em> in the ‘daffodil woods’ (or ‘bluebell woods’ depending on who you asked in the village) and watching the hay being collected by huge harvesters and balers. This event brought together some of my favourite aromas; hay and narcissus. I scribbled down a bunch of aromatic impressions into my notebook for future reference.</p> <p>Vernus was made around 8 or 9 years ago. I kept coming back to the formula wondering if anyone else would relate to it in the same way I did. It felt right to launch Vernus for our 2025 Spring TIME limited release… I look forward to hearing if it igniting similar memories in others. (note from the brand)",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.107929.jpg",
+    "rating": 3.94,
+    "ratingVotes": 89,
+    "accords": [
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 94
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 72
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 70
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 53
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 51
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 50
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 44
+      }
+    ],
+    "fragranticaId": 107929,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Vernus",
+    "brandFa": "Jorum Studio",
+    "nameFa": "Vernus",
+    "familyFa": "گلی",
+    "genderFa": "women and men. This is a new fragrance. <b>Vernus</b> was launched in 2025. The nose behind this fragrance is Euan McCall. The fragrance features Quince, Narcissus, Hay, Petitgrain, Woodsy Notes, Bigarade, Marigold, Paprika, Jonquille, Magnolia, Goldenrod, Sunflower and Jasmine",
+    "perfumerFa": "Euan McCall",
+    "descriptionFa": "هیچ چیز مانند اولین نشانه‌های بیرون آمدن نرگس از خاک، خبر از آمدن بهار نمی‌دهد.</p> <p>بزرگ شدن در مناطق روستایی اسکاتلند، با نگاهی به گذشته، یک موهبت مطلق بود. برخی از شیرین‌ترین خاطرات دوران کودکی‌ام مربوط به گردش در فصل بهار است. تغییر فصلی همراه با خود یک فضای عطرآگین جدید به ارمغان می‌آورد. به یاد دارم که بیشتر سال‌های جوانی‌ام را در یکی از جنگل‌های روستایم گذراندم، جایی که به ویژه در فصل بهار کاملاً جادویی بود – موسکاری، سنبل، گل زنگوله‌ای، گل برف",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Azzaro/Chrome-788.html",
+    "extractedAt": "2026-11-29T21:38:38.617Z",
+    "name": "Chrome",
+    "brand": "Azzaro",
+    "family": "Citrus Aromatic",
+    "gender": "men",
+    "year": 1996,
+    "perfumer": "Gerard Haury",
+    "topNotes": [
+      "Lemon",
+      "Rosemary",
+      "Bergamot",
+      "Neroli",
+      "Pineapple"
+    ],
+    "middleNotes": [
+      "Jasmine",
+      "Oakmoss",
+      "Cyclamen",
+      "Coriander"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Oakmoss",
+      "Cedar",
+      "Sandalwood",
+      "Cardamom",
+      "Brazilian Rosewood",
+      "Tonka Bean"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.788.jpg",
+    "rating": 3.96,
+    "ratingVotes": 8856,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 84
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 60
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 54
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 37
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 36
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 27
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 27
+      }
+    ],
+    "fragranticaId": 788,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Chrome",
+    "brandFa": "Azzaro",
+    "nameFa": "Chrome",
+    "familyFa": "مرکباتی معطر",
+    "genderFa": "مردانه",
+    "perfumerFa": "Gerard Haury",
+    "topNotesFa": [
+      "لیمو",
+      "رزماری",
+      "برگاموت",
+      "نرولی",
+      "آناناس"
+    ],
+    "middleNotesFa": [
+      "یاسمن",
+      "خزه بلوط",
+      "Cyclamen",
+      "گشنیز"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "خزه بلوط",
+      "سرو",
+      "چوب صندل",
+      "هل",
+      "Brazilian Rosewood",
+      "لوبیا تونکا"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Cyklar/Vanilla-Verve-121093.html",
+    "extractedAt": "2026-11-29T21:38:43.755Z",
+    "name": "Vanilla Verve",
+    "brand": "Cyklar",
+    "family": "Oriental Vanilla",
+    "gender": "women and men. Top notes are Cardamom and Bergamot; middle notes are Vanilla, Ambrette and Heliotrope; base notes are Tonka Bean, Peru Balsam, Amber and Musk",
+    "topNotes": [
+      "Cardamom",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Vanilla",
+      "Ambrette",
+      "Heliotrope"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Peru Balsam",
+      "Amber",
+      "Musk"
+    ],
+    "description": "Vanilla Verve by Cyklar is a sweet, spicy and creamy fragrance built around a prominent vanilla accord. Bright notes of bergamot and green cardamom open the composition with a fresh, aromatic warmth before revealing a soft heart of vanilla, heliotrope and ambrette seed. The base is rounded and comforting, with Peru balsam, amber, musk and tonka bean adding depth, resinous facets and a smooth, slightly gourmand character. Presented as a rich and enveloping scent, it combines spicy, balsamic and musky tones for a cozy, modern vanilla profile.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.121093.jpg",
+    "rating": 4.58,
+    "ratingVotes": 100,
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 60
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 45
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 42
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 42
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 39
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 37
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 29
+      }
+    ],
+    "fragranticaId": 121093,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Vanilla Verve",
+    "brandFa": "Cyklar",
+    "nameFa": "Vanilla Verve",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "women and men. Top notes are Cardamom and Bergamot; middle notes are Vanilla, Ambrette and Heliotrope; base notes are Tonka Bean, Peru Balsam, Amber and Musk",
+    "topNotesFa": [
+      "هل",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "وانیل",
+      "دانه ابرکفش",
+      "گل هلیوتروپ"
+    ],
+    "baseNotesFa": [
+      "لوبیا تونکا",
+      "بلسام پرو",
+      "کهربا",
+      "موش"
+    ],
+    "descriptionFa": "Vanilla Verve از برند Cyklar یک عطر شیرین، تند و خامه‎‌ای است که بر اساس یک آکورد برجسته وانیلی ساخته شده است. نت‌های درخشان ترنج و هل سبز، این ترکیب را با گرمایی تازه و معطر آغاز می‌کنند و سپس قلب ملایمی از وانیل، هلیوتروپ و دانه‌های آمبرت را آشکار می‌سازند. رایحه پایه ملایم و آرامش‌بخش است و حاوی مومیایی پرو، عنبر، مشک و دانه‌های تونکا است که عمق، جنبه‌های رزینی و شخصیتی ملایم و کمی خوراکی به عطر می‌بخشند. به عنوان عطری غنی و",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Fragrance-World/Suave-Intense-108391.html",
+    "extractedAt": "2026-11-29T21:38:50.764Z",
+    "name": "Suave Intense",
+    "brand": "Fragrance World",
+    "family": null,
+    "gender": "men",
+    "year": 2021,
+    "perfumer": null,
+    "topNotes": [
+      "Calabrian bergamot",
+      "Sichuan Pepper"
+    ],
+    "middleNotes": [
+      "Star Anise",
+      "Lavender",
+      "Nutmeg"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Ambroxan"
+    ],
+    "description": "Suave Intense by Fragrance World is a contrasting fragrance that blends rugged outdoor masculinity with versatile wearability. Inspired by Dior's Sauvage EDP, it features a fresh citrus opening transitioning into spicy-aromatic heart notes, anchored by a warm, ambery base. The composition balances raw natural elements with refined sensuality, suitable for various occasions.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.108391.jpg",
+    "rating": 4.17,
+    "ratingVotes": 12,
+    "accords": [
+      {
+        "nameEn": "anis",
+        "nameFa": "anis",
+        "percent": 100
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 90
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 20
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 18
+      }
+    ],
+    "fragranticaId": 108391,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Intense",
+    "baseName": "Suave",
+    "brandFa": "Fragrance World",
+    "nameFa": "Suave Intense",
+    "concentrationFa": "انتنس",
+    "genderFa": "مردانه",
+    "topNotesFa": [
+      "Calabrian bergamot",
+      "فلفل سیچوان"
+    ],
+    "middleNotesFa": [
+      "انیسون ستاره‌ای",
+      "اسطوخودوس",
+      "جوز هندی"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "آمبروکسان"
+    ],
+    "descriptionFa": "Suave Intense از برند Fragrance World یک عطر متضاد است که مردانگی خشن فضای باز را با قابلیت استفاده در موقعیت‌های مختلف ترکیب می‌کند. این عطر که از ادوپرفیوم Sauvage برند دیور الهام گرفته شده است، با رایحه‌ای مرکباتی و تازه آغاز می‌شود و سپس به نت‌های میانی تند و معطر می‌رسد که با رایحه‌ای گرم و کهربایی تثبیت می‌شود. این ترکیب، تعادلی بین عناصر طبیعی خام و لطافت ظریف ایجاد می‌کند و برای موقعیت‌های مختلف مناسب است.",
+    "seasons": [
+      "spring",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Ermenegildo-Zegna/A-Trivero-124066.html",
+    "extractedAt": "2026-11-29T21:38:56.791Z",
+    "name": "A Trivero",
+    "brand": "Ermenegildo Zegna",
+    "family": "Aromatic Fougere",
+    "gender": "men",
+    "year": 2026,
+    "perfumer": "Quentin Bisch",
+    "topNotes": [
+      "Lavender"
+    ],
+    "middleNotes": [
+      "Damask Rose"
+    ],
+    "baseNotes": [
+      "Myrrh"
+    ],
+    "description": "A Trivero retraces the Founder’s path from the garage’s gasoline-scented air to the fresh alpine breeze of Trivero, blending mechanical grit with the purity of open landscapes. An Aromatic Fougere fragrance. </p> <p><strong><em>Top Notes – Lavender France</em></strong></p> <p>Aromatic and soft, French lavender opens with precision, its herbaceous and slightly fruity facets recalling the crisp mountain air rushing through the car window.</p> <p><strong><em>Heart Notes – Rose Damascena</em></strong></p> <p>Floral, rosy and petal-like, Rose Damascena radiates brilliance with honeyed warmth and subtle spice, echoing the vistas unfurling along the winding Trivero road.</p> <p><strong><em>Base Notes – Myrrh</em></strong></p> <p>Warm, spicy and smoky, Myrrh recalls the resinous incense of distant lands, its balsamic depth evoking the quiet echo of an engine cooling at dusk.</p> <p><strong><em>Perfumer quote</em></strong></p> <p><em>“I wanted to pay homage to the vast heritage of the Zegna family. A beautifully modern reinterpretation of the classic fougère structure, with a warm rose that emanates modernity and heritage beauty at once.\"</em> - Quentin Bisch, from Givaudan House.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.124066.jpg",
+    "rating": 4.03,
+    "ratingVotes": 37,
+    "accords": [
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 100
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 64
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 51
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 51
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 30
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 29
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 23
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 22
+      }
+    ],
+    "fragranticaId": 124066,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "A Trivero",
+    "brandFa": "Ermenegildo Zegna",
+    "nameFa": "A Trivero",
+    "familyFa": "Aromatic Fougere",
+    "genderFa": "مردانه",
+    "perfumerFa": "Quentin Bisch",
+    "topNotesFa": [
+      "اسطوخودوس"
+    ],
+    "middleNotesFa": [
+      "گل رز دمشقی"
+    ],
+    "baseNotesFa": [
+      "مور"
+    ],
+    "descriptionFa": "A Trivero مسیر بنیانگذار را از هوای آغشته به بوی بنزین در گاراژ تا نسیم تازه کوهستانی تری‌ورو دنبال می‌کند و سخت‌کوشی مکانیکی را با خلوص مناظر باز در هم می‌آمیزد. یک عطر آروماتیک فوژر. </p> <p><strong><em>نت‌های اولیه – اسطوخودوس فرانسه</em></strong></p> <p>اسطوخودوس فرانسوی که معطر و ملایم است، با دقت باز می‌شود و جنبه‌های گیاهی و کمی میوه‌ای آن یادآور هوای تازه کوهستان است که از پنجره خودرو به داخل می‌وزد.</p> <p>&lt;s",
+    "seasons": [
+      "spring",
+      "winter",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Armaf/Odyssey-Limoni-Fresh-98695.html",
+    "extractedAt": "2026-11-29T21:39:01.972Z",
+    "name": "Odyssey Limoni Fresh",
+    "brand": "Armaf",
+    "family": null,
+    "gender": "women and men",
+    "year": 2024,
+    "perfumer": null,
+    "topNotes": [
+      "Lemon",
+      "Sweet Orange",
+      "Bergamot",
+      "Mandarin"
+    ],
+    "middleNotes": [
+      "Orange Blossom",
+      "Marine notes",
+      "Ginger"
+    ],
+    "baseNotes": [
+      "Tea",
+      "Musk",
+      "Amber"
+    ],
+    "description": "Get ready to refresh with the energizing spirit of Odyssey Limoni! This invigorating fragrance delivers a burst of zesty floral goodness, leaving you revitalized and ready to seize the day. With bright top notes of lemon, sweet orange, bergamot, and mandarin, it awakens your senses. The heart adds a lively kick of ginger, orange blossom, and marine notes, while a warm base of amber, musk, and blue tea creates a lasting, uplifting impression.</p> <p><strong>Notes Detail:</strong></p> <p>Top Note: Lemon, Sweet Orange, Bergamot & Mandarin</p> <p>Heart Note: Ginger, Orange Blossom & Marine Notes</p> <p>Base Note: Amber, Musk & Blue Tea",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.98695.jpg",
+    "rating": 4.15,
+    "ratingVotes": 1965,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 24
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 23
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 19
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 17
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 12
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 11
+      },
+      {
+        "nameEn": "marine",
+        "nameFa": "دریایی",
+        "percent": 11
+      }
+    ],
+    "fragranticaId": 98695,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Odyssey Limoni Fresh",
+    "brandFa": "Armaf",
+    "nameFa": "Odyssey Limoni Fresh",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "لیمو",
+      "Sweet Orange",
+      "برگاموت",
+      "Mandarin"
+    ],
+    "middleNotesFa": [
+      "گل پرتقال",
+      "Marine notes",
+      "زنجبیل"
+    ],
+    "baseNotesFa": [
+      "چای",
+      "موش",
+      "کهربا"
+    ],
+    "descriptionFa": "آماده شوید تا با روحیه پرانرژی Odyssey Limoni طراوت پیدا کنید! این عطر نشاط‌آور، انفجاری از رایحه‌های خوش گل‌های مرکباتی را به ارمغان می‌آورد و شما را سرزنده و آماده برای استفاده از فرصت‌های روز می‌کند. با نت‌های بالای درخشان لیمو، پرتقال شیرین، ترنج و نارنگی، حواس شما را بیدار می‌کند. نت‌های میانی شامل رایحه پرنشاط زنجبیل، شکوفه پرتقال و نت‌های دریایی است، در حالی که نت‌های پایه گرم شامل عنبر، مشک و چای آبی، حسی ماندگار و نشاط‌آور ایجاد می‌کند.</p>",
+    "seasons": [
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
   }
 ]
