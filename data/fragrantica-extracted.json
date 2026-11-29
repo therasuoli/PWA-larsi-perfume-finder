@@ -216138,5 +216138,1426 @@
     ],
     "timeOfDay": "day",
     "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Parfums-Dusita/La-Douceur-de-Siam-40837.html",
+    "extractedAt": "2026-11-29T22:37:00.062Z",
+    "name": "La Douceur de Siam",
+    "brand": "Parfums Dusita",
+    "family": "Oriental Floral",
+    "gender": "women and men. <b>La Douceur de Siam</b> was launched in 2017. The nose behind this fragrance is Pissara Umavijani. The fragrance features May Rose, Champaca, Frangipani, Ylang-Ylang, Violet Leaf, Sandalwood, Vanilla, Cloves and Amber",
+    "year": 2017,
+    "perfumer": "Pissara Umavijani",
+    "description": "An exclusive new scent available in stores by early 2017. A tribute to the sublime fragrances and gentle traditions of perfumer, Pissara Umavijani's Siamese heritage; a sensual joy in traditional oriental elegance.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.40837.jpg",
+    "rating": 4.04,
+    "ratingVotes": 1068,
+    "accords": [
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 70
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 36
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 32
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 31
+      },
+      {
+        "nameEn": "tropical",
+        "nameFa": "استوایی",
+        "percent": 28
+      },
+      {
+        "nameEn": "ozonic",
+        "nameFa": "اوزونی",
+        "percent": 24
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 24
+      }
+    ],
+    "fragranticaId": 40837,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "La Douceur de Siam",
+    "brandFa": "Parfums Dusita",
+    "nameFa": "La Douceur de Siam",
+    "familyFa": "Oriental Floral",
+    "genderFa": "women and men. <b>La Douceur de Siam</b> was launched in 2017. The nose behind this fragrance is Pissara Umavijani. The fragrance features May Rose, Champaca, Frangipani, Ylang-Ylang, Violet Leaf, Sandalwood, Vanilla, Cloves and Amber",
+    "perfumerFa": "Pissara Umavijani",
+    "descriptionFa": "یک عطر جدید و منحصر به فرد که از اوایل سال 2017 در فروشگاه‌ها عرضه خواهد شد. ادای احترامی به عطر‌های باشکوه و سنت‌های لطیف میراث سیامی عطر‌ساز، پیسارا اوماویجانی؛ لذتی حسی در ظرافت سنتی شرقی.",
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Maison-Alhambra/Jean-Lowe-Immortal-83666.html",
+    "extractedAt": "2026-11-29T22:37:06.522Z",
+    "name": "Jean Lowe Immortal",
+    "brand": "Maison Alhambra",
+    "family": "Oriental",
+    "gender": "men",
+    "year": 2023,
+    "perfumer": null,
+    "topNotes": [
+      "Ginger",
+      "Grapefruit",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Rosemary",
+      "Water Notes",
+      "Sage",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Ambroxan",
+      "Amber",
+      "Labdanum"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83666.jpg",
+    "rating": 4.29,
+    "ratingVotes": 3691,
+    "accords": [
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 82
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 64
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 58
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 36
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 25
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 22
+      },
+      {
+        "nameEn": "aquatic",
+        "nameFa": "آبی",
+        "percent": 22
+      }
+    ],
+    "fragranticaId": 83666,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Jean Lowe Immortal",
+    "brandFa": "Maison Alhambra",
+    "nameFa": "Jean Lowe Immortal",
+    "familyFa": "شرقی",
+    "genderFa": "مردانه",
+    "topNotesFa": [
+      "زنجبیل",
+      "گریپ‌فروت",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "رزماری",
+      "Water Notes",
+      "مریم‌گلی",
+      "گل جعفری"
+    ],
+    "baseNotesFa": [
+      "آمبروکسان",
+      "کهربا",
+      "لابدانوم"
+    ],
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/DS-Durga/Radio-Bombay-39430.html",
+    "extractedAt": "2026-11-29T22:37:11.377Z",
+    "name": "Radio Bombay",
+    "brand": "DS&Durga",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2016,
+    "perfumer": "David Seth Moltz",
+    "topNotes": [
+      "Woody Notes",
+      "Cedar"
+    ],
+    "middleNotes": [
+      "Sandalwood",
+      "Iris",
+      "Peach",
+      "Boronia"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Coconut",
+      "Ambergris",
+      "Ambrette (Musk Mallow)",
+      "Balsam Fir",
+      "Musk"
+    ],
+    "description": "Transistor radio hewn of sandalwood radiates ragas in the Bandra heat. Hot copper tubes warm the soft wood releasing blooms of musk, cream, peach, ambrette, coco, cedar distillates.</p><p> Radio Bombay by D.S. & Durga is a Oriental Woody fragrance for women and men. This is a new fragrance. Radio Bombay was launched in 2016. The nose behind this fragrance is David Seth Moltz. Top notes are woody notes and cedar; middle notes are sandalwood, iris, boronia and peach; base notes are ambrette (musk mallow), sandalwood, ambergris, balsam fir, musk and coconut.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.39430.jpg",
+    "rating": 3.92,
+    "ratingVotes": 1168,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 37
+      },
+      {
+        "nameEn": "coconut",
+        "nameFa": "نارگیلی",
+        "percent": 25
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 19
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 16
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 15
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 15
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 14
+      }
+    ],
+    "fragranticaId": 39430,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Radio Bombay",
+    "brandFa": "DS&Durga",
+    "nameFa": "Radio Bombay",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "David Seth Moltz",
+    "topNotesFa": [
+      "Woody Notes",
+      "سرو"
+    ],
+    "middleNotesFa": [
+      "چوب صندل",
+      "زنبق",
+      "هلو",
+      "Boronia"
+    ],
+    "baseNotesFa": [
+      "چوب صندل",
+      "نارگیل",
+      "کهربا خاکستری",
+      "Ambrette (Musk Mallow)",
+      "نراد بلسام",
+      "موش"
+    ],
+    "descriptionFa": "رادیوی ترانزیستوری ساخته‌شده از چوب صندل، در گرمای باندرا، موسیقی راگا را پخش می‌کند. لوله‌های مسی داغ چوب نرم را گرم می‌کنند و رایحه‌های مشک، کرم، هلو، آمبرت، کاکائو و عصاره‌های سدر را آزاد می‌کنند.</p><p> Radio Bombay از برند D.S. & Durga یک عطر شرقی چوبی برای زنان و مردان است. این یک عطر جدید است. Radio Bombay در سال 2016 عرضه شد. عطار این عطر دیوید ست مولتز است. نت‌های اولیه شامل نت‌های چوبی و سرو هستند؛ نت‌های میانی شامل چوب صندل، زنبق،",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Snif/Soda-Snob-92178.html",
+    "extractedAt": "2026-11-29T22:37:17.560Z",
+    "name": "Soda Snob",
+    "brand": "Snif",
+    "family": "Oriental Vanilla",
+    "gender": "women and men. <b>Soda Snob</b> was launched in 2024. The fragrance features Coca-Cola, Cinnamon, Lime, Caramel, Vanilla and Jasmine",
+    "year": 2024,
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.92178.jpg",
+    "rating": 3.93,
+    "ratingVotes": 510,
+    "accords": [
+      {
+        "nameEn": "coca-cola",
+        "nameFa": "coca-cola",
+        "percent": 100
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 93
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 72
+      },
+      {
+        "nameEn": "caramel",
+        "nameFa": "کاراملی",
+        "percent": 70
+      },
+      {
+        "nameEn": "cinnamon",
+        "nameFa": "دارچینی",
+        "percent": 66
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 44
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 41
+      },
+      {
+        "nameEn": "conifer",
+        "nameFa": "conifer",
+        "percent": 19
+      }
+    ],
+    "fragranticaId": 92178,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Soda Snob",
+    "brandFa": "Snif",
+    "nameFa": "Soda Snob",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "women and men. <b>Soda Snob</b> was launched in 2024. The fragrance features Coca-Cola, Cinnamon, Lime, Caramel, Vanilla and Jasmine",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Lolita-Lempicka/Lolita-Lempicka-Mon-Premier-Parfum-45838.html",
+    "extractedAt": "2026-11-29T22:37:21.692Z",
+    "name": "Lolita Lempicka Mon Premier Parfum",
+    "brand": "Lolita Lempicka",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women",
+    "year": 2017,
+    "perfumer": "Annick Menardo",
+    "topNotes": [
+      "Licorice",
+      "Cherry",
+      "Anise"
+    ],
+    "middleNotes": [
+      "Violet",
+      "Flowers",
+      "Labdanum"
+    ],
+    "baseNotes": [
+      "Praline",
+      "Tonka Bean",
+      "Vanilla",
+      "Musk"
+    ],
+    "description": "Lolita Lempicka, the first perfume of the well known French house, was introduced in 1997 and with its composition and fairy tale flacon design immediately won the attention and affection of numerous scent lovers. It was created as an ode of femininity presented in a gourmand, sensual and addictive way.</p> <p>The character of the composition and its design was very successful and became one of the bestsellers in the perfume industry - according to the house of Lolita Lempicka. After 20 years since the first edition, and a few million bottles later, Lolita Lempicka gets a new flacon and a new promo face, the charming French model, actress and TV promoter Thylane Blondeau.</p> <p>The fragrance composition is recognizable by the intensive licorice accord surrounded with juicy cherries, soft vanilla, praline, and powdery iris. The gourmand character of the fragrance is interwoven with fresh, spicy, herbal and woody aromas that create a fine balance: ivy leaves, star anise, vetiver. The perfumer of the Lolita Lempicka fragrance is Annick Menardo.</p> <p>Notes:<br /> ivy, star anise, cherry<br /> orris, violet, licorice, amarillys<br /> vetiver, musk, tonka bean, vanilla, praline</p> <p> <br /> The newly designed flacon is slightly changed; the recognizable shape of the apple covered with ivy leaves is now decorated with facets. The bottle received a gold-colored stopper and a pendant with an ivy leaf and two letters L, indicating the initials of Lolita Lempicka. The outer package is in the shape of a heart, also with facets, in white and yellow color. The campaign is photographed by Jean-Baptiste Mondino, and the lovely and fairy-tale like dress covered with ivy leaves was designed by Lolita Lempicka herself.</p> <p>LOLITA LEMPICKA MON PREMIER PARFUM 20th Anniversary edition will be available from July 1st, 2017.<br />",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.45838.jpg",
+    "rating": 3.98,
+    "ratingVotes": 1937,
+    "accords": [
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 53
+      },
+      {
+        "nameEn": "anis",
+        "nameFa": "anis",
+        "percent": 37
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 22
+      },
+      {
+        "nameEn": "cherry",
+        "nameFa": "cherry",
+        "percent": 6
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 6
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 5
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 5
+      }
+    ],
+    "fragranticaId": 45838,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Parfum",
+    "baseName": "Lolita Lempicka Mon Premier",
+    "brandFa": "Lolita Lempicka",
+    "nameFa": "Lolita Lempicka Mon Premier Parfum",
+    "concentrationFa": "پرفیوم",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "زنانه",
+    "perfumerFa": "Annick Menardo",
+    "topNotesFa": [
+      "شیرین‌بیان",
+      "گیلاس",
+      "انیسون"
+    ],
+    "middleNotesFa": [
+      "بنفشه",
+      "Flowers",
+      "لابدانوم"
+    ],
+    "baseNotesFa": [
+      "پرالین",
+      "لوبیا تونکا",
+      "وانیل",
+      "موش"
+    ],
+    "descriptionFa": "Lolita Lempicka، اولین عطر این برند فرانسوی مشهور، در سال 1997 عرضه شد و با ترکیبات و طراحی شیشه‌ای افسانه‌ای خود بلافاصله توجه و علاقه بسیاری از عاشقان عطر را به خود جلب کرد. این عطر به عنوان سرودی در ستایش زنانگی خلق شد که به شیوه‌ای خوش‌بو، شهوانی و اعتیادآور ارائه می‌شد.</p> <p>ویژگی‌های این ترکیب و طراحی آن بسیار موفقیت‌آمیز بود و به یکی از پرفروش‌ترین محصولات در صنعت عطر تبدیل شد - بر اساس",
+    "seasons": [
+      "autumn",
+      "winter",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "autumn",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "پاییز",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "پاییز",
+      "زمستان",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Gucci/Memoire-d-une-Odeur-56096.html",
+    "extractedAt": "2026-11-29T22:37:26.969Z",
+    "name": "Mémoire d’une Odeur",
+    "brand": "Gucci",
+    "family": null,
+    "gender": "women and men",
+    "year": 2019,
+    "perfumer": "Alberto Morillas",
+    "topNotes": [
+      "Chamomile",
+      "Bitter Almond"
+    ],
+    "middleNotes": [
+      "Musk",
+      "Indian Jasmine",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Cedar",
+      "Vanilla"
+    ],
+    "description": "“Everything comes from my obsession with scents: my memory is primarily olfactive so, for me, my sense of smell is my memory. I thought that, deep down, perfume is that thing that even with your eyes closed, brings you to a precise moment in space and time. When we began to work on Gucci Mémoire d’une Odeur, I tried to imagine the recollection of a scent that couldn’t easily be identified; a hybrid scent that resembles memory as much as possible,” Alessandro Michele.<br /> <br /> Scent is in our subconscious, attached to fragments of moments lived, coloring them with emotions of all-consuming joy, of intense love, or overwhelming sadness. A scent can gift a moment again, so an experience from the past can be relived in the now.<br /> <br /> For a new Gucci fragrance story, scent becomes an explorer of the power of memories, bringing them back from the past and making them live in our present. Skipping backward and forward in chronological time, the present and past are connected by a unique bridge that projects directly into the future. Presenting a new universal Gucci scent. A perfume unassigned with a gender or a time. Presenting Gucci Mémoire d’une Odeur.<br /> <br /> Gucci Mémoire d’une Odeur is an elixir that transcends gender by its individuality, to establish a new olfactive family, Mineral Aromatic. The transcendent accord features unexpected and enigmatic ingredients, and is defined by a note of Roman chamomile. Alessandro Michele envisioned this particular flower inside the scent, blended by master perfumer Alberto Morillas.<br /> <br /> Gucci Mémoire d’une Odeur’s Roman chamomile is structured with Indian Coral Jasmine petals for tenderness, precious musks for depth, and noble woods including warm, luminous sandalwood and airy, subtle cedarwood, a powerful tree with deep roots and an irresistible vanilla note.<br /> <br /> Disrupting the traditional olfactive families that classifies fragrances, Gucci Mémoire d’une Odeur establishes a new modern fragrance category, Mineral, which is a mix of scents and emotions: airy, musky, transparent and authentic. Mineral was classically used to describe facets of some fragrances, and combined with Aromatic, it becomes the center of Gucci Memoire d’une Odeur.<br /> <br /> ”The musky mineral accord is the keystone of the fragrance: it links all the other olfactive elements together with pure softness,” Alberto Morillas.<br /> <br /> “I had to think quite carefully about why Alessandro chose chamomile. When I started to work with the scent of chamomile itself, then I understood,” Morillas said. “No one had done it before. Chamomile is known all over the world. Everyone has smelt it at some point, but as a dream, a memory of childhood, something timeless, and never in a fragrance. This flower is much underestimated and is a plant with an exceptional olfactive signature.”<br /> <br /> Roman Chamomile has grown around Rome in terraced gardens since the 16th and 17th centuries. Giving a green aromatic scent, the sunny and hardy flower has an unparalleled character, radiating with joy to a sweet aromatic dry down with honey and green apple.<br /> Indian Coral Jasmine Nature Print ® : A note exclusive to Gucci, collected in India, the star-shaped flower emits a more powerful scent and colors at night, remaining lighter and fresher during the day. Referred to as Queen of the Night, the official flower of Bengal, this unique quality of jasmine has a honeyed temper and an orangey coral-colored heart.<br /> <br /> Gucci Mémoire d’une Odeur’s dry down is an evanescent cloud, evolving on skin with a rhythm of Musks and iconic woods: Cedarwood and Sandalwood. The woody architecture of the fragrance brings intensity to its structure.<br /> <br /> Alessandro Michele discovered a vintage Gucci fragrance bottle, and was inspired by its design for Gucci Mémoire d’une Odeur’s bottle. Grooved like a column from an ancient world, the bottle casts a refined silhouette in heavy transparent light green glass, crowned with shiny gold cap. Printed gold foil frames the label, revealing the Gucci logo together with the name of the fragrance.<br /> <br /> “The packaging comes from the past, inspired by an old Gucci perfume from the early 90s. I didn’t want the bottle to take on a shape or size that is too feminine or too masculine because the perfume could be very much for women or very much for men,” Alessandro Michele.<br /> <br /> Symbolizing a starry night sky and the earthly world that gazes up at it in marvel, the perfume’s green box is decorated with Celestial firmaments inspired by the paintings of Roman and gothic churches of the Middle Ages and Renaissance in Europe. This particular pattern recalls Giotto’s frescoes in the Scrovegni Chapel in Padova.<br /> <br /> “The guiding element of the entire campaign is the idea of freedom; the idea of the non-era, the non-place, the non-social. I pictured a world that was a fresco of a ‘mythological’ life in which the family is a private community with its own social framework where total freedom of expression prevails and where the roles of people and things aren’t clear. I pictured the memory of an authentic memory,” Alessandro Michele.<br /> <br /> A gathering of a free-spirited family, who embrace life by living freely and making memories together, an idea by Alessandro Michele. In diverse settings on the outskirts of Rome, the family are captured dancing, picnicking at sun kissed ruins of Canale Monterano, and in and around their family home, Montecalvello Castle—a medieval castle featuring a fountain in a courtyard, and enigmatic frescoes inside and out. Director of the campaign Glen Luchford imbues the video and images with vibrant nostalgia, under the artistic direction of Christopher Simmonds. The print advertising campaign is composed like intimate photo albums, that show each member’s character and their intimate rapport with one another.<br /> <br /> Singer, songwriter and actor Harry Styles leads the cast of the family, which includes an eclectic and universal mix of talents and models: <strong>Zumi Rosow</strong> (designer and musician), <strong>Ariana Papademetropoulos</strong> (artist), <strong>Stanislas Klossowski de Rola</strong> (actor and musician), <strong>Olimpia Dior</strong> (artist), <strong>Leslie Winer</strong> (model and musician), <strong>Thomas Riguelle</strong> (model), <strong>Tex Santos-Shaw</strong> (model), <strong>Tessa Bruinsma</strong> (model), <strong>Olga Zapivokhina</strong> (model), <strong>Oleg Ulrich</strong> (model), <strong>Matïss Rucko</strong> (model), <strong>Mae Lapres</strong> (model), <strong>William Valente</strong> (model), <strong>Katea Gramma</strong> (model), <strong>Unia Pakhomova</strong> (model), <strong>Ellia Sophia</strong> (model),<strong> Elibeidy Dani Martinez</strong> (model), <strong>Cheikh Tall</strong> (model), and <strong>Aaron Sirainen</strong> (model).</p> <p>The fragrance is available from August 1st 2019 as a 40m, 60ml and 100ml Eau de Parfum, and as a 30ml rollerball bottle.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.56096.jpg",
+    "rating": 3.81,
+    "ratingVotes": 7756,
+    "accords": [
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 77
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 69
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 68
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 67
+      },
+      {
+        "nameEn": "almond",
+        "nameFa": "بادامی",
+        "percent": 49
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 45
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 45
+      }
+    ],
+    "fragranticaId": 56096,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Mémoire d’une Odeur",
+    "brandFa": "گوشی",
+    "nameFa": "Mémoire d’une Odeur",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Alberto Morillas",
+    "topNotesFa": [
+      "بابونه",
+      "بادام تلخ"
+    ],
+    "middleNotesFa": [
+      "موش",
+      "Indian Jasmine",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "چوب صندل",
+      "سرو",
+      "وانیل"
+    ],
+    "descriptionFa": "«همه چیز از وسواس من نسبت به عطرها نشأت می‌گیرد: حافظه من اساساً بویایی است، بنابراین برای من حس بویایی‌ام همان حافظه‌ام است. فکر می‌کردم که در اعماق وجود، عطر همان چیزی است که حتی با چشمان بسته، شما را به لحظه‌ای دقیق در مکان و زمان می‌برد. وقتی کار روی Gucci Mémoire d’une Odeur را آغاز کردیم، سعی کردم یادآوری رایحه‌ای را تصور کنم که به راحتی قابل شناسایی نباشد؛ رایحه‌ای ترکیبی که تا حد امکان شبیه به حافظه باشد،",
+    "seasons": [
+      "spring",
+      "winter",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/NOMR/Holday-121066.html",
+    "extractedAt": "2026-11-29T22:37:33.208Z",
+    "name": "Holday",
+    "brand": "NOMR",
+    "family": "Citrus Gourmand",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": "Anunsith Wongkornvanich",
+    "topNotes": [
+      "Rum",
+      "Lime",
+      "Mint"
+    ],
+    "middleNotes": [
+      "Amber",
+      "Sugar",
+      "Mango"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Cedarwood",
+      "Ambroxan",
+      "Benzoin"
+    ],
+    "description": "Holday by NOMR is a fragrance inspired by the idea of a quiet holiday afternoon and the easygoing mood of a mango mojito. It opens with a fresh, zesty blend of mint, lime, and rum, evoking a cool, aromatic citrus accord. The heart introduces a fruity sweetness with mango and sugar, resting on soft amber tones. In the base, benzoin, ambroxan, cedarwood, and musk provide a warm, slightly woody and resinous drydown that grounds the composition and extends its softness on the skin.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.121066.jpg",
+    "rating": 3.75,
+    "ratingVotes": 16,
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 79
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 62
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 60
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 46
+      },
+      {
+        "nameEn": "rum",
+        "nameFa": "rum",
+        "percent": 43
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 40
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 39
+      }
+    ],
+    "fragranticaId": 121066,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Holday",
+    "brandFa": "NOMR",
+    "nameFa": "Holday",
+    "familyFa": "Citrus Gourmand",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Anunsith Wongkornvanich",
+    "topNotesFa": [
+      "رام",
+      "لیمو سبز",
+      "نعناع"
+    ],
+    "middleNotesFa": [
+      "کهربا",
+      "شکر",
+      "مانگو"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "چوب سرو",
+      "آمبروکسان",
+      "بنزوئین"
+    ],
+    "descriptionFa": "Holday از برند NOMR عطری است که از تصور یک بعدازظهر آرام در تعطیلات و حال‌و‌هوای بی‌دغدغه یک موهیتوی انبه الهام گرفته است. این عطر با ترکیبی تازه و تند از نعناع، لیمو و رام شروع می‌شود که یادآور ترکیبی خنک و معطر از مرکبات است. نت میانی با شیرینی میوه‌ای انبه و شکر آغاز می‌شود که بر روی رایحه‌های ملایم کهربا قرار دارد. در رایحه پایه، بنزوئین، آمبروکسان، چوب سدر و مشک رایحه‌ای گرم، کمی چوبی و رزینی ایجاد می‌کنند که به ترکیب عطر استحکام می‌بخشد و",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/French-Avenue/Atlantis-Extrait-113595.html",
+    "extractedAt": "2026-11-29T22:37:38.982Z",
+    "name": "Atlantis Extrait",
+    "brand": "French Avenue",
+    "family": "Aromatic Aquatic",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Orange",
+      "Mandarin Orange",
+      "Lemon"
+    ],
+    "middleNotes": [
+      "Watermelon",
+      "Coconut"
+    ],
+    "baseNotes": [
+      "Ambergris",
+      "Cacao",
+      "Amberwood"
+    ],
+    "description": "A Fresh Odyssey of Citrus, Sea, and Sensual Warmth.</p> <p>Step into the mythical world of Atlantis Extrait , a fragrance that evokes the crisp ocean breeze, radiant citrus groves, and sunlit shores of a forgotten paradise. Crafted by French Avenue, this Eau De Parfum is a vibrant escape into a realm where freshness meets depth, and light meets allure.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.113595.jpg",
+    "rating": 4.27,
+    "ratingVotes": 2100,
+    "accords": [
+      {
+        "nameEn": "ozonic",
+        "nameFa": "اوزونی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aquatic",
+        "nameFa": "آبی",
+        "percent": 90
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 74
+      },
+      {
+        "nameEn": "coconut",
+        "nameFa": "نارگیلی",
+        "percent": 65
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 46
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 42
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 25
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 23
+      }
+    ],
+    "fragranticaId": 113595,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Extrait",
+    "baseName": "Atlantis",
+    "brandFa": "French Avenue",
+    "nameFa": "Atlantis Extrait",
+    "concentrationFa": "اکستره",
+    "familyFa": "Aromatic Aquatic",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "پرتقال",
+      "نارنگی",
+      "لیمو"
+    ],
+    "middleNotesFa": [
+      "هندوانه",
+      "نارگیل"
+    ],
+    "baseNotesFa": [
+      "کهربا خاکستری",
+      "کاکائو",
+      "چوب کهربایی"
+    ],
+    "descriptionFa": "سفری تازه با رایحه مرکبات، دریا و گرمای شهوانی.</p> <p>وارد دنیای افسانه‌ای Atlantis Extrait شوید، عطری که یادآور نسیم خنک اقیانوس، باغ‌های درخشان مرکبات و سواحل آفتاب‌گیر یک بهشت فراموش‌شده است. این ادو پرفیوم که توسط French Avenue ساخته شده است، فراری پرنشاط به قلمرویی است که در آن طراوت با عمق و نور با جذابیت آمیخته می‌شود.",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Rasasi/Ibreez-Pour-Homme-92097.html",
+    "extractedAt": "2026-11-29T22:37:45.511Z",
+    "name": "Ibreez Pour Homme",
+    "brand": "Rasasi",
+    "family": "Aromatic Aquatic",
+    "gender": "men",
+    "year": 2022,
+    "perfumer": null,
+    "topNotes": [
+      "Aquatic notes"
+    ],
+    "middleNotes": [
+      "Bergamot",
+      "Ginger"
+    ],
+    "baseNotes": [
+      "Lavender",
+      "Neroli"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.92097.jpg",
+    "rating": 4.18,
+    "ratingVotes": 92,
+    "accords": [
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 100
+      },
+      {
+        "nameEn": "marine",
+        "nameFa": "دریایی",
+        "percent": 99
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 84
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 81
+      },
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 44
+      },
+      {
+        "nameEn": "salty",
+        "nameFa": "شور",
+        "percent": 40
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 32
+      },
+      {
+        "nameEn": "aquatic",
+        "nameFa": "آبی",
+        "percent": 30
+      }
+    ],
+    "fragranticaId": 92097,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Ibreez Pour Homme",
+    "brandFa": "Rasasi",
+    "nameFa": "Ibreez Pour Homme",
+    "familyFa": "Aromatic Aquatic",
+    "genderFa": "مردانه",
+    "topNotesFa": [
+      "Aquatic notes"
+    ],
+    "middleNotesFa": [
+      "برگاموت",
+      "زنجبیل"
+    ],
+    "baseNotesFa": [
+      "اسطوخودوس",
+      "نرولی"
+    ],
+    "seasons": [
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Lorenzo-Villoresi/Patchouli-5091.html",
+    "extractedAt": "2026-11-29T22:37:49.294Z",
+    "name": "Patchouli",
+    "brand": "Lorenzo Villoresi",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 1996,
+    "perfumer": "Lorenzo Villoresi",
+    "topNotes": [
+      "Patchouli",
+      "Lavender"
+    ],
+    "middleNotes": [
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Vetiver",
+      "Oakmoss",
+      "Cedar",
+      "Sandalwood",
+      "Benzoin",
+      "Musk"
+    ],
+    "description": "Patchouli was introduced in 1996, as a gentle breath of lush jungle and distant countries. The perfume is enriched with aromatic, woody nuances, and it opens with patchouli and lavender aromas. A heart encompasses patchouli, while base is full of sandalwood, vetiver, patchouli, cedar, oak moss, musk and benzoin. Perfumer is Lorenzo Villoresi.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.5091.jpg",
+    "rating": 4.14,
+    "ratingVotes": 478,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 68
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 59
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 48
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 31
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 27
+      },
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 23
+      },
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 22
+      }
+    ],
+    "fragranticaId": 5091,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Patchouli",
+    "brandFa": "Lorenzo Villoresi",
+    "nameFa": "Patchouli",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Lorenzo Villoresi",
+    "topNotesFa": [
+      "پچولی",
+      "اسطوخودوس"
+    ],
+    "middleNotesFa": [
+      "پچولی"
+    ],
+    "baseNotesFa": [
+      "پچولی",
+      "وتیور",
+      "خزه بلوط",
+      "سرو",
+      "چوب صندل",
+      "بنزوئین",
+      "موش"
+    ],
+    "descriptionFa": "Patchouli در سال 1996 به عنوان نسیمی ملایم از جنگل‌های سرسبز و کشورهای دوردست معرفی شد. این عطر با رایحه‌های معطر و چوبی غنی شده است و با رایحه‌های نعناع هندی و اسطوخودوس آغاز می‌شود. نت میانی شامل رایحه نعناع هندی است، در حالی که نت پایه سرشار از رایحه چوب صندل، خس‌خس، نعناع هندی، سرو، خزه بلوط، مشک و بنزوئین است. عطار این عطر لورنزو ویلورسی است.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Ralph-Lauren/Polo-Blue-1198.html",
+    "extractedAt": "2026-11-29T22:37:54.868Z",
+    "name": "Polo Blue",
+    "brand": "Ralph Lauren",
+    "family": "Aromatic Fougere",
+    "gender": "men",
+    "year": 2003,
+    "perfumer": "Carlos Benaïm and Christophe Laudamiel",
+    "topNotes": [
+      "Cucumber",
+      "Melon",
+      "Mandarin Orange"
+    ],
+    "middleNotes": [
+      "Basil",
+      "Sage",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Suede",
+      "Woodsy Notes",
+      "Musk"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.1198.jpg",
+    "rating": 4.05,
+    "ratingVotes": 7375,
+    "accords": [
+      {
+        "nameEn": "ozonic",
+        "nameFa": "اوزونی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aquatic",
+        "nameFa": "آبی",
+        "percent": 88
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 56
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 50
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 49
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 46
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 37
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 30
+      }
+    ],
+    "fragranticaId": 1198,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Polo Blue",
+    "brandFa": "Ralph Lauren",
+    "nameFa": "Polo Blue",
+    "familyFa": "Aromatic Fougere",
+    "genderFa": "مردانه",
+    "perfumerFa": "Carlos Benaïm and Christophe Laudamiel",
+    "topNotesFa": [
+      "خیار",
+      "خربزه",
+      "نارنگی"
+    ],
+    "middleNotesFa": [
+      "ریحان",
+      "مریم‌گلی",
+      "گل جعفری"
+    ],
+    "baseNotesFa": [
+      "چرم جیر",
+      "Woodsy Notes",
+      "موش"
+    ],
+    "seasons": [
+      "summer",
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Kayali-Fragrances/Vanilla-Candy-Rock-Sugar-42-92258.html",
+    "extractedAt": "2026-11-29T22:37:58.279Z",
+    "name": "Vanilla Candy Rock Sugar | 42",
+    "brand": "Kayali Fragrances",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women. <b>Vanilla Candy Rock Sugar | 42</b> was launched in 2024. Vanilla Candy Rock Sugar | 42 was created by Gabriela Chelariu and Fabrice Pellegrin. Top notes are Vanilla, Pear, Marshmallow, Rum, Violet Leaves and Ylang-Ylang; middle notes are Bubble Gum, Jellybean, Caramel, Jasmine and Labdanum; base notes are Sugar, Patchouli, Tonka, Cashmere Wood, Sandalwood and Vetiver",
+    "year": 2024,
+    "perfumer": "Gabriela Chelariu and Fabrice Pellegrin",
+    "topNotes": [
+      "Vanilla",
+      "Pear",
+      "Marshmallow",
+      "Rum",
+      "Violet Leaves",
+      "Ylang-Ylang"
+    ],
+    "middleNotes": [
+      "Bubble Gum",
+      "Jellybean",
+      "Caramel",
+      "Jasmine",
+      "Labdanum"
+    ],
+    "baseNotes": [
+      "Sugar",
+      "Patchouli",
+      "Tonka",
+      "Cashmere Wood",
+      "Sandalwood",
+      "Vetiver"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.92258.jpg",
+    "rating": 3.97,
+    "ratingVotes": 4564,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 61
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 42
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 38
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 28
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 19
+      },
+      {
+        "nameEn": "aquatic",
+        "nameFa": "آبی",
+        "percent": 18
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 16
+      }
+    ],
+    "fragranticaId": 92258,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Vanilla Candy Rock Sugar | 42",
+    "brandFa": "Kayali Fragrances",
+    "nameFa": "Vanilla Candy Rock Sugar | 42",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "women. <b>Vanilla Candy Rock Sugar | 42</b> was launched in 2024. Vanilla Candy Rock Sugar | 42 was created by Gabriela Chelariu and Fabrice Pellegrin. Top notes are Vanilla, Pear, Marshmallow, Rum, Violet Leaves and Ylang-Ylang; middle notes are Bubble Gum, Jellybean, Caramel, Jasmine and Labdanum; base notes are Sugar, Patchouli, Tonka, Cashmere Wood, Sandalwood and Vetiver",
+    "perfumerFa": "Gabriela Chelariu and Fabrice Pellegrin",
+    "topNotesFa": [
+      "وانیل",
+      "گلابی",
+      "مارشمالو",
+      "رام",
+      "Violet Leaves",
+      "ایلنگ‌ایلنگ"
+    ],
+    "middleNotesFa": [
+      "Bubble Gum",
+      "Jellybean",
+      "کارامل",
+      "یاسمن",
+      "لابدانوم"
+    ],
+    "baseNotesFa": [
+      "شکر",
+      "پچولی",
+      "Tonka",
+      "Cashmere Wood",
+      "چوب صندل",
+      "وتیور"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Versace/Crystal-Noir-Eau-de-Toilette-67502.html",
+    "extractedAt": "2026-11-29T22:38:03.319Z",
+    "name": "Crystal Noir Eau de Toilette",
+    "brand": "Versace",
+    "family": "Floral",
+    "gender": "women",
+    "year": 2004,
+    "perfumer": "Antoine Lie",
+    "topNotes": [
+      "Pepper",
+      "Cardamom",
+      "Ginger"
+    ],
+    "middleNotes": [
+      "Gardenia",
+      "Orange Blossom",
+      "Peony"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Musk",
+      "Amber"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.67502.jpg",
+    "rating": 4.13,
+    "ratingVotes": 4102,
+    "accords": [
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 87
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 77
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 68
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 66
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 38
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 37
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 32
+      }
+    ],
+    "fragranticaId": 67502,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Eau de Toilette",
+    "baseName": "Crystal Noir",
+    "brandFa": "ورساچه",
+    "nameFa": "Crystal Noir Eau de Toilette",
+    "concentrationFa": "ادو توالت",
+    "familyFa": "گلی",
+    "genderFa": "زنانه",
+    "perfumerFa": "Antoine Lie",
+    "topNotesFa": [
+      "فلفل",
+      "هل",
+      "زنجبیل"
+    ],
+    "middleNotesFa": [
+      "گاردنیا",
+      "گل پرتقال",
+      "گل داوودی"
+    ],
+    "baseNotesFa": [
+      "چوب صندل",
+      "موش",
+      "کهربا"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
   }
 ]
