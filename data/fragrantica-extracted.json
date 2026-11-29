@@ -207975,5 +207975,1165 @@
     ],
     "timeOfDay": "night",
     "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Dumont/Nitro-Red-73023.html",
+    "extractedAt": "2026-11-29T15:35:13.924Z",
+    "name": "Nitro Red",
+    "brand": "Dumont",
+    "family": "Aromatic Fruity",
+    "gender": "men",
+    "year": 2020,
+    "perfumer": null,
+    "topNotes": [
+      "Apple",
+      "Lavender",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Watermelon",
+      "Cedar",
+      "Calamus"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Sandalwood",
+      "Patchouli"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.73023.jpg",
+    "rating": 4.24,
+    "ratingVotes": 1765,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "ozonic",
+        "nameFa": "اوزونی",
+        "percent": 93
+      },
+      {
+        "nameEn": "aquatic",
+        "nameFa": "آبی",
+        "percent": 91
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 77
+      },
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 56
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 54
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 50
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 45
+      }
+    ],
+    "fragranticaId": 73023,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Nitro Red",
+    "brandFa": "Dumont",
+    "nameFa": "Nitro Red",
+    "familyFa": "Aromatic Fruity",
+    "genderFa": "مردانه",
+    "topNotesFa": [
+      "سیب",
+      "اسطوخودوس",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "هندوانه",
+      "سرو",
+      "Calamus"
+    ],
+    "baseNotesFa": [
+      "کهربا",
+      "چوب صندل",
+      "پچولی"
+    ],
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Rasasi/Hawas-Black-96817.html",
+    "extractedAt": "2026-11-29T15:35:18.588Z",
+    "name": "Hawas Black",
+    "brand": "Rasasi",
+    "family": "Aromatic Fruity",
+    "gender": "men",
+    "year": 2024,
+    "perfumer": null,
+    "topNotes": [
+      "Bergamot",
+      "Pineapple",
+      "Grapefruit"
+    ],
+    "middleNotes": [
+      "Patchouli",
+      "Cedarwood",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Woody Notes",
+      "Amber"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.96817.jpg",
+    "rating": 4.21,
+    "ratingVotes": 4371,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 74
+      },
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 58
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 52
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 31
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 30
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 28
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 26
+      }
+    ],
+    "fragranticaId": 96817,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Hawas Black",
+    "brandFa": "Rasasi",
+    "nameFa": "Hawas Black",
+    "familyFa": "Aromatic Fruity",
+    "genderFa": "مردانه",
+    "topNotesFa": [
+      "برگاموت",
+      "آناناس",
+      "گریپ‌فروت"
+    ],
+    "middleNotesFa": [
+      "پچولی",
+      "چوب سرو",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "خزه بلوط",
+      "Woody Notes",
+      "کهربا"
+    ],
+    "seasons": [
+      "autumn",
+      "winter",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "autumn",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "پاییز",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "پاییز",
+      "زمستان",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/By-Kilian/Intoxicated-25991.html",
+    "extractedAt": "2026-11-29T15:35:23.447Z",
+    "name": "Intoxicated",
+    "brand": "By Kilian",
+    "family": "Oriental Spicy",
+    "gender": "women and men",
+    "year": 2014,
+    "perfumer": "Calice Becker",
+    "topNotes": [
+      "Cardamom",
+      "Coffee",
+      "Bergamot",
+      "Aldehydes"
+    ],
+    "middleNotes": [
+      "Nutmeg",
+      "Cinnamon",
+      "Tobacco",
+      "Ginger",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Caramel",
+      "Mocha",
+      "Vanilla",
+      "Balsam Fir",
+      "Patchouli",
+      "Sugar",
+      "Coumarin",
+      "Marshmallow"
+    ],
+    "description": "\"<strong>Inspiration:</strong> A cup of smooth dark Turkish coffee<br /> <br /> <strong>Fragrance story:</strong> Inexplicably addictive, Intoxicated curbs craving like a cup of rich Turkish coffee, laced with green cardamom–both in oil and absolute–doubling the addictive stronghold of this stimulating substance. Warmth rises like stream with a spicy cinnamon and hallucinogenic nutmeg. At its base, like at the bottom of a delicate porcelain mug, floats the crystallized sweetness of caramelized sugar.<br /> <br /> <strong>Key notes:</strong> Mocha Coffee, Cardamom, Vanilla.\"",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.25991.jpg",
+    "rating": 4.09,
+    "ratingVotes": 4918,
+    "accords": [
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 41
+      },
+      {
+        "nameEn": "coffee",
+        "nameFa": "قهوه‌ای",
+        "percent": 39
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 32
+      },
+      {
+        "nameEn": "cinnamon",
+        "nameFa": "دارچینی",
+        "percent": 28
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 12
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 8
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 7
+      }
+    ],
+    "fragranticaId": 25991,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Intoxicated",
+    "brandFa": "بای کیلیان",
+    "nameFa": "Intoxicated",
+    "familyFa": "شرقی ادویه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Calice Becker",
+    "topNotesFa": [
+      "هل",
+      "قهوه",
+      "برگاموت",
+      "آلدهیدها"
+    ],
+    "middleNotesFa": [
+      "جوز هندی",
+      "دارچین",
+      "تنباکو",
+      "زنجبیل",
+      "گل جعفری"
+    ],
+    "baseNotesFa": [
+      "کارامل",
+      "Mocha",
+      "وانیل",
+      "نراد بلسام",
+      "پچولی",
+      "شکر",
+      "Coumarin",
+      "مارشمالو"
+    ],
+    "descriptionFa": "«<strong>الهام‌بخش:</strong> یک فنجان قهوه ترک تیره و ملایم<br /> <br /> <strong>داستان عطر:</strong> Intoxicated که به طرز غیرقابل توضیحی اعتیادآور است، مانند یک فنجان قهوه ترک غلیظ، هوس را مهار می‌کند. این عطر با هل سبز - هم به صورت روغن و هم به صورت عصاره - آمیخته شده است که قدرت اعتیادآور این ماده محرک را دوچندان می‌کند. گرما مانند جریانی از دارچین تند و جوز هندی توهم‌زا بالا می‌آید. در رایحه پایه آن، مانند ته یک فنجان ظریف چینی،",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/French-Avenue/Vulcan-Baie-110650.html",
+    "extractedAt": "2026-11-29T15:35:30.779Z",
+    "name": "Vulcan Baie",
+    "brand": "French Avenue",
+    "family": "Floral Fruity",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Blackberry",
+      "Black Currant",
+      "Bergamot",
+      "Rosemary"
+    ],
+    "middleNotes": [
+      "Raspberry",
+      "Vodka",
+      "Basil",
+      "Lily of the Valley"
+    ],
+    "baseNotes": [
+      "Strawberry",
+      "Peach",
+      "Musk",
+      "Amber",
+      "Patchouli",
+      "Sandalwood",
+      "Incense"
+    ],
+    "description": "Vulcan Baie is a fruity-floral fragrance characterized by its sparkling pink lemonade accord, accented with raspberry, blackcurrant, and a hint of vodka. It features a refreshing, sweet profile grounded by a soft musk-woody base. The scent is designed to evoke tropical freshness and versatility across seasons.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.110650.jpg",
+    "rating": 3.74,
+    "ratingVotes": 798,
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 49
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 25
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 25
+      },
+      {
+        "nameEn": "vodka",
+        "nameFa": "vodka",
+        "percent": 24
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 22
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 12
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 12
+      }
+    ],
+    "fragranticaId": 110650,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Vulcan Baie",
+    "brandFa": "French Avenue",
+    "nameFa": "Vulcan Baie",
+    "familyFa": "گلی میوه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "توت سیاه",
+      "توت سیاه",
+      "برگاموت",
+      "رزماری"
+    ],
+    "middleNotesFa": [
+      "تمشک",
+      "Vodka",
+      "ریحان",
+      "لاله سفید"
+    ],
+    "baseNotesFa": [
+      "توت‌فرنگی",
+      "هلو",
+      "موش",
+      "کهربا",
+      "پچولی",
+      "چوب صندل",
+      "عود بخور"
+    ],
+    "descriptionFa": "Vulcan Baie یک عطر میوه‌ای-گل‌دار است که با آکورد درخشان لیموناد صورتی‌اش شناخته می‌شود و با رایحه تمشک، انگور فرنگی سیاه و کمی ودکا برجسته شده است. این عطر دارای رایحه‌ای طراوت‌بخش و شیرین است که با یک پایه ملایم مشک-چوبی تثبیت شده است. این عطر به گونه‌ای طراحی شده است که طراوت استوایی و تطبیق‌پذیری را در تمام فصول تداعی کند.",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Kenzo/Kenzo-Homme-Marine-80042.html",
+    "extractedAt": "2026-11-29T15:35:36.678Z",
+    "name": "Kenzo Homme Marine",
+    "brand": "Kenzo",
+    "family": "Woody Aquatic",
+    "gender": "men",
+    "year": 2023,
+    "perfumer": "Quentin Bisch",
+    "topNotes": [
+      "Sea Notes"
+    ],
+    "middleNotes": [
+      "Ylang-Ylang"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Musk"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.80042.jpg",
+    "rating": 4.15,
+    "ratingVotes": 1843,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "marine",
+        "nameFa": "دریایی",
+        "percent": 99
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 88
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 66
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 53
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 48
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 41
+      },
+      {
+        "nameEn": "salty",
+        "nameFa": "شور",
+        "percent": 40
+      }
+    ],
+    "fragranticaId": 80042,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Kenzo Homme Marine",
+    "brandFa": "Kenzo",
+    "nameFa": "Kenzo Homme Marine",
+    "familyFa": "Woody Aquatic",
+    "genderFa": "مردانه",
+    "perfumerFa": "Quentin Bisch",
+    "topNotesFa": [
+      "Sea Notes"
+    ],
+    "middleNotesFa": [
+      "ایلنگ‌ایلنگ"
+    ],
+    "baseNotesFa": [
+      "چوب صندل",
+      "موش"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "summer",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "تابستان",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Pineward-Perfumes/Akero-99961.html",
+    "extractedAt": "2026-11-29T15:35:41.949Z",
+    "name": "Akero",
+    "brand": "Pineward Perfumes",
+    "family": "Oriental Woody",
+    "gender": "women and men. <b>Akero</b> was launched during the 2020's. The nose behind this fragrance is Nicholas Nilsson. The fragrance features Green Apple, Sandalwood, Patchouli, Benzoin and Cedar",
+    "perfumer": "Nicholas Nilsson",
+    "description": "\"The first bite into a freshly picked crisp green apple. Essentially a green apple soliflore scent in EDT concentration.\"",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.99961.jpg",
+    "rating": 3.8,
+    "ratingVotes": 117,
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 96
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 62
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 52
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 50
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 38
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 35
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 26
+      }
+    ],
+    "fragranticaId": 99961,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Akero",
+    "brandFa": "Pineward Perfumes",
+    "nameFa": "Akero",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "women and men. <b>Akero</b> was launched during the 2020's. The nose behind this fragrance is Nicholas Nilsson. The fragrance features Green Apple, Sandalwood, Patchouli, Benzoin and Cedar",
+    "perfumerFa": "Nicholas Nilsson",
+    "descriptionFa": "«اولین گاز به یک سیب سبز ترد تازه چیده شده. اساساً یک رایحه تک‌گل سیب سبز با غلظت EDT.»",
+    "seasons": [
+      "winter",
+      "spring",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "زمستان",
+      "بهار",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Armaf/Black-Onyx-27647.html",
+    "extractedAt": "2026-11-29T15:35:46.201Z",
+    "name": "Black Onyx",
+    "brand": "Armaf",
+    "family": "Oriental",
+    "gender": "women and men. Top notes are Cardamom, Lemon and Cinnamon; middle notes are Myrrh, Agarwood (Oud) and Rose; base notes are Patchouli, White Musk and Amber",
+    "topNotes": [
+      "Cardamom",
+      "Lemon",
+      "Cinnamon"
+    ],
+    "middleNotes": [
+      "Myrrh",
+      "Agarwood (Oud)",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "White Musk",
+      "Amber"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.27647.jpg",
+    "rating": 3.95,
+    "ratingVotes": 261,
+    "accords": [
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 56
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 41
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 33
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 29
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 28
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 26
+      },
+      {
+        "nameEn": "cinnamon",
+        "nameFa": "دارچینی",
+        "percent": 22
+      }
+    ],
+    "fragranticaId": 27647,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Black Onyx",
+    "brandFa": "Armaf",
+    "nameFa": "Black Onyx",
+    "familyFa": "شرقی",
+    "genderFa": "women and men. Top notes are Cardamom, Lemon and Cinnamon; middle notes are Myrrh, Agarwood (Oud) and Rose; base notes are Patchouli, White Musk and Amber",
+    "topNotesFa": [
+      "هل",
+      "لیمو",
+      "دارچین"
+    ],
+    "middleNotesFa": [
+      "مور",
+      "Agarwood (Oud)",
+      "گل رز"
+    ],
+    "baseNotesFa": [
+      "پچولی",
+      "موش سفید",
+      "کهربا"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Le-Blanc/Paris-Rose-42647.html",
+    "extractedAt": "2026-11-29T15:35:50.041Z",
+    "name": "Paris Rose",
+    "brand": "Le Blanc",
+    "family": "Floral",
+    "gender": "women. The fragrance features Rose, White Flowers, Peach, White Musk and Pink Pepper",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.42647.jpg",
+    "rating": 4,
+    "ratingVotes": 4,
+    "accords": [
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 100
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 85
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 77
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 54
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 54
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 54
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 50
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 27
+      }
+    ],
+    "fragranticaId": 42647,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Paris Rose",
+    "brandFa": "Le Blanc",
+    "nameFa": "Paris Rose",
+    "familyFa": "گلی",
+    "genderFa": "women. The fragrance features Rose, White Flowers, Peach, White Musk and Pink Pepper",
+    "seasons": [
+      "spring",
+      "autumn",
+      "summer",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "تابستان",
+      "زمستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Hollister/Late-Night-Drive-99385.html",
+    "extractedAt": "2026-11-29T15:35:54.832Z",
+    "name": "Late Night Drive",
+    "brand": "Hollister",
+    "family": "Woody Aromatic",
+    "gender": "men. <b>Late Night Drive</b> was launched in 2024. The fragrance features Black Pepper and Sage",
+    "year": 2024,
+    "description": "Late Night Drive by Hollister is a men's fragrance released in 2024. It belongs to the fougère family and features notes of black pepper and sage.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.99385.jpg",
+    "rating": 4.4,
+    "ratingVotes": 86,
+    "accords": [
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 84
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 65
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 46
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 40
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 19
+      }
+    ],
+    "fragranticaId": 99385,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Late Night Drive",
+    "brandFa": "Hollister",
+    "nameFa": "Late Night Drive",
+    "familyFa": "چوبی معطر",
+    "genderFa": "men. <b>Late Night Drive</b> was launched in 2024. The fragrance features Black Pepper and Sage",
+    "descriptionFa": "Late Night Drive از برند Hollister یک عطر مردانه است که در سال 2024 عرضه شد. این عطر متعلق به خانواده فوژر است و دارای رایحه‌های فلفل سیاه و مریم‌گلی است.",
+    "seasons": [
+      "spring",
+      "winter",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Chloe/Nomade-48434.html",
+    "extractedAt": "2026-11-29T15:36:01.480Z",
+    "name": "Nomade",
+    "brand": "Chloé",
+    "family": "Chypre Floral",
+    "gender": "women",
+    "year": 2018,
+    "perfumer": "Quentin Bisch",
+    "topNotes": [
+      "Mirabelle",
+      "Bergamot",
+      "Lemon",
+      "Orange"
+    ],
+    "middleNotes": [
+      "Freesia",
+      "Peach",
+      "Jasmine",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Patchouli",
+      "Amberwood",
+      "White Musk",
+      "Sandalwood"
+    ],
+    "description": "Chloé launches Nomade, the new pillar fragrance of its perfume collection. Unlike the 2008 Chloé Eau de Parfum pillar, created to present purity and naturalness, the new Nomade is here to evoke the bold, adventurous side of Chloe women. It was created from inspiration by freedom, surprises, desire for open spaces and empowerment.</p> <p>Givaudan perfumer Quentin Bisch created Nomade as a floral chypre composition, including notes of Mirabelle plum, freesia and oak moss. The aim was to make it less floral and more \"dirty\" than the Chloé Signature. Chloé Signature represents a modern take of the perfume classic - the reinterpretation of the rose, while the new composition deals with the theme of chypre.</p> <p>The shape of the bottle mimics one of the classic bags of the house - the Drew model. The face of the advertising campaign filmed by Fleur Fortuné is actress Ariane Labed.</p> <p>Chloé Nomade is available as a 30, 50 and 75 ml Eau de Parfum.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.48434.jpg",
+    "rating": 3.97,
+    "ratingVotes": 11299,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 90
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 78
+      },
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 76
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 67
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 64
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 51
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 40
+      }
+    ],
+    "fragranticaId": 48434,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Nomade",
+    "brandFa": "Chloé",
+    "nameFa": "Nomade",
+    "familyFa": "شیپر گلی",
+    "genderFa": "زنانه",
+    "perfumerFa": "Quentin Bisch",
+    "topNotesFa": [
+      "آلو زرد",
+      "برگاموت",
+      "لیمو",
+      "پرتقال"
+    ],
+    "middleNotesFa": [
+      "فریزیا",
+      "هلو",
+      "یاسمن",
+      "گل رز"
+    ],
+    "baseNotesFa": [
+      "خزه بلوط",
+      "پچولی",
+      "چوب کهربایی",
+      "موش سفید",
+      "چوب صندل"
+    ],
+    "descriptionFa": "Chloé عطر Nomade را که عطر اصلی جدید مجموعه عطر‌های این برند است، عرضه می‌کند. برخلاف عطر اصلی Chloé Eau de Parfum در سال 2008 که برای القای حس خلوص و طبیعی بودن ساخته شده بود، عطر جدید Nomade برای القای جنبه جسور و ماجراجویانه زنان Chloé طراحی شده است. این عطر از الهام‌گیری از آزادی، شگفتی‌ها، اشتیاق به فضاهای باز و توانمندی خلق شده است.</p> <p>کوئنتین بیش، عطر‌ساز شرکت Givaudan، Nomade را به عنوان یک ترکیب چیپر گل‌دار، شامل رایحه‌های آلو میرابل، خلق کرد.",
+    "seasons": [
+      "spring",
+      "autumn",
+      "summer",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "تابستان",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Chanel/Cuir-de-Russie-Eau-de-Parfum-41786.html",
+    "extractedAt": "2026-11-29T15:36:07.186Z",
+    "name": "Cuir de Russie Eau de Parfum",
+    "brand": "Chanel",
+    "family": "Leather",
+    "gender": "women",
+    "year": 2016,
+    "perfumer": null,
+    "topNotes": [
+      "Orange Blossom",
+      "Bergamot",
+      "Mandarin Orange"
+    ],
+    "middleNotes": [
+      "Ylang-Ylang",
+      "Jasmine",
+      "Tobacco",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Birch",
+      "Resins"
+    ],
+    "description": "Cuir de Russie Eau de Parfum, \"an imperial perfume,\" is a sensual and intense oriental that aims to transfer the wild and dark scents of balsam, exotic jasmine, birch, tobacco, and woods in a scent. Mademoiselle Chanel met the Grand Duke Dimitri who introduced her to the later-to-be-famous Chanel perfumer Ernest Beaux, born and trained in Moscow. In 1924, she worked with him to create the original of this fragrance.</p> <p>The fragrance is available as a 75 ml and a 200 ml Eau de Parfum.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.41786.jpg",
+    "rating": 4.1,
+    "ratingVotes": 1013,
+    "accords": [
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 100
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 59
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 51
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 41
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 41
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 41
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 37
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 36
+      }
+    ],
+    "fragranticaId": 41786,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Eau de Parfum",
+    "baseName": "Cuir de Russie",
+    "brandFa": "شنل",
+    "nameFa": "Cuir de Russie Eau de Parfum",
+    "concentrationFa": "ادو پرفیوم",
+    "familyFa": "چرمی",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "گل پرتقال",
+      "برگاموت",
+      "نارنگی"
+    ],
+    "middleNotesFa": [
+      "ایلنگ‌ایلنگ",
+      "یاسمن",
+      "تنباکو",
+      "گل رز"
+    ],
+    "baseNotesFa": [
+      "چرم",
+      "توس",
+      "رزین‌ها"
+    ],
+    "descriptionFa": "ادو پرفیوم Cuir de Russie، «یک عطر امپراتوری»، عطری شرقی، حسی و قوی است که هدفش انتقال رایحه‌های وحشی و تیره مومیایی، یاسمن اگزوتیک، درخت توس، تنباکو و چوب در یک عطر است. مادمازل شانل با دوک بزرگ دیمیتری آشنا شد که او را با ارنست بو، عطرساز آینده شانل که در مسکو متولد و آموزش دیده بود، آشنا کرد. در سال 1924، او با وی همکاری کرد تا نسخه اصلی این عطر را بسازد.</p> <p>این عطر در دسترس است",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
   }
 ]
