@@ -195243,5 +195243,2442 @@
     ],
     "timeOfDay": "night",
     "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Aromology/Taif-Sultani-148980.html",
+    "extractedAt": "2026-11-29T06:51:56.962Z",
+    "name": "Taif Sultani",
+    "brand": "Aromology",
+    "family": "Woody Floral Musk",
+    "gender": "women and men",
+    "year": 2023,
+    "perfumer": "Abdul Wasay",
+    "topNotes": [
+      "Bergamot",
+      "Lemon",
+      "Rose"
+    ],
+    "middleNotes": [
+      "Siberian Pine",
+      "Hojari Frankincense"
+    ],
+    "baseNotes": [
+      "Rose",
+      "Musk",
+      "Sandalwood"
+    ],
+    "description": "Taif Sultani by Aromology is a woody floral musk fragrance for women and men, created by Abdul Wasay and launched in 2023. It opens with bergamot, lemon and rose, followed by Siberian pine and frankincense, over a base of rose, musk and sandalwood.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148980.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 89
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 67
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 48
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 43
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 43
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 43
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 43
+      }
+    ],
+    "fragranticaId": 148980,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Taif Sultani",
+    "brandFa": "Aromology",
+    "nameFa": "Taif Sultani",
+    "familyFa": "Woody Floral Musk",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Abdul Wasay",
+    "topNotesFa": [
+      "برگاموت",
+      "لیمو",
+      "گل رز"
+    ],
+    "middleNotesFa": [
+      "Siberian Pine",
+      "Hojari Frankincense"
+    ],
+    "baseNotesFa": [
+      "گل رز",
+      "موش",
+      "چوب صندل"
+    ],
+    "descriptionFa": "Taif Sultani از برند Aromology یک عطر چوبی، گلی و مشکی برای زنان و مردان است که توسط عبدال وصی ساخته شده و در سال 2023 عرضه شده است. این عطر با رایحه‌های ترنج، لیمو و گل رز آغاز می‌شود، سپس رایحه‌های کاج سیبری و کندر به مشام می‌رسند و در نهایت رایحه‌های پایه گل رز، مشک و چوب صندل حس می‌شوند.",
+    "seasons": [
+      "spring",
+      "winter",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Aromology/Nagaland-II-148979.html",
+    "extractedAt": "2026-11-29T06:52:02.229Z",
+    "name": "Nagaland II",
+    "brand": "Aromology",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2022,
+    "perfumer": "Abdul Wasay",
+    "topNotes": [
+      "Bergamot",
+      "Yuzu",
+      "Labdanum"
+    ],
+    "middleNotes": [
+      "Pink Lotus",
+      "Olibanum",
+      "Champaca"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Patchouli",
+      "Ambroxan",
+      "Osmanthus",
+      "Nagaland Oud"
+    ],
+    "description": "Nagaland II by Aromology is an Oriental Woody fragrance for women and men, launched in 2022 and created by Abdul Wasay. It opens with bergamot, yuzu and labdanum, continues with pink lotus, olibanum and red champaca, and rests on oud, musk, patchouli, Ambroxan and osmanthus.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148979.jpg",
+    "accords": [
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 98
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 66
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 66
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 49
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 39
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 33
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 33
+      }
+    ],
+    "fragranticaId": 148979,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Nagaland II",
+    "brandFa": "Aromology",
+    "nameFa": "Nagaland II",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Abdul Wasay",
+    "topNotesFa": [
+      "برگاموت",
+      "یوزو",
+      "لابدانوم"
+    ],
+    "middleNotesFa": [
+      "Pink Lotus",
+      "کندر",
+      "Champaca"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "پچولی",
+      "آمبروکسان",
+      "اسمانتوس",
+      "Nagaland Oud"
+    ],
+    "descriptionFa": "Nagaland II از برند Aromology یک عطر شرقی چوبی برای زنان و مردان است که در سال 2022 عرضه شد و توسط عبدال وصی ساخته شده است. این عطر با رایحه ترنج، یوزو و لادن آغاز می‌شود، با رایحه نیلوفر صورتی، کندر و چمپاک قرمز ادامه می‌یابد و بر پایه رایحه عود، مشک، نعناع هندی، آمبروکسان و عطر گل اوسمانتوس قرار می‌گیرد.",
+    "seasons": [
+      "winter",
+      "spring",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "زمستان",
+      "بهار",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/S1CK/Le-Toxique-148978.html",
+    "extractedAt": "2026-11-29T06:52:07.764Z",
+    "name": "Le Toxiquè",
+    "brand": "S1CK",
+    "family": "Floral Woody Musk",
+    "gender": "women",
+    "year": 2024,
+    "perfumer": "Jonny Truelove",
+    "topNotes": [
+      "Mandarin Orange",
+      "Black Currant",
+      "Bergamot",
+      "Juniper Berries"
+    ],
+    "middleNotes": [
+      "Ambroxan",
+      "Patchouli",
+      "Peony",
+      "Rose",
+      "Ivy",
+      "Anise"
+    ],
+    "baseNotes": [
+      "Ambergris",
+      "Musk",
+      "Cashmere Wood",
+      "Hedione"
+    ],
+    "description": "Le Toxiquè by S1CK is an eau de parfum for women, launched in 2024 and created by Jonny Truelove. It opens with mandarin orange, black currant, bergamot and juniper berries, followed by ambroxan, patchouli, peony, rose, ivy and anise, over a base of ambergris, musk, cashmere wood and Hedione.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148978.jpg",
+    "accords": [
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 93
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 89
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 89
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 76
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 74
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 61
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 56
+      }
+    ],
+    "fragranticaId": 148978,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Le Toxiquè",
+    "brandFa": "S1CK",
+    "nameFa": "Le Toxiquè",
+    "familyFa": "Floral Woody Musk",
+    "genderFa": "زنانه",
+    "perfumerFa": "Jonny Truelove",
+    "topNotesFa": [
+      "نارنگی",
+      "توت سیاه",
+      "برگاموت",
+      "زغالک عرعر"
+    ],
+    "middleNotesFa": [
+      "آمبروکسان",
+      "پچولی",
+      "گل داوودی",
+      "گل رز",
+      "Ivy",
+      "انیسون"
+    ],
+    "baseNotesFa": [
+      "کهربا خاکستری",
+      "موش",
+      "Cashmere Wood",
+      "Hedione"
+    ],
+    "descriptionFa": "Le Toxiquè از برند S1CK یک ادو پرفیوم زنانه است که در سال 2024 عرضه شد و توسط جانی ترو‌لاو ساخته شده است. این عطر با نارنگی، انگور فرنگی سیاه، ترنج و دانه‌های عرعر آغاز می‌شود، سپس آمبروکسان، نعناع هندی، گل صدتومانی، گل رز، پیچک و بادیان رومی به مشام می‌رسند و در نهایت رایحه‌های عنبر، مشک، چوب کشمیر و هدیون به عنوان نت‌های پایه حس می‌شوند.",
+    "seasons": [
+      "spring",
+      "winter",
+      "summer",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "تابستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/S1CK/Le-Toxique-148977.html",
+    "extractedAt": "2026-11-29T06:52:13.459Z",
+    "name": "Le Toxiquè",
+    "brand": "S1CK",
+    "family": "Oriental Floral",
+    "gender": "men",
+    "year": 2024,
+    "perfumer": "Jonny Truelove",
+    "topNotes": [
+      "Mandarin Orange",
+      "Bergamot",
+      "Black Currant"
+    ],
+    "middleNotes": [
+      "Patchouli",
+      "Rose",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Ambergris",
+      "Musk",
+      "Ambroxan",
+      "Birch Tar",
+      "Iso E Super"
+    ],
+    "description": "Le Toxiquè by S1CK is an Eau de Parfum for men, launched in 2024 and created by Jonny Truelove. It opens with mandarin orange, bergamot and black currant, develops through patchouli, rose and jasmine, and settles on ambergris, musk, ambroxan, birch tar and Iso E Super.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148977.jpg",
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 89
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 76
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 74
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 54
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 44
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 37
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 37
+      }
+    ],
+    "fragranticaId": 148977,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Le Toxiquè",
+    "brandFa": "S1CK",
+    "nameFa": "Le Toxiquè",
+    "familyFa": "Oriental Floral",
+    "genderFa": "مردانه",
+    "perfumerFa": "Jonny Truelove",
+    "topNotesFa": [
+      "نارنگی",
+      "برگاموت",
+      "توت سیاه"
+    ],
+    "middleNotesFa": [
+      "پچولی",
+      "گل رز",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "کهربا خاکستری",
+      "موش",
+      "آمبروکسان",
+      "قیر توس",
+      "Iso E Super"
+    ],
+    "descriptionFa": "Le Toxiquè از برند S1CK یک ادو پرفیوم مردانه است که در سال 2024 عرضه شد و توسط جانی ترو‌لاو ساخته شده است. این عطر با نارنگی، ترنج و انگور فرنگی سیاه آغاز می‌شود، سپس رایحه‌های نعناع هندی، گل رز و یاس ظاهر می‌شوند و در نهایت رایحه‌های عنبر، مشک، آمبروکسان، قیر توس و Iso E Super تثبیت می‌شوند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/S1CK/Arcane-148976.html",
+    "extractedAt": "2026-11-29T06:52:19.114Z",
+    "name": "Arcane",
+    "brand": "S1CK",
+    "family": "Oriental Vanilla",
+    "gender": "men",
+    "year": 2025,
+    "perfumer": "Jonny Truelove",
+    "topNotes": [
+      "Peach",
+      "Tea",
+      "Coconut",
+      "Bergamot",
+      "Saffron"
+    ],
+    "middleNotes": [
+      "Ambergris",
+      "Jasmine",
+      "Iris",
+      "Hedione"
+    ],
+    "baseNotes": [
+      "Caramel",
+      "Vanilla",
+      "Cedar",
+      "Ambroxan",
+      "Tonka Bean",
+      "Musk",
+      "Iso E Super"
+    ],
+    "description": "Arcane by S1CK is an eau de parfum for men, launched in 2025 and created by perfumer Jonny Truelove. It opens with peach, tea, coconut, bergamot and saffron, followed by a heart of ambergris, jasmine, iris and Hedione, over a base of caramel, vanilla, cedar, Ambroxan, tonka bean, musk and Iso E Super.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148976.jpg",
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 75
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 72
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 62
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 62
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 56
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 39
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 34
+      }
+    ],
+    "fragranticaId": 148976,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Arcane",
+    "brandFa": "S1CK",
+    "nameFa": "Arcane",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "مردانه",
+    "perfumerFa": "Jonny Truelove",
+    "topNotesFa": [
+      "هلو",
+      "چای",
+      "نارگیل",
+      "برگاموت",
+      "زعفران"
+    ],
+    "middleNotesFa": [
+      "کهربا خاکستری",
+      "یاسمن",
+      "زنبق",
+      "Hedione"
+    ],
+    "baseNotesFa": [
+      "کارامل",
+      "وانیل",
+      "سرو",
+      "آمبروکسان",
+      "لوبیا تونکا",
+      "موش",
+      "Iso E Super"
+    ],
+    "descriptionFa": "Arcane از برند S1CK یک ادو پرفیوم مردانه است که در سال 2025 عرضه شد و توسط عطرساز جانی ترو‌لاو ساخته شده است. این عطر با رایحه‌های هلو، چای، نارگیل، ترنج و زعفران آغاز می‌شود، سپس رایحه‌های میانی عنبر، یاس، زنبق و هدیون را شامل می‌شود و در نهایت بر پایه رایحه‌های کارامل، وانیل، سرو، آمبروکسان، دانه‌ی تونکا، مشک و ایزو ای سوپر قرار می‌گیرد.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/ABOUJAMIL-Perfumery/Purple-Oud-148975.html",
+    "extractedAt": "2026-11-29T06:52:25.501Z",
+    "name": "Purple Oud",
+    "brand": "ABOUJAMIL Perfumery",
+    "family": "Oriental Floral",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Antoine Desserrey (Abou Jamil)",
+    "topNotes": [
+      "Violet",
+      "Black Currant"
+    ],
+    "middleNotes": [
+      "Iris",
+      "Rose",
+      "Saffron"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Labdanum",
+      "Indian Oud",
+      "Laotian Oud"
+    ],
+    "description": "Purple Oud by AbouJamil Perfumery is a floral, woody and smoky fragrance for women and men, launched in 2026 and created by Antoine Desserrey. It opens with violet and black currant, followed by iris, rose and Kashmir saffron, over a base of amber, labdanum, Indian oud and Laotian oud.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148975.jpg",
+    "accords": [
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 75
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 72
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 72
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 50
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 50
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 50
+      }
+    ],
+    "fragranticaId": 148975,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Purple Oud",
+    "brandFa": "ABOUJAMIL Perfumery",
+    "nameFa": "Purple Oud",
+    "familyFa": "Oriental Floral",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Antoine Desserrey (Abou Jamil)",
+    "topNotesFa": [
+      "بنفشه",
+      "توت سیاه"
+    ],
+    "middleNotesFa": [
+      "زنبق",
+      "گل رز",
+      "زعفران"
+    ],
+    "baseNotesFa": [
+      "کهربا",
+      "لابدانوم",
+      "Indian Oud",
+      "Laotian Oud"
+    ],
+    "descriptionFa": "Purple Oud از برند AbouJamil Perfumery یک عطر گل‌دار، چوبی و دودی برای زنان و مردان است که در سال 2026 عرضه شد و توسط آنتوان دسرری ساخته شده است. این عطر با رایحه بنفشه و انگور فرنگی سیاه آغاز می‌شود، سپس رایحه زنبق، گل رز و زعفران کشمیر به مشام می‌رسد و در نهایت رایحه پایه آن شامل عنبر، لادن، عود هندی و عود لائوسی است.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Luxe-Aura-Fragrance/The-Signature-148974.html",
+    "extractedAt": "2026-11-29T06:52:31.982Z",
+    "name": "The Signature",
+    "brand": "Luxe Aura Fragrance",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Bergamot",
+      "Pink Pepper",
+      "Frankincense",
+      "Pimento"
+    ],
+    "middleNotes": [
+      "Rose",
+      "Vetiver",
+      "Sandalwood",
+      "Papyrus"
+    ],
+    "baseNotes": [
+      "Saffron",
+      "Suede",
+      "Akigalawood",
+      "Vanilla"
+    ],
+    "description": "The Signature by Luxe Aura Fragrance is a unisex woody spicy extrait de parfum launched in 2026. It opens with bergamot, pink pepper, frankincense and pimento, followed by rose, vetiver, sandalwood and papyrus, over a base of saffron, suede, Akigalawood and vanilla.</p> <p>The Signature is a sophisticated Woody Spicy Extrait de Parfum, crafted to express individuality, confidence and distinctive elegance.</p> <p>The fragrance opens with a vibrant blend of bergamot, pink pepper, frankincense and pimento berry, creating an intriguing introduction that combines citrus brightness with warm spice and resinous depth.</p> <p>At its heart, rose, sand vetiver, sandalwood and papyrus form a refined woody composition, bringing earthy character, floral elegance and smooth sophistication.</p> <p>The fragrance settles into a distinctive base of saffron, suede, Akigalawood and vanilla, creating a warm, subtly leathery and memorable finish.</p> <p>Bold, refined and unmistakably distinctive, The Signature brings together aromatic spices, elegant woods and luxurious suede in a contemporary composition.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148974.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 77
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 41
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 34
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 32
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 30
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 28
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 27
+      }
+    ],
+    "fragranticaId": 148974,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "The Signature",
+    "brandFa": "Luxe Aura Fragrance",
+    "nameFa": "The Signature",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "برگاموت",
+      "فلفل صورتی",
+      "کندر",
+      "فلفل هلندی"
+    ],
+    "middleNotesFa": [
+      "گل رز",
+      "وتیور",
+      "چوب صندل",
+      "پاپیروس"
+    ],
+    "baseNotesFa": [
+      "زعفران",
+      "چرم جیر",
+      "Akigalawood",
+      "وانیل"
+    ],
+    "descriptionFa": "The Signature از برند Luxe Aura Fragrance یک عصاره عطر یونیسکس با رایحه چوبی تند است که در سال 2026 عرضه شد. این عطر با رایحه‌های ترنج، فلفل صورتی، کندر و فلفل انگلیسی آغاز می‌شود، سپس رایحه‌های گل رز، وتیور، چوب صندل و پاپیروس به مشام می‌رسند و در نهایت رایحه‌های پایه شامل زعفران، جیر، چوب آکیگالا و وانیل حس می‌شوند.</p> <p>The Signature یک عصاره عطر چوبی تند پیچیده است که برای بیان فردیت، اعتماد به نفس و ظرافت متمایز طراحی شده است.</p> <p>این عطر با رایحه‌ای پرنشاط آغاز می‌شود",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Luxe-Aura-Fragrance/The-Prestige-148973.html",
+    "extractedAt": "2026-11-29T06:52:38.286Z",
+    "name": "The Prestige",
+    "brand": "Luxe Aura Fragrance",
+    "family": "Woody Aromatic",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Grapefruit",
+      "Bergamot",
+      "Ginger"
+    ],
+    "middleNotes": [
+      "Rosemary",
+      "Sage",
+      "Geranium",
+      "Cascalone"
+    ],
+    "baseNotes": [
+      "Ambroxan",
+      "Ambergris",
+      "Labdanum"
+    ],
+    "description": "The Prestige by Luxe Aura Fragrance is a unisex aromatic aquatic extrait de parfum launched in 2026. Grapefruit, bergamot and ginger open the composition, followed by rosemary, sage, geranium and Cascalone over a base of Ambroxan, ambergris and labdanum.</p> <p>The Prestige is a sophisticated Aromatic Aquatic Extrait de Parfum, created for those who appreciate freshness, confidence and understated luxury.</p> <p>The fragrance opens with an invigorating blend of grapefruit, bergamot and fresh ginger, delivering a bright citrus introduction with a subtle spicy edge.</p> <p>At its heart, rosemary, sage and geranium create an elegant aromatic composition, enhanced by Cascalone, which introduces a distinctive fresh aquatic character.</p> <p>The fragrance settles into a refined base of Ambroxan, ambergris and labdanum, providing mineral depth, warmth and a smooth, sophisticated finish.</p> <p>Modern, refreshing and effortlessly elegant, The Prestige balances vibrant citrus, aromatic freshness and a distinctive amber foundation.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148973.jpg",
+    "accords": [
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 91
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 88
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 65
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 37
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 35
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 29
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 26
+      }
+    ],
+    "fragranticaId": 148973,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "The Prestige",
+    "brandFa": "Luxe Aura Fragrance",
+    "nameFa": "The Prestige",
+    "familyFa": "چوبی معطر",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "گریپ‌فروت",
+      "برگاموت",
+      "زنجبیل"
+    ],
+    "middleNotesFa": [
+      "رزماری",
+      "مریم‌گلی",
+      "گل جعفری",
+      "Cascalone"
+    ],
+    "baseNotesFa": [
+      "آمبروکسان",
+      "کهربا خاکستری",
+      "لابدانوم"
+    ],
+    "descriptionFa": "The Prestige از برند Luxe Aura Fragrance یک عصاره عطر یونیسکس با رایحه آروماتیک دریایی است که در سال 2026 عرضه شد. ترکیب رایحه با گریپ‌فروت، ترنج و زنجبیل آغاز می‌شود و سپس رزماری، مریم‌گلی، شمعدانی و کاسکالون بر پایه آمبروکسان، عنبر و لادن قرار می‌گیرند.</p> <p>The Prestige یک عصاره عطر آروماتیک آکواتیک پیچیده است که برای کسانی ساخته شده که طراوت، اعتماد به نفس و تجمل بی‌تکلف را دوست دارند.</p> <p>این عطر با رایحه‌ای نشاط‌آور آغاز می‌شود.",
+    "seasons": [
+      "spring",
+      "winter",
+      "summer",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "تابستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Luxe-Aura-Fragrance/The-Legacy-148972.html",
+    "extractedAt": "2026-11-29T06:52:44.367Z",
+    "name": "The Legacy",
+    "brand": "Luxe Aura Fragrance",
+    "family": "Oriental Spicy",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Leather",
+      "Suede",
+      "Amber",
+      "Ginger"
+    ],
+    "middleNotes": [
+      "Cardamom",
+      "Cloves",
+      "Cinnamon",
+      "Osmanthus"
+    ],
+    "baseNotes": [
+      "Madagascar Vanilla",
+      "Tonka Bean",
+      "Labdanum",
+      "Musk"
+    ],
+    "description": "The Legacy by Luxe Aura Fragrance is a unisex extrait de parfum launched in 2026. It opens with leather, suede, amber and ginger, followed by cardamom, cloves, cinnamon and osmanthus, with a base of Madagascar vanilla, tonka bean, labdanum and musk.</p> <p>The Legacy is a sophisticated Leather Amber Extrait de Parfum, created for those who appreciate bold character, refined craftsmanship and timeless elegance.</p> <p>The fragrance opens with an expressive combination of leather, smooth suede accord, amber and ginger, creating a rich introduction with warmth and distinctive character.</p> <p>At its heart, cardamom, cloves and cinnamon introduce an inviting spicy dimension, beautifully complemented by the delicate floral character of osmanthus.</p> <p>The composition settles into a luxurious base of Madagascar vanilla, tonka bean, labdanum and musk, creating a smooth, warm and deeply sensual finish.</p> <p>Bold yet refined, The Legacy brings together luxurious leather, captivating spices and creamy oriental warmth in a distinctive fragrance.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148972.jpg",
+    "accords": [
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 83
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 63
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 57
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 57
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 42
+      },
+      {
+        "nameEn": "cinnamon",
+        "nameFa": "دارچینی",
+        "percent": 33
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 32
+      }
+    ],
+    "fragranticaId": 148972,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "The Legacy",
+    "brandFa": "Luxe Aura Fragrance",
+    "nameFa": "The Legacy",
+    "familyFa": "شرقی ادویه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "چرم",
+      "چرم جیر",
+      "کهربا",
+      "زنجبیل"
+    ],
+    "middleNotesFa": [
+      "هل",
+      "Cloves",
+      "دارچین",
+      "اسمانتوس"
+    ],
+    "baseNotesFa": [
+      "وانیل ماداگاسکار",
+      "لوبیا تونکا",
+      "لابدانوم",
+      "موش"
+    ],
+    "descriptionFa": "The Legacy از برند Luxe Aura Fragrance یک عطر اکستریت یونیسکس است که در سال 2026 عرضه شد. این عطر با رایحه چرم، جیر، عنبر و زنجبیل آغاز می‌شود، سپس رایحه هل، میخک، دارچین و عطر گل اوسمانتوس به مشام می‌رسد و در نهایت رایحه پایه وانیل ماداگاسکار، دانۀ تونکا، لادن و مشک حس می‌شود.</p> <p>The Legacy یک عطر عصاره‌ای چرم و عنبر پیچیده است که برای کسانی ساخته شده که قدردان شخصیت جسورانه، هنر ظریف و ظرافت جاودانه هستند.</p> <p>این عطر با یک ... آغاز می‌شود",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Luxe-Aura-Fragrance/The-Dynasty-148971.html",
+    "extractedAt": "2026-11-29T06:52:50.431Z",
+    "name": "The Dynasty",
+    "brand": "Luxe Aura Fragrance",
+    "family": "Oriental Floral",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Bitter Orange",
+      "Petitgrain"
+    ],
+    "middleNotes": [
+      "Jasmine Sambac",
+      "Ylang-Ylang",
+      "Pink Pepper"
+    ],
+    "baseNotes": [
+      "Lily",
+      "Vanilla",
+      "Benzoin"
+    ],
+    "description": "The Dynasty by Luxe Aura Fragrance is a floral amber extrait de parfum for women and men, launched in 2026. It opens with bitter orange and petitgrain, followed by jasmine sambac, ylang-ylang and pink pepper, and settles into a base of lily, vanilla and benzoin.</p> <p>The Dynasty is an elegant Floral Amber Extrait de Parfum that celebrates sophistication, refinement and timeless beauty.</p> <p>The fragrance opens with the refreshing brightness of bitter orange and petitgrain, creating a vibrant citrus introduction with a delicate green character.</p> <p>At its heart, jasmine sambac and ylang-ylang unfold into a rich floral composition, while pink pepper adds a subtle touch of spice and contrast.</p> <p>The fragrance settles into a smooth and enveloping base of lily, creamy vanilla and warm benzoin, creating a soft, elegant and memorable finish.</p> <p>Graceful yet distinctive, The Dynasty combines luminous citrus, expressive florals and a warm, comforting foundation.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148971.jpg",
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 68
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 61
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 52
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 45
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 45
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 43
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 27
+      }
+    ],
+    "fragranticaId": 148971,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "The Dynasty",
+    "brandFa": "Luxe Aura Fragrance",
+    "nameFa": "The Dynasty",
+    "familyFa": "Oriental Floral",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "پرتقال تلخ",
+      "پتیت‌گرین"
+    ],
+    "middleNotesFa": [
+      "Jasmine Sambac",
+      "ایلنگ‌ایلنگ",
+      "فلفل صورتی"
+    ],
+    "baseNotesFa": [
+      "لاله",
+      "وانیل",
+      "بنزوئین"
+    ],
+    "descriptionFa": "The Dynasty از برند Luxe Aura Fragrance یک عطر عصاره‌ای کهربایی-گل‌دار برای زنان و مردان است که در سال ۲۰۲۶ عرضه شد. این عطر با رایحه نارنج تلخ و پتی‌گرن آغاز می‌شود، سپس رایحه یاس سامباک، یلانگ-یلانگ و فلفل صورتی به مشام می‌رسد و در نهایت به رایحه پایه نیلوفر، وانیل و بنزوئین می‌رسد.</p> <p>The Dynasty یک عطر عصاره‌ای گل‌فام کهربایی شیک است که تجلی ظرافت، لطافت و زیبایی جاودانه است.</p> <p>این عطر با درخشندگی طراوت‌بخش",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Luxe-Aura-Fragrance/Imperial-Aura-148970.html",
+    "extractedAt": "2026-11-29T06:52:56.741Z",
+    "name": "Imperial Aura",
+    "brand": "Luxe Aura Fragrance",
+    "family": "Oriental Floral",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Mandarin Orange",
+      "Grapefruit",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "White Lotus",
+      "Jasmine",
+      "Moroccan Rose"
+    ],
+    "baseNotes": [
+      "Oud",
+      "Amber",
+      "Mysore Sandalwood",
+      "Frankincense"
+    ],
+    "description": "Imperial Aura by Luxe Aura Fragrance is a unisex extrait de parfum launched in 2026. It opens with mandarin orange, grapefruit and bergamot, followed by white lotus, jasmine and Moroccan rose, over a base of oud, amber, Mysore sandalwood and frankincense.</p> <p>Imperial Aura is a sophisticated Citrus Floral Woody Extrait de Parfum, created to express elegance, depth and timeless luxury.</p> <p>The fragrance opens with a radiant combination of imperial mandarin, golden grapefruit and Sicilian bergamot, delivering a vibrant and refreshing citrus introduction.</p> <p>At its heart, white lotus, rare jasmine and Moroccan rose create an elegant floral composition, bringing softness, refinement and character.</p> <p>The fragrance settles into a rich and distinguished foundation of royal oud, golden amber, Mysore sandalwood and frankincense. These precious woody and resinous elements create a warm, deep and memorable finish.</p> <p>Refined, commanding and elegant, Imperial Aura brings together luminous citrus, sophisticated florals and luxurious oriental woods.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148970.jpg",
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 66
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 49
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 48
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 33
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 33
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 33
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 21
+      }
+    ],
+    "fragranticaId": 148970,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Imperial Aura",
+    "brandFa": "Luxe Aura Fragrance",
+    "nameFa": "Imperial Aura",
+    "familyFa": "Oriental Floral",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "نارنگی",
+      "گریپ‌فروت",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "White Lotus",
+      "یاسمن",
+      "Moroccan Rose"
+    ],
+    "baseNotesFa": [
+      "عود",
+      "کهربا",
+      "چوب صندل مایسور",
+      "کندر"
+    ],
+    "descriptionFa": "Imperial Aura از برند Luxe Aura Fragrance یک عصاره عطر یونیسکس است که در سال 2026 عرضه شد. این عطر با نارنگی، گریپ‌فروت و ترنج آغاز می‌شود، سپس نیلوفر سفید، یاس و گل رز مراکشی به مشام می‌رسند و در نهایت رایحه پایه عود، عنبر، چوب صندل میسور و کندر حس می‌شوند.</p> <p>Imperial Aura یک عطر عصاره‌ای مرکباتی-گل‌دار-چوبی پیچیده است که برای بیان ظرافت، عمق و تجمل جاودانه خلق شده است.</p> <p>این عطر با ترکیبی درخشان از [متن ناقص] آغاز می‌شود.",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Istituto-dell-Odore/Iris-e-nata-a-Berlino-142491.html",
+    "extractedAt": "2026-11-29T06:53:02.166Z",
+    "name": "Iris è nata a Berlino",
+    "brand": "Istituto dell'Odore",
+    "family": null,
+    "gender": "women and men. This is a new fragrance. <b>Iris è nata a Berlino</b> was launched in 2026. The nose behind this fragrance is Meo Fusciuni. The fragrance features Iris, Amber, Violet Leaf, Musk, Geranium, Sandalwood, Violet, Jasmine, Galbanum, Ambrinol, Ambrocenide, Cypriol Oil or Nagarmotha and Cedarwood",
+    "year": 2026,
+    "perfumer": "Meo Fusciuni",
+    "description": "Iris è nata a Berlino by Istituto dell'Odore is a woody floral musk fragrance created by Meo Fusciuni and launched in 2026. Inspired by a night in a Berlin club, a broken dream and the connection between scent and memory, it explores different facets of iris through floral, green, woody, musky and amber materials.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.142491.jpg",
+    "rating": 4.69,
+    "ratingVotes": 16,
+    "accords": [
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 79
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 65
+      },
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 58
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 58
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 43
+      },
+      {
+        "nameEn": "ozonic",
+        "nameFa": "اوزونی",
+        "percent": 41
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 38
+      }
+    ],
+    "fragranticaId": 142491,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Iris è nata a Berlino",
+    "brandFa": "Istituto dell'Odore",
+    "nameFa": "Iris è nata a Berlino",
+    "genderFa": "women and men. This is a new fragrance. <b>Iris è nata a Berlino</b> was launched in 2026. The nose behind this fragrance is Meo Fusciuni. The fragrance features Iris, Amber, Violet Leaf, Musk, Geranium, Sandalwood, Violet, Jasmine, Galbanum, Ambrinol, Ambrocenide, Cypriol Oil or Nagarmotha and Cedarwood",
+    "perfumerFa": "Meo Fusciuni",
+    "descriptionFa": "Iris è nata a Berlino از Istituto dell'Odore یک عطر مشک‌دار گل‌دار چوبی است که توسط مئو فوشینی ساخته شده و در سال 2026 عرضه شده است. این عطر که از یک شب در یک کلوپ برلین، یک رویای بربادرفته و ارتباط بین عطر و حافظه الهام گرفته است، جنبه‌های مختلف زنبق را از طریق مواد اولیه گل‌فام، سبز، چوبی، مشکی و کهربایی بررسی می‌کند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Acqua-di-Parma/Colonia-Intensa-1684.html",
+    "extractedAt": "2026-11-29T06:53:08.191Z",
+    "name": "Colonia Intensa",
+    "brand": "Acqua di Parma",
+    "family": "Woody",
+    "gender": "men",
+    "year": 2007,
+    "perfumer": "Alberto Morillas and François Demachy",
+    "topNotes": [
+      "Calabrian bergamot",
+      "Ginger",
+      "Cardamom",
+      "Sicilian Lemon"
+    ],
+    "middleNotes": [
+      "Neroli",
+      "Artemisia",
+      "Myrtle"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Cedar",
+      "Benzoin",
+      "Musk",
+      "Patchouli"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.1684.jpg",
+    "rating": 4.25,
+    "ratingVotes": 2369,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 72
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 63
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 53
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 42
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 36
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 31
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 26
+      }
+    ],
+    "fragranticaId": 1684,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Colonia Intensa",
+    "brandFa": "آکوا دی پارما",
+    "nameFa": "Colonia Intensa",
+    "familyFa": "چوبی",
+    "genderFa": "مردانه",
+    "perfumerFa": "Alberto Morillas and François Demachy",
+    "topNotesFa": [
+      "Calabrian bergamot",
+      "زنجبیل",
+      "هل",
+      "Sicilian Lemon"
+    ],
+    "middleNotesFa": [
+      "نرولی",
+      "افسنتین",
+      "مورد"
+    ],
+    "baseNotesFa": [
+      "چرم",
+      "سرو",
+      "بنزوئین",
+      "موش",
+      "پچولی"
+    ],
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/French-Avenue/Saffron-Elixir-100006.html",
+    "extractedAt": "2026-11-29T06:53:13.073Z",
+    "name": "Saffron Elixir",
+    "brand": "French Avenue",
+    "family": null,
+    "gender": "women and men",
+    "year": 2024,
+    "perfumer": null,
+    "topNotes": [
+      "Saffron",
+      "Cardamom"
+    ],
+    "middleNotes": [
+      "Amber",
+      "Caramel"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Incense",
+      "oak moss"
+    ],
+    "description": "Saffron Elixir is an exquisite fragrance that opens with rich and spicy notes of saffron and cardamom, creating an inviting and warm introduction. The heart reveals a decadent blend of caramel and amber, adding a sweet and luxurious touch. The base is grounded with earthy and aromatic notes of oak moss, sandalwood, and incense, providing a deep and lasting finish.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.100006.jpg",
+    "rating": 4.08,
+    "ratingVotes": 64,
+    "accords": [
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 54
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 43
+      },
+      {
+        "nameEn": "metallic",
+        "nameFa": "فلزی",
+        "percent": 29
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 28
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 25
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 23
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 21
+      }
+    ],
+    "fragranticaId": 100006,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Elixir",
+    "baseName": "Saffron",
+    "brandFa": "French Avenue",
+    "nameFa": "Saffron Elixir",
+    "concentrationFa": "اکسیر",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "زعفران",
+      "هل"
+    ],
+    "middleNotesFa": [
+      "کهربا",
+      "کارامل"
+    ],
+    "baseNotesFa": [
+      "چوب صندل",
+      "عود بخور",
+      "oak moss"
+    ],
+    "descriptionFa": "Saffron Elixir یک عطر نفیس است که با نت‌های غنی و تند زعفران و هل آغاز می‌شود و مقدمه‌ای جذاب و گرم ایجاد می‌کند. نت میانی ترکیبی باشکوه از کارامل و عنبر را آشکار می‌کند که حالتی شیرین و مجلل به عطر می‌بخشد. رایحه پایه با نت‌های خاکی و معطر خزه بلوط، چوب صندل و بخور تثبیت می‌شود و پایانی عمیق و ماندگار ایجاد می‌کند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Yves-Saint-Laurent/Libre-56077.html",
+    "extractedAt": "2026-11-29T06:53:19.459Z",
+    "name": "Libre",
+    "brand": "Yves Saint Laurent",
+    "family": "Oriental Fougere",
+    "gender": "women",
+    "year": 2019,
+    "perfumer": "Anne Flipo and Carlos Benaïm",
+    "topNotes": [
+      "Lavender",
+      "Mandarin Orange",
+      "Black Currant",
+      "Petitgrain"
+    ],
+    "middleNotes": [
+      "Lavender",
+      "Orange Blossom",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Madagascar Vanilla",
+      "Musk",
+      "Cedar",
+      "Ambergris"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.56077.jpg",
+    "rating": 3.92,
+    "ratingVotes": 23285,
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 73
+      },
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 65
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 49
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 39
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 36
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 33
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 32
+      }
+    ],
+    "fragranticaId": 56077,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Libre",
+    "brandFa": "ایو سن لوران",
+    "nameFa": "Libre",
+    "familyFa": "شرقی فرگر",
+    "genderFa": "زنانه",
+    "perfumerFa": "Anne Flipo and Carlos Benaïm",
+    "topNotesFa": [
+      "اسطوخودوس",
+      "نارنگی",
+      "توت سیاه",
+      "پتیت‌گرین"
+    ],
+    "middleNotesFa": [
+      "اسطوخودوس",
+      "گل پرتقال",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "وانیل ماداگاسکار",
+      "موش",
+      "سرو",
+      "کهربا خاکستری"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Hugo-Boss/Uncompromising-Lily-147289.html",
+    "extractedAt": "2026-11-29T06:53:23.750Z",
+    "name": "Uncompromising Lily",
+    "brand": "Hugo Boss",
+    "family": "Oriental Floral",
+    "gender": "women and men. This is a new fragrance. <b>Uncompromising Lily</b> was launched in 2026. The fragrance features Lily and Sesame",
+    "year": 2026,
+    "description": "Uncompromising Lily by Hugo Boss is a floral gourmand fragrance for women and men, launched in 2026 as part of The Collection. Inspired by the enveloping elegance of a sharply tailored trench coat, it combines lily with the warmth of toasted sesame.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.147289.jpg",
+    "rating": 4,
+    "ratingVotes": 2,
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 35
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 20
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 10
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 5
+      }
+    ],
+    "fragranticaId": 147289,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Uncompromising Lily",
+    "brandFa": "هوگو باس",
+    "nameFa": "Uncompromising Lily",
+    "familyFa": "Oriental Floral",
+    "genderFa": "women and men. This is a new fragrance. <b>Uncompromising Lily</b> was launched in 2026. The fragrance features Lily and Sesame",
+    "descriptionFa": "Uncompromising Lily از برند Hugo Boss یک عطر گلی گورماند برای خانم‌ها و آقایان است که در سال 2026 به‌عنوان بخشی از The Collection عرضه شد. این عطر که از ظرافت چشم‌نواز یک ترنچ‌کت کاملاً خوش‌دوخت الهام گرفته است، رایحه سوسن را با گرمای کنجد برشته‌شده ترکیب می‌کند.",
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Eternal-Vanille-119155.html",
+    "extractedAt": "2026-11-29T06:53:29.032Z",
+    "name": "Eternal Vanille",
+    "brand": "Lattafa Perfumes",
+    "family": null,
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": "Jordi Fernández",
+    "topNotes": [
+      "Blackberry"
+    ],
+    "middleNotes": [
+      "Cocoapulse™",
+      "Vanilla Caviar",
+      "Cacao"
+    ],
+    "baseNotes": [
+      "Akigalawood",
+      "Tonka Bean",
+      "Ambrofix™",
+      "Benzoin",
+      "Cedarwood",
+      "Musk"
+    ],
+    "description": "Eternal Vanille wraps the senses in a cocoon of warmth and indulgence. Lush vanilla caviar blends seamlessly with deep cacao, unfolding into silky tonka and tender musk. Elegant notes of cedarwood and Akigalawood™ lend a refined depth, while the signature Cocoa Pulse™—an exclusive ingredient—introduces a spicy gourmand accent that heightens richness and sensuality. Finished with smooth, velvety benzoin, Eternal Vanille lingers on the skin like an intimate, timeless embrace of warmth and sophisticated gourmand allure. The composition also includes blackberry and Ambrofix. Perfumer is Jordi Fernandez. <br /> <br />",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.119155.jpg",
+    "rating": 3.78,
+    "ratingVotes": 553,
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 88
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 82
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 67
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 54
+      },
+      {
+        "nameEn": "cacao",
+        "nameFa": "cacao",
+        "percent": 46
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 35
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 24
+      }
+    ],
+    "fragranticaId": 119155,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Eternal Vanille",
+    "brandFa": "Lattafa Perfumes",
+    "nameFa": "Eternal Vanille",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Jordi Fernández",
+    "topNotesFa": [
+      "توت سیاه"
+    ],
+    "middleNotesFa": [
+      "Cocoapulse™",
+      "Vanilla Caviar",
+      "کاکائو"
+    ],
+    "baseNotesFa": [
+      "Akigalawood",
+      "لوبیا تونکا",
+      "Ambrofix™",
+      "بنزوئین",
+      "چوب سرو",
+      "موش"
+    ],
+    "descriptionFa": "Eternal Vanille حواس را در پیله‌ای از گرما و لذت فرو می‌برد. خاویار وانیل پرطراوت به‌طور یکپارچه با کاکائوی عمیق ترکیب می‌شود و به تدریج به رایحه ابریشمی تونکا و مشک لطیف تبدیل می‌شود. نت‌های باشکوه چوب سدر و Akigalawood™ عمقی ظریف به عطر می‌بخشند، در حالی که Cocoa Pulse™ منحصربه‌فرد—یک ماده‌ی تشکیل‌دهنده‌ی خاص—یک حس گُرماند تند را وارد می‌کند که غنا و شهوانیت را افزایش می‌دهد. Eternal Vanille که با بنزوئین نرم و مخملی تکمیل شده است، مانند یک ... روی پوست باقی می‌ماند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Chris-Collins/VideCorMeum-69487.html",
+    "extractedAt": "2026-11-29T06:53:34.811Z",
+    "name": "VideCorMeum",
+    "brand": "Chris Collins",
+    "family": "Oriental",
+    "gender": "women and men",
+    "year": 2021,
+    "perfumer": null,
+    "topNotes": [
+      "Thyme",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Turkish Rose",
+      "Incense",
+      "Cedar"
+    ],
+    "baseNotes": [
+      "Siam Benzoin",
+      "Vanilla",
+      "Amberwood"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.69487.jpg",
+    "rating": 4.26,
+    "ratingVotes": 141,
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 56
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 49
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 44
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 42
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 35
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 34
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 23
+      }
+    ],
+    "fragranticaId": 69487,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "VideCorMeum",
+    "brandFa": "Chris Collins",
+    "nameFa": "VideCorMeum",
+    "familyFa": "شرقی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "پونه‌سان",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "گل رز ترکی",
+      "عود بخور",
+      "سرو"
+    ],
+    "baseNotesFa": [
+      "Siam Benzoin",
+      "وانیل",
+      "چوب کهربایی"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Jo-Milano-Paris/Game-of-Spades-Wildcard-103910.html",
+    "extractedAt": "2026-11-29T06:53:38.591Z",
+    "name": "Game of Spades Wildcard",
+    "brand": "Jo Milano Paris",
+    "family": "Floral Woody Musk",
+    "gender": "women and men",
+    "year": 2022,
+    "perfumer": null,
+    "topNotes": [
+      "Flowers",
+      "Bergamot",
+      "Coriander"
+    ],
+    "middleNotes": [
+      "Ambroxan",
+      "Apple",
+      "Vanilla"
+    ],
+    "baseNotes": [
+      "Woodsy Notes",
+      "Tonka Bean",
+      "Ambergris"
+    ],
+    "description": "Jo Milano's Game of Spades Wildcard presents a modern unisex composition blending fresh citrus openings with floral heart notes and warm woody-amber drydown. The parfum concentration features bergamot and coriander top notes transitioning through an apple-vanilla midphase before settling into a base of tonka bean and ambergris. Designed for versatile wear across occasions, this fragrance emphasizes balanced sophistication through its contrasting yet complementary accords.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.103910.jpg",
+    "rating": 4.45,
+    "ratingVotes": 1324,
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 75
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 66
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 43
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 41
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 39
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 38
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 32
+      }
+    ],
+    "fragranticaId": 103910,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Game of Spades Wildcard",
+    "brandFa": "Jo Milano Paris",
+    "nameFa": "Game of Spades Wildcard",
+    "familyFa": "Floral Woody Musk",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "Flowers",
+      "برگاموت",
+      "گشنیز"
+    ],
+    "middleNotesFa": [
+      "آمبروکسان",
+      "سیب",
+      "وانیل"
+    ],
+    "baseNotesFa": [
+      "Woodsy Notes",
+      "لوبیا تونکا",
+      "کهربا خاکستری"
+    ],
+    "descriptionFa": "Game of Spades Wildcard از برند Jo Milano ترکیبی مدرن و یونیسکس است که رایحه‌های اولیه مرکبات تازه را با نت‌های میانی گل‌دار و رایحه پایانی گرم چوبی-کهربایی ترکیب می‌کند. این عطر با غلظت بالا دارای نت‌های اولیه ترنج و گشنیز است که از طریق یک مرحله میانی سیب-وانیلی عبور می‌کند و سپس در نت پایه دانۀ تونکا و عنبر قرار می‌گیرد. این عطر که برای استفاده در موقعیت‌های مختلف طراحی شده است، با تضادهای خود بر ظرافت متعادل تأکید می‌کند.",
+    "seasons": [
+      "winter",
+      "spring",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "زمستان",
+      "بهار",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Lush/Lust-10806.html",
+    "extractedAt": "2026-11-29T06:53:44.336Z",
+    "name": "Lust",
+    "brand": "Lush",
+    "family": "Floral",
+    "gender": "women and men. <b>Lust</b> was launched in 2010. The nose behind this fragrance is Mark Constantine. The fragrance features Jasmine, Ylang-Ylang, Vanille, Sandalwood and Rose",
+    "year": 2010,
+    "perfumer": "Mark Constantine",
+    "description": "Lust is an appealing scent of dirty jasmine with additional notes of rose, ylang-ylang, sandalwood and vanilla. Available as EDP. It is part of the Gorilla Perfumes line from Lush.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.10806.jpg",
+    "rating": 3.95,
+    "ratingVotes": 4188,
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 45
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 38
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 29
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 27
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 21
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 16
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 14
+      }
+    ],
+    "fragranticaId": 10806,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Lust",
+    "brandFa": "لاش",
+    "nameFa": "Lust",
+    "familyFa": "گلی",
+    "genderFa": "women and men. <b>Lust</b> was launched in 2010. The nose behind this fragrance is Mark Constantine. The fragrance features Jasmine, Ylang-Ylang, Vanille, Sandalwood and Rose",
+    "perfumerFa": "Mark Constantine",
+    "descriptionFa": "Lust عطری جذاب با رایحه یاس وحشی و نت‌های اضافی گل رز، یلانگ‌یلانگ، چوب صندل و وانیل است. به‌صورت EDP عرضه می‌شود. این عطر بخشی از مجموعه عطر‌های Gorilla از برند Lush است.",
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Davidoff/Cool-Elixir-104238.html",
+    "extractedAt": "2026-11-29T06:53:49.804Z",
+    "name": "Cool Elixir",
+    "brand": "Davidoff",
+    "family": "Oriental Fougere",
+    "gender": "men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Rose Oxide",
+      "Rose"
+    ],
+    "middleNotes": [
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Oud"
+    ],
+    "description": "Davidoff Cool Elixir is a new fragrance for men launched in 2025. It combines the opulence of oud with aromatic notes, featuring a blend of lavandin absolute, rose oxide, and oud accord, resulting in a woody aromatic scent.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.104238.jpg",
+    "rating": 4,
+    "ratingVotes": 762,
+    "accords": [
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 100
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 82
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 46
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 42
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 40
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 23
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 20
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 5
+      }
+    ],
+    "fragranticaId": 104238,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Elixir",
+    "baseName": "Cool",
+    "brandFa": "داویدوف",
+    "nameFa": "Cool Elixir",
+    "concentrationFa": "اکسیر",
+    "familyFa": "شرقی فرگر",
+    "genderFa": "مردانه",
+    "topNotesFa": [
+      "Rose Oxide",
+      "گل رز"
+    ],
+    "middleNotesFa": [
+      "اسطوخودوس"
+    ],
+    "baseNotesFa": [
+      "عود"
+    ],
+    "descriptionFa": "Davidoff Cool Elixir یک عطر جدید مردانه است که در سال 2025 عرضه شده است. این عطر، تجمل عود را با نت‌های معطر ترکیب می‌کند و ترکیبی از اسانس خالص لاواندین، اکسید رز و آکورد عود را ارائه می‌دهد که منجر به ایجاد رایحه‌ای چوبی و معطر می‌شود.",
+    "seasons": [
+      "spring",
+      "winter",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Heretic-Parfum/Shadow-People-137842.html",
+    "extractedAt": "2026-11-29T06:53:54.706Z",
+    "name": "Shadow People",
+    "brand": "Heretic Parfum",
+    "family": null,
+    "gender": "women and men. This is a new fragrance. <b>Shadow People</b> was launched in 2026. The fragrance features Petrichor and Dust",
+    "year": 2026,
+    "description": "Shadow People by Heretic Parfum is a unisex fragrance released in 2026. Built around notes of dust, petrichor, and plai, it has an earthy, mineral, and faintly metallic character. The composition is presented as atmospheric rather than traditionally developing through distinct stages, evoking stillness, damp air, and a quiet sense of time and place.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.137842.jpg",
+    "rating": 3.55,
+    "ratingVotes": 93,
+    "fragranticaId": 137842,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Shadow People",
+    "brandFa": "Heretic Parfum",
+    "nameFa": "Shadow People",
+    "genderFa": "women and men. This is a new fragrance. <b>Shadow People</b> was launched in 2026. The fragrance features Petrichor and Dust",
+    "descriptionFa": "Shadow People از برند Heretic Parfum یک عطر یونیسکس است که در سال 2026 عرضه شد. این عطر که بر پایه رایحه‌های گرد و غبار، پتریکور و پلای ساخته شده است، دارای طبعی خاکی، معدنی و کمی فلزی است. این ترکیب به جای اینکه به طور سنتی از طریق مراحل متمایز شکل بگیرد، به عنوان یک رایحه اتمسفریک ارائه می‌شود که سکون، هوای مرطوب و حس آرامش‌بخشی از زمان و مکان را تداعی می‌کند."
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Boadicea-the-Victorious/Harmonious-77383.html",
+    "extractedAt": "2026-11-29T06:54:01.402Z",
+    "name": "Harmonious",
+    "brand": "Boadicea the Victorious",
+    "family": "Woody Spicy",
+    "gender": "women and men",
+    "year": 2022,
+    "perfumer": null,
+    "topNotes": [
+      "Ambrette (Musk Mallow)",
+      "Cognac",
+      "Rum",
+      "Cardamom",
+      "Saffron",
+      "Cinnamon",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Orris Root",
+      "May Rose",
+      "Cashmere Wood",
+      "Coriander"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Musk",
+      "Amber",
+      "Sandalwood",
+      "Vanilla",
+      "Vetiver"
+    ],
+    "description": "\"Harmonious is a luxurious eau de parfum where each note comes together in harmony to create a bright yet refined fragrance that ensures you take the spotlight. A magnetic fragrance presented in a striking translucent red bottle adorned with a pewter shield ensures an exuberant and captivating take on the iconic Boadicea bottle.</p> <p>Flourishing on the skin, Harmonious is a perfectly rounded scent that opens with uplifting bergamot before transpiring into a heart of Rose de Mai and Kashmir Wood. After a long day spent in the sunshine, soft Oriental and Suede blend together alongside a dash of sweet Vanilla, lingering on the skin in intoxicating splendor.\"</p> <p>Exclusive to Selfridges and Boadicea online. Available in a 100 ml bottle.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.77383.jpg",
+    "rating": 4.41,
+    "ratingVotes": 453,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 75
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 74
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 67
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 48
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 47
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 41
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 40
+      }
+    ],
+    "fragranticaId": 77383,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Harmonious",
+    "brandFa": "Boadicea the Victorious",
+    "nameFa": "Harmonious",
+    "familyFa": "چوبی ادویه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "Ambrette (Musk Mallow)",
+      "کوناک",
+      "رام",
+      "هل",
+      "زعفران",
+      "دارچین",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "ریشه زنبق",
+      "گل رز میانی",
+      "Cashmere Wood",
+      "گشنیز"
+    ],
+    "baseNotesFa": [
+      "چرم",
+      "موش",
+      "کهربا",
+      "چوب صندل",
+      "وانیل",
+      "وتیور"
+    ],
+    "descriptionFa": "\"Harmonious یک ادو پرفیوم لوکس است که در آن هر نت در هماهنگی کامل با یکدیگر ترکیب می‌شوند تا عطری درخشان و در عین حال ظریف ایجاد کنند که تضمین می‌کند شما در مرکز توجه قرار بگیرید. این عطر جذاب که در یک بطری قرمز شفاف خیره‌کننده تزئین‌شده با یک نشان قلعی عرضه می‌شود، تفسیر پرشور و فریبنده‌ای از بطری نمادین Boadicea ارائه می‌دهد.</p> <p>Harmonious که بر روی پوست شکوفا می‌شود، عطری کاملاً متعادل است که با رایحه نشاط‌بخش ترنج آغاز می‌شود و سپس به رایحه‌های دیگر تبدیل می‌شود.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
   }
 ]
