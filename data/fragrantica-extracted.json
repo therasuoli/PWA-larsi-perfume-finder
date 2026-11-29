@@ -210565,5 +210565,1081 @@
     ],
     "timeOfDay": "night",
     "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Initio-Parfums-Prives/Wild-Rush-129498.html",
+    "extractedAt": "2026-11-29T17:35:56.931Z",
+    "name": "Wild Rush",
+    "brand": "Initio Parfums Prives",
+    "family": "Aromatic Fougere",
+    "gender": "women and men. This is a new fragrance. <b>Wild Rush</b> was launched in 2026. The fragrance features Red Berries, Lavender, Caramel, Bergamot, Vanilla, Patchouli and Sandalwood",
+    "year": 2026,
+    "description": "Wild Rush is a 2026 fragrance by Initio, released as part of the Supercharged collection alongside Sugar Blast.</p> <p>Described as an aromatic fougere, it combines bergamot and lavender with red berries, caramel, vanilla, patchouli, and sandalwood, creating a contrast between fresh aromatic facets and a sweeter, warmer base.</p> <p>\"Driven by emotion, validated by science, WILD RUSH is a functional fragrance born from a pioneering neuro-olfactive protocol measuring joy in real time. Infused with the JOYDROP complex, it activates the brain’s reward pathways, transforming scent into a measurable expression of energy, confidence, and aliveness.\"",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.129498.jpg",
+    "rating": 4.16,
+    "ratingVotes": 724,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 99
+      },
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 92
+      },
+      {
+        "nameEn": "caramel",
+        "nameFa": "کاراملی",
+        "percent": 88
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 84
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 63
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 60
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 59
+      }
+    ],
+    "fragranticaId": 129498,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Wild Rush",
+    "brandFa": "Initio Parfums Prives",
+    "nameFa": "Wild Rush",
+    "familyFa": "Aromatic Fougere",
+    "genderFa": "women and men. This is a new fragrance. <b>Wild Rush</b> was launched in 2026. The fragrance features Red Berries, Lavender, Caramel, Bergamot, Vanilla, Patchouli and Sandalwood",
+    "descriptionFa": "Wild Rush یک عطر محصول سال 2026 از برند Initio است که به عنوان بخشی از مجموعه Supercharged در کنار Sugar Blast عرضه شده است.</p> <p>این عطر که به عنوان یک عطر آروماتیک فوژر توصیف می‌شود، ترنج و اسطوخودوس را با توت‌های قرمز، کارامل، وانیل، نعناع هندی و چوب صندل ترکیب می‌کند و کنتراستی بین جنبه‌های آروماتیک تازه و رایحه‌ای شیرین‌تر و گرم‌تر ایجاد می‌کند.</p> <p>«WILD RUSH که تحت تأثیر احساسات قرار دارد و توسط علم تأیید شده است، یک عطر کاربردی است که از یک رویکرد پیشگامانه عصبی-بویایی متولد شده است.»",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Valentino/Valentino-Donna-Born-in-Roma-Rendez-Vous-Ruby-144107.html",
+    "extractedAt": "2026-11-29T17:36:03.352Z",
+    "name": "Valentino Donna Born in Roma Rendez-Vous Ruby",
+    "brand": "Valentino",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Strawberry"
+    ],
+    "middleNotes": [
+      "Jasmine Sambac"
+    ],
+    "baseNotes": [
+      "Bourbon Vanilla"
+    ],
+    "description": "Donna Born in Roma Rendez-Vous Ruby by Valentino is a limited-edition eau de parfum for women, launched for the 2026 holiday season as part of the Born in Roma collection. Described as a floral, ambery fruity-gourmand fragrance, it combines strawberry with jasmine sambac and Madagascar vanilla.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.144107.jpg",
+    "rating": 3.79,
+    "ratingVotes": 235,
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 77
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 75
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 33
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 15
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 10
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 8
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 5
+      }
+    ],
+    "fragranticaId": 144107,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Valentino Donna Born in Roma Rendez-Vous Ruby",
+    "brandFa": "Valentino",
+    "nameFa": "Valentino Donna Born in Roma Rendez-Vous Ruby",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "توت‌فرنگی"
+    ],
+    "middleNotesFa": [
+      "Jasmine Sambac"
+    ],
+    "baseNotesFa": [
+      "وانیل بوربن"
+    ],
+    "descriptionFa": "Donna Born in Roma Rendez-Vous Ruby از برند Valentino یک ادو پرفیوم زنانه با تیراژ محدود است که برای فصل تعطیلات 2026 به عنوان بخشی از مجموعه Born in Roma عرضه شده است. این عطر که به عنوان یک عطر گلی، کهربایی، میوه‌ای-گورماند توصیف می‌شود، ترکیبی از رایحه توت‌فرنگی با یاس سامباک و وانیل ماداگاسکار است.",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Mykonos/Dreamscape-121104.html",
+    "extractedAt": "2026-11-29T17:36:09.841Z",
+    "name": "Dreamscape",
+    "brand": "Mykonos",
+    "family": "Floral Woody Musk",
+    "gender": "women and men. Top notes are Mango, Italian Lemon and Rhubarb; middle notes are Ginger, Violet, Pink Pepper, Jasmine and Praline; base notes are Amber, Cedar, Moss and Tonka",
+    "topNotes": [
+      "Mango",
+      "Italian Lemon",
+      "Rhubarb"
+    ],
+    "middleNotes": [
+      "Ginger",
+      "Violet",
+      "Pink Pepper",
+      "Jasmine",
+      "Praline"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Cedar",
+      "Moss",
+      "Tonka"
+    ],
+    "description": "Dreamscape by Mykonos is a floral woody musk fragrance that combines fresh, airy notes with a gentle floral heart and a soft, warm base. It opens with lemon, freesia, water lily, and green leaves, creating a light and transparent impression. The heart reveals a bouquet of rose, jasmine, and lily of the valley, adding a smooth, floral character. In the base, musk, sandalwood, amber, and vanilla provide a comforting, slightly creamy depth that rounds out the composition.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.121104.jpg",
+    "rating": 4.49,
+    "ratingVotes": 422,
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "tropical",
+        "nameFa": "استوایی",
+        "percent": 97
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 81
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 57
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 39
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 38
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 37
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 34
+      }
+    ],
+    "fragranticaId": 121104,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Dreamscape",
+    "brandFa": "Mykonos",
+    "nameFa": "Dreamscape",
+    "familyFa": "Floral Woody Musk",
+    "genderFa": "women and men. Top notes are Mango, Italian Lemon and Rhubarb; middle notes are Ginger, Violet, Pink Pepper, Jasmine and Praline; base notes are Amber, Cedar, Moss and Tonka",
+    "topNotesFa": [
+      "مانگو",
+      "Italian Lemon",
+      "Rhubarb"
+    ],
+    "middleNotesFa": [
+      "زنجبیل",
+      "بنفشه",
+      "فلفل صورتی",
+      "یاسمن",
+      "پرالین"
+    ],
+    "baseNotesFa": [
+      "کهربا",
+      "سرو",
+      "خزه",
+      "Tonka"
+    ],
+    "descriptionFa": "Dreamscape از برند Mykonos یک عطر مشک‌دار گل‌دار و چوبی است که نت‌های تازه و سبک را با رایحه میانی ملایم گل‌دار و رایحه پایه نرم و گرم ترکیب می‌کند. این عطر با رایحه‌های لیمو، فریزا، نیلوفر آبی و برگ‌های سبز آغاز می‌شود و حسی سبک و شفاف ایجاد می‌کند. نت میانی شامل ترکیبی از گل رز، یاسمن و گل معطر دره است که رایحه‌ای ملایم و گلی به عطر می‌بخشد. در رایحه پایه، مشک، چوب صندل، عنبر و وانیل عمقی آرامش‌بخش و کمی خامه مانند ایجاد می‌کنند که",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Jean-Paul-Gaultier/Musc-Terrible-133744.html",
+    "extractedAt": "2026-11-29T17:36:15.204Z",
+    "name": "Musc Terrible",
+    "brand": "Jean Paul Gaultier",
+    "family": "Oriental Vanilla",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Quentin Bisch",
+    "topNotes": [
+      "Pink Pepper",
+      "Cinnamon"
+    ],
+    "middleNotes": [
+      "Amber",
+      "Hawthorn"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Vanilla",
+      "Sugar",
+      "Tonka",
+      "Patchouli",
+      "Labdanum"
+    ],
+    "description": "Musc Terrible is an Eau de Parfum by Jean Paul Gaultier, released in 2026 as part of the Les Ateliers Gaultier collection. Created by Quentin Bisch, it is described as an amber musky fragrance built around musk and vanilla, with spicy accents of pink pepper and cinnamon and a warm amber facet. The brand presents it as reflecting Jean Paul Gaultier's provocative and unconventional creative spirit.</p> <p>\"Inspired by an iconic piece from the Jean Paul Gaultier 2011 runway show, Musc Terrible finds its origin in a revisited suit: impeccable tailoring, a deliberate twist, a resolutely free spirit.</p> <p>This couture inspiration extends all the way to the bottle. The iconic bulb atomizer, born in the Gaultier atelier, is dressed in navy blue striped fabric a tailoring signature Jean Paul claims without permission. Simply tilt it gently to the side: a subtle gesture that reveals a hidden spray. A surprise that is terribly Gaultier.\"",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.133744.jpg",
+    "rating": 4.21,
+    "ratingVotes": 58,
+    "accords": [
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 94
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 82
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 75
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 68
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 57
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 43
+      },
+      {
+        "nameEn": "cinnamon",
+        "nameFa": "دارچینی",
+        "percent": 38
+      }
+    ],
+    "fragranticaId": 133744,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Musc Terrible",
+    "brandFa": "ژان پل گوتیه",
+    "nameFa": "Musc Terrible",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Quentin Bisch",
+    "topNotesFa": [
+      "فلفل صورتی",
+      "دارچین"
+    ],
+    "middleNotesFa": [
+      "کهربا",
+      "Hawthorn"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "وانیل",
+      "شکر",
+      "Tonka",
+      "پچولی",
+      "لابدانوم"
+    ],
+    "descriptionFa": "Musc Terrible یک ادو پرفیوم از Jean Paul Gaultier است که در سال 2026 به عنوان بخشی از مجموعه Les Ateliers Gaultier عرضه شد. این عطر که توسط کوئنتین بیش ساخته شده است، به عنوان یک عطر کهربایی مشکی توصیف می‌شود که بر پایه مشک و وانیل ساخته شده و دارای رایحه‌های تند فلفل صورتی و دارچین و یک وجه کهربایی گرم است. این برند آن را بازتابی از روح خلاق تحریک‌آمیز و غیرمتعارف ژان پل گوتیه معرفی می‌کند.</p> <p>«الهام‌گرفته از یک اثر نمادین از ژان»",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Vyrao/Ludeaux-115857.html",
+    "extractedAt": "2026-11-29T17:36:21.418Z",
+    "name": "Ludeaux",
+    "brand": "Vyrao",
+    "family": null,
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": "Meabh McCurtin",
+    "topNotes": [
+      "Peach",
+      "Osmanthus",
+      "Ambrette",
+      "Skin"
+    ],
+    "middleNotes": [
+      "latex",
+      "Jasmine",
+      "Magnolia",
+      "Amyris"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Ambroxan",
+      "Sandalwood",
+      "Tonka Bean"
+    ],
+    "description": "Ludeaux is a gender-neutral fragrance designed to evoke flirtation and seduction through neuroscience-backed formulation. Created in collaboration with IFF's Science of Wellness program, this playful scent features a milky peach opening complemented by flirtatious floral notes of osmanthus, jasmine, and magnolia. The fragrance incorporates a distinctive latex accord that adds energy and modernity to the composition. Built around ingredients scientifically shown to lift sensuality by 74% and self-esteem by 62%, Ludeaux aims to encourage wearers to embrace their cheeky side and drop inhibitions. The scent finishes with warm woods, musk, and ambrox, creating a formula that reads as both playful and supportive to one's mindset.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.115857.jpg",
+    "rating": 3.76,
+    "ratingVotes": 100,
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 71
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 59
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 37
+      },
+      {
+        "nameEn": "plastic",
+        "nameFa": "plastic",
+        "percent": 29
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 28
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 28
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 24
+      }
+    ],
+    "fragranticaId": 115857,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Ludeaux",
+    "brandFa": "Vyrao",
+    "nameFa": "Ludeaux",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Meabh McCurtin",
+    "topNotesFa": [
+      "هلو",
+      "اسمانتوس",
+      "دانه ابرکفش",
+      "Skin"
+    ],
+    "middleNotesFa": [
+      "latex",
+      "یاسمن",
+      "ماگنولیا",
+      "امیریس"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "آمبروکسان",
+      "چوب صندل",
+      "لوبیا تونکا"
+    ],
+    "descriptionFa": "Ludeaux یک عطر بدون جنسیت است که با فرمولاسیونی مبتنی بر علوم اعصاب طراحی شده تا حس معاشقه و اغواگری را برانگیزد. این رایحه شاداب که با همکاری برنامه Science of Wellness شرکت IFF ساخته شده است، با رایحه اولیه هلو شیری و رایحه‌های گل‌فام اغواکننده اوسمانتوس، یاسمن و ماگنولیا تکمیل می‌شود. این عطر حاوی یک ترکیب لاتکس متمایز است که به ترکیب آن انرژی و مدرنیته می‌بخشد. ساخته‌شده بر اساس مواد تشکیل‌دهنده علمی",
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Miguel-Matos/Miracle-of-Roses-54406.html",
+    "extractedAt": "2026-11-29T17:36:27.105Z",
+    "name": "Miracle of Roses",
+    "brand": "Miguel Matos",
+    "family": "Oriental Floral",
+    "gender": "women and men",
+    "year": 2019,
+    "perfumer": "Miguel Matos",
+    "topNotes": [
+      "Cinnamon",
+      "Milk",
+      "Bread"
+    ],
+    "middleNotes": [
+      "Rose",
+      "Immortelle",
+      "Heliotrope",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Honey",
+      "Incense",
+      "Woody Notes",
+      "Sandalwood"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.54406.jpg",
+    "rating": 3.8,
+    "ratingVotes": 46,
+    "accords": [
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 87
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 78
+      },
+      {
+        "nameEn": "cinnamon",
+        "nameFa": "دارچینی",
+        "percent": 61
+      },
+      {
+        "nameEn": "honey",
+        "nameFa": "عسلی",
+        "percent": 56
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 56
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 55
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 51
+      }
+    ],
+    "fragranticaId": 54406,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Miracle of Roses",
+    "brandFa": "Miguel Matos",
+    "nameFa": "Miracle of Roses",
+    "familyFa": "Oriental Floral",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Miguel Matos",
+    "topNotesFa": [
+      "دارچین",
+      "شیر",
+      "Bread"
+    ],
+    "middleNotesFa": [
+      "گل رز",
+      "Immortelle",
+      "گل هلیوتروپ",
+      "زنبق"
+    ],
+    "baseNotesFa": [
+      "عسل",
+      "عود بخور",
+      "Woody Notes",
+      "چوب صندل"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Electimuss/Amber-Bloom-134196.html",
+    "extractedAt": "2026-11-29T17:36:31.866Z",
+    "name": "Amber Bloom",
+    "brand": "Electimuss",
+    "family": "Citrus",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "David Chieze",
+    "topNotes": [
+      "Grapefruit",
+      "Mandarin",
+      "Lemon",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Passionfruit",
+      "Salt",
+      "Raspberry",
+      "Lily of the Valley"
+    ],
+    "baseNotes": [
+      "Ambergris",
+      "Musk",
+      "Tonka Bean"
+    ],
+    "description": "Amber Bloom by Electimuss is the first fragrance in the brand's AURAS collection, a line inspired by the scent rituals of the Roman Empire and reinterpreted in a contemporary style. The composition is built around the atmosphere of a Mediterranean grove at dusk, combining a bright citrus opening of lemon, grapefruit, mandarin, and bergamot with a heart of lily of the valley, salt notes, raspberry, and passionfruit. Ambergris, tonka bean, and musk create a warm, lingering base, giving the fragrance a fresh yet softly ambery character.</p> <p>“An explosion of exotic fruits led by passionfruit, enhanced by the sharp zest of grapefruit and tangerine. The composition is grounded in woody and subtle salty notes, balancing the fruitiness and adding depth. I love beauty in all its forms.”",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.134196.jpg",
+    "rating": 4.28,
+    "ratingVotes": 162,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 65
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 58
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 37
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 36
+      },
+      {
+        "nameEn": "tropical",
+        "nameFa": "استوایی",
+        "percent": 36
+      },
+      {
+        "nameEn": "salty",
+        "nameFa": "شور",
+        "percent": 28
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 24
+      }
+    ],
+    "fragranticaId": 134196,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Amber Bloom",
+    "brandFa": "Electimuss",
+    "nameFa": "Amber Bloom",
+    "familyFa": "Citrus",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "David Chieze",
+    "topNotesFa": [
+      "گریپ‌فروت",
+      "Mandarin",
+      "لیمو",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "Passionfruit",
+      "نمک",
+      "تمشک",
+      "لاله سفید"
+    ],
+    "baseNotesFa": [
+      "کهربا خاکستری",
+      "موش",
+      "لوبیا تونکا"
+    ],
+    "descriptionFa": "Amber Bloom از Electimuss اولین عطر مجموعه AURAS این برند است، مجموعه‌ای که از آیین‌های عطر رومیان باستان الهام گرفته و با سبکی مدرن بازتفسیر شده است. این ترکیب بر اساس فضای یک باغ مدیترانه‌ای در غروب آفتاب ساخته شده است و ترکیبی از نت‌های ابتدایی مرکبات درخشان شامل لیمو، گریپ‌فروت، نارنگی و ترنج با نت‌های میانی گل میخک، نت‌های نمکی، تمشک و میوه گل‌ساعتی است. عنبر، دانۀ تونکا و مشک",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Universal-Flowering/Venus-in-Tuberose-83370.html",
+    "extractedAt": "2026-11-29T17:36:38.670Z",
+    "name": "Venus in Tuberose",
+    "brand": "Universal Flowering",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women and men. The fragrance features cream soda, Raspberry, Lime, Tuberose, Ice cream, Grass and Hibiscus",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83370.jpg",
+    "rating": 4.13,
+    "ratingVotes": 328,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 73
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 46
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 46
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 40
+      },
+      {
+        "nameEn": "tuberose",
+        "nameFa": "گل شیپوری",
+        "percent": 39
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 32
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 31
+      }
+    ],
+    "fragranticaId": 83370,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Venus in Tuberose",
+    "brandFa": "Universal Flowering",
+    "nameFa": "Venus in Tuberose",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "women and men. The fragrance features cream soda, Raspberry, Lime, Tuberose, Ice cream, Grass and Hibiscus",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Atralia/Magma-Ember-Dusk-118591.html",
+    "extractedAt": "2026-11-29T17:36:43.047Z",
+    "name": "Magma Ember Dusk",
+    "brand": "Atralia",
+    "family": "Oriental Spicy",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Honey",
+      "Orange Blossom",
+      "White Flowers",
+      "Nutmeg"
+    ],
+    "middleNotes": [
+      "Cashmere Wood",
+      "Cinnamon",
+      "Jasmine Sambac"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Powdery Notes",
+      "Tonka Bean",
+      "Cedarwood"
+    ],
+    "description": "Magma Ember Dusk by Atralia is a unisex fragrance introduced in 2025. It opens with nutmeg, orange blossom, white flowers, and honey, moving into a heart of cashmere wood, jasmine sambac absolute, and cinnamon. The base blends tonka bean and vanilla with cedarwood and a soft powdery accord, balancing sweet, spicy, and woody facets for a warmly textured finish.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.118591.jpg",
+    "rating": 4.51,
+    "ratingVotes": 77,
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "honey",
+        "nameFa": "عسلی",
+        "percent": 98
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 90
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 83
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 80
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 58
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 45
+      },
+      {
+        "nameEn": "cinnamon",
+        "nameFa": "دارچینی",
+        "percent": 45
+      }
+    ],
+    "fragranticaId": 118591,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Magma Ember Dusk",
+    "brandFa": "Atralia",
+    "nameFa": "Magma Ember Dusk",
+    "familyFa": "شرقی ادویه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "عسل",
+      "گل پرتقال",
+      "گل‌های سفید",
+      "جوز هندی"
+    ],
+    "middleNotesFa": [
+      "Cashmere Wood",
+      "دارچین",
+      "Jasmine Sambac"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "نت‌های پودری",
+      "لوبیا تونکا",
+      "چوب سرو"
+    ],
+    "descriptionFa": "Magma Ember Dusk از برند Atralia یک عطر یونیسکس است که در سال 2025 عرضه شد. این عطر با رایحه‌های جوز هندی، شکوفه پرتقال، گل‌های سفید و عسل آغاز می‌شود و سپس به رایحه‌های میانی چوب کشمیر، عصاره خالص یاس سامباک و دارچین می‌رسد. در رایحه پایه، دانه‌های تونکا و وانیل با چوب سدر و ترکیبی پودری ملایم ترکیب شده‌اند و تعادلی بین جنبه‌های شیرین، تند و چوبی ایجاد می‌کنند تا رایحه‌ای با بافتی گرم و دلنشین به وجود آورند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/French-Avenue/Liquid-Brun-Limited-Edition-123526.html",
+    "extractedAt": "2026-11-29T17:36:48.373Z",
+    "name": "Liquid Brun Limited Edition",
+    "brand": "French Avenue",
+    "family": "Oriental Fougere",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Cardamom",
+      "Lavender",
+      "Citrus"
+    ],
+    "middleNotes": [
+      "Orange Blossom",
+      "Guaiac Wood",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Tonka",
+      "Amber",
+      "oak moss"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.123526.jpg",
+    "rating": 4.48,
+    "ratingVotes": 1881,
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 57
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 52
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 52
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 48
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 45
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 44
+      },
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 31
+      }
+    ],
+    "fragranticaId": 123526,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Liquid Brun Limited Edition",
+    "brandFa": "French Avenue",
+    "nameFa": "Liquid Brun Limited Edition",
+    "familyFa": "شرقی فرگر",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "هل",
+      "اسطوخودوس",
+      "مرکبات"
+    ],
+    "middleNotesFa": [
+      "گل پرتقال",
+      "چوب گوئیک",
+      "گل رز"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "Tonka",
+      "کهربا",
+      "oak moss"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
   }
 ]
