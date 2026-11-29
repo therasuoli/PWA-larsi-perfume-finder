@@ -190220,5 +190220,1262 @@
     ],
     "timeOfDay": "night",
     "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Narciso-Rodriguez/For-Him-Limited-Edition-148969.html",
+    "extractedAt": "2026-11-29T02:51:56.170Z",
+    "name": "For Him Limited Edition",
+    "brand": "Narciso Rodriguez",
+    "family": "Woody Spicy",
+    "gender": "men",
+    "year": 2007,
+    "perfumer": null,
+    "topNotes": [
+      "Pepper",
+      "Bergamot",
+      "Juniper"
+    ],
+    "middleNotes": [
+      "Cedar",
+      "Tonka Bean"
+    ],
+    "baseNotes": [
+      "Mahogany",
+      "Vetiver",
+      "Suede",
+      "Vanilla",
+      "Musk"
+    ],
+    "description": "For Him Limited Edition by Narciso Rodriguez is a woody spicy fragrance for men, released in 2007. It opens with pepper, bergamot and juniper, followed by cedar and tonka bean, with a base of mahogany, vetiver, suede, vanilla and musk.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148969.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 82
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 68
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 50
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 44
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 41
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 29
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 21
+      }
+    ],
+    "fragranticaId": 148969,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "For Him Limited Edition",
+    "brandFa": "Narciso Rodriguez",
+    "nameFa": "For Him Limited Edition",
+    "familyFa": "چوبی ادویه‌ای",
+    "genderFa": "مردانه",
+    "topNotesFa": [
+      "فلفل",
+      "برگاموت",
+      "عرعر"
+    ],
+    "middleNotesFa": [
+      "سرو",
+      "لوبیا تونکا"
+    ],
+    "baseNotesFa": [
+      "Mahogany",
+      "وتیور",
+      "چرم جیر",
+      "وانیل",
+      "موش"
+    ],
+    "descriptionFa": "For Him Limited Edition از برند نارسیسو رودریگز یک عطر چوبی تند برای آقایان است که در سال 2007 عرضه شد. این عطر با رایحه فلفل، ترنج و درخت عرعر آغاز می‌شود، سپس رایحه سرو و دانه‌ی تونکا به مشام می‌رسد و در پایه، رایحه ماهون، خس‌خس، جیر، وانیل و مشک حس می‌شود.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Boy-Smells/Violet-Ends-66845.html",
+    "extractedAt": "2026-11-29T02:52:01.824Z",
+    "name": "Violet Ends",
+    "brand": "Boy Smells",
+    "family": "Oriental Spicy",
+    "gender": "women and men",
+    "year": 2021,
+    "perfumer": "Jérôme Epinette",
+    "topNotes": [
+      "Violet",
+      "Rhubarb",
+      "Black Pepper",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Tobacco",
+      "Black Tea",
+      "Iris",
+      "Olibanum"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Birch",
+      "Papyrus"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.66845.jpg",
+    "rating": 3.9,
+    "ratingVotes": 302,
+    "accords": [
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 100
+      },
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 75
+      },
+      {
+        "nameEn": "tobacco",
+        "nameFa": "تنباکویی",
+        "percent": 70
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 67
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 60
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 58
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 53
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 44
+      }
+    ],
+    "fragranticaId": 66845,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Violet Ends",
+    "brandFa": "Boy Smells",
+    "nameFa": "Violet Ends",
+    "familyFa": "شرقی ادویه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Jérôme Epinette",
+    "topNotesFa": [
+      "بنفشه",
+      "Rhubarb",
+      "فلفل سیاه",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "تنباکو",
+      "چای سیاه",
+      "زنبق",
+      "کندر"
+    ],
+    "baseNotesFa": [
+      "چرم",
+      "توس",
+      "پاپیروس"
+    ],
+    "seasons": [
+      "autumn",
+      "spring",
+      "winter",
+      "summer"
+    ],
+    "primarySeason": "autumn",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "پاییز",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "پاییز",
+      "بهار",
+      "زمستان",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/OrdioLab/Wild-Jasmine-113708.html",
+    "extractedAt": "2026-11-29T02:52:06.871Z",
+    "name": "Wild Jasmine",
+    "brand": "OrdioLab",
+    "family": "Floral",
+    "gender": "women and men",
+    "year": 2024,
+    "perfumer": "Jerry Lin",
+    "topNotes": [
+      "Grass",
+      "Fig Leaf"
+    ],
+    "middleNotes": [
+      "Jasmine",
+      "Hyacinth",
+      "Lily of the Valley",
+      "Wild Berries"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "White Oud"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.113708.jpg",
+    "rating": 4.72,
+    "ratingVotes": 29,
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 87
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 58
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 54
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 30
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 17
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 17
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 10
+      }
+    ],
+    "fragranticaId": 113708,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Wild Jasmine",
+    "brandFa": "OrdioLab",
+    "nameFa": "Wild Jasmine",
+    "familyFa": "گلی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Jerry Lin",
+    "topNotesFa": [
+      "علف",
+      "Fig Leaf"
+    ],
+    "middleNotesFa": [
+      "یاسمن",
+      "هیاسینت",
+      "لاله سفید",
+      "Wild Berries"
+    ],
+    "baseNotesFa": [
+      "موش سفید",
+      "White Oud"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Lancome/La-Vie-est-Belle-L-Elixir-Very-Cherry-133579.html",
+    "extractedAt": "2026-11-29T02:52:10.901Z",
+    "name": "La Vie est Belle L'Elixir Very Cherry",
+    "brand": "Lancôme",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Black Cherry"
+    ],
+    "middleNotes": [
+      "Violet Leaf"
+    ],
+    "baseNotes": [
+      "Oud"
+    ],
+    "description": "La Vie est Belle L'Elixir Very Cherry by Lancôme is a women's fragrance released in 2026. The composition is built around a contrast of bright fruit and deeper woody tones, opening with a black cherry accord, moving into violet leaf absolute, and settling on a warm oud accord.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.133579.jpg",
+    "rating": 3.65,
+    "ratingVotes": 803,
+    "accords": [
+      {
+        "nameEn": "cherry",
+        "nameFa": "cherry",
+        "percent": 100
+      },
+      {
+        "nameEn": "ozonic",
+        "nameFa": "اوزونی",
+        "percent": 58
+      },
+      {
+        "nameEn": "aquatic",
+        "nameFa": "آبی",
+        "percent": 43
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 41
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 18
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 8
+      }
+    ],
+    "fragranticaId": 133579,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Elixir",
+    "baseName": "La Vie est Belle L' Very Cherry",
+    "brandFa": "لانکوم",
+    "nameFa": "La Vie est Belle L'Elixir Very Cherry",
+    "concentrationFa": "اکسیر",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "گیلاس سیاه"
+    ],
+    "middleNotesFa": [
+      "برگ بنفشه"
+    ],
+    "baseNotesFa": [
+      "عود"
+    ],
+    "descriptionFa": "La Vie est Belle L'Elixir Very Cherry از برند لانکوم یک عطر زنانه است که در سال 2026 عرضه شد. این ترکیب بر اساس تضاد بین رایحه‌های میوه‌ای روشن و نت‌های چوبی عمیق‌تر ساخته شده است، با نت اولیه آلوی سیاه آغاز می‌شود، به سمت نت خالص برگ بنفشه حرکت می‌کند و در نهایت با نت گرم عود تثبیت می‌شود.",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Orto-Parisi/Viride-24193.html",
+    "extractedAt": "2026-11-29T02:52:17.047Z",
+    "name": "Viride",
+    "brand": "Orto Parisi",
+    "family": "Aromatic",
+    "gender": "women and men",
+    "year": 2014,
+    "perfumer": "Alessandro Gualtieri",
+    "topNotes": [
+      "Wormwood",
+      "Artemisia",
+      "Lavender"
+    ],
+    "middleNotes": [
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Fir",
+      "Juniper",
+      "Cedar",
+      "Tobacco",
+      "Musk"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.24193.jpg",
+    "rating": 3.98,
+    "ratingVotes": 2533,
+    "accords": [
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 80
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 69
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 32
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 23
+      },
+      {
+        "nameEn": "bitter",
+        "nameFa": "تلخ",
+        "percent": 20
+      },
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 20
+      },
+      {
+        "nameEn": "conifer",
+        "nameFa": "conifer",
+        "percent": 19
+      }
+    ],
+    "fragranticaId": 24193,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Viride",
+    "brandFa": "Orto Parisi",
+    "nameFa": "Viride",
+    "familyFa": "معطر",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Alessandro Gualtieri",
+    "topNotesFa": [
+      "افسنتین",
+      "افسنتین",
+      "اسطوخودوس"
+    ],
+    "middleNotesFa": [
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "نراد",
+      "عرعر",
+      "سرو",
+      "تنباکو",
+      "موش"
+    ],
+    "seasons": [
+      "spring",
+      "winter",
+      "summer",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "تابستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Burberry/Hero-Eau-de-Parfum-75182.html",
+    "extractedAt": "2026-11-29T02:52:20.639Z",
+    "name": "Hero Eau de Parfum",
+    "brand": "Burberry",
+    "family": "Woody Spicy",
+    "gender": "men",
+    "year": 2022,
+    "perfumer": "Aurélien Guichard",
+    "topNotes": [
+      "Pine needles",
+      "Olibanum"
+    ],
+    "middleNotes": [
+      "Benzoin",
+      "Incense"
+    ],
+    "baseNotes": [
+      "Atlas Cedar",
+      "Himalayan Cedar",
+      "Virginia Cedar"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.75182.jpg",
+    "rating": 4.08,
+    "ratingVotes": 4008,
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 43
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 36
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 35
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 24
+      },
+      {
+        "nameEn": "conifer",
+        "nameFa": "conifer",
+        "percent": 18
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 17
+      }
+    ],
+    "fragranticaId": 75182,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Eau de Parfum",
+    "baseName": "Hero",
+    "brandFa": "بربری",
+    "nameFa": "Hero Eau de Parfum",
+    "concentrationFa": "ادو پرفیوم",
+    "familyFa": "چوبی ادویه‌ای",
+    "genderFa": "مردانه",
+    "perfumerFa": "Aurélien Guichard",
+    "topNotesFa": [
+      "Pine needles",
+      "کندر"
+    ],
+    "middleNotesFa": [
+      "بنزوئین",
+      "عود بخور"
+    ],
+    "baseNotesFa": [
+      "سرو اطلس",
+      "Himalayan Cedar",
+      "Virginia Cedar"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Penhaligon-s/The-Coveted-Duchess-Rose-40714.html",
+    "extractedAt": "2026-11-29T02:52:24.753Z",
+    "name": "The Coveted Duchess Rose",
+    "brand": "Penhaligon's",
+    "family": "Oriental Floral",
+    "gender": "women. <b>The Coveted Duchess Rose</b> was launched in 2016. The nose behind this fragrance is Christophe Raynaud. The fragrance features Rose, Musk, Woody Notes and Mandarin Orange",
+    "year": 2016,
+    "perfumer": "Christophe Raynaud",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.40714.jpg",
+    "rating": 4.01,
+    "ratingVotes": 2104,
+    "accords": [
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 100
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 46
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 42
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 40
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 30
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 23
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 8
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 7
+      }
+    ],
+    "fragranticaId": 40714,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "The Coveted Duchess Rose",
+    "brandFa": "پنهالیگونز",
+    "nameFa": "The Coveted Duchess Rose",
+    "familyFa": "Oriental Floral",
+    "genderFa": "women. <b>The Coveted Duchess Rose</b> was launched in 2016. The nose behind this fragrance is Christophe Raynaud. The fragrance features Rose, Musk, Woody Notes and Mandarin Orange",
+    "perfumerFa": "Christophe Raynaud",
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "زمستان",
+      "تابستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/FORVR-MOOD/I-AM-HER-92881.html",
+    "extractedAt": "2026-11-29T02:52:29.118Z",
+    "name": "I AM HER",
+    "brand": "FORVR MOOD",
+    "family": "Oriental Woody",
+    "gender": "women. <b>I AM HER</b> was launched in 2022. The fragrance features Pear, Oud and Velvet",
+    "year": 2022,
+    "description": "I AM HER Eau de Parfum is a rich, faceted gourmand fragrance that combines decadent notes of red velvet, pear, and raspberry, creating an addictive scent that captivates and entices. This fragrance is part of the FORVR Mood Fine Fragrances collection, which is designed to be empowering and approachable, suitable for every mood and every day. The fragrance is crafted to be a statement of aspiration and effortless elegance, embodying the essence of being the 'It Girl' in every room.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.92881.jpg",
+    "rating": 3.82,
+    "ratingVotes": 293,
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 82
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 67
+      },
+      {
+        "nameEn": "aquatic",
+        "nameFa": "آبی",
+        "percent": 53
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 47
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 40
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 34
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 16
+      }
+    ],
+    "fragranticaId": 92881,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "I AM HER",
+    "brandFa": "FORVR MOOD",
+    "nameFa": "I AM HER",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "women. <b>I AM HER</b> was launched in 2022. The fragrance features Pear, Oud and Velvet",
+    "descriptionFa": "ادو پرفیوم I AM HER یک عطر گورماند غنی و چندوجهی است که ترکیبی از رایحه‌های دلپذیر مخمل قرمز، گلابی و تمشک است و عطری اعتیادآور ایجاد می‌کند که مجذوب‌کننده و فریبنده است. این عطر بخشی از مجموعه عطرهای فاخر FORVR Mood است که به گونه‌ای طراحی شده که توانمندساز و قابل دسترس باشد و برای هر حالتی و هر روز مناسب باشد. این عطر به گونه‌ای ساخته شده است که بیانگر آرزوها و ظرافت بی‌تکلف باشد و تجسمی از ماهیت",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Nasomatto/Sadonaso-80076.html",
+    "extractedAt": "2026-11-29T02:52:34.236Z",
+    "name": "Sadonaso",
+    "brand": "Nasomatto",
+    "family": null,
+    "gender": "women and men",
+    "year": 2023,
+    "perfumer": "Alessandro Gualtieri",
+    "topNotes": [
+      "Coffee"
+    ],
+    "middleNotes": [
+      "Musk",
+      "Tobacco",
+      "Sandalwood"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Animal notes",
+      "Amber",
+      "Tonka"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.80076.jpg",
+    "rating": 3.04,
+    "ratingVotes": 3018,
+    "accords": [
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 100
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 98
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 91
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 68
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 47
+      },
+      {
+        "nameEn": "coffee",
+        "nameFa": "قهوه‌ای",
+        "percent": 47
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 47
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 41
+      }
+    ],
+    "fragranticaId": 80076,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Sadonaso",
+    "brandFa": "Nasomatto",
+    "nameFa": "Sadonaso",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Alessandro Gualtieri",
+    "topNotesFa": [
+      "قهوه"
+    ],
+    "middleNotesFa": [
+      "موش",
+      "تنباکو",
+      "چوب صندل"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "Animal notes",
+      "کهربا",
+      "Tonka"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Acca-Kappa/Black-Pepper-Sandalwood-29421.html",
+    "extractedAt": "2026-11-29T02:52:38.133Z",
+    "name": "Black Pepper & Sandalwood",
+    "brand": "Acca Kappa",
+    "family": "Woody Spicy",
+    "gender": "women and men",
+    "year": 2014,
+    "perfumer": "Luca Maffei",
+    "topNotes": [
+      "Cloves",
+      "Saffron",
+      "Nutmeg",
+      "elemi",
+      "Balsam Fir",
+      "Artemisia",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Black Pepper",
+      "Damask Rose",
+      "Cinnamon",
+      "Agarwood (Oud)"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Patchouli",
+      "Virginian Cedar",
+      "Black Musk",
+      "Haitian Vetiver",
+      "Cypriol Oil or Nagarmotha"
+    ],
+    "description": "Perfume winner of the international prize \"The Art and Olfaction Award 2015\". A singular combination of neo-oriental elements, which gradually give way to the delicate tones of Damask Rose and the spicier ones of Cinnamon and Black Pepper. An irresistible accord that gives body to the fragrance.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.29421.jpg",
+    "rating": 3.94,
+    "ratingVotes": 253,
+    "accords": [
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 75
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 68
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 36
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 24
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 19
+      },
+      {
+        "nameEn": "cinnamon",
+        "nameFa": "دارچینی",
+        "percent": 18
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 17
+      }
+    ],
+    "fragranticaId": 29421,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Black Pepper & Sandalwood",
+    "brandFa": "Acca Kappa",
+    "nameFa": "Black Pepper & Sandalwood",
+    "familyFa": "چوبی ادویه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Luca Maffei",
+    "topNotesFa": [
+      "Cloves",
+      "زعفران",
+      "جوز هندی",
+      "elemi",
+      "نراد بلسام",
+      "افسنتین",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "فلفل سیاه",
+      "گل رز دمشقی",
+      "دارچین",
+      "Agarwood (Oud)"
+    ],
+    "baseNotesFa": [
+      "چوب صندل",
+      "پچولی",
+      "سرو ویرجینیا",
+      "موش سیاه",
+      "Haitian Vetiver",
+      "Cypriol Oil or Nagarmotha"
+    ],
+    "descriptionFa": "عطری که برنده جایزه بین‌المللی «جایزه هنر و بویایی 2015» شده است. ترکیبی منحصر‌به‌فرد از عناصر نئو-شرقی که به‌تدریج جای خود را به رایحه‌های ظریف گل رز دمشقی و رایحه‌های تندتر دارچین و فلفل سیاه می‌دهند. ترکیبی مقاومت‌ناپذیر که به عطر حجم می‌دهد.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Paris-Hilton/Heiress-1431.html",
+    "extractedAt": "2026-11-29T02:52:42.685Z",
+    "name": "Heiress",
+    "brand": "Paris Hilton",
+    "family": "Floral Fruity",
+    "gender": "women",
+    "year": 2006,
+    "perfumer": "Steve DeMercado and Fragrance Resources",
+    "topNotes": [
+      "Champagne",
+      "Passionfruit",
+      "Peach",
+      "Orange",
+      "Mimosa"
+    ],
+    "middleNotes": [
+      "Grenadine",
+      "Tiare Flower",
+      "Ylang-Ylang",
+      "Honeysuckle",
+      "Star Jasmine"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Violet Leaf",
+      "White Woods"
+    ],
+    "description": "Heiress is floral – fruity perfume introduced in 2006. It got its name after Paris, the heiress of the Hilton chain hotels. It opens passionately with passion fruit, orange, juicy peach, mimosas and champagne. The heart ticks with accords of star jasmine, Tiare lily, delightfully sweet ylang-ylang, honeysuckle and grenadine. The base is composed of violet leaf, Tahiti Tonka and light wood. Henry de Monclin designed the bottle, available as 50 and 100 ml EDT.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.1431.jpg",
+    "rating": 3.98,
+    "ratingVotes": 2484,
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 85
+      },
+      {
+        "nameEn": "Champagne",
+        "nameFa": "Champagne",
+        "percent": 45
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 37
+      },
+      {
+        "nameEn": "tropical",
+        "nameFa": "استوایی",
+        "percent": 37
+      },
+      {
+        "nameEn": "aldehydic",
+        "nameFa": "آلدهیدی",
+        "percent": 34
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 33
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 30
+      }
+    ],
+    "fragranticaId": 1431,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Heiress",
+    "brandFa": "Paris Hilton",
+    "nameFa": "Heiress",
+    "familyFa": "گلی میوه‌ای",
+    "genderFa": "زنانه",
+    "perfumerFa": "Steve DeMercado and Fragrance Resources",
+    "topNotesFa": [
+      "شامپاین",
+      "Passionfruit",
+      "هلو",
+      "پرتقال",
+      "میموزا"
+    ],
+    "middleNotesFa": [
+      "Grenadine",
+      "Tiare Flower",
+      "ایلنگ‌ایلنگ",
+      "گل پامچال",
+      "Star Jasmine"
+    ],
+    "baseNotesFa": [
+      "لوبیا تونکا",
+      "برگ بنفشه",
+      "White Woods"
+    ],
+    "descriptionFa": "Heiress یک عطر گل‌دار - میوه‌ای است که در سال 2006 عرضه شد. این عطر نام خود را از پاریس، وارث زنجیره هتل‌های هیلتون، گرفته است. این عطر با رایحه پرشور میوه گل‌ساعتی، پرتقال، هلو آبدار، میموزا و شامپاین آغاز می‌شود. نت میانی با ترکیبی از یاس ستاره‌ای، نیلوفر تیاره، یلانگ-یلانگ دل‌انگیز و شیرین، پیچ امین‌الدوله و گرنادین می‌تپد. رایحه پایه از برگ بنفشه، دانه تونکای تاهیتی و چوب سبک تشکیل شده است. هنری د مونکلین طراحی بطری را انجام داد که در اندازه‌های 50 و … عرضه می‌شود.",
+    "seasons": [
+      "summer",
+      "spring",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Prissana/Chetyre-63850.html",
+    "extractedAt": "2026-11-29T02:52:47.277Z",
+    "name": "Chetyre",
+    "brand": "Prissana",
+    "family": "Leather",
+    "gender": "women and men. <b>Chetyre</b> was launched in 2020. The nose behind this fragrance is Prin Lomros. The fragrance features Birch Tar, Russian Leather, Black Spruce, Balsam Fir, Oakmoss, Pine needles, Artemisia, Mushroom, Aldehydes, Nard Himalayan (Jatamansi), Clary Sage, Lavender, Galbanum, Vanilla, Musk, Orris Root, Mimosa, Rose, Palisander Rosewood, Ivy and Carrot Seeds",
+    "year": 2020,
+    "perfumer": "Prin Lomros",
+    "description": "\"Chetyre (4) is a 2004 Russian movie by Ilya Khrzhanovsky story about two men and a woman happened to meet in a bar. We learn from their conversations both the intriguing and banal details of their lives. But is anyone really telling the truth? From the meat market, to the president's drinking habit or the soviet cloning project, this allegory opposes different aspects of contemporary Russian society. In term of cinema, this movie could be considered as “Extreme cinema” a genre of movies that use violence, torture and sex of extreme nature. Extreme is in term of context and atmosphere. Ideas behind this perfume are my intention to capture the atmosphere and express the abstract form of 7th art into perfumery art. Each note represents each Mise-en-scene from the movie. And my dedications of love to this movie and to other independent cinema.\" - a note from the brand.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.63850.jpg",
+    "rating": 4.07,
+    "ratingVotes": 116,
+    "accords": [
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 88
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 85
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 52
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 42
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 42
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 34
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 34
+      }
+    ],
+    "fragranticaId": 63850,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Chetyre",
+    "brandFa": "Prissana",
+    "nameFa": "Chetyre",
+    "familyFa": "چرمی",
+    "genderFa": "women and men. <b>Chetyre</b> was launched in 2020. The nose behind this fragrance is Prin Lomros. The fragrance features Birch Tar, Russian Leather, Black Spruce, Balsam Fir, Oakmoss, Pine needles, Artemisia, Mushroom, Aldehydes, Nard Himalayan (Jatamansi), Clary Sage, Lavender, Galbanum, Vanilla, Musk, Orris Root, Mimosa, Rose, Palisander Rosewood, Ivy and Carrot Seeds",
+    "perfumerFa": "Prin Lomros",
+    "descriptionFa": "«چِتیره (4)» فیلمی روسی محصول سال 2004 به کارگردانی ایلیا خرزانوفسکی است که داستان دو مرد و یک زن را روایت می‌کند که اتفاقاً در یک بار با هم ملاقات می‌کنند. ما از طریق مکالمات آنها، هم جزئیات جذاب و هم جزئیات پیش‌پاافتاده زندگی‌شان را می‌فهمیم. اما آیا واقعاً کسی حقیقت را می‌گوید؟ این تمثیل از بازار گوشت گرفته تا عادت نوشیدن الکل رئیس‌جمهور یا پروژه شبیه‌سازی شوروی، با جنبه‌های مختلف جامعه معاصر روسیه مخالفت می‌کند. از نظر سینمایی، این فیلم می‌تواند در نظر گرفته شود",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
   }
 ]
