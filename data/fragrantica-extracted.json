@@ -187981,5 +187981,1110 @@
     ],
     "timeOfDay": "night",
     "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Villa-Erbatium/Hotel-Cotton-93587.html",
+    "extractedAt": "2026-11-29T00:41:06.900Z",
+    "name": "Hotel Cotton",
+    "brand": "Villa Erbatium",
+    "family": "Woody Floral Musk",
+    "gender": "women and men. <b>Hotel Cotton</b> was launched in 2024. The nose behind this fragrance is Ha Minseo Caterina. The fragrance features Cotton Flower, Musk, Black Amber, Mimosa, Floral Notes and Sandalwood",
+    "year": 2024,
+    "perfumer": "Ha Minseo Caterina",
+    "description": "Hotel Cotton by Villa Erbatium is a sheer floral scent with milky cotton nuances. This warm and powdery cotton scent evokes the feeling of being tucked into bed under the softest cotton sheets.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.93587.jpg",
+    "rating": 3.85,
+    "ratingVotes": 123,
+    "accords": [
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 100
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 71
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 41
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 39
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 35
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 30
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 16
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 15
+      }
+    ],
+    "fragranticaId": 93587,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Hotel Cotton",
+    "brandFa": "Villa Erbatium",
+    "nameFa": "Hotel Cotton",
+    "familyFa": "Woody Floral Musk",
+    "genderFa": "women and men. <b>Hotel Cotton</b> was launched in 2024. The nose behind this fragrance is Ha Minseo Caterina. The fragrance features Cotton Flower, Musk, Black Amber, Mimosa, Floral Notes and Sandalwood",
+    "perfumerFa": "Ha Minseo Caterina",
+    "descriptionFa": "Hotel Cotton از برند Villa Erbatium یک رایحه گل‌فام خالص با ظرافت‌های پنبه‌ای شیری است. این رایحه گرم و پودری پنبه، احساس خوابیدن در رختخواب زیر نرم‌ترین ملحفه‌های پنبه‌ای را تداعی می‌کند.",
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "زمستان",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Electimuss/Black-Caviar-61812.html",
+    "extractedAt": "2026-11-29T00:41:13.349Z",
+    "name": "Black Caviar",
+    "brand": "Electimuss",
+    "family": "Woody Aromatic",
+    "gender": "women and men",
+    "year": 2019,
+    "perfumer": "Marco Genovese",
+    "topNotes": [
+      "Caviar",
+      "Agarwood (Oud)",
+      "Cedar"
+    ],
+    "middleNotes": [
+      "Rosemary",
+      "Lavender",
+      "Sage"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Vetiver",
+      "Patchouli"
+    ],
+    "description": "\"An eternal luxury. With great flourish and a fanfare of flutes, drums and trumpets, Emperor Severus served caviar to the most revered guests in garlands of roses. Black Caviar captures salty sea air, with a fragrant sage and lavender heart, grounded with the powdery earthiness of vetiver and patchouli.\" - a note from the brand.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.61812.jpg",
+    "rating": 3.89,
+    "ratingVotes": 666,
+    "accords": [
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 86
+      },
+      {
+        "nameEn": "savory",
+        "nameFa": "خوشمزه",
+        "percent": 60
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 54
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 50
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 48
+      },
+      {
+        "nameEn": "nutty",
+        "nameFa": "آجیلی",
+        "percent": 47
+      },
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 40
+      }
+    ],
+    "fragranticaId": 61812,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Black Caviar",
+    "brandFa": "Electimuss",
+    "nameFa": "Black Caviar",
+    "familyFa": "چوبی معطر",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Marco Genovese",
+    "topNotesFa": [
+      "Caviar",
+      "Agarwood (Oud)",
+      "سرو"
+    ],
+    "middleNotesFa": [
+      "رزماری",
+      "اسطوخودوس",
+      "مریم‌گلی"
+    ],
+    "baseNotesFa": [
+      "خزه بلوط",
+      "وتیور",
+      "پچولی"
+    ],
+    "descriptionFa": "«یک تجمل ابدی. امپراتور سوروس با شکوه فراوان و نواختن فلوت، طبل و ترومپت، خاویار را در حلقه‌های گل رز به محترم‌ترین میهمانان خود عرضه می‌کرد. Black Caviar هوای شور دریا را با رایحه مریم‌گلی و اسطوخودوس در قلب خود به تصویر می‌کشد که با رایحه خاکی و پودری خس‌خس و نعناع هندی تکمیل می‌شود.» - یادداشتی از برند.",
+    "seasons": [
+      "autumn",
+      "winter",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "autumn",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "پاییز",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "پاییز",
+      "زمستان",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Estee-Lauder/Glimmer-137915.html",
+    "extractedAt": "2026-11-29T00:41:19.872Z",
+    "name": "Glimmer",
+    "brand": "Estée Lauder",
+    "family": "Oriental Floral",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Dominique Ropion, Anne Flipo and Jean-Marc Chaillan",
+    "topNotes": [
+      "Raspberry",
+      "Orange Blossom",
+      "Mandarin",
+      "Milk Mousse"
+    ],
+    "middleNotes": [
+      "Macarons",
+      "Rose",
+      "Cashmeran",
+      "Vanilla"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Patchouli",
+      "Tonka Bean",
+      "Sandalwood",
+      "Cedarwood"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.137915.jpg",
+    "rating": 3.63,
+    "ratingVotes": 291,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 50
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 49
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 46
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 45
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 44
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 38
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 36
+      }
+    ],
+    "fragranticaId": 137915,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Glimmer",
+    "brandFa": "Estée Lauder",
+    "nameFa": "Glimmer",
+    "familyFa": "Oriental Floral",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Dominique Ropion, Anne Flipo and Jean-Marc Chaillan",
+    "topNotesFa": [
+      "تمشک",
+      "گل پرتقال",
+      "Mandarin",
+      "Milk Mousse"
+    ],
+    "middleNotesFa": [
+      "Macarons",
+      "گل رز",
+      "کشماران",
+      "وانیل"
+    ],
+    "baseNotesFa": [
+      "کهربا",
+      "پچولی",
+      "لوبیا تونکا",
+      "چوب صندل",
+      "چوب سرو"
+    ],
+    "seasons": [
+      "spring",
+      "winter",
+      "summer",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "تابستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/La-Florentina/Agrumi-di-Boboli-119167.html",
+    "extractedAt": "2026-11-29T00:41:23.354Z",
+    "name": "Agrumi di Boboli",
+    "brand": "La Florentina",
+    "family": "Citrus",
+    "gender": "women and men. <b>Agrumi di Boboli</b> was launched during the 2020's. Top notes are Citruses, Orange, Apple, Pineapple, Eucalyptus, Aldehydes and Pine; middle notes are Jasmine, Ozonic notes, Lemongrass and Orange Blossom; base notes are Peach and Orange Blossom. The fragrance features Citruses, Jasmine and Orange Blossom",
+    "topNotes": [
+      "Citruses",
+      "Orange",
+      "Apple",
+      "Pineapple",
+      "Eucalyptus",
+      "Aldehydes",
+      "Pine"
+    ],
+    "middleNotes": [
+      "Jasmine",
+      "Ozonic notes",
+      "Lemongrass",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Peach",
+      "Orange Blossom"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.119167.jpg",
+    "rating": 4.71,
+    "ratingVotes": 14,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 50
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 43
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 41
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 30
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 29
+      },
+      {
+        "nameEn": "ozonic",
+        "nameFa": "اوزونی",
+        "percent": 27
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 21
+      }
+    ],
+    "fragranticaId": 119167,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Agrumi di Boboli",
+    "brandFa": "La Florentina",
+    "nameFa": "Agrumi di Boboli",
+    "familyFa": "Citrus",
+    "genderFa": "women and men. <b>Agrumi di Boboli</b> was launched during the 2020's. Top notes are Citruses, Orange, Apple, Pineapple, Eucalyptus, Aldehydes and Pine; middle notes are Jasmine, Ozonic notes, Lemongrass and Orange Blossom; base notes are Peach and Orange Blossom. The fragrance features Citruses, Jasmine and Orange Blossom",
+    "topNotesFa": [
+      "مرکبات",
+      "پرتقال",
+      "سیب",
+      "آناناس",
+      "اوکالیپتوس",
+      "آلدهیدها",
+      "کاج"
+    ],
+    "middleNotesFa": [
+      "یاسمن",
+      "Ozonic notes",
+      "Lemongrass",
+      "گل پرتقال"
+    ],
+    "baseNotesFa": [
+      "هلو",
+      "گل پرتقال"
+    ],
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Maison-Alhambra/Galatea-93812.html",
+    "extractedAt": "2026-11-29T00:41:27.596Z",
+    "name": "Galatea",
+    "brand": "Maison Alhambra",
+    "family": "Oriental",
+    "gender": "women and men",
+    "year": 2022,
+    "perfumer": null,
+    "topNotes": [
+      "Fruits",
+      "Mate",
+      "Green Notes",
+      "Cypress",
+      "Thyme"
+    ],
+    "middleNotes": [
+      "Rose",
+      "Orris",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Virginia Cedar",
+      "Vetiver",
+      "Amber",
+      "Vanilla"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.93812.jpg",
+    "rating": 3.92,
+    "ratingVotes": 383,
+    "accords": [
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 92
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 89
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 57
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 55
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 50
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 39
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 38
+      }
+    ],
+    "fragranticaId": 93812,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Galatea",
+    "brandFa": "Maison Alhambra",
+    "nameFa": "Galatea",
+    "familyFa": "شرقی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "Fruits",
+      "گل ماته",
+      "نت‌های سبز",
+      "سرو کوهی",
+      "پونه‌سان"
+    ],
+    "middleNotesFa": [
+      "گل رز",
+      "ریشه زنبق",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "چرم",
+      "Virginia Cedar",
+      "وتیور",
+      "کهربا",
+      "وانیل"
+    ],
+    "seasons": [
+      "winter",
+      "spring",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "زمستان",
+      "بهار",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Anatole-Lebreton/Bois-Lumiere-32057.html",
+    "extractedAt": "2026-11-29T00:41:31.639Z",
+    "name": "Bois Lumière",
+    "brand": "Anatole Lebreton",
+    "family": "Oriental Woody",
+    "gender": "women and men. <b>Bois Lumière</b> was launched in 2014. The nose behind this fragrance is Anatole Lebreton. The fragrance features Beeswax, Honey, Immortelle, Benzoin, Atlas Cedar, Balsam Fir, Carnation, Clary Sage, Juniper, Mandarin Orange and Rose",
+    "year": 2014,
+    "perfumer": "Anatole Lebreton",
+    "description": "Somewhere under a blazing sun, in a garrigue scene so dry it is ready to burst into flames, someone in love lazily sunbathes, warning their skin under the Mediterranean sun. Bois Lumière is a story of tanned bodies and landscapes ablaze, of dazzling light that makes you squint. It spreads on your skin like thick honey on a languorous wooden background. From the sea far away, a dry, hot breeze rises, a desert wind of Immortelle flower blowing on your dreamy skin for hours.</p> <p>Bois Lumière by Anatole Lebreton is an Oriental Woody fragrance for women and men. Bois Lumière was launched in 2014. The nose behind this fragrance is Anatole Lebreton. The fragrance features Corsican juniper, clary sage, mandarin orange, balsam fir, honey, rose, carnation, immortelle, beeswax, atlas cedar and benzoin.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.32057.jpg",
+    "rating": 3.77,
+    "ratingVotes": 328,
+    "accords": [
+      {
+        "nameEn": "honey",
+        "nameFa": "عسلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 71
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 55
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 55
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 54
+      },
+      {
+        "nameEn": "beeswax",
+        "nameFa": "beeswax",
+        "percent": 51
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 44
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 36
+      }
+    ],
+    "fragranticaId": 32057,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Bois Lumière",
+    "brandFa": "Anatole Lebreton",
+    "nameFa": "Bois Lumière",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "women and men. <b>Bois Lumière</b> was launched in 2014. The nose behind this fragrance is Anatole Lebreton. The fragrance features Beeswax, Honey, Immortelle, Benzoin, Atlas Cedar, Balsam Fir, Carnation, Clary Sage, Juniper, Mandarin Orange and Rose",
+    "perfumerFa": "Anatole Lebreton",
+    "descriptionFa": "جایی زیر آفتاب سوزان، در میان بوته‌زاری که آنقدر خشک است که انگار هر لحظه ممکن است شعله‌ور شود، فردی عاشق به آرامی آفتاب می‌گیرد و پوستش را زیر آفتاب مدیترانه گرم می‌کند. بویس لومیر داستانی است از بدن‌های برنزه و مناظر آتشین، از نوری خیره‌کننده که باعث می‌شود چشمانتان را ریز کنید. مانند عسل غلیظ روی پس‌زمینه‌ای چوبی و دل‌انگیز، روی پوست شما پخش می‌شود. از دریای دور، نسیمی خشک و گرم برمی‌خیزد، باد صحرایی گل همیشه بهار که بر شما می‌وزد.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Marc-Jacobs/Just-Perfect-139239.html",
+    "extractedAt": "2026-11-29T00:41:38.593Z",
+    "name": "Just Perfect",
+    "brand": "Marc Jacobs",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women. This is a new fragrance. <b>Just Perfect</b> was launched in 2026. The fragrance features Strawberry, Caramel and Vanilla",
+    "year": 2026,
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.139239.jpg",
+    "rating": 3.59,
+    "ratingVotes": 166,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 93
+      },
+      {
+        "nameEn": "caramel",
+        "nameFa": "کاراملی",
+        "percent": 64
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 45
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 14
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 13
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 5
+      }
+    ],
+    "fragranticaId": 139239,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Just Perfect",
+    "brandFa": "Marc Jacobs",
+    "nameFa": "Just Perfect",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "women. This is a new fragrance. <b>Just Perfect</b> was launched in 2026. The fragrance features Strawberry, Caramel and Vanilla",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Issey-Miyake/L-Eau-d-Issey-pour-Homme-Vetiver-79233.html",
+    "extractedAt": "2026-11-29T00:41:42.244Z",
+    "name": "L’Eau d’Issey pour Homme Vetiver",
+    "brand": "Issey Miyake",
+    "family": "Woody Aromatic",
+    "gender": "men. <b>L’Eau d’Issey pour Homme Vetiver</b> was launched in 2023. The nose behind this fragrance is Marie Salamagne. The fragrance features Haitian Vetiver, Ginger, Watery Notes and Clary Sage",
+    "year": 2023,
+    "perfumer": "Marie Salamagne",
+    "description": "The woody notes of powerful vetiver, lifted by spicy ginger and warm sage. A streamlined formula composed only of essentials, like an ode to the elements, which triggers an instant addiction. In this new Eau de toilette Intense, vetiver root exudes its woody generosity.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.79233.jpg",
+    "rating": 4.13,
+    "ratingVotes": 1090,
+    "accords": [
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 58
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 57
+      },
+      {
+        "nameEn": "aquatic",
+        "nameFa": "آبی",
+        "percent": 54
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 50
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 49
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 29
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 16
+      }
+    ],
+    "fragranticaId": 79233,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "L’Eau d’Issey pour Homme Vetiver",
+    "brandFa": "Issey Miyake",
+    "nameFa": "L’Eau d’Issey pour Homme Vetiver",
+    "familyFa": "چوبی معطر",
+    "genderFa": "men. <b>L’Eau d’Issey pour Homme Vetiver</b> was launched in 2023. The nose behind this fragrance is Marie Salamagne. The fragrance features Haitian Vetiver, Ginger, Watery Notes and Clary Sage",
+    "perfumerFa": "Marie Salamagne",
+    "descriptionFa": "نت‌های چوبی وتیور قدرتمند، که با زنجبیل تند و مریم‌گلی گرم تقویت شده‌اند. فرمول ساده‌ای که فقط از عناصر ضروری تشکیل شده است، مانند سرودی در ستایش عناصر، که بلافاصله باعث اعتیاد می‌شود. در این ادوتویلت اینتنس جدید، ریشه وتیور سخاوت چوبی خود را به نمایش می‌گذارد.",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Victoria-s-Secret/Tease-Eau-de-Parfum-2020-64012.html",
+    "extractedAt": "2026-11-29T00:41:48.477Z",
+    "name": "Tease Eau de Parfum 2020",
+    "brand": "Victoria's Secret",
+    "family": "Floral",
+    "gender": "women. <b>Tease Eau de Parfum 2020</b> was launched in 2020. The fragrance features Black Vanilla Husk, Pear and Gardenia",
+    "year": 2020,
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64012.jpg",
+    "rating": 4.24,
+    "ratingVotes": 810,
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 85
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 68
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 66
+      },
+      {
+        "nameEn": "aquatic",
+        "nameFa": "آبی",
+        "percent": 36
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 34
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 30
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 27
+      }
+    ],
+    "fragranticaId": 64012,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Eau de Parfum",
+    "baseName": "Tease 2020",
+    "brandFa": "Victoria's Secret",
+    "nameFa": "Tease Eau de Parfum 2020",
+    "concentrationFa": "ادو پرفیوم",
+    "familyFa": "گلی",
+    "genderFa": "women. <b>Tease Eau de Parfum 2020</b> was launched in 2020. The fragrance features Black Vanilla Husk, Pear and Gardenia",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Noyz/Rinse-Cycle-129059.html",
+    "extractedAt": "2026-11-29T00:41:52.459Z",
+    "name": "Rinse Cycle",
+    "brand": "Noyz",
+    "family": "Floral Woody Musk",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Jérôme Epinette",
+    "topNotes": [
+      "Guava",
+      "Lemon",
+      "Pear"
+    ],
+    "middleNotes": [
+      "Musk",
+      "Water Lily",
+      "Cherry Blossom"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Sandalwood",
+      "Vanilla Bean"
+    ],
+    "description": "Rinse Cycle by NOYZ is a gender-neutral fragrance released in 2026. Built around the idea of a fresh reset, it opens with guava, pear, and lemon, moves into a floral heart of cherry blossom, musk flower, and pink waterlily, and settles into liquid musk, sandalwood, and vanilla bean. The scent centers on a clean, soft musk profile with fruity brightness, airy florals, and a smooth, lightly warm base.</p> <p>\"Clean and fresh, made new. The new cycle begins with juicy guava and crisp pear for a just-rinsed brightness. Musk Flower flows in, bringing a clean, creamy floral that renews. Sandalwood settles in with warm depth. Rinse Cycle is your reminder that the mess never gets the last word. Eventually, the chaos clears.The noise settles. And you’re left with exactly what’s meant to stay.\"",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.129059.jpg",
+    "rating": 4.08,
+    "ratingVotes": 313,
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 90
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 73
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 70
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 51
+      },
+      {
+        "nameEn": "tropical",
+        "nameFa": "استوایی",
+        "percent": 47
+      },
+      {
+        "nameEn": "aquatic",
+        "nameFa": "آبی",
+        "percent": 45
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 39
+      }
+    ],
+    "fragranticaId": 129059,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Rinse Cycle",
+    "brandFa": "Noyz",
+    "nameFa": "Rinse Cycle",
+    "familyFa": "Floral Woody Musk",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Jérôme Epinette",
+    "topNotesFa": [
+      "گواوا",
+      "لیمو",
+      "گلابی"
+    ],
+    "middleNotesFa": [
+      "موش",
+      "گل نیلوفر",
+      "Cherry Blossom"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "چوب صندل",
+      "Vanilla Bean"
+    ],
+    "descriptionFa": "Rinse Cycle از برند NOYZ یک عطر بدون جنسیت است که در سال 2026 عرضه شد. این عطر که بر اساس ایده یک شروع تازه ساخته شده است، با رایحه گواوا، گلابی و لیمو آغاز می‌شود، سپس به رایحه میانی گل‌آگین شامل شکوفه گیلاس، گل مشک و نیلوفر آبی صورتی می‌رسد و در نهایت با رایحه مشک مایع، چوب صندل و دانه‌های وانیل تثبیت می‌شود. این رایحه بر پایه یک پروفایل مشک تمیز و ملایم با طراوت میوه‌ای، رایحه‌های گل سبک و یک پایه ملایم و کمی گرم متمرکز است.</p> <p>«تمیز و تازه، مثل نو. چرخه جدید.»",
+    "seasons": [
+      "summer",
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Paris-Hilton/Iconic-105035.html",
+    "extractedAt": "2026-11-29T00:41:59.418Z",
+    "name": "Iconic",
+    "brand": "Paris Hilton",
+    "family": "Floral Fruity",
+    "gender": "women",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Peach",
+      "Pear Blossom",
+      "Raspberry"
+    ],
+    "middleNotes": [
+      "Peony",
+      "Magnolia",
+      "Lily of the Valley"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Sandalwood",
+      "Amber"
+    ],
+    "description": "Iconic by Paris Hilton is a floral-fruity fragrance that captures the essence of Paris Hilton's signature glamour and style. This scent opens with bright, fresh fruity notes of pear blossom, raspberry, and peach nectar, followed by a floral heart of peony, lily of the valley, and magnolia. The composition settles into a warm, sensual base of sandalwood, amber, and musk.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.105035.jpg",
+    "rating": 3.64,
+    "ratingVotes": 184,
+    "accords": [
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 72
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 56
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 39
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 39
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 37
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 33
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 15
+      }
+    ],
+    "fragranticaId": 105035,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Iconic",
+    "brandFa": "Paris Hilton",
+    "nameFa": "Iconic",
+    "familyFa": "گلی میوه‌ای",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "هلو",
+      "Pear Blossom",
+      "تمشک"
+    ],
+    "middleNotesFa": [
+      "گل داوودی",
+      "ماگنولیا",
+      "لاله سفید"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "چوب صندل",
+      "کهربا"
+    ],
+    "descriptionFa": "Iconic از برند Paris Hilton یک عطر گل‌میوه ای است که ماهیت جذابیت و سبک خاص Paris Hilton را در خود جای داده است. این عطر با نت‌های میوه‌ای درخشان و تازه گل گلابی، تمشک و شهد هلو آغاز می‌شود و سپس به قلب گل‌آگین شامل گل صدتومانی، گل برف و مگنولیا می‌رسد. این ترکیب در یک رایحه پایه گرم و شهوانی از چوب صندل، عنبر و مشک تثبیت می‌شود.",
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
   }
 ]
