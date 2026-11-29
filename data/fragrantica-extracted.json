@@ -200132,5 +200132,2015 @@
     ],
     "timeOfDay": "day",
     "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/L-Aromatica-Perfume/Mirasol-149002.html",
+    "extractedAt": "2026-11-29T09:44:24.083Z",
+    "name": "Mirasol",
+    "brand": "L'Aromatica Perfume",
+    "family": null,
+    "gender": "women and men. This is a new fragrance. <b>Mirasol</b> was launched in 2026. The fragrance features Tiare Flower, Solar Notes, Ozonic notes, Cacao Butter and Skin",
+    "year": 2026,
+    "description": "Mirasol by L'Aromatica Perfume is a unisex fragrance launched in 2026, featuring cocoa butter, tiare flower, pastry, skin, solar notes and ozonic notes.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149002.jpg",
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "ozonic",
+        "nameFa": "اوزونی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aldehydic",
+        "nameFa": "آلدهیدی",
+        "percent": 50
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 30
+      },
+      {
+        "nameEn": "mineral",
+        "nameFa": "معدنی",
+        "percent": 30
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 30
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 25
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 20
+      }
+    ],
+    "fragranticaId": 149002,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Mirasol",
+    "brandFa": "L'Aromatica Perfume",
+    "nameFa": "Mirasol",
+    "genderFa": "women and men. This is a new fragrance. <b>Mirasol</b> was launched in 2026. The fragrance features Tiare Flower, Solar Notes, Ozonic notes, Cacao Butter and Skin",
+    "descriptionFa": "Mirasol از برند L'Aromatica Perfume یک عطر یونیسکس است که در سال 2026 عرضه شد و دارای رایحه‌های کره کاکائو، گل تیا‌ره، شیرینی، پوست، نت‌های آفتابی و نت‌های اوزونی است.",
+    "seasons": [
+      "summer",
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Dar-Al-Misk/Valenza-149001.html",
+    "extractedAt": "2026-11-29T09:44:29.832Z",
+    "name": "Valenza",
+    "brand": "Dar Al-Misk",
+    "family": "Oriental Floral",
+    "gender": "women",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Bourbon Vanilla",
+      "Amber"
+    ],
+    "middleNotes": [
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Benzoin"
+    ],
+    "description": "Valenza by Dar Al-Misk is an Oriental Floral fragrance for women, launched in 2026. Bourbon vanilla and amber open the composition, followed by a heart of jasmine and a base of benzoin.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149001.jpg",
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 67
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 50
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 25
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 23
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 17
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 13
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 10
+      }
+    ],
+    "fragranticaId": 149001,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Valenza",
+    "brandFa": "Dar Al-Misk",
+    "nameFa": "Valenza",
+    "familyFa": "Oriental Floral",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "وانیل بوربن",
+      "کهربا"
+    ],
+    "middleNotesFa": [
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "بنزوئین"
+    ],
+    "descriptionFa": "Valenza از برند Dar Al-Misk یک عطر شرقی-گلی برای بانوان است که در سال 2026 عرضه شد. وانیل بوربون و عنبر رایحه را آغاز می‌کنند، سپس رایحه میانی یاس و رایحه پایه بنزوئین حس می‌شوند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Dar-Al-Misk/Eskandar-Le-Parfum-149000.html",
+    "extractedAt": "2026-11-29T09:44:35.464Z",
+    "name": "Eskandar Le Parfum",
+    "brand": "Dar Al-Misk",
+    "family": "Oriental Woody",
+    "gender": "men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Geranium"
+    ],
+    "middleNotes": [
+      "Tonka Bean"
+    ],
+    "baseNotes": [
+      "Sandalwood"
+    ],
+    "description": "Eskandar Le Parfum by Dar Al-Misk is an Oriental Woody fragrance for men, launched in 2025. It opens with geranium, followed by tonka bean over a sandalwood base.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149000.jpg",
+    "accords": [
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 83
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 83
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 71
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 58
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 42
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 42
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 42
+      }
+    ],
+    "fragranticaId": 149000,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Parfum",
+    "baseName": "Eskandar Le",
+    "brandFa": "Dar Al-Misk",
+    "nameFa": "Eskandar Le Parfum",
+    "concentrationFa": "پرفیوم",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه",
+    "topNotesFa": [
+      "گل جعفری"
+    ],
+    "middleNotesFa": [
+      "لوبیا تونکا"
+    ],
+    "baseNotesFa": [
+      "چوب صندل"
+    ],
+    "descriptionFa": "Eskandar Le Parfum از برند دار المسک یک عطر شرقی چوبی برای آقایان است که در سال ۲۰۲۵ عرضه شد. با رایحه گل شمعدانی آغاز می‌شود، سپس رایحه دانه‌ی تونکا بر پایه رایحه چوب صندل ظاهر می‌شود.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Dar-Al-Misk/Inviteus-148999.html",
+    "extractedAt": "2026-11-29T09:44:40.408Z",
+    "name": "Inviteus",
+    "brand": "Dar Al-Misk",
+    "family": "Woody Aquatic",
+    "gender": "men",
+    "year": 2024,
+    "perfumer": null,
+    "topNotes": [
+      "Sea Notes",
+      "Grapefruit",
+      "Mandarin Orange"
+    ],
+    "middleNotes": [
+      "Bay Leaf",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Ambergris",
+      "Guaiac Wood",
+      "Oakmoss",
+      "Patchouli"
+    ],
+    "description": "Inviteus by Dar Al Misk is a woody aquatic fragrance for men, launched in 2024. It opens with sea notes, grapefruit and mandarin orange, followed by bay leaf and jasmine over a base of ambergris, guaiac wood, oakmoss and patchouli.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148999.jpg",
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 95
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 60
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 60
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 55
+      },
+      {
+        "nameEn": "marine",
+        "nameFa": "دریایی",
+        "percent": 52
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 50
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 50
+      }
+    ],
+    "fragranticaId": 148999,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Inviteus",
+    "brandFa": "Dar Al-Misk",
+    "nameFa": "Inviteus",
+    "familyFa": "Woody Aquatic",
+    "genderFa": "مردانه",
+    "topNotesFa": [
+      "Sea Notes",
+      "گریپ‌فروت",
+      "نارنگی"
+    ],
+    "middleNotesFa": [
+      "برگ غار",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "کهربا خاکستری",
+      "چوب گوئیک",
+      "خزه بلوط",
+      "پچولی"
+    ],
+    "descriptionFa": "Inviteus از برند Dar Al Misk یک عطر چوبی-آبی برای آقایان است که در سال 2024 عرضه شد. این عطر با رایحه‌های دریایی، گریپ‌فروت و نارنگی ماندارین آغاز می‌شود، سپس رایحه‌های برگ بو و یاس بر روی پایه‌ای از عنبر، چوب گایاک، خزه بلوط و نعناع هندی قرار می‌گیرند.",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Dar-Al-Misk/Perfect-Girl-Splash-148998.html",
+    "extractedAt": "2026-11-29T09:44:46.738Z",
+    "name": "Perfect Girl Splash",
+    "brand": "Dar Al-Misk",
+    "family": "Oriental Floral",
+    "gender": "women",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Bergamot",
+      "Mandarin Orange"
+    ],
+    "middleNotes": [
+      "Ylang-Ylang",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Patchouli"
+    ],
+    "description": "Perfect Girl Splash by Dar Al-Misk is an Oriental Floral fragrance for women, launched in 2026. It opens with bergamot and mandarin orange, followed by a heart of ylang-ylang and rose, over a base of vanilla and patchouli.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148998.jpg",
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 54
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 49
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 49
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 49
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 49
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 39
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 27
+      }
+    ],
+    "fragranticaId": 148998,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Perfect Girl Splash",
+    "brandFa": "Dar Al-Misk",
+    "nameFa": "Perfect Girl Splash",
+    "familyFa": "Oriental Floral",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "برگاموت",
+      "نارنگی"
+    ],
+    "middleNotesFa": [
+      "ایلنگ‌ایلنگ",
+      "گل رز"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "پچولی"
+    ],
+    "descriptionFa": "Perfect Girl Splash از برند دارالمسک یک عطر شرقی-گلی برای خانم‌ها است که در سال 2026 عرضه شد. این عطر با رایحه ترنج و نارنگی ماندارین آغاز می‌شود، سپس رایحه میانی یلانگ-یلانگ و گل رز را ارائه می‌دهد و در نهایت با رایحه پایه وانیل و نعناع هندی به پایان می‌رسد.",
+    "seasons": [
+      "spring",
+      "winter",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Dar-Al-Misk/Tala-148997.html",
+    "extractedAt": "2026-11-29T09:44:52.020Z",
+    "name": "Tala",
+    "brand": "Dar Al-Misk",
+    "family": "Floral",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Linden Blossom",
+      "Jasmine Sambac",
+      "Broom"
+    ],
+    "middleNotes": [
+      "Orange Blossom",
+      "Heliotrope",
+      "Vetiver"
+    ],
+    "baseNotes": [
+      "Ambrofix™",
+      "Georgywood"
+    ],
+    "description": "Tala by Dar Al Misk is a unisex Floral Woody Musk fragrance launched in 2026. It opens with linden blossom, jasmine sambac and broom, followed by orange blossom, heliotrope and vetiver, over a base of Ambrofix and Georgywood.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148997.jpg",
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 95
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 70
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 50
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 39
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 35
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 35
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 35
+      }
+    ],
+    "fragranticaId": 148997,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Tala",
+    "brandFa": "Dar Al-Misk",
+    "nameFa": "Tala",
+    "familyFa": "گلی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "Linden Blossom",
+      "Jasmine Sambac",
+      "گل ریسک"
+    ],
+    "middleNotesFa": [
+      "گل پرتقال",
+      "گل هلیوتروپ",
+      "وتیور"
+    ],
+    "baseNotesFa": [
+      "Ambrofix™",
+      "Georgywood"
+    ],
+    "descriptionFa": "Tala از برند Dar Al Misk یک عطر یونیسکس با رایحه گل، چوب و مشک است که در سال 2026 عرضه شد. این عطر با رایحه گل درخت آهک، یاس سامباک و جارو شروع می‌شود، سپس رایحه گل پرتقال، هلیوتروپ و وتیور به مشام می‌رسد و در نهایت رایحه پایه آن شامل آمبروفیکس و جورجی‌وود است.",
+    "seasons": [
+      "spring",
+      "autumn",
+      "summer",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "تابستان",
+      "زمستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Dar-Al-Misk/All-In-Me-Go-Her-148996.html",
+    "extractedAt": "2026-11-29T09:44:58.080Z",
+    "name": "All In Me Go Her",
+    "brand": "Dar Al-Misk",
+    "family": "Oriental Floral",
+    "gender": "women",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Jasmine Sambac"
+    ],
+    "middleNotes": [
+      "Cashmeran"
+    ],
+    "baseNotes": [
+      "White Amber"
+    ],
+    "description": "All In Me Go Her by Dar Al-Misk is an Oriental Woody fragrance for women, launched in 2025. It opens with jasmine sambac, followed by a heart of cashmeran and a base of white amber.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148996.jpg",
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 71
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 57
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 54
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 50
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 18
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 14
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 7
+      }
+    ],
+    "fragranticaId": 148996,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "All In Me Go Her",
+    "brandFa": "Dar Al-Misk",
+    "nameFa": "All In Me Go Her",
+    "familyFa": "Oriental Floral",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "Jasmine Sambac"
+    ],
+    "middleNotesFa": [
+      "کشماران"
+    ],
+    "baseNotesFa": [
+      "کهربا سفید"
+    ],
+    "descriptionFa": "All In Me Go Her از برند دار المسک یک عطر شرقی چوبی برای خانم‌ها است که در سال 2025 عرضه شد. این عطر با رایحه یاس سامباک آغاز می‌شود، سپس رایحه میانی کاشمران و رایحه پایه کهربای سفید را در بر می‌گیرد.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Dar-Al-Misk/Treasure-in-the-Night-Rose-148995.html",
+    "extractedAt": "2026-11-29T09:45:03.276Z",
+    "name": "Treasure in the Night Rose",
+    "brand": "Dar Al-Misk",
+    "family": "Floral Fruity",
+    "gender": "women",
+    "year": 2021,
+    "perfumer": null,
+    "topNotes": [
+      "Raspberry",
+      "Rose"
+    ],
+    "middleNotes": [
+      "Black Currant",
+      "Pink Pepper",
+      "Peony",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Musk",
+      "Cedarwood"
+    ],
+    "description": "Treasure in the Night Rose by Dar Al-Misk is a floral woody musk fragrance for women, launched in 2021. It opens with raspberry and rose, followed by black currant, pink pepper, peony and jasmine, over a base of vanilla, musk and cedarwood.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148995.jpg",
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 90
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 88
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 65
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 65
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 63
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 58
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 50
+      }
+    ],
+    "fragranticaId": 148995,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Treasure in the Night Rose",
+    "brandFa": "Dar Al-Misk",
+    "nameFa": "Treasure in the Night Rose",
+    "familyFa": "گلی میوه‌ای",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "تمشک",
+      "گل رز"
+    ],
+    "middleNotesFa": [
+      "توت سیاه",
+      "فلفل صورتی",
+      "گل داوودی",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "موش",
+      "چوب سرو"
+    ],
+    "descriptionFa": "Treasure in the Night Rose از برند دارالمسک یک عطر مشک‌دار گلی و چوبی برای خانم‌ها است که در سال 2021 عرضه شد. این عطر با رایحه تمشک و گل رز آغاز می‌شود، سپس رایحه انگور فرنگی سیاه، فلفل صورتی، گل صدتومانی و یاس به مشام می‌رسد و در نهایت رایحه پایه وانیل، مشک و چوب سدر حس می‌شود.",
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Dar-Al-Misk/Rose-Vanline-148994.html",
+    "extractedAt": "2026-11-29T09:45:08.777Z",
+    "name": "Rose Vanline",
+    "brand": "Dar Al-Misk",
+    "family": "Floral Woody Musk",
+    "gender": "women and men",
+    "year": 2021,
+    "perfumer": null,
+    "topNotes": [
+      "Lemon"
+    ],
+    "middleNotes": [
+      "Turkish Rose"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "White Musk",
+      "Cedarwood"
+    ],
+    "description": "Rose Vanline by Dar Al-Misk is a unisex floral gourmand fragrance launched in 2021. Calabrian lemon opens the composition, followed by Turkish rose and Turkish delight over a base of vanilla, white musk and cedarwood.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148994.jpg",
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 95
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 95
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 95
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 95
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 95
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 38
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 29
+      }
+    ],
+    "fragranticaId": 148994,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Rose Vanline",
+    "brandFa": "Dar Al-Misk",
+    "nameFa": "Rose Vanline",
+    "familyFa": "Floral Woody Musk",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "لیمو"
+    ],
+    "middleNotesFa": [
+      "گل رز ترکی"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "موش سفید",
+      "چوب سرو"
+    ],
+    "descriptionFa": "Rose Vanline از برند دارالمسک یک عطر یونیسکس گلی گورماند است که در سال 2021 عرضه شد. ترکیب رایحه با لیمو کالابریایی آغاز می‌شود، سپس گل رز ترکی و لوکوم ترکی بر پایه‌ای از وانیل، مشک سفید و چوب سدر قرار می‌گیرند.",
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "زمستان",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Dar-Al-Misk/YES-148993.html",
+    "extractedAt": "2026-11-29T09:45:14.018Z",
+    "name": "YES",
+    "brand": "Dar Al-Misk",
+    "family": "Woody Aromatic",
+    "gender": "men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Apple",
+      "Ginger",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Sage",
+      "Juniper Berries",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Cedarwood",
+      "Amberwood",
+      "Tonka Bean",
+      "Vetiver",
+      "Frankincense"
+    ],
+    "description": "YES by Dar Al-Misk is an aromatic fougere fragrance for men, launched in 2026. It opens with apple, ginger and bergamot, followed by sage, juniper berries and geranium, over a base of amberwood, tonka bean, cedarwood, vetiver and frankincense.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148993.jpg",
+    "accords": [
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 88
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 80
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 60
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 30
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 29
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 25
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 24
+      }
+    ],
+    "fragranticaId": 148993,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "YES",
+    "brandFa": "Dar Al-Misk",
+    "nameFa": "YES",
+    "familyFa": "چوبی معطر",
+    "genderFa": "مردانه",
+    "topNotesFa": [
+      "سیب",
+      "زنجبیل",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "مریم‌گلی",
+      "زغالک عرعر",
+      "گل جعفری"
+    ],
+    "baseNotesFa": [
+      "چوب سرو",
+      "چوب کهربایی",
+      "لوبیا تونکا",
+      "وتیور",
+      "کندر"
+    ],
+    "descriptionFa": "YES از برند Dar Al-Misk یک عطر آروماتیک فوژر برای آقایان است که در سال 2026 عرضه شد. این عطر با رایحه سیب، زنجبیل و ترنج آغاز می‌شود، سپس مریم‌گلی، دانه‌های عرعر و شمعدانی به مشام می‌رسند و در نهایت رایحه پایه شامل چوب عنبر، دانه‌های تونکا، چوب سدر، خس‌خس و کندر است.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Serge-Lutens/Chergui-2762.html",
+    "extractedAt": "2026-11-29T09:45:19.697Z",
+    "name": "Chergui",
+    "brand": "Serge Lutens",
+    "family": "Oriental Spicy",
+    "gender": "women and men. <b>Chergui</b> was launched in 2001. The nose behind this fragrance is Christopher Sheldrake. The fragrance features Tobacco Leaf, Honey, Amber, Hay, Incense, Sandalwood, Iris, Musk and Rose",
+    "year": 2001,
+    "perfumer": "Christopher She",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.2762.jpg",
+    "rating": 4.22,
+    "ratingVotes": 13042,
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 85
+      },
+      {
+        "nameEn": "tobacco",
+        "nameFa": "تنباکویی",
+        "percent": 79
+      },
+      {
+        "nameEn": "honey",
+        "nameFa": "عسلی",
+        "percent": 77
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 60
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 48
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 44
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 37
+      }
+    ],
+    "fragranticaId": 2762,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Chergui",
+    "brandFa": "سرژ لوتنس",
+    "nameFa": "Chergui",
+    "familyFa": "شرقی ادویه‌ای",
+    "genderFa": "women and men. <b>Chergui</b> was launched in 2001. The nose behind this fragrance is Christopher Sheldrake. The fragrance features Tobacco Leaf, Honey, Amber, Hay, Incense, Sandalwood, Iris, Musk and Rose",
+    "perfumerFa": "Christopher She",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Jeanne-Arthes/Tea-Time-a-Paris-Chou-a-la-creme-117809.html",
+    "extractedAt": "2026-11-29T09:45:24.772Z",
+    "name": "Tea Time à Paris Chou à la crème",
+    "brand": "Jeanne Arthes",
+    "family": "Oriental Vanilla",
+    "gender": "women",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Caramel",
+      "Vanilla",
+      "Orchid"
+    ],
+    "middleNotes": [
+      "Brown sugar",
+      "White Wood",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Tonka Bean",
+      "Musk"
+    ],
+    "description": "Chou à la crème by Jeanne Arthes is an Eau de Parfum for women introduced in 2025 within the Tea Time à Paris collection. The composition leans gourmand, opening with caramel, vanilla, and orchid, moving to a heart of brown sugar, jasmine, and white wood, and settling into a soft base of tonka bean, musk, and vanilla. Its profile suggests a pastry-like character balanced by floral and woody nuances.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.117809.jpg",
+    "rating": 4,
+    "ratingVotes": 56,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 98
+      },
+      {
+        "nameEn": "caramel",
+        "nameFa": "کاراملی",
+        "percent": 86
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 42
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 23
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 22
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 22
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 19
+      }
+    ],
+    "fragranticaId": 117809,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Tea Time à Paris Chou à la crème",
+    "brandFa": "Jeanne Arthes",
+    "nameFa": "Tea Time à Paris Chou à la crème",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "کارامل",
+      "وانیل",
+      "Orchid"
+    ],
+    "middleNotesFa": [
+      "Brown sugar",
+      "White Wood",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "لوبیا تونکا",
+      "موش"
+    ],
+    "descriptionFa": "Chou à la crème از برند Jeanne Arthes یک ادو پرفیوم زنانه است که در سال 2025 در مجموعه Tea Time à Paris عرضه شد. این ترکیب به سمت رایحه‌های شیرین متمایل است و با کارامل، وانیل و ارکیده آغاز می‌شود، سپس به نت‌های میانی شامل شکر قهوه‌ای، یاسمن و چوب سفید می‌رسد و در نهایت در نت‌های پایه ملایم شامل دانه‌ی تونکا، مشک و وانیل تثبیت می‌شود. مشخصات آن حاکی از رایحه‌ای شبیه به شیرینی است که با ظرافت‌های گل‌فام و چوبی متعادل شده است.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Penhaligon-s/Gardenia-8313.html",
+    "extractedAt": "2026-11-29T09:45:31.000Z",
+    "name": "Gardenia",
+    "brand": "Penhaligon's",
+    "family": "Floral",
+    "gender": "women",
+    "year": 1976,
+    "perfumer": null,
+    "topNotes": [
+      "Green Notes",
+      "Magnolia",
+      "Hyacinth",
+      "Rhuburb",
+      "Bergamot",
+      "Violet"
+    ],
+    "middleNotes": [
+      "Gardenia",
+      "Tuberose",
+      "Lily-of-the-Valley",
+      "Jasmine",
+      "Orange Blossom",
+      "Ylang-Ylang",
+      "Rose",
+      "Cinnamon",
+      "Cloves"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Vanilla",
+      "Benzoin",
+      "Sandalwood"
+    ],
+    "description": "Gardenia is an English perfume made from the finest ingredients and first launched in 1976. It features the notes of gardenia, tuberose, jasmine, ylang-ylang, spice and vanilla. Additional notes are: violet, rhubarb, bergamot, hyacinth, magnolia, green leaves, rose, orange blossom, clove, cinnamon, lily of the valley, benzoin, sandalwood and musk.</p> <p>it is available as 100 ml EDT.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.8313.jpg",
+    "rating": 4.06,
+    "ratingVotes": 565,
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 42
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 32
+      },
+      {
+        "nameEn": "tuberose",
+        "nameFa": "گل شیپوری",
+        "percent": 25
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 19
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 17
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 17
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 12
+      }
+    ],
+    "fragranticaId": 8313,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Gardenia",
+    "brandFa": "پنهالیگونز",
+    "nameFa": "Gardenia",
+    "familyFa": "گلی",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "نت‌های سبز",
+      "ماگنولیا",
+      "هیاسینت",
+      "Rhuburb",
+      "برگاموت",
+      "بنفشه"
+    ],
+    "middleNotesFa": [
+      "گاردنیا",
+      "گل شیپور",
+      "Lily-of-the-Valley",
+      "یاسمن",
+      "گل پرتقال",
+      "ایلنگ‌ایلنگ",
+      "گل رز",
+      "دارچین",
+      "Cloves"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "وانیل",
+      "بنزوئین",
+      "چوب صندل"
+    ],
+    "descriptionFa": "Gardenia یک عطر انگلیسی است که از بهترین مواد اولیه ساخته شده و برای اولین بار در سال 1976 عرضه شد. این عطر دارای رایحه‌های گاردنیا، گل مریم، یاس، یلانگ‌یلانگ، ادویه و وانیل است. نت‌های دیگر عبارتند از: بنفشه، ریواس، ترنج، سنبل، ماگنولیا، برگ سبز، گل رز، شکوفه پرتقال، میخک، دارچین، گل برف، بنزوئین، چوب صندل و مشک.</p> <p>این عطر به صورت EDT در حجم 100 میلی‌لیتر عرضه می‌شود.",
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Initio-Parfums-Prives/Addictive-Vibration-38666.html",
+    "extractedAt": "2026-11-29T09:45:37.769Z",
+    "name": "Addictive Vibration",
+    "brand": "Initio Parfums Prives",
+    "family": "Floral",
+    "gender": "women and men. <b>Addictive Vibration</b> was launched in 2016. Addictive Vibration was created by Pierre-Constantin Guéros and Maurice Roucel. The fragrance features Honey, Apple Blossom, Orange Blossom, Musk and Vanilla Orchid",
+    "year": 2016,
+    "perfumer": "Pierre-Constantin Guéros and Maurice",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.38666.jpg",
+    "rating": 4,
+    "ratingVotes": 1883,
+    "accords": [
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "honey",
+        "nameFa": "عسلی",
+        "percent": 78
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 70
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 44
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 36
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 33
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 22
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 22
+      }
+    ],
+    "fragranticaId": 38666,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Addictive Vibration",
+    "brandFa": "Initio Parfums Prives",
+    "nameFa": "Addictive Vibration",
+    "familyFa": "گلی",
+    "genderFa": "women and men. <b>Addictive Vibration</b> was launched in 2016. Addictive Vibration was created by Pierre-Constantin Guéros and Maurice Roucel. The fragrance features Honey, Apple Blossom, Orange Blossom, Musk and Vanilla Orchid",
+    "perfumerFa": "Pierre-Constantin Guéros and Maurice",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Musk-Mood-74235.html",
+    "extractedAt": "2026-11-29T09:45:41.643Z",
+    "name": "Musk Mood",
+    "brand": "Lattafa Perfumes",
+    "family": null,
+    "gender": "women and men. Top notes are Citruses and Fruits; middle notes are White Musk, Floral Notes and Vanilla; base notes are White Musk and Sandalwood",
+    "topNotes": [
+      "Citruses",
+      "Fruits"
+    ],
+    "middleNotes": [
+      "White Musk",
+      "Floral Notes",
+      "Vanilla"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Sandalwood"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.74235.jpg",
+    "rating": 3.69,
+    "ratingVotes": 870,
+    "accords": [
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 100
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 77
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 42
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 38
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 28
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 26
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 24
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 17
+      }
+    ],
+    "fragranticaId": 74235,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Musk Mood",
+    "brandFa": "Lattafa Perfumes",
+    "nameFa": "Musk Mood",
+    "genderFa": "women and men. Top notes are Citruses and Fruits; middle notes are White Musk, Floral Notes and Vanilla; base notes are White Musk and Sandalwood",
+    "topNotesFa": [
+      "مرکبات",
+      "Fruits"
+    ],
+    "middleNotesFa": [
+      "موش سفید",
+      "Floral Notes",
+      "وانیل"
+    ],
+    "baseNotesFa": [
+      "موش سفید",
+      "چوب صندل"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "زمستان",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Serge-Lutens/Ecrin-de-Fumee-79576.html",
+    "extractedAt": "2026-11-29T09:45:45.055Z",
+    "name": "Écrin de Fumée",
+    "brand": "Serge Lutens",
+    "family": "Woody Spicy",
+    "gender": "women and men. <b>Écrin de Fumée</b> was launched in 2023. The fragrance features Cacao, Rum, Smoke, Tobacco and Woody Notes",
+    "year": 2023,
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.79576.jpg",
+    "rating": 4.15,
+    "ratingVotes": 1999,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "cacao",
+        "nameFa": "cacao",
+        "percent": 87
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 76
+      },
+      {
+        "nameEn": "tobacco",
+        "nameFa": "تنباکویی",
+        "percent": 73
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 69
+      },
+      {
+        "nameEn": "rum",
+        "nameFa": "rum",
+        "percent": 66
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 62
+      },
+      {
+        "nameEn": "whiskey",
+        "nameFa": "whiskey",
+        "percent": 15
+      }
+    ],
+    "fragranticaId": 79576,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Écrin de Fumée",
+    "brandFa": "سرژ لوتنس",
+    "nameFa": "Écrin de Fumée",
+    "familyFa": "چوبی ادویه‌ای",
+    "genderFa": "women and men. <b>Écrin de Fumée</b> was launched in 2023. The fragrance features Cacao, Rum, Smoke, Tobacco and Woody Notes",
+    "seasons": [
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Police/Milk-Crush-135168.html",
+    "extractedAt": "2026-11-29T09:45:48.585Z",
+    "name": "Milk Crush",
+    "brand": "Police",
+    "family": "Oriental Vanilla",
+    "gender": "women",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Milk",
+      "Caramel"
+    ],
+    "middleNotes": [
+      "Solar Notes",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Coumarin"
+    ],
+    "description": "Milk Crush by Police is a creamy gourmand fragrance for women that combines sweet edible notes with a soft floral accent. The composition highlights a blend of caramel and milk, creating a milky sweetness in the opening, followed by a heart of jasmine enhanced with solar nuances. As it develops, the scent rests on a warm base of vanilla and coumarin, adding an ambery, slightly tonka-like facet. Overall, it is presented as a sweet, milky and comforting perfume with a notable vanilla and caramel character and a gentle floral touch.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.135168.jpg",
+    "rating": 4.1,
+    "ratingVotes": 29,
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 65
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 65
+      },
+      {
+        "nameEn": "caramel",
+        "nameFa": "کاراملی",
+        "percent": 56
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 36
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 24
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 22
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 22
+      }
+    ],
+    "fragranticaId": 135168,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Milk Crush",
+    "brandFa": "Police",
+    "nameFa": "Milk Crush",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "شیر",
+      "کارامل"
+    ],
+    "middleNotesFa": [
+      "Solar Notes",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "Coumarin"
+    ],
+    "descriptionFa": "Milk Crush از برند Police یک عطر گورماند خامه ای برای خانم‌ها است که ترکیبی از رایحه‌های شیرین خوراکی با یک حس گل‌فام ملایم است. این ترکیب بر تلفیقی از کارامل و شیر تأکید دارد و در نت اولیه شیرینی شیری ایجاد می‌کند، سپس نت میانی یاس با ظرافت‌های آفتابی تقویت می‌شود. با پخش شدن رایحه، عطر بر پایه گرم وانیل و کومارین قرار می‌گیرد و جنبه‌ای کهربایی و کمی شبیه دانه‌های تونکا به آن اضافه می‌کند. به طور کلی، این عطر به عنوان عطری شیرین، شیری و آرامش‌بخش معرفی می‌شود.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Matiere-Premiere/Metal-Lavender-131224.html",
+    "extractedAt": "2026-11-29T09:45:54.508Z",
+    "name": "Metal Lavender",
+    "brand": "Matière Première",
+    "family": "Aromatic",
+    "gender": "women and men. This is a new fragrance. <b>Metal Lavender</b> was launched in 2026. The nose behind this fragrance is Aurélien Guichard. The fragrance features Lavender, Wild Lavender, Musk and Cashmeran",
+    "year": 2026,
+    "perfumer": "Aurélien Guichard",
+    "description": "Metal Lavender by Matiere Premiere is a unisex fragrance released in 2026. Created by Aurélien Guichard, it centers on lavandin and lavender absolute, while cashmeran and musk add a soft woody-musky dimension. The composition is presented as a contemporary interpretation of lavender with a clean, comfortable character.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.131224.jpg",
+    "rating": 3.48,
+    "ratingVotes": 702,
+    "accords": [
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 100
+      },
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 70
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 63
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 43
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 28
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 22
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 21
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 14
+      }
+    ],
+    "fragranticaId": 131224,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Metal Lavender",
+    "brandFa": "Matière Première",
+    "nameFa": "Metal Lavender",
+    "familyFa": "معطر",
+    "genderFa": "women and men. This is a new fragrance. <b>Metal Lavender</b> was launched in 2026. The nose behind this fragrance is Aurélien Guichard. The fragrance features Lavender, Wild Lavender, Musk and Cashmeran",
+    "perfumerFa": "Aurélien Guichard",
+    "descriptionFa": "Metal Lavender از برند Matiere Premiere یک عطر یونیسکس است که در سال 2026 عرضه شد. این عطر که توسط اورلین گیچارد ساخته شده است، بر اسانس خالص لاواندین و اسطوخودوس متمرکز است، در حالی که کشمیران و مشک بُعدی ملایم چوبی-مشکی به آن می‌بخشند. این ترکیب به عنوان یک تفسیر معاصر از اسطوخودوس با شخصیتی تمیز و دلپذیر ارائه می‌شود.",
+    "seasons": [
+      "spring",
+      "winter",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Cerruti/Cerruti-1881-Essence-Pour-Homme-143095.html",
+    "extractedAt": "2026-11-29T09:46:00.855Z",
+    "name": "Cerruti 1881 Essence Pour Homme",
+    "brand": "Cerruti",
+    "family": "Oriental Woody",
+    "gender": "men",
+    "year": 2026,
+    "perfumer": "Jacques Huclier",
+    "topNotes": [
+      "Black Pepper",
+      "Gin",
+      "Mate"
+    ],
+    "middleNotes": [
+      "Lavender",
+      "Leather",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Virginia Cedar",
+      "Amber",
+      "Tonka"
+    ],
+    "description": "Founded in 1967 by Nino Cerruti, Cerruti 1881 continues to evolve its vision of timeless masculine elegance with Cerruti 1881 Essence, a modern addition to the iconic 1881 collection.</p> <p>Created by Givaudan senior perfumer Jacques Huclier, this highly concentrated amber-aromatic leather fragrance balances intensity with refinement. A vibrant gin accord and black pepper open the composition, followed by energising maté absolute, lavender and geranium. A supple leather accord brings warmth to the heart, while Virginia cedarwood, creamy tonka bean absolute and resinous amber form a rich, long-lasting base.</p> <p>The signature 1881 bottle is reinterpreted with a black gradient, warm amber tones and refined gold accents, reflecting the fragrance’s confident and sophisticated character.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.143095.jpg",
+    "rating": 3.86,
+    "ratingVotes": 21,
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 91
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 87
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 86
+      },
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 71
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 41
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 37
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 35
+      }
+    ],
+    "fragranticaId": 143095,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Cerruti 1881 Essence Pour Homme",
+    "brandFa": "Cerruti",
+    "nameFa": "Cerruti 1881 Essence Pour Homme",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه",
+    "perfumerFa": "Jacques Huclier",
+    "topNotesFa": [
+      "فلفل سیاه",
+      "Gin",
+      "گل ماته"
+    ],
+    "middleNotesFa": [
+      "اسطوخودوس",
+      "چرم",
+      "گل جعفری"
+    ],
+    "baseNotesFa": [
+      "Virginia Cedar",
+      "کهربا",
+      "Tonka"
+    ],
+    "descriptionFa": "Cerruti 1881 که در سال 1967 توسط نینو چروتی تأسیس شد، همچنان چشم‌انداز خود از ظرافت مردانه جاودانه را با Cerruti 1881 Essence، یک محصول مدرن در مجموعه نمادین 1881، توسعه می‌دهد.</p> <p>این عطر چرمی کهربایی-آروماتیک با غلظت بالا، که توسط ژاک هوکلیر، عطر‌ساز ارشد Givaudan، ساخته شده است، تعادلی بین شدت و ظرافت ایجاد می‌کند. ترکیبی پرنشاط از جین و فلفل سیاه مقدمه این عطر را تشکیل می‌دهد، سپس رایحه پرانرژی عصاره خالص مَته، اسطوخودوس و ...",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Lancome/Peut-Etre-60042.html",
+    "extractedAt": "2026-11-29T09:46:07.372Z",
+    "name": "Peut-Être",
+    "brand": "Lancôme",
+    "family": "Oriental Floral",
+    "gender": "women and men. <b>Peut-Être</b> was launched in 2020. The nose behind this fragrance is Nathalie Lorson. The fragrance features White Musk, Damask Rose and Benzoin",
+    "year": 2020,
+    "perfumer": "Nathalie Lorson",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.60042.jpg",
+    "rating": 4.19,
+    "ratingVotes": 561,
+    "accords": [
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 100
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 64
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 57
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 50
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 28
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 20
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 19
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 15
+      }
+    ],
+    "fragranticaId": 60042,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Peut-Être",
+    "brandFa": "لانکوم",
+    "nameFa": "Peut-Être",
+    "familyFa": "Oriental Floral",
+    "genderFa": "women and men. <b>Peut-Être</b> was launched in 2020. The nose behind this fragrance is Nathalie Lorson. The fragrance features White Musk, Damask Rose and Benzoin",
+    "perfumerFa": "Nathalie Lorson",
+    "seasons": [
+      "autumn",
+      "winter",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "autumn",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "پاییز",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "پاییز",
+      "زمستان",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
   }
 ]
