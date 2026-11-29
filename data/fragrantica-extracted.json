@@ -197680,5 +197680,2457 @@
     ],
     "timeOfDay": "night",
     "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Majestic-Mist/Verdant-148992.html",
+    "extractedAt": "2026-11-29T08:07:47.119Z",
+    "name": "Verdant",
+    "brand": "Majestic Mist",
+    "family": "Woody Aromatic",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Margaux Le Paih Guérin and Camille Chemardin",
+    "topNotes": [
+      "Rhubarb",
+      "Grapefruit",
+      "Bergamot",
+      "Mandora"
+    ],
+    "middleNotes": [
+      "Aromatic Notes",
+      "White Flowers",
+      "Peru Balsam"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Virginia Cedar",
+      "Ambroxan",
+      "Sandalwood",
+      "Benzoin",
+      "Caramel"
+    ],
+    "description": "Verdant by Majestic Mist is an extrait de parfum inspired by Kyoto Garden in London’s Holland Park. Created using pure essences, it combines botanical freshness with an aromatic floral heart and a warm, deep base of woods, balsamic materials and caramel.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148992.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 97
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 90
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 58
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 45
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 39
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 39
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 32
+      }
+    ],
+    "fragranticaId": 148992,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Verdant",
+    "brandFa": "Majestic Mist",
+    "nameFa": "Verdant",
+    "familyFa": "چوبی معطر",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Margaux Le Paih Guérin and Camille Chemardin",
+    "topNotesFa": [
+      "Rhubarb",
+      "گریپ‌فروت",
+      "برگاموت",
+      "Mandora"
+    ],
+    "middleNotesFa": [
+      "Aromatic Notes",
+      "گل‌های سفید",
+      "بلسام پرو"
+    ],
+    "baseNotesFa": [
+      "پچولی",
+      "Virginia Cedar",
+      "آمبروکسان",
+      "چوب صندل",
+      "بنزوئین",
+      "کارامل"
+    ],
+    "descriptionFa": "Verdant از برند Majestic Mist یک عصاره عطر است که از باغ کیوتو در هالند پارک لندن الهام گرفته شده است. این عطر که با استفاده از عصاره‌های خالص ساخته شده است، طراوت گیاهی را با رایحه میانی گل‌های معطر و رایحه پایه گرم و عمیق چوب‌ها، مواد بالزامیک و کارامل ترکیب می‌کند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Aromology/Laos-148991.html",
+    "extractedAt": "2026-11-29T08:07:54.055Z",
+    "name": "Laos",
+    "brand": "Aromology",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2024,
+    "perfumer": "Abdul Wasay",
+    "topNotes": [
+      "Yuzu",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Heliotrope",
+      "Helichrysum"
+    ],
+    "baseNotes": [
+      "Laotian Oud",
+      "Amber",
+      "Sandalwood"
+    ],
+    "description": "Laos by Aromology is an Oriental Woody fragrance for women and men, launched in 2024 and created by Abdul Wasay. It opens with yuzu and bergamot, followed by helichrysum and heliotrope, over a base of Laotian oud, amber and sandalwood.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148991.jpg",
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 78
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 76
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 49
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 49
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 49
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 49
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 46
+      }
+    ],
+    "fragranticaId": 148991,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Laos",
+    "brandFa": "Aromology",
+    "nameFa": "Laos",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Abdul Wasay",
+    "topNotesFa": [
+      "یوزو",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "گل هلیوتروپ",
+      "Helichrysum"
+    ],
+    "baseNotesFa": [
+      "Laotian Oud",
+      "کهربا",
+      "چوب صندل"
+    ],
+    "descriptionFa": "Laos از برند Aromology یک عطر شرقی چوبی برای خانم‌ها و آقایان است که در سال 2024 عرضه شد و توسط عبدال وصی ساخته شده است. این عطر با رایحه یو‌زو و ترنج آغاز می‌شود، سپس رایحه هلیکریزوم و هلیوتروپ به مشام می‌رسد و در نهایت رایحه پایه عود لائوسی، عنبر و چوب صندل حس می‌شود.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Aromology/Mysore-148990.html",
+    "extractedAt": "2026-11-29T08:07:59.630Z",
+    "name": "Mysore",
+    "brand": "Aromology",
+    "family": "Oriental Floral",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": "Abdul Wasay",
+    "topNotes": [
+      "Bitter Almond",
+      "Osmanthus",
+      "Turkish Rose"
+    ],
+    "middleNotes": [
+      "Saffron",
+      "Vanilla",
+      "Orris Butter"
+    ],
+    "baseNotes": [
+      "Mysore Sandalwood",
+      "Narcissus",
+      "Civet",
+      "Hyraceum"
+    ],
+    "description": "Mysore by Aromology is an oriental floral fragrance for women and men, launched in 2025 and created by Abdul Wasay. It opens with bitter almond, osmanthus and Turkish rose, followed by saffron, vanilla and orris butter, over a base of Mysore sandalwood, narcissus, civet and hyraceum.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148990.jpg",
+    "accords": [
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 100
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 84
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 74
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 68
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 58
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 53
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 53
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 53
+      }
+    ],
+    "fragranticaId": 148990,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Mysore",
+    "brandFa": "Aromology",
+    "nameFa": "Mysore",
+    "familyFa": "Oriental Floral",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Abdul Wasay",
+    "topNotesFa": [
+      "بادام تلخ",
+      "اسمانتوس",
+      "گل رز ترکی"
+    ],
+    "middleNotesFa": [
+      "زعفران",
+      "وانیل",
+      "کره زنبق"
+    ],
+    "baseNotesFa": [
+      "چوب صندل مایسور",
+      "نرگس",
+      "گربه سروتی",
+      "هایرسیوم"
+    ],
+    "descriptionFa": "Mysore از برند Aromology یک عطر شرقی-گلی برای زنان و مردان است که در سال 2025 عرضه شد و توسط عبدال وصی ساخته شده است. این عطر با رایحه‌های بادام تلخ، اوسمانتوس و گل رز ترکی آغاز می‌شود، سپس رایحه‌های زعفران، وانیل و کره زنبق به مشام می‌رسند و در نهایت رایحه‌های چوب صندل میسور، نرگس، سیوت و هایراسیم به عنوان نت‌های پایه حس می‌شوند.",
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "زمستان",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Aromology/Royal-Brunei-148989.html",
+    "extractedAt": "2026-11-29T08:08:05.288Z",
+    "name": "Royal Brunei",
+    "brand": "Aromology",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2024,
+    "perfumer": "Abdul Wasay",
+    "topNotes": [
+      "Bergamot",
+      "White Pepper",
+      "Oud"
+    ],
+    "middleNotes": [
+      "Ambergris",
+      "Nutmeg",
+      "Musk"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Sandalwood",
+      "Brunei Oud"
+    ],
+    "description": "Royal Brunei by Aromology is a unisex woody spicy fragrance launched in 2024 and created by Abdul Wasay. It opens with bergamot, white pepper and oud, followed by ambergris, nutmeg and musk, over a base of patchouli, sandalwood and Brunei oud.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148989.jpg",
+    "accords": [
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 63
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 48
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 44
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 37
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 37
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 37
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 37
+      }
+    ],
+    "fragranticaId": 148989,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Royal Brunei",
+    "brandFa": "Aromology",
+    "nameFa": "Royal Brunei",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Abdul Wasay",
+    "topNotesFa": [
+      "برگاموت",
+      "فلفل سفید",
+      "عود"
+    ],
+    "middleNotesFa": [
+      "کهربا خاکستری",
+      "جوز هندی",
+      "موش"
+    ],
+    "baseNotesFa": [
+      "پچولی",
+      "چوب صندل",
+      "Brunei Oud"
+    ],
+    "descriptionFa": "Royal Brunei از برند Aromology یک عطر یونیسکس چوبی تند است که در سال 2024 عرضه شد و توسط عبدال وصی ساخته شده است. این عطر با رایحه‌های ترنج، فلفل سفید و عود آغاز می‌شود، سپس رایحه‌های عنبر، جوز هندی و مشک به مشام می‌رسند و در نهایت رایحه‌های پایه نعناع هندی، چوب صندل و عود برونئی حس می‌شوند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Aromology/Bormi-II-148988.html",
+    "extractedAt": "2026-11-29T08:08:11.218Z",
+    "name": "Bormi II",
+    "brand": "Aromology",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2021,
+    "perfumer": "Abdul Wasay",
+    "topNotes": [
+      "Bergamot",
+      "Cardamom"
+    ],
+    "middleNotes": [
+      "Nutmeg",
+      "Cinnamon",
+      "Vanilla"
+    ],
+    "baseNotes": [
+      "Burmese Oud",
+      "Amber",
+      "Frankincense",
+      "Cedarwood"
+    ],
+    "description": "Bormi II by Aromology is a unisex fragrance launched in 2021. Bergamot and cardamom open the composition, followed by nutmeg, cinnamon and vanilla over a base of Burmese oud, amber, frankincense and cedarwood.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148988.jpg",
+    "accords": [
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 100
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 95
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 91
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 59
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 48
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 45
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 45
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 45
+      }
+    ],
+    "fragranticaId": 148988,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Bormi II",
+    "brandFa": "Aromology",
+    "nameFa": "Bormi II",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Abdul Wasay",
+    "topNotesFa": [
+      "برگاموت",
+      "هل"
+    ],
+    "middleNotesFa": [
+      "جوز هندی",
+      "دارچین",
+      "وانیل"
+    ],
+    "baseNotesFa": [
+      "Burmese Oud",
+      "کهربا",
+      "کندر",
+      "چوب سرو"
+    ],
+    "descriptionFa": "Bormi II از برند Aromology یک عطر یونیسکس است که در سال 2021 عرضه شد. ترکیب با رایحه ترنج و هل آغاز می‌شود، سپس جوز هندی، دارچین و وانیل بر روی پایه‌ای از عود برمه‌ای، عنبر، کندر و چوب سدر قرار می‌گیرند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Aromology/Kalakassi-148987.html",
+    "extractedAt": "2026-11-29T08:08:16.076Z",
+    "name": "Kalakassi",
+    "brand": "Aromology",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2021,
+    "perfumer": "Abdul Wasay",
+    "topNotes": [
+      "Bergamot",
+      "Clary Sage"
+    ],
+    "middleNotes": [
+      "Betel Leaf",
+      "Saffron"
+    ],
+    "baseNotes": [
+      "Cedarwood",
+      "Sandalwood",
+      "Kalakasi Oud"
+    ],
+    "description": "Kalakassi by Aromology is a woody spicy fragrance for women and men, launched in 2021 and created by Abdul Wasay. It opens with bergamot and clary sage, followed by betel leaf and saffron, over a base of Kalakassi oud, cedarwood and sandalwood.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148987.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 67
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 60
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 48
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 48
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 38
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 33
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 29
+      }
+    ],
+    "fragranticaId": 148987,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Kalakassi",
+    "brandFa": "Aromology",
+    "nameFa": "Kalakassi",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Abdul Wasay",
+    "topNotesFa": [
+      "برگاموت",
+      "مریم‌گلی"
+    ],
+    "middleNotesFa": [
+      "Betel Leaf",
+      "زعفران"
+    ],
+    "baseNotesFa": [
+      "چوب سرو",
+      "چوب صندل",
+      "Kalakasi Oud"
+    ],
+    "descriptionFa": "Kalakassi از برند Aromology یک عطر چوبی تند برای خانم‌ها و آقایان است که در سال 2021 عرضه شد و توسط عبدال وصی ساخته شده است. این عطر با رایحه ترنج و مریم‌گلی معطر آغاز می‌شود، سپس رایحه برگ بتل و زعفران به مشام می‌رسد و در نهایت رایحه پایه عود کالاکاسی، چوب سدر و چوب صندل حس می‌شود.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Aromology/Serrata-148986.html",
+    "extractedAt": "2026-11-29T08:08:22.567Z",
+    "name": "Serrata",
+    "brand": "Aromology",
+    "family": "Woody Spicy",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Abdul Wasay",
+    "topNotes": [
+      "Grapefruit",
+      "Yuzu",
+      "Pink Pepper"
+    ],
+    "middleNotes": [
+      "Black Pepper",
+      "Olibanum"
+    ],
+    "baseNotes": [
+      "Texas Cedar",
+      "Benzoin",
+      "Labdanum",
+      "Vetiver"
+    ],
+    "description": "Serrata by Aromology is a woody spicy fragrance for women and men, launched in 2026 and created by Abdul Wasay. It opens with grapefruit, yuzu and pink pepper, followed by black pepper and olibanum, over a base of Texas cedar, benzoin, labdanum and vetiver.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148986.jpg",
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 73
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 70
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 67
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 42
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 40
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 23
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 23
+      }
+    ],
+    "fragranticaId": 148986,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Serrata",
+    "brandFa": "Aromology",
+    "nameFa": "Serrata",
+    "familyFa": "چوبی ادویه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Abdul Wasay",
+    "topNotesFa": [
+      "گریپ‌فروت",
+      "یوزو",
+      "فلفل صورتی"
+    ],
+    "middleNotesFa": [
+      "فلفل سیاه",
+      "کندر"
+    ],
+    "baseNotesFa": [
+      "Texas Cedar",
+      "بنزوئین",
+      "لابدانوم",
+      "وتیور"
+    ],
+    "descriptionFa": "Serrata از برند Aromology یک عطر چوبی تند برای خانم‌ها و آقایان است که در سال 2026 عرضه شد و توسط عبدال وصی ساخته شده است. این عطر با رایحه‌های گریپ‌فروت، یوزو و فلفل صورتی آغاز می‌شود، سپس رایحه‌های فلفل سیاه و کندر به مشام می‌رسند و در نهایت رایحه‌های پایه شامل سرو تگزاس، بنزوئین، لادن و وتیور حس می‌شوند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Aromology/Yuzu-148985.html",
+    "extractedAt": "2026-11-29T08:08:28.589Z",
+    "name": "Yuzu",
+    "brand": "Aromology",
+    "family": "Citrus Aromatic",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Abdul Wasay",
+    "topNotes": [
+      "Yuzu",
+      "Grapefruit",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Juniper Berries",
+      "Jasmine Sambac"
+    ],
+    "baseNotes": [
+      "Texas Cedar",
+      "Ambergris",
+      "Sandalwood"
+    ],
+    "description": "Yuzu by Aromology is a citrus aromatic fragrance for women and men, launched in 2026 and created by Abdul Wasay. It opens with bergamot, grapefruit and yuzu, followed by juniper berries and jasmine sambac, over a base of ambergris, Texas cedar and sandalwood.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148985.jpg",
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 22
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 20
+      },
+      {
+        "nameEn": "bitter",
+        "nameFa": "تلخ",
+        "percent": 16
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 15
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 10
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 9
+      },
+      {
+        "nameEn": "aldehydic",
+        "nameFa": "آلدهیدی",
+        "percent": 7
+      }
+    ],
+    "fragranticaId": 148985,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Yuzu",
+    "brandFa": "Aromology",
+    "nameFa": "Yuzu",
+    "familyFa": "مرکباتی معطر",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Abdul Wasay",
+    "topNotesFa": [
+      "یوزو",
+      "گریپ‌فروت",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "زغالک عرعر",
+      "Jasmine Sambac"
+    ],
+    "baseNotesFa": [
+      "Texas Cedar",
+      "کهربا خاکستری",
+      "چوب صندل"
+    ],
+    "descriptionFa": "Yuzu از برند Aromology یک عطر مرکباتی معطر برای خانم‌ها و آقایان است که در سال ۲۰۲۶ عرضه شد و توسط عبدال وصی خلق شده است. این عطر با رایحه‌های ترنج، گریپ‌فروت و یوزو آغاز می‌شود، سپس رایحه‌های دانه‌های عرعر و یاس سامباک به مشام می‌رسند و در نهایت رایحه‌های عنبر، سرو تگزاس و چوب صندل به عنوان رایحه‌های پایه حس می‌شوند.",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Hajri/Cedron-148984.html",
+    "extractedAt": "2026-11-29T08:08:34.960Z",
+    "name": "Cedron",
+    "brand": "Hajri",
+    "family": "Woody Aromatic",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Abdullah Al-Hajri",
+    "topNotes": [
+      "Bergamot",
+      "Grapefruit",
+      "Black Pepper",
+      "Pink Pepper",
+      "Galbanum"
+    ],
+    "middleNotes": [
+      "Sichuan Pepper",
+      "Lavender",
+      "Rosemary",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Cedarwood",
+      "Vetiver",
+      "Oakmoss",
+      "Deer Musk",
+      "Ambergris"
+    ],
+    "description": "Cedron by HAJRI is a woody spicy fragrance launched in 2026 and created by Abdullah Al-Hajri. It opens with bergamot, grapefruit, black pepper, pink pepper and galbanum, followed by Sichuan pepper, lavender, rosemary and rose over a base of cedarwood, vetiver, oakmoss, deer musk and ambergris.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148984.jpg",
+    "accords": [
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 87
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 68
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 67
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 34
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 34
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 34
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 29
+      }
+    ],
+    "fragranticaId": 148984,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Cedron",
+    "brandFa": "Hajri",
+    "nameFa": "Cedron",
+    "familyFa": "چوبی معطر",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Abdullah Al-Hajri",
+    "topNotesFa": [
+      "برگاموت",
+      "گریپ‌فروت",
+      "فلفل سیاه",
+      "فلفل صورتی",
+      "گلبانوم"
+    ],
+    "middleNotesFa": [
+      "فلفل سیچوان",
+      "اسطوخودوس",
+      "رزماری",
+      "گل رز"
+    ],
+    "baseNotesFa": [
+      "چوب سرو",
+      "وتیور",
+      "خزه بلوط",
+      "Deer Musk",
+      "کهربا خاکستری"
+    ],
+    "descriptionFa": "Cedron از برند HAJRI یک عطر چوبی تند است که در سال 2026 عرضه شده و توسط عبدالله‌الحاجری ساخته شده است. این عطر با رایحه‌های ترنج، گریپ‌فروت، فلفل سیاه، فلفل صورتی و گلبانوم آغاز می‌شود، سپس رایحه‌های فلفل سیچوان، اسطوخودوس، رزماری و گل رز بر روی پایه‌ای از چوب سدر، خس‌خس، خزه بلوط، مشک آهو و عنبر ساطع می‌شوند.",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Aromology/Musk-Gazel-148983.html",
+    "extractedAt": "2026-11-29T08:08:42.080Z",
+    "name": "Musk Gazel",
+    "brand": "Aromology",
+    "family": "Oriental Vanilla",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": "Abdul Wasay",
+    "topNotes": [
+      "Hazelnut",
+      "Cacao",
+      "Robusta Coffee"
+    ],
+    "middleNotes": [
+      "Dried Fruits",
+      "Vanilla",
+      "Caramel"
+    ],
+    "baseNotes": [
+      "Animal notes",
+      "Musk",
+      "Sandalwood",
+      "Guaiac Wood"
+    ],
+    "description": "Musk Gazel by Aromology is a unisex fragrance created by Abdul Wasay and launched in 2025. It opens with hazelnut, cacao and coffee, continues with dried fruits, vanilla and caramel, and rests on animal notes, musk, sandalwood and guaiac wood.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148983.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 55
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 52
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 52
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 52
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 40
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 34
+      },
+      {
+        "nameEn": "nutty",
+        "nameFa": "آجیلی",
+        "percent": 34
+      }
+    ],
+    "fragranticaId": 148983,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Musk Gazel",
+    "brandFa": "Aromology",
+    "nameFa": "Musk Gazel",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Abdul Wasay",
+    "topNotesFa": [
+      "فندق",
+      "کاکائو",
+      "Robusta Coffee"
+    ],
+    "middleNotesFa": [
+      "Dried Fruits",
+      "وانیل",
+      "کارامل"
+    ],
+    "baseNotesFa": [
+      "Animal notes",
+      "موش",
+      "چوب صندل",
+      "چوب گوئیک"
+    ],
+    "descriptionFa": "Musk Gazel از برند Aromology یک عطر یونیسکس است که توسط عبدالوصی خلق شده و در سال ۲۰۲۵ عرضه شده است. این عطر با رایحه‌های فندق، کاکائو و قهوه آغاز می‌شود، سپس با رایحه‌های میوه‌های خشک، وانیل و کارامل ادامه می‌یابد و در نهایت بر پایه رایحه‌های حیوانی، مشک، چوب صندل و چوب گایاک استوار می‌شود.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Aromology/Maroke-148982.html",
+    "extractedAt": "2026-11-29T08:08:48.507Z",
+    "name": "Maroke",
+    "brand": "Aromology",
+    "family": "Woody Floral Musk",
+    "gender": "men",
+    "year": 2025,
+    "perfumer": "Abdul Wasay",
+    "topNotes": [
+      "White Grapefruit",
+      "Basil",
+      "Cedarwood"
+    ],
+    "middleNotes": [
+      "Jasmine Sambac",
+      "Labdanum"
+    ],
+    "baseNotes": [
+      "Elderflower",
+      "Maroke Oud",
+      "Virginia Tobacco"
+    ],
+    "description": "Maroke by Aromology is a fragrance for men, launched in 2025 and created by Abdul Wasay. It opens with white grapefruit, basil and cedarwood, followed by heliotropin, jasmine sambac and labdanum, with oud, Virginia tobacco and elderflower in the base.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148982.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 85
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 77
+      },
+      {
+        "nameEn": "tobacco",
+        "nameFa": "تنباکویی",
+        "percent": 77
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 77
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 77
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 77
+      }
+    ],
+    "fragranticaId": 148982,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Maroke",
+    "brandFa": "Aromology",
+    "nameFa": "Maroke",
+    "familyFa": "Woody Floral Musk",
+    "genderFa": "مردانه",
+    "perfumerFa": "Abdul Wasay",
+    "topNotesFa": [
+      "White Grapefruit",
+      "ریحان",
+      "چوب سرو"
+    ],
+    "middleNotesFa": [
+      "Jasmine Sambac",
+      "لابدانوم"
+    ],
+    "baseNotesFa": [
+      "Elderflower",
+      "Maroke Oud",
+      "Virginia Tobacco"
+    ],
+    "descriptionFa": "Maroke از برند Aromology یک عطر مردانه است که در سال 2025 عرضه شد و توسط عبدال وصی ساخته شده است. این عطر با رایحه‌های گریپ‌فروت سفید، ریحان و چوب سدر آغاز می‌شود، سپس رایحه‌های هلیوتروپین، یاس سامباک و لادن به مشام می‌رسند و در نت پایه، رایحه‌های عود، تنباکوی ویرجینیا و گل درخت پیری به مشام می‌رسند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Aromology/Cambodi-148981.html",
+    "extractedAt": "2026-11-29T08:08:55.137Z",
+    "name": "Cambodi",
+    "brand": "Aromology",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": "Abdul Wasay",
+    "topNotes": [
+      "Black Currant",
+      "Sichuan Pepper",
+      "Pomelo Peel"
+    ],
+    "middleNotes": [
+      "Blue Lotus",
+      "Olibanum",
+      "Labdanum"
+    ],
+    "baseNotes": [
+      "Cambodian Oud",
+      "Castoreum",
+      "Tonka Bean",
+      "Guaiac Wood"
+    ],
+    "description": "Cambodi by Aromology is an Oriental Woody fragrance for women and men, launched in 2025 and created by Abdul Wasay. It opens with black currant, Sichuan pepper and pomelo, followed by blue lotus, olibanum and labdanum, over a base of Cambodian oud, castoreum, tonka bean and guaiac wood.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148981.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 76
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 55
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 45
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 35
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 33
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 32
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 30
+      }
+    ],
+    "fragranticaId": 148981,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Cambodi",
+    "brandFa": "Aromology",
+    "nameFa": "Cambodi",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Abdul Wasay",
+    "topNotesFa": [
+      "توت سیاه",
+      "فلفل سیچوان",
+      "Pomelo Peel"
+    ],
+    "middleNotesFa": [
+      "نیلوفر آبی",
+      "کندر",
+      "لابدانوم"
+    ],
+    "baseNotesFa": [
+      "Cambodian Oud",
+      "کاستوریوم",
+      "لوبیا تونکا",
+      "چوب گوئیک"
+    ],
+    "descriptionFa": "Cambodi از برند Aromology یک عطر شرقی چوبی برای زنان و مردان است که در سال ۲۰۲۵ عرضه شد و توسط عبدال وصی ساخته شده است. این عطر با رایحه‌های انگور فرنگی سیاه، فلفل سیچوان و پوملو آغاز می‌شود، سپس رایحه‌های نیلوفر آبی، کندر و لادن به مشام می‌رسند و در نهایت رایحه‌های عود کامبوجی، کاستوریوم، دانه‌ی تونکا و چوب گوایاک به عنوان رایحه‌های پایه حس می‌شوند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Chanel/Comete-90434.html",
+    "extractedAt": "2026-11-29T08:09:02.120Z",
+    "name": "Comète",
+    "brand": "Chanel",
+    "family": "Floral",
+    "gender": "women and men",
+    "year": 2024,
+    "perfumer": "Olivier Polge",
+    "topNotes": [
+      "Cherry Blossom",
+      "Aldehydes"
+    ],
+    "middleNotes": [
+      "Iris",
+      "Heliotrope"
+    ],
+    "baseNotes": [
+      "Musk"
+    ],
+    "description": "Olivier Polge asserts: <em>\"At the beginning of each creation, an element of inspiration is necessary and, in COMÈTE, the starting point was the idea of stardust. The comet is a strong symbol for CHANEL, and I am thinking in particular of the Comète pendant from the 1932 high jewelry collection. \"When worn open and placed directly on the skin, it evokes the enveloping effect of a perfume on the skin\".</em></p> <p>With intensely floral and luminous notes, COMÈTE explores a new olfactory identity in the LES EXCLUSIFS DE CHANEL collection. Rich, elegant, and complex in nature, the Eau de Parfum is infused with the refreshing aroma of cherry blossoms, and this touch of brightness and purity transforms into a halo with notes of heliotrope blending with iris extract and musk harmony. This captivating fragrance, which envelops the skin in a mysterious charm, pays homage to its unique personality.</p> <p>COMÈTE is a trail of stardust and a celestial jewel that chooses its own path and never deviates from it, reflecting Gabrielle Chanel. It is a halo of light, spreading a force of optimism for those who are convinced that the planets will align with their lucky star.</p> <p>More unique and valuable than any other collection, the LES EXCLUSIFS DE CHANEL collection is embodied in a bottle with excellent and simple design, focusing all attention on the fragrance. COMÈTE is packaged in a sleek and timeless glass bottle with a black cap signed with the brand's monogram. Its box brings simplicity to the level of luxury and sophistication, taking the form of an elegant white jewelry box with a black trim.</p> <p>Resembling a heritage seal, this delicate two-tone aesthetic accompanies the launch of COMÈTE, a special limited edition: an embossed representation of the legendary Comète necklace, created in 1932, seductively embracing all four sides of the box. In a final tribute to the brilliance of diamonds and stardust, the Double C logo on top of the box is highlighted with silver ink.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.90434.jpg",
+    "rating": 4.16,
+    "ratingVotes": 1910,
+    "accords": [
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 100
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 66
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 59
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 47
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 46
+      },
+      {
+        "nameEn": "aldehydic",
+        "nameFa": "آلدهیدی",
+        "percent": 39
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 36
+      },
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 29
+      }
+    ],
+    "fragranticaId": 90434,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Comète",
+    "brandFa": "شنل",
+    "nameFa": "Comète",
+    "familyFa": "گلی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Olivier Polge",
+    "topNotesFa": [
+      "Cherry Blossom",
+      "آلدهیدها"
+    ],
+    "middleNotesFa": [
+      "زنبق",
+      "گل هلیوتروپ"
+    ],
+    "baseNotesFa": [
+      "موش"
+    ],
+    "descriptionFa": "اولیویه پولژ تأکید می‌کند<em>: «در آغاز هر خلق، یک عنصر الهام‌بخش ضروری است و در COMÈTE، نقطه شروع، ایده غبار ستارگان بود. دنباله‌دار نماد مهمی برای CHANEL است و من به‌ویژه به آویز Comète از مجموعه جواهرات فاخر سال 1932 فکر می‌کنم. «وقتی باز پوشیده شود و مستقیماً روی پوست قرار گیرد، اثر فراگیر یک عطر را روی پوست تداعی می‌کند.»</em></p> <p>با رایحه‌ای شدیداً گل‌دار و درخشان",
+    "seasons": [
+      "spring",
+      "autumn",
+      "summer",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "تابستان",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Ibraheem-AlQurashi/Nude-Coral-Diamond-109900.html",
+    "extractedAt": "2026-11-29T08:09:07.344Z",
+    "name": "Nude Coral Diamond",
+    "brand": "Ibraheem AlQurashi",
+    "family": "Oriental",
+    "gender": "women and men",
+    "year": 2024,
+    "perfumer": null,
+    "topNotes": [
+      "Saffron",
+      "Apple",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Orange Blossom",
+      "Coconut",
+      "Guaiac Wood"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Amber",
+      "Cashmeran"
+    ],
+    "description": "A creamy-sweet oriental fragrance blending crisp apple and saffron with tropical coconut and orange blossom, anchored by warm vanilla, amber, and cashmeran. Released in 2024, this unisex scent features above-average longevity and projection.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.109900.jpg",
+    "rating": 4.42,
+    "ratingVotes": 230,
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 69
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 55
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 49
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 49
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 48
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 45
+      },
+      {
+        "nameEn": "coconut",
+        "nameFa": "نارگیلی",
+        "percent": 39
+      }
+    ],
+    "fragranticaId": 109900,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Nude Coral Diamond",
+    "brandFa": "Ibraheem AlQurashi",
+    "nameFa": "Nude Coral Diamond",
+    "familyFa": "شرقی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "زعفران",
+      "سیب",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "گل پرتقال",
+      "نارگیل",
+      "چوب گوئیک"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "کهربا",
+      "کشماران"
+    ],
+    "descriptionFa": "یک عطر شرقی با رایحه شیرین و خامه مانند که ترکیبی از سیب تازه و زعفران با نارگیل استوایی و شکوفه پرتقال است و با وانیل گرم، عنبر و کشمیر تثبیت می‌شود. این عطر یونیسکس که در سال 2024 عرضه شده است، ماندگاری و پخش بوی بالاتر از حد متوسط دارد.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Dries-Van-Noten/Jardin-de-L-Orangerie-72594.html",
+    "extractedAt": "2026-11-29T08:09:12.200Z",
+    "name": "Jardin de L'Orangerie",
+    "brand": "Dries Van Noten",
+    "family": "Floral Woody Musk",
+    "gender": "women and men",
+    "year": 2022,
+    "perfumer": "Daniela Andrier",
+    "topNotes": [
+      "Neroli"
+    ],
+    "middleNotes": [
+      "Ylang-Ylang",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Orange Blossom",
+      "Milk",
+      "Sandalwood"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.72594.jpg",
+    "rating": 4.01,
+    "ratingVotes": 607,
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 46
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 44
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 41
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 40
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 40
+      },
+      {
+        "nameEn": "soapy",
+        "nameFa": "صابونی",
+        "percent": 18
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 17
+      }
+    ],
+    "fragranticaId": 72594,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Jardin de L'Orangerie",
+    "brandFa": "Dries Van Noten",
+    "nameFa": "Jardin de L'Orangerie",
+    "familyFa": "Floral Woody Musk",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Daniela Andrier",
+    "topNotesFa": [
+      "نرولی"
+    ],
+    "middleNotesFa": [
+      "ایلنگ‌ایلنگ",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "گل پرتقال",
+      "شیر",
+      "چوب صندل"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Pineward-Perfumes/Shire-99950.html",
+    "extractedAt": "2026-11-29T08:09:15.391Z",
+    "name": "Shire",
+    "brand": "Pineward Perfumes",
+    "family": "Aromatic",
+    "gender": "women and men. <b>Shire</b> was launched during the 2020's. The nose behind this fragrance is Nicholas Nilsson. The fragrance features Oat, Honey, Hay, Cake, Tobacco, Hazelnut, Orris, Tea, Lavender, Bergamot and Jasmine",
+    "perfumer": "Nicholas Nilsson",
+    "description": "\"The scent of field and glen covered in the golden grasses of harvest season. Shire started as a lighter re-imagining of Hayloft that ended up being fairly different and focuses more on the sweeter/coumaric facets of hay. The formula uses many of the same materials but in drastically different ratios and at a lighter concentration. I decided to give it a different name than Hayloft EDT as it felt like the final version was too different to be considered a flanker and there was some confusion about the name.\"",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.99950.jpg",
+    "rating": 4.2,
+    "ratingVotes": 249,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 95
+      },
+      {
+        "nameEn": "honey",
+        "nameFa": "عسلی",
+        "percent": 90
+      },
+      {
+        "nameEn": "tobacco",
+        "nameFa": "تنباکویی",
+        "percent": 66
+      },
+      {
+        "nameEn": "nutty",
+        "nameFa": "آجیلی",
+        "percent": 63
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 58
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 49
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 48
+      }
+    ],
+    "fragranticaId": 99950,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Shire",
+    "brandFa": "Pineward Perfumes",
+    "nameFa": "Shire",
+    "familyFa": "معطر",
+    "genderFa": "women and men. <b>Shire</b> was launched during the 2020's. The nose behind this fragrance is Nicholas Nilsson. The fragrance features Oat, Honey, Hay, Cake, Tobacco, Hazelnut, Orris, Tea, Lavender, Bergamot and Jasmine",
+    "perfumerFa": "Nicholas Nilsson",
+    "descriptionFa": "«رایحه مزرعه و دره‌ای که در فصل برداشت با علف‌های طلایی پوشیده شده است. Shire ابتدا به عنوان نسخه‌ای سبک‌تر از Hayloft تصور می‌شد که در نهایت کاملاً متفاوت شد و بیشتر بر جنبه‌های شیرین‌تر/کومارینی یونجه تمرکز دارد. در این فرمول از بسیاری از مواد مشابه استفاده شده است، اما در نسبت‌های کاملاً متفاوت و با غلظت کمتر. تصمیم گرفتم نامی متفاوت از Hayloft EDT برای آن انتخاب کنم، زیرا به نظر می‌رسید نسخه نهایی آنقدر متفاوت است که نمی‌توان آن را با Hayloft EDT یکی دانست.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Armaf/Odyssey-Mandarin-Sky-Elixir-106709.html",
+    "extractedAt": "2026-11-29T08:09:21.315Z",
+    "name": "Odyssey Mandarin Sky Elixir",
+    "brand": "Armaf",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Mandarin",
+      "Orange",
+      "Lavender",
+      "Cardamom",
+      "Black Pepper"
+    ],
+    "middleNotes": [
+      "Caramel",
+      "Tonka Bean",
+      "Patchouli",
+      "Incense"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Vetiver"
+    ],
+    "description": "<strong>Odyssey Mandarin Sky Elixir by Armaf</strong> is a bold and magnetic elixir that journeys through contrasts—bright citrus skies and shadowy, resinous depths. This oriental woody fragrance opens with an energizing burst of <strong>Mandarin and Orange</strong>, laced with the spicy warmth of <strong>Black Pepper, Cardamom</strong>, and an aromatic touch of <strong>Lavender</strong>. As the heart unfolds, a rich blend of <strong>Tonka Bean</strong>, <strong>Patchouli</strong>, and <strong>Incense</strong> emerges, sweetened by an unexpected ribbon of <strong>Caramel</strong> that adds both warmth and intrigue. The base reveals a sensual trail of <strong>Vanilla</strong> and earthy <strong>Vetiver</strong>, grounding the composition with elegance and depth.</p> <p>A truly unisex scent, <strong>Mandarin Sky Elixir</strong> fuses brightness and mystery, sweetness and smoke—crafted for those who move between worlds with confidence and allure.</p> <p>Available as a limited edition.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.106709.jpg",
+    "rating": 4.45,
+    "ratingVotes": 1026,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 82
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 67
+      },
+      {
+        "nameEn": "caramel",
+        "nameFa": "کاراملی",
+        "percent": 53
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 43
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 41
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 31
+      },
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 30
+      }
+    ],
+    "fragranticaId": 106709,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Elixir",
+    "baseName": "Odyssey Mandarin Sky",
+    "brandFa": "Armaf",
+    "nameFa": "Odyssey Mandarin Sky Elixir",
+    "concentrationFa": "اکسیر",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "Mandarin",
+      "پرتقال",
+      "اسطوخودوس",
+      "هل",
+      "فلفل سیاه"
+    ],
+    "middleNotesFa": [
+      "کارامل",
+      "لوبیا تونکا",
+      "پچولی",
+      "عود بخور"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "وتیور"
+    ],
+    "descriptionFa": "<strong>Odyssey Mandarin Sky Elixir از برند Armaf</strong> یک اکسیر جسورانه و جذاب است که سفری در میان تضادها دارد—آسمان‌های درخشان مرکباتی و اعماق سایه‌دار و رزینی. این عطر شرقی چوبی با انفجاری انرژی‌بخش از <strong>نارنگی و پرتقال</strong> آغاز می‌شود که با گرمای تند <strong>فلفل سیاه، هل و رایحه‌ای معطر از اسطوخودوس</strong> آمیخته شده <strong></strong>است. همانطور که رایحه میانی آشکار می‌شود، ترکیبی غنی از <strong>دانه‌های تونکا&lt;/",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Le-Labo/Lavande-31-84249.html",
+    "extractedAt": "2026-11-29T08:09:26.936Z",
+    "name": "Lavande 31",
+    "brand": "Le Labo",
+    "family": "Aromatic Fougere",
+    "gender": "women and men",
+    "year": 2023,
+    "perfumer": "Daphné Bugey",
+    "topNotes": [
+      "Neroli",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Tonka",
+      "Amber"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.84249.jpg",
+    "rating": 3.98,
+    "ratingVotes": 1167,
+    "accords": [
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 99
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 87
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 82
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 75
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 54
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 50
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 45
+      }
+    ],
+    "fragranticaId": 84249,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Lavande 31",
+    "brandFa": "ل لابو",
+    "nameFa": "Lavande 31",
+    "familyFa": "Aromatic Fougere",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Daphné Bugey",
+    "topNotesFa": [
+      "نرولی",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "اسطوخودوس"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "Tonka",
+      "کهربا"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Bohoboco/Vanilla-Black-Pepper-45675.html",
+    "extractedAt": "2026-11-29T08:09:30.639Z",
+    "name": "Vanilla Black Pepper",
+    "brand": "Bohoboco",
+    "family": "Oriental Spicy",
+    "gender": "women and men",
+    "year": 2016,
+    "perfumer": null,
+    "topNotes": [
+      "Orange Blossom",
+      "Rosebay Willowherb"
+    ],
+    "middleNotes": [
+      "Resins",
+      "Heliotrope",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Black Pepper",
+      "White Musk",
+      "Cedar"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.45675.jpg",
+    "rating": 3.92,
+    "ratingVotes": 424,
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 82
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 64
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 40
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 37
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 33
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 30
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 29
+      }
+    ],
+    "fragranticaId": 45675,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Vanilla Black Pepper",
+    "brandFa": "Bohoboco",
+    "nameFa": "Vanilla Black Pepper",
+    "familyFa": "شرقی ادویه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "گل پرتقال",
+      "Rosebay Willowherb"
+    ],
+    "middleNotesFa": [
+      "رزین‌ها",
+      "گل هلیوتروپ",
+      "گل رز"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "فلفل سیاه",
+      "موش سفید",
+      "سرو"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Penhaligon-s/The-Favourite-59836.html",
+    "extractedAt": "2026-11-29T08:09:34.098Z",
+    "name": "The Favourite",
+    "brand": "Penhaligon's",
+    "family": "Floral Woody Musk",
+    "gender": "women",
+    "year": 2020,
+    "perfumer": "Alienor Massenet",
+    "topNotes": [
+      "Violet",
+      "Freesia",
+      "Mandarin Orange"
+    ],
+    "middleNotes": [
+      "Mimosa",
+      "Iris",
+      "Jasmine Sambac"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Ambroxan",
+      "Sandalwood"
+    ],
+    "description": "\"The stage is set, the setting is Blenheim. The story concerns the mother of this majestic Palace. Her scent fills the Royal Quarters as golden mimosa sways society's opinion. She greets with a darling smile, charming and coy, innocent as a wildflower. Yet, layers peel away like mandarin and bergamot. Smoke and mirrors. Iris and musk. Manoeuvres and mystery create the most wonderful of palaces. But what goes on in the shadows? Behind closed doors? Leave it to her, it’s better that way. Jasmine toys with one’s heart-strings as she begins to emerge upon a sandalwood stage.\" <em>from the brand</em>",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.59836.jpg",
+    "rating": 3.91,
+    "ratingVotes": 1913,
+    "accords": [
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 100
+      },
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 60
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 58
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 49
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 36
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 31
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 27
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 18
+      }
+    ],
+    "fragranticaId": 59836,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "The Favourite",
+    "brandFa": "پنهالیگونز",
+    "nameFa": "The Favourite",
+    "familyFa": "Floral Woody Musk",
+    "genderFa": "زنانه",
+    "perfumerFa": "Alienor Massenet",
+    "topNotesFa": [
+      "بنفشه",
+      "فریزیا",
+      "نارنگی"
+    ],
+    "middleNotesFa": [
+      "میموزا",
+      "زنبق",
+      "Jasmine Sambac"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "آمبروکسان",
+      "چوب صندل"
+    ],
+    "descriptionFa": "«صحنه آماده است، مکان بلنهیم است. داستان درباره مادر این کاخ باشکوه است. عطر او بخش‌های سلطنتی را پر می‌کند، همانطور که میموزای طلایی نظر جامعه را تحت تأثیر قرار می‌دهد. او با لبخندی دوست‌داشتنی، دلربا و خجالتی، معصوم همچون یک گل وحشی، استقبال می‌کند. با این حال، لایه‌ها مانند نارنگی و ترنج از هم جدا می‌شوند. دود و آینه. زنبق و مشک. ترفندها و رمز و رازها شگفت‌انگیزترین کاخ‌ها را می‌سازند. اما در سایه‌ها چه می‌گذرد؟ پشت درهای بسته",
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "زمستان",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Rabanne/Ultraviolet-519.html",
+    "extractedAt": "2026-11-29T08:09:39.223Z",
+    "name": "Ultraviolet",
+    "brand": "Rabanne",
+    "family": "Oriental Floral",
+    "gender": "women",
+    "year": 1999,
+    "perfumer": "Jacques Cavallier Belletrud",
+    "topNotes": [
+      "Pepper",
+      "Orange Pepper",
+      "Pimento",
+      "Apricot",
+      "Coriander",
+      "Fresh Almond",
+      "Brazilian Rosewood"
+    ],
+    "middleNotes": [
+      "Violet",
+      "Japanese Osmanthus",
+      "Rose",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Patchouli",
+      "Amber",
+      "Cedar"
+    ],
+    "description": "This perfume is classified as floral oriental. It possesses an accentuated and strong, but warm amber note without animalic or heavy nuances that envelope the skin like the warmth of the sun rays. Sensual notes of woods are refreshed by pimento. Ofcourse, Ultraviolet contains the note of violet, which shines in a flower bouquet along with rose and jasmine. It was created in 1999.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.519.jpg",
+    "rating": 3.9,
+    "ratingVotes": 6014,
+    "accords": [
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 100
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 99
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 81
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 76
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 64
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 59
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 56
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 47
+      }
+    ],
+    "fragranticaId": 519,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Ultraviolet",
+    "brandFa": "Rabanne",
+    "nameFa": "Ultraviolet",
+    "familyFa": "Oriental Floral",
+    "genderFa": "زنانه",
+    "perfumerFa": "Jacques Cavallier Belletrud",
+    "topNotesFa": [
+      "فلفل",
+      "Orange Pepper",
+      "فلفل هلندی",
+      "زردآلو",
+      "گشنیز",
+      "Fresh Almond",
+      "Brazilian Rosewood"
+    ],
+    "middleNotesFa": [
+      "بنفشه",
+      "Japanese Osmanthus",
+      "گل رز",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "پچولی",
+      "کهربا",
+      "سرو"
+    ],
+    "descriptionFa": "این عطر در دسته عطرهای شرقی-گل‌دار طبقه‌بندی می‌شود. این عطر دارای رایحه کهربایی برجسته و قوی، اما گرمی است که فاقد ظرافت‌های حیوانی یا سنگین است و مانند گرمای پرتوهای خورشید پوست را در بر می‌گیرد. نت‌های حسی چوب با فلفل دلمه‌ای تازه می‌شوند. البته، Ultraviolet حاوی رایحه بنفشه است که در یک دسته گل همراه با رز و یاس می‌درخشد. این عطر در سال 1999 ساخته شد.",
+    "seasons": [
+      "spring",
+      "winter",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Penhaligon-s/Artemisia-4547.html",
+    "extractedAt": "2026-11-29T08:09:45.419Z",
+    "name": "Artemisia",
+    "brand": "Penhaligon's",
+    "family": "Oriental",
+    "gender": "women",
+    "year": 2002,
+    "perfumer": null,
+    "topNotes": [
+      "Nectarine",
+      "Green Notes"
+    ],
+    "middleNotes": [
+      "Violet",
+      "Vanilla",
+      "Tea",
+      "Lily-of-the-Valley",
+      "Jasmine",
+      "Green Apple"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Sandalwood",
+      "Oakmoss",
+      "Amber"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.4547.jpg",
+    "rating": 3.96,
+    "ratingVotes": 2203,
+    "accords": [
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 100
+      },
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 54
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 53
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 51
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 48
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 41
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 40
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 35
+      }
+    ],
+    "fragranticaId": 4547,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Artemisia",
+    "brandFa": "پنهالیگونز",
+    "nameFa": "Artemisia",
+    "familyFa": "شرقی",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "Nectarine",
+      "نت‌های سبز"
+    ],
+    "middleNotesFa": [
+      "بنفشه",
+      "وانیل",
+      "چای",
+      "Lily-of-the-Valley",
+      "یاسمن",
+      "سیب سبز"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "چوب صندل",
+      "خزه بلوط",
+      "کهربا"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "summer",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "تابستان",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
   }
 ]
