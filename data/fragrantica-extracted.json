@@ -192511,5 +192511,262 @@
     ],
     "timeOfDay": "day",
     "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Bath-Body-Works/Milk-98138.html",
+    "extractedAt": "2026-11-29T03:54:54.926Z",
+    "name": "Milk",
+    "brand": "Bath & Body Works",
+    "family": "Aromatic",
+    "gender": "women. This is a new fragrance. <b>Milk</b> was launched in 2024. The fragrance features Milk, Oat, Sugar and Whipped Cream",
+    "year": 2024,
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.98138.jpg",
+    "rating": 4.27,
+    "ratingVotes": 677,
+    "accords": [
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 77
+      },
+      {
+        "nameEn": "savory",
+        "nameFa": "خوشمزه",
+        "percent": 47
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 43
+      }
+    ],
+    "fragranticaId": 98138,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Milk",
+    "brandFa": "Bath & Body Works",
+    "nameFa": "Milk",
+    "familyFa": "معطر",
+    "genderFa": "women. This is a new fragrance. <b>Milk</b> was launched in 2024. The fragrance features Milk, Oat, Sugar and Whipped Cream",
+    "seasons": [
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Clive-Christian/Uncovered-145291.html",
+    "extractedAt": "2026-11-29T03:54:59.124Z",
+    "name": "Uncovered",
+    "brand": "Clive Christian",
+    "family": "Floral Aldehyde",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Elise Pierre",
+    "topNotes": [
+      "Aldehydes",
+      "Eucalyptus",
+      "Bergamot",
+      "Pink Pepper"
+    ],
+    "middleNotes": [
+      "Ylang-Ylang",
+      "Iris",
+      "Salt",
+      "Immortelle"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Sandalwood",
+      "Moss",
+      "Amber"
+    ],
+    "description": "\"UNCOVERED - the new naked perfume from Clive Christian. Capturing the tranquillity of transparency. Reveal your true self, with nothing to hide. Luxury which doesn't shout. It seduces. It lingers. It leaves nothing hidden. A luminous floral musk with a 40% perfume concentration and a complexity of 164 ingredients. Fresh aldehyde, eucalyptus, baies rose and bergamot open the perfume. Immortelle absolute, orris, a salty accord and ylang oil form the heart. White musk, sandalwood, moss and amber rest in the base. Housed in sculpted glass, with no barriers, the bottle mirrors you: exposed, powerful, fragile but unbreakable. Its box, a frozen block of ice, dares you to reach inside, to melt the cold and find what's hidden beneath.\"",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.145291.jpg",
+    "rating": 4.23,
+    "ratingVotes": 73,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aldehydic",
+        "nameFa": "آلدهیدی",
+        "percent": 73
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 58
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 58
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 44
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 44
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 44
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 23
+      }
+    ],
+    "fragranticaId": 145291,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Uncovered",
+    "brandFa": "Clive Christian",
+    "nameFa": "Uncovered",
+    "familyFa": "Floral Aldehyde",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Elise Pierre",
+    "topNotesFa": [
+      "آلدهیدها",
+      "اوکالیپتوس",
+      "برگاموت",
+      "فلفل صورتی"
+    ],
+    "middleNotesFa": [
+      "ایلنگ‌ایلنگ",
+      "زنبق",
+      "نمک",
+      "Immortelle"
+    ],
+    "baseNotesFa": [
+      "موش سفید",
+      "چوب صندل",
+      "خزه",
+      "کهربا"
+    ],
+    "descriptionFa": "«UNCOVERED - عطر جدید و بی‌پرده از Clive Christian. آرامش شفافیت را به تصویر می‌کشد. خود واقعی‌تان را آشکار کنید، بدون اینکه چیزی برای پنهان کردن داشته باشید. تجملی که فریاد نمی‌زند. فریب می‌دهد. باقی می‌ماند. هیچ چیز را پنهان نمی‌کند. یک مشک گل‌دار درخشان با غلظت عطر 40% و ترکیبی پیچیده از 164 ماده. آلدئید تازه، اکالیپتوس، فلفل صورتی و ترنج رایحه اولیه عطر را تشکیل می‌دهند. عصاره خالص گل همیشه بهار، زنبق، ترکیبی شور و روغن یلانگ نت میانی را تشکیل می‌دهند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Lush/Super-Milk-112787.html",
+    "extractedAt": "2026-11-29T03:55:05.484Z",
+    "name": "Super Milk",
+    "brand": "Lush",
+    "family": null,
+    "gender": "women and men. This is a new fragrance. <b>Super Milk</b> was launched in 2025. The fragrance features Citrus, Vanilla, Biscuit, Almond and Coconut",
+    "year": 2025,
+    "description": "Super Milk Body Spray by Lush features a blend of candy-coconut scents complemented by biscuity citrus and almond notes. Inspired by the brand's popular hair conditioning spray, this fragrance is rounded off with a subtle creamy vanilla note, creating a sweet and gourmand profile.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.112787.jpg",
+    "rating": 3.98,
+    "ratingVotes": 716,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 79
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 66
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 50
+      },
+      {
+        "nameEn": "almond",
+        "nameFa": "بادامی",
+        "percent": 37
+      },
+      {
+        "nameEn": "nutty",
+        "nameFa": "آجیلی",
+        "percent": 26
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 22
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 20
+      }
+    ],
+    "fragranticaId": 112787,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Super Milk",
+    "brandFa": "لاش",
+    "nameFa": "Super Milk",
+    "genderFa": "women and men. This is a new fragrance. <b>Super Milk</b> was launched in 2025. The fragrance features Citrus, Vanilla, Biscuit, Almond and Coconut",
+    "descriptionFa": "اسپری بدن Super Milk از برند Lush ترکیبی از رایحه‌های آب‌نبات و نارگیل است که با نت‌های مرکبات بیسکویت‌مانند و بادام تکمیل می‌شود. این عطر که از اسپری محبوب نرم‌کننده موی این برند الهام گرفته شده است، با رایحه ملایم وانیل خامه‎‌ای تکمیل می‌شود و ترکیبی شیرین و خوش‌بو ایجاد می‌کند.",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
   }
 ]
