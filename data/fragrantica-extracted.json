@@ -217559,5 +217559,771 @@
     ],
     "timeOfDay": "night",
     "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Kayali-Fragrances/Freedom-Musk-Matcha-45-Eau-de-Parfum-118623.html",
+    "extractedAt": "2026-11-29T23:35:53.537Z",
+    "name": "Freedom Musk Matcha | 45 Eau de Parfum",
+    "brand": "Kayali Fragrances",
+    "family": "Oriental Vanilla",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": "Alexis Grugeon",
+    "topNotes": [
+      "Matcha Tea",
+      "Mate",
+      "Green Apple",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Oat",
+      "Milk",
+      "Vanilla",
+      "Praline",
+      "Coffee"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Sandalwood",
+      "Amber",
+      "Vetiver",
+      "Patchouli"
+    ],
+    "description": "Freedom Musk Matcha | 45 Eau de Parfum is a comforting and earthy scent with a sweet edge, evoking the quiet power of stillness and self-connection. It begins with a fresh burst of matcha, maté, and uplifting bergamot, transitioning into a creamy heart of oat milk, warm vanilla, and caramelized praline. The dry-down lingers softly with the KAYALI signature accord, sensual sandalwood, and sweet musk — creating a cozy, grounding scent that feels like a serene ritual for your senses.</p> <p>“For Freedom Musk Matcha | 18, Mona and I wanted to create a second-skin fragrance that feels fresh and subtle. Inspired by a delicious morning matcha latte, we reimagined it into an intimate, musky scent for a comforting and radiant experience. This fragrance captures the brightness of green tea with the delicacy and sensuality of musk and milk.” - Alexis Grugeon, Principal Perfumer, dsm-firmenich.</p> <p><strong>TOP NOTES</strong>: Matcha, Bergamot, Maté, Green Apple<br /> <strong>MIDDLE NOTES</strong>: Oat Milk, Praline, Coffee, Vanilla<br /> <strong>BASE NOTES</strong>: Sandalwood, Sweet Musk, Amber, Patchouli, Vetiver, KAYALI Signature Accord",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.118623.jpg",
+    "rating": 3.78,
+    "ratingVotes": 655,
+    "accords": [
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 100
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 88
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 71
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 55
+      },
+      {
+        "nameEn": "savory",
+        "nameFa": "خوشمزه",
+        "percent": 52
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 49
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 48
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 44
+      }
+    ],
+    "fragranticaId": 118623,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Eau de Parfum",
+    "baseName": "Freedom Musk Matcha | 45",
+    "brandFa": "Kayali Fragrances",
+    "nameFa": "Freedom Musk Matcha | 45 Eau de Parfum",
+    "concentrationFa": "ادو پرفیوم",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Alexis Grugeon",
+    "topNotesFa": [
+      "Matcha Tea",
+      "گل ماته",
+      "سیب سبز",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "Oat",
+      "شیر",
+      "وانیل",
+      "پرالین",
+      "قهوه"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "چوب صندل",
+      "کهربا",
+      "وتیور",
+      "پچولی"
+    ],
+    "descriptionFa": "Freedom Musk Matcha | 45 Eau de Parfum عطری آرامش‌بخش و خاکی با رایحه‌ای شیرین است که قدرت آرامش و ارتباط با درون را تداعی می‌کند. این عطر با انفجاری تازه از رایحه ماچا، مَته و ترنج نشاط‌آور آغاز می‌شود و سپس به رایحه میانی خامه مانند شیر جو، وانیل گرم و پرالین کاراملی تبدیل می‌شود. رایحه نهایی به آرامی با ترکیب خاص KAYALI، چوب صندل حسی و مشک شیرین باقی می‌ماند — و عطری دلنشین و آرامش‌بخش ایجاد می‌کند که مانند",
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "زمستان",
+      "تابستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Mancera/Juicy-Flowers-63433.html",
+    "extractedAt": "2026-11-29T23:35:59.433Z",
+    "name": "Juicy Flowers",
+    "brand": "Mancera",
+    "family": "Floral Fruity",
+    "gender": "women",
+    "year": 2020,
+    "perfumer": "Pierre Montale",
+    "topNotes": [
+      "Red Fruits",
+      "Pear",
+      "Pink Pepper",
+      "Citruses"
+    ],
+    "middleNotes": [
+      "Rose",
+      "Peach",
+      "Jasmine",
+      "Sandalwood"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Raspberry",
+      "Ambergris",
+      "Vanilla"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.63433.jpg",
+    "rating": 3.53,
+    "ratingVotes": 540,
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 65
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 48
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 41
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 39
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 30
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 23
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 21
+      }
+    ],
+    "fragranticaId": 63433,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Juicy Flowers",
+    "brandFa": "مانسرا",
+    "nameFa": "Juicy Flowers",
+    "familyFa": "گلی میوه‌ای",
+    "genderFa": "زنانه",
+    "perfumerFa": "Pierre Montale",
+    "topNotesFa": [
+      "Red Fruits",
+      "گلابی",
+      "فلفل صورتی",
+      "مرکبات"
+    ],
+    "middleNotesFa": [
+      "گل رز",
+      "هلو",
+      "یاسمن",
+      "چوب صندل"
+    ],
+    "baseNotesFa": [
+      "موش سفید",
+      "تمشک",
+      "کهربا خاکستری",
+      "وانیل"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Maison-Alhambra/Fusion-Intense-100477.html",
+    "extractedAt": "2026-11-29T23:36:02.692Z",
+    "name": "Fusion Intense",
+    "brand": "Maison Alhambra",
+    "family": "Leather",
+    "gender": "women and men",
+    "year": 2024,
+    "perfumer": null,
+    "topNotes": [
+      "Lavender",
+      "Clary Sage"
+    ],
+    "middleNotes": [
+      "Leather",
+      "Bitter Almond",
+      "Vanilla",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Leather",
+      "White Woods",
+      "Tonka Bean",
+      "Cashmeran",
+      "Amber"
+    ],
+    "description": "Fusion Intense by Maison Alhambra is a unisex fragrance from the oriental leather group. The fragrance opens with fresh and aromatic top notes of lavender and clary sage, creating a relaxing and sophisticated start. In the heart, the perfume intensifies with an enveloping mix of leather, bitter almond, vanilla, and iris, offering a sensation of warmth and depth. The base notes of leather, tonka bean, cashmeran, white woods, and amber give an irresistible final touch, leaving a persistent and seductive trail.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.100477.jpg",
+    "rating": 4.09,
+    "ratingVotes": 352,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 93
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 85
+      },
+      {
+        "nameEn": "almond",
+        "nameFa": "بادامی",
+        "percent": 78
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 75
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 70
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 65
+      },
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 63
+      }
+    ],
+    "fragranticaId": 100477,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Intense",
+    "baseName": "Fusion",
+    "brandFa": "Maison Alhambra",
+    "nameFa": "Fusion Intense",
+    "concentrationFa": "انتنس",
+    "familyFa": "چرمی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "اسطوخودوس",
+      "مریم‌گلی"
+    ],
+    "middleNotesFa": [
+      "چرم",
+      "بادام تلخ",
+      "وانیل",
+      "زنبق"
+    ],
+    "baseNotesFa": [
+      "چرم",
+      "White Woods",
+      "لوبیا تونکا",
+      "کشماران",
+      "کهربا"
+    ],
+    "descriptionFa": "Fusion Intense از برند Maison Alhambra یک عطر یونیسکس از گروه چرمی شرقی است. این عطر با نت‌های بالای تازه و معطر اسطوخودوس و مریم‌گلی آغاز می‌شود و شروعی آرامش‌بخش و ظریف ایجاد می‌کند. در نت میانی، عطر با ترکیبی فراگیر از چرم، بادام تلخ، وانیل و زنبق تشدید می‌شود و حسی از گرما و عمق ایجاد می‌کند. نت‌های پایه شامل چرم، دانه‌ی تونکا، کشمیران، چوب‌های سفید و عنبر، رایحه‌ای بی‌نظیر ایجاد می‌کنند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Pineward-Perfumes/Christmas-Wine-64601.html",
+    "extractedAt": "2026-11-29T23:36:08.069Z",
+    "name": "Christmas Wine",
+    "brand": "Pineward Perfumes",
+    "family": "Aromatic Fruity",
+    "gender": "women and men. <b>Christmas Wine</b> was launched in 2020. The nose behind this fragrance is Nicholas Nilsson. The fragrance features Cranberry, Balsam Fir, Plum, Nutmeg, Cloves and Blood Orange",
+    "year": 2020,
+    "perfumer": "Nicholas Nilsson",
+    "description": "Yuletide glogg, mulled wine on Christmas night. An unfiltered melange of rich cranberry, fir, and spices. Parfum extrait+ compounded at 38%.</p> <p><strong>Notes</strong>: cranberry, plum, blood orange, cloves, nutmeg, fir balsam.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64601.jpg",
+    "rating": 3.72,
+    "ratingVotes": 180,
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 95
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 38
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 35
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 32
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 26
+      },
+      {
+        "nameEn": "conifer",
+        "nameFa": "conifer",
+        "percent": 24
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 23
+      }
+    ],
+    "fragranticaId": 64601,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Christmas Wine",
+    "brandFa": "Pineward Perfumes",
+    "nameFa": "Christmas Wine",
+    "familyFa": "Aromatic Fruity",
+    "genderFa": "women and men. <b>Christmas Wine</b> was launched in 2020. The nose behind this fragrance is Nicholas Nilsson. The fragrance features Cranberry, Balsam Fir, Plum, Nutmeg, Cloves and Blood Orange",
+    "perfumerFa": "Nicholas Nilsson",
+    "descriptionFa": "گلاگ کریسمس، شراب گرم در شب کریسمس. ترکیبی تصفیه نشده از رایحه غنی کرن‌بری، صنوبر و ادویه‌جات. عصاره عطر+ با غلظت ۳۸٪.</p> <p>رایحه‌<strong>ها</strong>: کرن‌بری، آلو، پرتقال خونی، میخک، جوز هندی، صمغ درخت صنوبر.",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Etat-Libre-d-Orange/Remarkable-People-30504.html",
+    "extractedAt": "2026-11-29T23:36:13.832Z",
+    "name": "Remarkable People",
+    "brand": "Etat Libre d'Orange",
+    "family": "Oriental Spicy",
+    "gender": "women and men",
+    "year": 2015,
+    "perfumer": "Cecile Matton",
+    "topNotes": [
+      "Grapefruit",
+      "Champagne",
+      "Cardamom"
+    ],
+    "middleNotes": [
+      "Black Pepper",
+      "Curry Tree",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Lorenox",
+      "Labdanum"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.30504.jpg",
+    "rating": 3.89,
+    "ratingVotes": 3843,
+    "accords": [
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 93
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 59
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 48
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 47
+      },
+      {
+        "nameEn": "Champagne",
+        "nameFa": "Champagne",
+        "percent": 45
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 37
+      },
+      {
+        "nameEn": "aldehydic",
+        "nameFa": "آلدهیدی",
+        "percent": 36
+      }
+    ],
+    "fragranticaId": 30504,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Remarkable People",
+    "brandFa": "Etat Libre d'Orange",
+    "nameFa": "Remarkable People",
+    "familyFa": "شرقی ادویه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Cecile Matton",
+    "topNotesFa": [
+      "گریپ‌فروت",
+      "شامپاین",
+      "هل"
+    ],
+    "middleNotesFa": [
+      "فلفل سیاه",
+      "Curry Tree",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "چوب صندل",
+      "Lorenox",
+      "لابدانوم"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Dior/Santal-Noir-48378.html",
+    "extractedAt": "2026-11-29T23:36:18.585Z",
+    "name": "Santal Noir",
+    "brand": "Dior",
+    "family": null,
+    "gender": "women and men. <b>Santal Noir</b> was launched in 2018. The nose behind this fragrance is François Demachy",
+    "year": 2018,
+    "perfumer": "François Demachy",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.48378.jpg",
+    "rating": 4.19,
+    "ratingVotes": 720,
+    "fragranticaId": 48378,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Santal Noir",
+    "brandFa": "دیور",
+    "nameFa": "Santal Noir",
+    "genderFa": "women and men. <b>Santal Noir</b> was launched in 2018. The nose behind this fragrance is François Demachy",
+    "perfumerFa": "François Demachy"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Pinaud-Clubman/Clubman-Special-Reserve-27321.html",
+    "extractedAt": "2026-11-29T23:36:21.868Z",
+    "name": "Clubman Special Reserve",
+    "brand": "Pinaud Clubman",
+    "family": "Aromatic Fougere",
+    "gender": "men. The fragrance features Leather, Resins, Floral Notes, Herbal Notes and Citruses",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.27321.jpg",
+    "rating": 4.27,
+    "ratingVotes": 195,
+    "accords": [
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 67
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 50
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 49
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 44
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 30
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 30
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 22
+      }
+    ],
+    "fragranticaId": 27321,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Clubman Special Reserve",
+    "brandFa": "Pinaud Clubman",
+    "nameFa": "Clubman Special Reserve",
+    "familyFa": "Aromatic Fougere",
+    "genderFa": "men. The fragrance features Leather, Resins, Floral Notes, Herbal Notes and Citruses",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/PARIS-CORNER/Khair-Confection-99069.html",
+    "extractedAt": "2026-11-29T23:36:26.921Z",
+    "name": "Khair Confection",
+    "brand": "PARIS CORNER",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women",
+    "year": 2024,
+    "perfumer": null,
+    "topNotes": [
+      "Pear",
+      "Whipped Cream"
+    ],
+    "middleNotes": [
+      "Cashmeran",
+      "Jasmine",
+      "Ylang Ylang"
+    ],
+    "baseNotes": [
+      "Marshmallow",
+      "Vanilla",
+      "Sandalwood"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.99069.jpg",
+    "rating": 4.08,
+    "ratingVotes": 2070,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 63
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 55
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 42
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 40
+      },
+      {
+        "nameEn": "aquatic",
+        "nameFa": "آبی",
+        "percent": 21
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 18
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 17
+      }
+    ],
+    "fragranticaId": 99069,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Khair Confection",
+    "brandFa": "PARIS CORNER",
+    "nameFa": "Khair Confection",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "گلابی",
+      "خامه زده"
+    ],
+    "middleNotesFa": [
+      "کشماران",
+      "یاسمن",
+      "Ylang Ylang"
+    ],
+    "baseNotesFa": [
+      "مارشمالو",
+      "وانیل",
+      "چوب صندل"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
   }
 ]
