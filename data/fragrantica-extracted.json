@@ -192768,5 +192768,1411 @@
     ],
     "timeOfDay": "day",
     "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/L-Artisan-Parfumeur/Bana-Banana-53798.html",
+    "extractedAt": "2026-11-29T04:57:16.052Z",
+    "name": "Bana Banana",
+    "brand": "L'Artisan Parfumeur",
+    "family": "Oriental Floral",
+    "gender": "women and men",
+    "year": 2019,
+    "perfumer": "Céline Ellena",
+    "topNotes": [
+      "Violet Leaf",
+      "Mace",
+      "Pepper"
+    ],
+    "middleNotes": [
+      "Banana Flower",
+      "Iris",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Tonka Bean",
+      "Musk"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.53798.jpg",
+    "rating": 3.94,
+    "ratingVotes": 692,
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 84
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 68
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 67
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 61
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 55
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 43
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 35
+      }
+    ],
+    "fragranticaId": 53798,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Bana Banana",
+    "brandFa": "لارتیزان پرفیومر",
+    "nameFa": "Bana Banana",
+    "familyFa": "Oriental Floral",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Céline Ellena",
+    "topNotesFa": [
+      "برگ بنفشه",
+      "پوست جوز هندی",
+      "فلفل"
+    ],
+    "middleNotesFa": [
+      "Banana Flower",
+      "زنبق",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "کهربا",
+      "لوبیا تونکا",
+      "موش"
+    ],
+    "seasons": [
+      "spring",
+      "winter",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Being-Frenshe/Moon-Milk-102433.html",
+    "extractedAt": "2026-11-29T04:57:19.408Z",
+    "name": "Moon Milk",
+    "brand": "Being Frenshe",
+    "family": null,
+    "gender": "women and men",
+    "year": 2024,
+    "perfumer": null,
+    "topNotes": [
+      "Nutmeg",
+      "Bergamot",
+      "Orange"
+    ],
+    "middleNotes": [
+      "Cinnamon",
+      "Cardamom",
+      "Ginger flower",
+      "Bark"
+    ],
+    "baseNotes": [
+      "Milk",
+      "Oat",
+      "Vanilla",
+      "Musk"
+    ],
+    "description": "Moon Milk by Being Frenshe is a limited edition fragrance released in 2024. It offers a comforting blend of citrus and spice with creamy and musky undertones.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.102433.jpg",
+    "rating": 4.46,
+    "ratingVotes": 380,
+    "accords": [
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 100
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 97
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 81
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 65
+      },
+      {
+        "nameEn": "cinnamon",
+        "nameFa": "دارچینی",
+        "percent": 57
+      },
+      {
+        "nameEn": "savory",
+        "nameFa": "خوشمزه",
+        "percent": 47
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 41
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 29
+      }
+    ],
+    "fragranticaId": 102433,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Moon Milk",
+    "brandFa": "Being Frenshe",
+    "nameFa": "Moon Milk",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "جوز هندی",
+      "برگاموت",
+      "پرتقال"
+    ],
+    "middleNotesFa": [
+      "دارچین",
+      "هل",
+      "Ginger flower",
+      "Bark"
+    ],
+    "baseNotesFa": [
+      "شیر",
+      "Oat",
+      "وانیل",
+      "موش"
+    ],
+    "descriptionFa": "Moon Milk از برند Being Frenshe یک عطر نسخه محدود است که در سال 2024 عرضه شده است. این عطر ترکیبی آرامش‌بخش از مرکبات و ادویه‌جات با رایحه‌های زیرین خامه و مشک را ارائه می‌دهد.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Akro/Glow-94352.html",
+    "extractedAt": "2026-11-29T04:57:25.416Z",
+    "name": "Glow",
+    "brand": "Akro",
+    "family": "Oriental Vanilla",
+    "gender": "women and men",
+    "year": 2024,
+    "perfumer": "Olivier Cresp",
+    "topNotes": [
+      "Pink Pepper"
+    ],
+    "middleNotes": [
+      "Incense"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Amber"
+    ],
+    "description": "AKRO's Glow Eau de Parfum is inspired by late-night escapades where one can try on a new character among a sea of strangers. This warm and sensual scent ensures that every evening is one to remember.</p> <p>GLOW is<strong> \"</strong>an addictive party fragrance. One of the reasons we go to parties is the chance to be noticed, admired, or possibly seduced. At their best, parties allow us to become movie stars for the night, bringing people into our orbit and watching them gaze adoringly at us. To attract people, you need to dress beautifully and style your hair perfectly, but the truth is, nothing pulls others towards you like the power of scent.<br /> <br /> GLOW is a fragrance formed by our love for parties and nights out. It’s a warm, sensual perfume that will make you the star of any room. A quick spray on your skin and you’ll be brimming with confidence, ready to own the night, ready to Glow. It subtly evokes flashing lights, the vibration of bass, and the voices floating across a room.\"<br /> <br /> Available as 100ml and 30ml Eau de Parfum.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.94352.jpg",
+    "rating": 3.95,
+    "ratingVotes": 865,
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 70
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 42
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 33
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 31
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 30
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 24
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 17
+      }
+    ],
+    "fragranticaId": 94352,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Glow",
+    "brandFa": "Akro",
+    "nameFa": "Glow",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Olivier Cresp",
+    "topNotesFa": [
+      "فلفل صورتی"
+    ],
+    "middleNotesFa": [
+      "عود بخور"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "کهربا"
+    ],
+    "descriptionFa": "ادو پرفیوم Glow از AKRO از ماجراجویی‌های اواخر شب الهام گرفته شده است، جایی که فرد می‌تواند در میان دریایی از افراد غریبه، شخصیت جدیدی را امتحان کند. این رایحه گرم و شهوانی تضمین می‌کند که هر شب، شبی به‌یادماندنی باشد.</p> <p>GLOW «<strong>یک</strong> عطر مهمانی اعتیادآور است. یکی از دلایلی که به مهمانی می‌رویم این است که فرصتی برای دیده شدن، تحسین شدن یا احتمالاً اغوا شدن پیدا کنیم. در بهترین حالت، مهمانی‌ها به ما این امکان را می‌دهند که برای یک شب تبدیل به ستاره‌های سینما شویم و توجه افراد را به خود جلب کنیم.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Khadlaj-Perfumes/D-Love-129838.html",
+    "extractedAt": "2026-11-29T04:57:31.115Z",
+    "name": "D'Love",
+    "brand": "Khadlaj Perfumes",
+    "family": null,
+    "gender": "women and men. Top notes are Aldehydes, Green Notes and Fresh note; middle notes are Ylang-Ylang, Jasmine, Violet, Clove and Rose; base notes are Patchouli, Vanilla, Cedar and Musk",
+    "topNotes": [
+      "Aldehydes",
+      "Green Notes",
+      "Fresh note"
+    ],
+    "middleNotes": [
+      "Ylang-Ylang",
+      "Jasmine",
+      "Violet",
+      "Clove",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Vanilla",
+      "Cedar",
+      "Musk"
+    ],
+    "description": "D'Love by Khadlaj is a unisex perfume oil with a fresh, clean opening built around aldehydes, green notes, and airy fresh accords. The heart develops through a floral composition of rose, jasmine, violet, and ylang-ylang, accented by clove, before settling into a soft woody base of cedar wood, vanilla, patchouli, and musk.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.129838.jpg",
+    "rating": 3.89,
+    "ratingVotes": 18,
+    "accords": [
+      {
+        "nameEn": "aldehydic",
+        "nameFa": "آلدهیدی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 97
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 72
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 57
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 50
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 33
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 33
+      },
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 33
+      }
+    ],
+    "fragranticaId": 129838,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "D'Love",
+    "brandFa": "Khadlaj Perfumes",
+    "nameFa": "D'Love",
+    "genderFa": "women and men. Top notes are Aldehydes, Green Notes and Fresh note; middle notes are Ylang-Ylang, Jasmine, Violet, Clove and Rose; base notes are Patchouli, Vanilla, Cedar and Musk",
+    "topNotesFa": [
+      "آلدهیدها",
+      "نت‌های سبز",
+      "Fresh note"
+    ],
+    "middleNotesFa": [
+      "ایلنگ‌ایلنگ",
+      "یاسمن",
+      "بنفشه",
+      "میخک",
+      "گل رز"
+    ],
+    "baseNotesFa": [
+      "پچولی",
+      "وانیل",
+      "سرو",
+      "موش"
+    ],
+    "descriptionFa": "D'Love از برند Khadlaj یک عطر روغنی یونیسکس با رایحه‌ای اولیه تازه و تمیز است که بر پایه آلدئیدها، نت‌های سبز و ترکیبات تازه و سبک ساخته شده است. نت میانی از طریق ترکیبی گل‌دار شامل گل رز، یاسمن، بنفشه و یلانگ-یلانگ، که با میخک برجسته شده است، شکل می‌گیرد و سپس به نت پایه‌ای ملایم و چوبی شامل چوب سدر، وانیل، نعناع هندی و مشک می‌رسد.",
+    "seasons": [
+      "spring",
+      "winter",
+      "summer",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "تابستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Victoria-s-Secret/VS-Him-Platinum-67839.html",
+    "extractedAt": "2026-11-29T04:57:37.132Z",
+    "name": "VS Him Platinum",
+    "brand": "Victoria's Secret",
+    "family": "Woody Aromatic",
+    "gender": "men",
+    "year": 2021,
+    "perfumer": null,
+    "topNotes": [
+      "Sichuan Pepper"
+    ],
+    "middleNotes": [
+      "Oakmoss"
+    ],
+    "baseNotes": [
+      "Violet Leaves"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.67839.jpg",
+    "rating": 3.99,
+    "ratingVotes": 137,
+    "accords": [
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 70
+      },
+      {
+        "nameEn": "ozonic",
+        "nameFa": "اوزونی",
+        "percent": 68
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 61
+      },
+      {
+        "nameEn": "aquatic",
+        "nameFa": "آبی",
+        "percent": 50
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 34
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 30
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 27
+      }
+    ],
+    "fragranticaId": 67839,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "VS Him Platinum",
+    "brandFa": "Victoria's Secret",
+    "nameFa": "VS Him Platinum",
+    "familyFa": "چوبی معطر",
+    "genderFa": "مردانه",
+    "topNotesFa": [
+      "فلفل سیچوان"
+    ],
+    "middleNotesFa": [
+      "خزه بلوط"
+    ],
+    "baseNotesFa": [
+      "Violet Leaves"
+    ],
+    "seasons": [
+      "summer",
+      "autumn",
+      "spring",
+      "winter"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "تابستان",
+      "پاییز",
+      "بهار",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/BORNTOSTANDOUT/Black-Creme-115202.html",
+    "extractedAt": "2026-11-29T04:57:40.618Z",
+    "name": "Black Creme",
+    "brand": "BORNTOSTANDOUT®",
+    "family": "Oriental Vanilla",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": "Quentin Bisch",
+    "topNotes": [
+      "Candle Wax",
+      "Iris",
+      "Milk",
+      "Ambrette",
+      "Spices"
+    ],
+    "middleNotes": [
+      "Leather",
+      "Vanilla",
+      "Agarwood (Oud)",
+      "Myrrh"
+    ],
+    "baseNotes": [
+      "Caramel",
+      "Sandalwood",
+      "Amber",
+      "Georgywood"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.115202.jpg",
+    "rating": 4.35,
+    "ratingVotes": 360,
+    "accords": [
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 100
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 91
+      },
+      {
+        "nameEn": "caramel",
+        "nameFa": "کاراملی",
+        "percent": 82
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 73
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 67
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 67
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 63
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 62
+      }
+    ],
+    "fragranticaId": 115202,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Black Creme",
+    "brandFa": "BORNTOSTANDOUT®",
+    "nameFa": "Black Creme",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Quentin Bisch",
+    "topNotesFa": [
+      "Candle Wax",
+      "زنبق",
+      "شیر",
+      "دانه ابرکفش",
+      "Spices"
+    ],
+    "middleNotesFa": [
+      "چرم",
+      "وانیل",
+      "Agarwood (Oud)",
+      "مور"
+    ],
+    "baseNotesFa": [
+      "کارامل",
+      "چوب صندل",
+      "کهربا",
+      "Georgywood"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Athena-Club/Solar-Muse-126627.html",
+    "extractedAt": "2026-11-29T04:57:45.076Z",
+    "name": "Solar Muse",
+    "brand": "Athena Club",
+    "family": null,
+    "gender": "women and men. The fragrance features Frangipani, Neroli, Bergamot and Sea Salt",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.126627.jpg",
+    "rating": 4.53,
+    "ratingVotes": 51,
+    "accords": [
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 95
+      },
+      {
+        "nameEn": "tropical",
+        "nameFa": "استوایی",
+        "percent": 66
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 33
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 33
+      },
+      {
+        "nameEn": "salty",
+        "nameFa": "شور",
+        "percent": 31
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 26
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 21
+      }
+    ],
+    "fragranticaId": 126627,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Solar Muse",
+    "brandFa": "Athena Club",
+    "nameFa": "Solar Muse",
+    "genderFa": "women and men. The fragrance features Frangipani, Neroli, Bergamot and Sea Salt",
+    "seasons": [
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Dossier/Slice-of-Heaven-100675.html",
+    "extractedAt": "2026-11-29T04:57:50.082Z",
+    "name": "Slice of Heaven",
+    "brand": "Dossier",
+    "family": null,
+    "gender": "women",
+    "year": 2024,
+    "perfumer": null,
+    "topNotes": [
+      "Peach",
+      "Blackcurrant",
+      "Pear",
+      "Pink Pepper"
+    ],
+    "middleNotes": [
+      "Orange Blossom",
+      "Jasmine",
+      "Caramel"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "White Woods",
+      "Patchouli",
+      "Coffee"
+    ],
+    "description": "Slice of Heaven by Dossier is a fragrance designed for women, offering a delightful blend of fruity and sweet notes. The perfume opens with the fresh and vibrant scents of peach, pink pepper, pear, and blackcurrant. The heart reveals a rich combination of caramel, jasmine, and orange blossom, while the base leaves a lasting impression with vanilla, coffee, musks, white woods, and patchouli.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.100675.jpg",
+    "rating": 4.13,
+    "ratingVotes": 86,
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 82
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 72
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 44
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 39
+      },
+      {
+        "nameEn": "caramel",
+        "nameFa": "کاراملی",
+        "percent": 39
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 28
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 22
+      }
+    ],
+    "fragranticaId": 100675,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Slice of Heaven",
+    "brandFa": "Dossier",
+    "nameFa": "Slice of Heaven",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "هلو",
+      "Blackcurrant",
+      "گلابی",
+      "فلفل صورتی"
+    ],
+    "middleNotesFa": [
+      "گل پرتقال",
+      "یاسمن",
+      "کارامل"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "White Woods",
+      "پچولی",
+      "قهوه"
+    ],
+    "descriptionFa": "Slice of Heaven از برند Dossier عطری است که برای خانم‌ها طراحی شده و ترکیبی دلپذیر از رایحه‌های میوه‌ای و شیرین را ارائه می‌دهد. این عطر با رایحه‌های تازه و پرنشاط هلو، فلفل صورتی، گلابی و انگور فرنگی سیاه آغاز می‌شود. نت میانی ترکیبی غنی از کارامل، یاس و شکوفه پرتقال را آشکار می‌کند، در حالی که نت پایه با وانیل، قهوه، مشک، چوب‌های سفید و نعناع هندی اثری ماندگار بر جای می‌گذارد.",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Giardini-Di-Toscana/Celeste-64788.html",
+    "extractedAt": "2026-11-29T04:57:56.832Z",
+    "name": "Celeste",
+    "brand": "Giardini Di Toscana",
+    "family": "Aromatic",
+    "gender": "women and men",
+    "year": 2014,
+    "perfumer": "Silvia Martinelli",
+    "topNotes": [
+      "Sea water",
+      "Lime"
+    ],
+    "middleNotes": [
+      "Violet",
+      "Raspberry",
+      "Exotic floral notes"
+    ],
+    "baseNotes": [
+      "Vanilla Sugar",
+      "Ambroxan"
+    ],
+    "description": "\"It is the bright and crystalline dawn after a night storm, the air is fresh, the sky expands in its celestial and clean perfection, the fragrances spread powerful and overbearing: citrus, aquatic, marine, floral.\" - a note from the brand.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64788.jpg",
+    "rating": 3.63,
+    "ratingVotes": 2223,
+    "accords": [
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 100
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 96
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 88
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 63
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 53
+      },
+      {
+        "nameEn": "marine",
+        "nameFa": "دریایی",
+        "percent": 44
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 43
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 35
+      }
+    ],
+    "fragranticaId": 64788,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Celeste",
+    "brandFa": "Giardini Di Toscana",
+    "nameFa": "Celeste",
+    "familyFa": "معطر",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Silvia Martinelli",
+    "topNotesFa": [
+      "Sea water",
+      "لیمو سبز"
+    ],
+    "middleNotesFa": [
+      "بنفشه",
+      "تمشک",
+      "Exotic floral notes"
+    ],
+    "baseNotesFa": [
+      "Vanilla Sugar",
+      "آمبروکسان"
+    ],
+    "descriptionFa": "«این عطر، سپیده‌دم روشن و شفاف پس از یک شب طوفانی است، هوا تازه است، آسمان در کمال آسمانی و پاک خود گسترده می‌شود، رایحه‌ها قوی و غالب هستند: مرکبات، آبی، دریایی، گل‌ها.» - یادداشتی از برند.",
+    "seasons": [
+      "spring",
+      "winter",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Fischersund/Utilykt-Spray-660Nordjur-x-92633.html",
+    "extractedAt": "2026-11-29T04:58:03.555Z",
+    "name": "Útilykt Spray - 66°Norður x",
+    "brand": "Fischersund",
+    "family": "Aromatic Aquatic",
+    "gender": "women and men. <b>Útilykt Spray - 66°Norður x</b> was launched in 2021. The nose behind this fragrance is Jón “Jónsi” Þór Birgisson. The fragrance features Mountain Air, Birch, Thyme, Sea Salt and Moss",
+    "year": 2021,
+    "perfumer": "Jón “Jónsi” Þór Birgisson",
+    "description": "\"This perfume is an interdisciplinary collaboration launched in 2021 with 66° North, the Icelandic outdoor heritage brand. Inspired by Icelandic nature, the scent recalls the wind, the sea, the snow, and fresh grass, distilling that hard-to-describe but universally familiar smell of the Icelandic outdoors, Útilykt. </p> <p>Nature is a huge part of Icelandic culture and has long been core to the sustainable values of 66°North and Fischersund. Útilykt emphasizes the collective storytelling across two Icelandic brands that harmoniously tells a story of Icelandic nature through fragrance.</p> <p><em>Headwind in every direction<br /> Drifting snow creeping undercoat collars<br /> Snow beads on wooly mittens<br /> Berry colored tongue and head resting on a pillow of moss<br /> Lawnmower in a distant garden<br /> An undressed Christmas tree blowing down the sidewalk in the sea breeze<br /> Frosted windows, weather forecast, and the car heater on full blast. </em>\"",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.92633.jpg",
+    "rating": 4.33,
+    "ratingVotes": 200,
+    "accords": [
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 100
+      },
+      {
+        "nameEn": "ozonic",
+        "nameFa": "اوزونی",
+        "percent": 75
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 71
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 71
+      },
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 62
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 57
+      },
+      {
+        "nameEn": "salty",
+        "nameFa": "شور",
+        "percent": 52
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 47
+      }
+    ],
+    "fragranticaId": 92633,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Útilykt Spray - 66°Norður x",
+    "brandFa": "Fischersund",
+    "nameFa": "Útilykt Spray - 66°Norður x",
+    "familyFa": "Aromatic Aquatic",
+    "genderFa": "women and men. <b>Útilykt Spray - 66°Norður x</b> was launched in 2021. The nose behind this fragrance is Jón “Jónsi” Þór Birgisson. The fragrance features Mountain Air, Birch, Thyme, Sea Salt and Moss",
+    "perfumerFa": "Jón “Jónsi” Þór Birgisson",
+    "descriptionFa": "«این عطر حاصل همکاری بین‌رشته‌ای است که در سال ۲۰۲۱ با 66° North، برند میراث طبیعت‌گردی ایسلند، آغاز شد. این عطر که از طبیعت ایسلند الهام گرفته شده است، یادآور باد، دریا، برف و علف تازه است و بوی سخت‌توصیف اما کاملاً آشنای فضای باز ایسلند، Útilykt، را در خود دارد. </p> <p>طبیعت بخش بزرگی از فرهنگ ایسلند است و مدت‌هاست که هسته اصلی ارزش‌های پایدار 66°North و Fischersund بوده است. Útil",
+    "seasons": [
+      "summer",
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/L-Entropiste/Ensang-Noir-117253.html",
+    "extractedAt": "2026-11-29T04:58:09.116Z",
+    "name": "Ensang Noir",
+    "brand": "L'Entropiste",
+    "family": "Chypre Floral",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": "Bertrand Duchaufour",
+    "topNotes": [
+      "Blackcurrant",
+      "Aldehydes",
+      "Cucumber",
+      "Coriander"
+    ],
+    "middleNotes": [
+      "Red Rose",
+      "Peony",
+      "Magnolia"
+    ],
+    "baseNotes": [
+      "Incense",
+      "Opoponax",
+      "Patchouli",
+      "Birch",
+      "Vetiver",
+      "Caramel"
+    ],
+    "description": "Ensang Noir is a floral chypre fragrance that explores themes of passion and tension through contrasting elements. The composition opens with a cold breath of aldehydes paired with the green acidity of blackcurrant, immediately creating an unsettling yet captivating effect. At its heart lies a rose rendered in an unusual state of tension, described as faded and withered, complemented by softer floral touches of magnolia and peony. The base develops into a complex interplay of sacred incense and opoponax, grounded by earthy patchouli and woody accents of birch and vetiver. The fragrance incorporates unexpected touches of cucumber and caramel, adding to its unconventional character. Conceptually, the perfume evokes the imagery of black ink and red stains on an unfinished letter, creating an olfactory narrative of sublimated emotion and mystery.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.117253.jpg",
+    "rating": 3.94,
+    "ratingVotes": 396,
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 98
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 86
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 86
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 71
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 71
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 70
+      },
+      {
+        "nameEn": "aldehydic",
+        "nameFa": "آلدهیدی",
+        "percent": 70
+      }
+    ],
+    "fragranticaId": 117253,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Ensang Noir",
+    "brandFa": "L'Entropiste",
+    "nameFa": "Ensang Noir",
+    "familyFa": "شیپر گلی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Bertrand Duchaufour",
+    "topNotesFa": [
+      "Blackcurrant",
+      "آلدهیدها",
+      "خیار",
+      "گشنیز"
+    ],
+    "middleNotesFa": [
+      "Red Rose",
+      "گل داوودی",
+      "ماگنولیا"
+    ],
+    "baseNotesFa": [
+      "عود بخور",
+      "اوپوپناکس",
+      "پچولی",
+      "توس",
+      "وتیور",
+      "کارامل"
+    ],
+    "descriptionFa": "Ensang Noir یک عطر چیپر گل‌دار است که مضامین شور و هیجان و تنش را از طریق عناصر متضاد بررسی می‌کند. این ترکیب با نسیم سردی از آلدئیدها همراه با ترشی سبز انگورفرنگی سیاه آغاز می‌شود و بلافاصله اثری آزاردهنده اما جذاب ایجاد می‌کند. در قلب آن، گل رز قرار دارد که در حالت غیرمعمول تنش‌آلودی قرار گرفته و به عنوان گل رز پژمرده و خشک‌شده توصیف می‌شود، که با رایحه‌های گل‌فام ملایم‌تر مگنولیا و گل صدتومانی تکمیل می‌شود. رایحه پایه",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Juicy-Couture/Hollywood-Royal-28980.html",
+    "extractedAt": "2026-11-29T04:58:14.448Z",
+    "name": "Hollywood Royal",
+    "brand": "Juicy Couture",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women",
+    "year": 2015,
+    "perfumer": null,
+    "topNotes": [
+      "Candy apple",
+      "Pear",
+      "Pomelo"
+    ],
+    "middleNotes": [
+      "Jasmine",
+      "Gardenia",
+      "Tuberose"
+    ],
+    "baseNotes": [
+      "Marshmallow",
+      "Vanilla",
+      "Cashmere Wood",
+      "Musk"
+    ],
+    "description": "Juicy Couture launches its new fragrance in January 2015, a limited edition called Hollywood Royal. Hollywood Royal gives a modern twist to the original composition. The scent is youthful, floral - fruity and creamy. </p> <p> The composition begins with notes of candied apple, pear and pomelo. Its floral heart is filled with creamy white petals, resting on the base that combines cashmere wood and soft musk with sweet nuances of vanilla and marshmallow.</p> <p> The glamorous, golden bottle and packaging design is inspired by the stars of Hollywood Boulevard. The fragrance is available as 75 and 150 ml Eau de Toilette.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.28980.jpg",
+    "rating": 3.96,
+    "ratingVotes": 523,
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 92
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 43
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 39
+      },
+      {
+        "nameEn": "gourmand",
+        "nameFa": "گورماند",
+        "percent": 35
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 31
+      },
+      {
+        "nameEn": "tuberose",
+        "nameFa": "گل شیپوری",
+        "percent": 29
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 27
+      }
+    ],
+    "fragranticaId": 28980,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Hollywood Royal",
+    "brandFa": "Juicy Couture",
+    "nameFa": "Hollywood Royal",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "Candy apple",
+      "گلابی",
+      "پوملو"
+    ],
+    "middleNotesFa": [
+      "یاسمن",
+      "گاردنیا",
+      "گل شیپور"
+    ],
+    "baseNotesFa": [
+      "مارشمالو",
+      "وانیل",
+      "Cashmere Wood",
+      "موش"
+    ],
+    "descriptionFa": "Juicy Couture عطر جدید خود را در ژانویه ۲۰۱۵ عرضه می‌کند، عطری با تیراژ محدود به نام Hollywood Royal. Hollywood Royal به ترکیب اصلی جلوه‌ای مدرن می‌بخشد. این رایحه جوان‌پسند، گل‌فام - میوه‌ای و خامه‎‌مانند است. </p> <p> این ترکیب با نت‌های سیب شکری، گلابی و گریپ‌فروت آغاز می‌شود. قلب گل‌دار آن مملو از گلبرگ‌های سفید و کرمی است که بر پایه‌ای قرار دارد که ترکیبی از چوب کشمیر و مشک ملایم با رایحه‌های شیرین وانیل و مارشمالو است.",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Benneviento/Skin-Sonata-142099.html",
+    "extractedAt": "2026-11-29T04:58:19.850Z",
+    "name": "Skin Sonata",
+    "brand": "Benneviento",
+    "family": null,
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Peony",
+      "Cherry Blossom",
+      "Neroli"
+    ],
+    "middleNotes": [
+      "Leather",
+      "Salt",
+      "Cherry",
+      "Palisander Rosewood",
+      "Orris Root",
+      "Coconut"
+    ],
+    "baseNotes": [
+      "Cumin",
+      "Civettone",
+      "Exaltolide®",
+      "Helvetolide",
+      "Musk",
+      "Ambrettolide",
+      "Vanilla"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.142099.jpg",
+    "rating": 2.43,
+    "ratingVotes": 51,
+    "accords": [
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 100
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 89
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 89
+      },
+      {
+        "nameEn": "salty",
+        "nameFa": "شور",
+        "percent": 71
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 46
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 46
+      },
+      {
+        "nameEn": "marine",
+        "nameFa": "دریایی",
+        "percent": 35
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 35
+      }
+    ],
+    "fragranticaId": 142099,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Skin Sonata",
+    "brandFa": "Benneviento",
+    "nameFa": "Skin Sonata",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "گل داوودی",
+      "Cherry Blossom",
+      "نرولی"
+    ],
+    "middleNotesFa": [
+      "چرم",
+      "نمک",
+      "گیلاس",
+      "Palisander Rosewood",
+      "ریشه زنبق",
+      "نارگیل"
+    ],
+    "baseNotesFa": [
+      "زیره",
+      "Civettone",
+      "Exaltolide®",
+      "Helvetolide",
+      "موش",
+      "Ambrettolide",
+      "وانیل"
+    ],
+    "seasons": [
+      "autumn",
+      "winter",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "autumn",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "پاییز",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "پاییز",
+      "زمستان",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
   }
 ]
