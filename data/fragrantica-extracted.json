@@ -203523,5 +203523,2117 @@
     ],
     "timeOfDay": "night",
     "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Ophie/Glow-Of-Sol-149007.html",
+    "extractedAt": "2026-11-29T12:47:08.385Z",
+    "name": "Glow Of Sol",
+    "brand": "Ophie",
+    "family": null,
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Black Pepper",
+      "Orange Blossom"
+    ],
+    "middleNotes": [
+      "Sandalwood",
+      "Patchouli",
+      "Cedar",
+      "Labdanum"
+    ],
+    "baseNotes": [
+      "Ambroxan",
+      "Cashmere Wood",
+      "Skin musk",
+      "Ambergris"
+    ],
+    "description": "A fire that glows gently, wrapping you in warmth — not a blaze, but a glow.</p> <p>Glow of Sol begins with a quiet spark of black pepper softened by orange blossom. The heart unfolds into creamy sandalwood, earthy patchouli, and dry cedarwood enriched with labdanum’s golden resin — a fire glowing in the dark. The base lingers with ambroxan, cashmere woods, musks, and a trace of ambergris — a protective glow that stays close to the skin, intimate and unforgettable.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149007.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 92
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 62
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 35
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 35
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 27
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 27
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 27
+      }
+    ],
+    "fragranticaId": 149007,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Glow Of Sol",
+    "brandFa": "Ophie",
+    "nameFa": "Glow Of Sol",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "فلفل سیاه",
+      "گل پرتقال"
+    ],
+    "middleNotesFa": [
+      "چوب صندل",
+      "پچولی",
+      "سرو",
+      "لابدانوم"
+    ],
+    "baseNotesFa": [
+      "آمبروکسان",
+      "Cashmere Wood",
+      "Skin musk",
+      "کهربا خاکستری"
+    ],
+    "descriptionFa": "آتشی که ملایم می‌درخشد و شما را در گرمای خود می‌پیچد — نه شعله‌ای سوزان، بلکه درخششی ملایم.</p> <p>Glow of Sol با جرقهٔ آرام فلفل سیاه که با شکوفهٔ پرتقال ملایم شده است، آغاز می‌شود. نت میانی به چوب صندل خامه‎‌مانند، نعناع هندی خاکی و چوب سدر خشک غنی‌شده با رزین طلایی لادن تبدیل می‌شود — آتشی که در تاریکی می‌درخشد. رایحه پایه با آمبروکسان، چوب کشمیر، مشک‌ها و اثری از عنبر سائل باقی می‌ماند — درخششی محافظتی که نزدیک پوست باقی می‌ماند، صمیمی",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Ophie/Echo-Of-Water-149006.html",
+    "extractedAt": "2026-11-29T12:47:14.379Z",
+    "name": "Echo Of Water",
+    "brand": "Ophie",
+    "family": null,
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Bergamot",
+      "Litsea Cubeba",
+      "Marine notes"
+    ],
+    "middleNotes": [
+      "Lotus",
+      "Water Lily",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Driftwood",
+      "Ambroxan",
+      "Musk",
+      "Oakmoss"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149006.jpg",
+    "accords": [
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 92
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 82
+      },
+      {
+        "nameEn": "marine",
+        "nameFa": "دریایی",
+        "percent": 77
+      },
+      {
+        "nameEn": "aquatic",
+        "nameFa": "آبی",
+        "percent": 72
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 67
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 51
+      },
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 51
+      }
+    ],
+    "fragranticaId": 149006,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Echo Of Water",
+    "brandFa": "Ophie",
+    "nameFa": "Echo Of Water",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "برگاموت",
+      "Litsea Cubeba",
+      "Marine notes"
+    ],
+    "middleNotesFa": [
+      "نیلوفر آبی",
+      "گل نیلوفر",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "چوب شناور",
+      "آمبروکسان",
+      "موش",
+      "خزه بلوط"
+    ],
+    "seasons": [
+      "summer",
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Ophie/Whisper-of-Air-149005.html",
+    "extractedAt": "2026-11-29T12:47:19.009Z",
+    "name": "Whisper of Air",
+    "brand": "Ophie",
+    "family": null,
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Neroli",
+      "Green Leaves",
+      "Ozonic notes"
+    ],
+    "middleNotes": [
+      "Honeysuckle",
+      "Lily of the Valley",
+      "Violet",
+      "Rose Petals"
+    ],
+    "baseNotes": [
+      "Heliotrope",
+      "Musk",
+      "Cashmere Wood"
+    ],
+    "description": "A breeze across a wildflower field delicate petals carried in the air, soft and fleeting like memory.</p> <p>Whisper of Air moves like a breeze through a meadow of wildflowers. Neroli and green leaves open with a breath of dewy air, before drifting into a heart of honeysuckle, lily of the valley, violet, and soft rose. As the breeze fades, powdery heliotrope and skin-like musks linger close, leaving only the memory of petals in the air. Tender, fleeting, unforgettable.</p> <p>Whisper of Air moves like a breeze through a meadow of wildflowers. Neroli and green leaves open with a breath of dewy air, before drifting into a heart of honeysuckle, lily of the valley, violet, and soft rose. As the breeze fades, powdery heliotrope and skin-like musks linger close, leaving only the memory of petals in the air.</p> <p> Tender, fleeting, unforgettable.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149005.jpg",
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 80
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 64
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 60
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 50
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 44
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 42
+      },
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 40
+      }
+    ],
+    "fragranticaId": 149005,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Whisper of Air",
+    "brandFa": "Ophie",
+    "nameFa": "Whisper of Air",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "نرولی",
+      "برگ‌های سبز",
+      "Ozonic notes"
+    ],
+    "middleNotesFa": [
+      "گل پامچال",
+      "لاله سفید",
+      "بنفشه",
+      "Rose Petals"
+    ],
+    "baseNotesFa": [
+      "گل هلیوتروپ",
+      "موش",
+      "Cashmere Wood"
+    ],
+    "descriptionFa": "نسیمی که بر فراز دشتی از گل‌های وحشی می‌وزد، گلبرگ‌های ظریفی را با خود در هوا حمل می‌کند، نرم و زودگذر مانند خاطره.</p> <p>Whisper of Air مانند نسیمی در میان چمنزار گل‌های وحشی حرکت می‌کند. نرولی و برگ‌های سبز با نسیمی از هوای شبنم‌آلود آغاز می‌شوند، سپس به سمت رایحه اصلی شامل پیچ امین‌الدوله، گل برف، بنفشه و گل رز ملایم می‌روند. همانطور که نسیم فروکش می‌کند، رایحه پودری هلیوتروپ و مشک‌های شبیه به پوست نزدیک می‌شوند و تنها خاطره گلبرگ‌ها را در هوا باقی می‌گذارند. لطیف، ف",
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Ophie/Veil-Of-Earth-149004.html",
+    "extractedAt": "2026-11-29T12:47:25.231Z",
+    "name": "Veil Of Earth",
+    "brand": "Ophie",
+    "family": null,
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Pine Tree",
+      "Cardamom",
+      "Bergamot",
+      "Dew Drop"
+    ],
+    "middleNotes": [
+      "Cedar",
+      "Oak",
+      "Lavender",
+      "Violet Leaf"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Vetiver",
+      "Sandalwood",
+      "Musk"
+    ],
+    "description": "At dawn, the forest breathes in silence.<br /> Cool mist lingers among pine trees, carrying a quiet freshness that gently awakens the senses.<br /> <br /> Soft spices drift through the air, clearing the mind, before melting into lavender and green woods — calm, hushed, and deeply grounding. As the day begins, the scent settles into the warmth of earth, moss, and sandalwood. A gentle strength emerges — steady, reassuring, and quietly powerful.<br /> <br /> Veil of Earth is a moment of stillness at first light, where nature wraps you in calm, and strength is felt without a sound.<br />",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149004.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 59
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 29
+      },
+      {
+        "nameEn": "aquatic",
+        "nameFa": "آبی",
+        "percent": 29
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 27
+      },
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 20
+      },
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 20
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 20
+      }
+    ],
+    "fragranticaId": 149004,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Veil Of Earth",
+    "brandFa": "Ophie",
+    "nameFa": "Veil Of Earth",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "Pine Tree",
+      "هل",
+      "برگاموت",
+      "Dew Drop"
+    ],
+    "middleNotesFa": [
+      "سرو",
+      "Oak",
+      "اسطوخودوس",
+      "برگ بنفشه"
+    ],
+    "baseNotesFa": [
+      "خزه بلوط",
+      "وتیور",
+      "چوب صندل",
+      "موش"
+    ],
+    "descriptionFa": "در سپیده‌دم، جنگل در سکوت نفس می‌کشد.<br /> مه خنک در میان درختان کاج باقی می‌ماند و طراوتی آرام را با خود به همراه دارد که به آرامی حواس را بیدار می‌کند.<br /> <br /> رایحه ملایم ادویه‌ها در هوا پخش می‌شود و ذهن را آرام می‌کند، سپس با رایحه اسطوخودوس و چوب‌های سبز در هم می‌آمیزد — آرام، ساکت و عمیقاً زمینه‌ساز. با آغاز روز، رایحه در گرمای خاک، خزه و چوب صندل فرو می‌نشیند. قدرتی ملایم پدیدار می‌شود — ثابت، اطمینان‌بخش و در سکوت قدرتمند.&lt;br",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Ophie/Ophie-s-149003.html",
+    "extractedAt": "2026-11-29T12:47:32.352Z",
+    "name": "Ophie's",
+    "brand": "Ophie",
+    "family": null,
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Flower Petals",
+      "Peony"
+    ],
+    "middleNotes": [
+      "Silk",
+      "Rose de Mai",
+      "Peony"
+    ],
+    "baseNotes": [
+      "White Suede",
+      "Sandalwood",
+      "Musk",
+      "Cashmere Wood"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149003.jpg",
+    "accords": [
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 100
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 78
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 65
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 57
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 35
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 30
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 22
+      }
+    ],
+    "fragranticaId": 149003,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Ophie's",
+    "brandFa": "Ophie",
+    "nameFa": "Ophie's",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "Flower Petals",
+      "گل داوودی"
+    ],
+    "middleNotesFa": [
+      "Silk",
+      "Rose de Mai",
+      "گل داوودی"
+    ],
+    "baseNotesFa": [
+      "White Suede",
+      "چوب صندل",
+      "موش",
+      "Cashmere Wood"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "زمستان",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Kayali-Fragrances/Utopia-Vanilla-Coco-21-68220.html",
+    "extractedAt": "2026-11-29T12:47:36.852Z",
+    "name": "Utopia Vanilla Coco 21",
+    "brand": "Kayali Fragrances",
+    "family": "Oriental Vanilla",
+    "gender": "women and men",
+    "year": 2021,
+    "perfumer": "Gabriela Chelariu",
+    "topNotes": [
+      "Coconut Milk",
+      "Honeysuckle",
+      "Pear Blossom",
+      "Italian Lemon"
+    ],
+    "middleNotes": [
+      "Tuberose",
+      "Jasmine Sambac",
+      "Gardenia",
+      "Ambrette (Musk Mallow)"
+    ],
+    "baseNotes": [
+      "Bourbon Vanilla",
+      "Sandalwood",
+      "Musk",
+      "Patchouli"
+    ],
+    "description": "Perfume house Kayali, founded by Huda Kattan (Huda Beauty), is launching its new edition called Utopia Vanilla Coco 21. This is Huda’s seventh fragrance and, according to her, it might be her favorite so far.<br /> <br /> Utopia Vanilla Coco | 21 combines goruamnd notes and white flowers. Huda describes it as a warm, luxurious, sensual and truly irresistible fragrance that contains some of her favorite notes - vanilla bourbon, coconut milk, gardenia and jasmine.</p> <p>This spicy summer elixir contains additional accords of pear blossom, Italian lemon, tuberose and honeysuckle. The base is earthy and woody with patchouli and musk.</p> <p>Kayali Utopia Vanilla Coco 21 is available as a 10ml, 50ml and 100ml Eau de Parfum. <br />",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68220.jpg",
+    "rating": 3.81,
+    "ratingVotes": 3010,
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 58
+      },
+      {
+        "nameEn": "coconut",
+        "nameFa": "نارگیلی",
+        "percent": 49
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 31
+      },
+      {
+        "nameEn": "tuberose",
+        "nameFa": "گل شیپوری",
+        "percent": 30
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 30
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 29
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 26
+      }
+    ],
+    "fragranticaId": 68220,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Utopia Vanilla Coco 21",
+    "brandFa": "Kayali Fragrances",
+    "nameFa": "Utopia Vanilla Coco 21",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Gabriela Chelariu",
+    "topNotesFa": [
+      "شیر نارگیل",
+      "گل پامچال",
+      "Pear Blossom",
+      "Italian Lemon"
+    ],
+    "middleNotesFa": [
+      "گل شیپور",
+      "Jasmine Sambac",
+      "گاردنیا",
+      "Ambrette (Musk Mallow)"
+    ],
+    "baseNotesFa": [
+      "وانیل بوربن",
+      "چوب صندل",
+      "موش",
+      "پچولی"
+    ],
+    "descriptionFa": "خانه عطر Kayali که توسط هدی کتان (Huda Beauty) تأسیس شده است، نسخه جدید خود به نام Utopia Vanilla Coco 21 را عرضه می‌کند. این هفتمین عطر هدی است و به گفته خودش، ممکن است تا کنون مورد علاقه او باشد.<br /> <br /> Utopia Vanilla Coco | 21 ترکیبی از رایحه‌های پایه و گلهای سفید است. هدی آن را عطری گرم، لوکس، شهوانی و واقعاً مقاومت‌ناپذیر توصیف می‌کند که حاوی برخی از رایحه‌های مورد علاقه اوست - وانیل بوربون، شیر نارگیل، گاردنیا،",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Aromatix-X-French-Avenue/Frostbite-123532.html",
+    "extractedAt": "2026-11-29T12:47:43.864Z",
+    "name": "Frostbite",
+    "brand": "Aromatix X French Avenue",
+    "family": "Woody Aromatic",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Blueberry",
+      "Mango",
+      "Apple",
+      "Bergamot",
+      "Cardamom"
+    ],
+    "middleNotes": [
+      "Lavender",
+      "Geranium",
+      "Violet",
+      "Jasmine",
+      "Pink Pepper",
+      "Vetiver"
+    ],
+    "baseNotes": [
+      "Ambergris",
+      "Amber",
+      "Vanilla",
+      "Sandalwood",
+      "Cedar",
+      "Oakmoss",
+      "Patchouli"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.123532.jpg",
+    "rating": 4.13,
+    "ratingVotes": 788,
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 51
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 46
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 43
+      },
+      {
+        "nameEn": "tropical",
+        "nameFa": "استوایی",
+        "percent": 42
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 40
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 38
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 29
+      }
+    ],
+    "fragranticaId": 123532,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Frostbite",
+    "brandFa": "Aromatix X French Avenue",
+    "nameFa": "Frostbite",
+    "familyFa": "چوبی معطر",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "بلوبری",
+      "مانگو",
+      "سیب",
+      "برگاموت",
+      "هل"
+    ],
+    "middleNotesFa": [
+      "اسطوخودوس",
+      "گل جعفری",
+      "بنفشه",
+      "یاسمن",
+      "فلفل صورتی",
+      "وتیور"
+    ],
+    "baseNotesFa": [
+      "کهربا خاکستری",
+      "کهربا",
+      "وانیل",
+      "چوب صندل",
+      "سرو",
+      "خزه بلوط",
+      "پچولی"
+    ],
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Caneza/Uomo-Bold-136007.html",
+    "extractedAt": "2026-11-29T12:47:48.106Z",
+    "name": "Uomo Bold",
+    "brand": "Canéza",
+    "family": "Woody Spicy",
+    "gender": "men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Tangerine",
+      "Bergamot",
+      "Lemon Zest"
+    ],
+    "middleNotes": [
+      "Cinnamon",
+      "Magnolia",
+      "Ginger"
+    ],
+    "baseNotes": [
+      "Ambergris",
+      "Musk",
+      "dark woodsy notes"
+    ],
+    "description": "Uomo Bold by Canéza is a men's fragrance introduced in 2026. Classified as a woody spicy composition with amber facets, it opens with yellow zest, tangerine, and bergamot, followed by cinnamon, fresh ginger, and magnolia. The base brings together ambergris, musk, and black wood for a warm, woody finish.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.136007.jpg",
+    "rating": 4.4,
+    "ratingVotes": 10,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 36
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 32
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 31
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 28
+      },
+      {
+        "nameEn": "cinnamon",
+        "nameFa": "دارچینی",
+        "percent": 28
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 28
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 22
+      }
+    ],
+    "fragranticaId": 136007,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Uomo Bold",
+    "brandFa": "Canéza",
+    "nameFa": "Uomo Bold",
+    "familyFa": "چوبی ادویه‌ای",
+    "genderFa": "مردانه",
+    "topNotesFa": [
+      "تانجرین",
+      "برگاموت",
+      "Lemon Zest"
+    ],
+    "middleNotesFa": [
+      "دارچین",
+      "ماگنولیا",
+      "زنجبیل"
+    ],
+    "baseNotesFa": [
+      "کهربا خاکستری",
+      "موش",
+      "dark woodsy notes"
+    ],
+    "descriptionFa": "Uomo Bold از برند Canéza یک عطر مردانه است که در سال 2026 عرضه شد. این عطر که به عنوان یک ترکیب چوبی تند با جلوه‌های کهربایی طبقه‌بندی می‌شود، با رایحه پوست لیمو زرد، نارنگی و ترنج آغاز می‌شود و سپس رایحه دارچین، زنجبیل تازه و مگنولیا به مشام می‌رسد. نت پایه ترکیبی از عنبر، مشک و چوب سیاه است که رایحه‌ای گرم و چوبی ایجاد می‌کند.",
+    "seasons": [
+      "winter",
+      "summer",
+      "spring",
+      "autumn"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "زمستان",
+      "تابستان",
+      "بهار",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Chanel/Bleu-de-Chanel-9099.html",
+    "extractedAt": "2026-11-29T12:47:53.297Z",
+    "name": "Bleu de Chanel",
+    "brand": "Chanel",
+    "family": "Woody Aromatic",
+    "gender": "men",
+    "year": 2010,
+    "perfumer": "Jacques Polge",
+    "topNotes": [
+      "Grapefruit",
+      "Lemon",
+      "Mint",
+      "Pink Pepper"
+    ],
+    "middleNotes": [
+      "Ginger",
+      "Nutmeg",
+      "Iso E Super",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Incense",
+      "Cedar",
+      "Vetiver",
+      "Sandalwood",
+      "Patchouli",
+      "Labdanum",
+      "White Musk"
+    ],
+    "description": "Bleu de Chanel by Chanel is a woody aromatic fragrance for men presented on the market in 2010. The nose behind this fragrance is Jacques Polge. The fragrance features labdanum, nutmeg, ginger, sandalwood, patchouli, mint, jasmine, grapefruit, citruses, vetiver, incense, cedar and pink pepper.</p> <p>After shave lotion with innovative splash formula is also on the market.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.9099.jpg",
+    "rating": 4.19,
+    "ratingVotes": 21568,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 75
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 72
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 57
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 52
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 32
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 29
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 29
+      }
+    ],
+    "fragranticaId": 9099,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Bleu de Chanel",
+    "brandFa": "شنل",
+    "nameFa": "Bleu de Chanel",
+    "familyFa": "چوبی معطر",
+    "genderFa": "مردانه",
+    "perfumerFa": "Jacques Polge",
+    "topNotesFa": [
+      "گریپ‌فروت",
+      "لیمو",
+      "نعناع",
+      "فلفل صورتی"
+    ],
+    "middleNotesFa": [
+      "زنجبیل",
+      "جوز هندی",
+      "Iso E Super",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "عود بخور",
+      "سرو",
+      "وتیور",
+      "چوب صندل",
+      "پچولی",
+      "لابدانوم",
+      "موش سفید"
+    ],
+    "descriptionFa": "Bleu de Chanel از برند Chanel یک عطر آروماتیک چوبی برای آقایان است که در سال 2010 به بازار عرضه شد. عطار این عطر ژاک پولژ است. این عطر حاوی رایحه‌های لادن، جوز هندی، زنجبیل، چوب صندل، نعناع هندی، نعناع، یاس، گریپ‌فروت، مرکبات، خس‌خس، بخور، سرو و فلفل صورتی است.</p> <p>لوسیون افترشیو با فرمول اسپلش نوآورانه نیز در بازار موجود است.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Fragrance-Du-Bois/Forbidden-Plum-Oud-Extrait-139226.html",
+    "extractedAt": "2026-11-29T12:47:58.631Z",
+    "name": "Forbidden Plum Oud Extrait",
+    "brand": "Fragrance Du Bois",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Dalia Izem",
+    "topNotes": [
+      "Plum",
+      "Cloves",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Indian Tuberose",
+      "Whipped Cream",
+      "Rum"
+    ],
+    "baseNotes": [
+      "Australian Sandalwood",
+      "Oud",
+      "Patchouli"
+    ],
+    "description": "Forbidden Plum by Fragrance Du Bois is a 2026 extrait from the brand's Oud Extract collection, created by Dalia Izem. The composition opens with plum accord, clove, and Italian bergamot, then develops into a heart of Indian tuberose, whipped cream accord, and rum accord. Its base of oud accord, Australian sandalwood, and Indonesian patchouli gives the scent a warm, dark fruity-floral character with a woody finish.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.139226.jpg",
+    "rating": 4.44,
+    "ratingVotes": 188,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 88
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 74
+      },
+      {
+        "nameEn": "tuberose",
+        "nameFa": "گل شیپوری",
+        "percent": 71
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 58
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 57
+      },
+      {
+        "nameEn": "rum",
+        "nameFa": "rum",
+        "percent": 53
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 42
+      }
+    ],
+    "fragranticaId": 139226,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Extrait",
+    "baseName": "Forbidden Plum Oud",
+    "brandFa": "Fragrance Du Bois",
+    "nameFa": "Forbidden Plum Oud Extrait",
+    "concentrationFa": "اکستره",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Dalia Izem",
+    "topNotesFa": [
+      "آلو",
+      "Cloves",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "Indian Tuberose",
+      "خامه زده",
+      "رام"
+    ],
+    "baseNotesFa": [
+      "Australian Sandalwood",
+      "عود",
+      "پچولی"
+    ],
+    "descriptionFa": "Forbidden Plum از برند Fragrance Du Bois یک عصاره از مجموعه عصاره عود این برند است که در سال ۲۰۲۶ توسط دالیا ایزم ساخته شده است. این ترکیب با نت آلو، میخک و ترنج ایتالیایی آغاز می‌شود، سپس به نت‌های میانی مریم‌هندی، نت خامه فرم گرفته و نت رام می‌رسد. نت پایه آن که شامل آکورد عود، چوب صندل استرالیایی و نعناع هندی اندونزیایی است، به این عطر شخصیتی گرم، تیره، میوه‌ای-گل‌دار با رایحه‌ای چوبی می‌بخشد.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/La-Collection-D-antiquites-1910-92036.html",
+    "extractedAt": "2026-11-29T12:48:04.965Z",
+    "name": "La Collection D'antiquités 1910",
+    "brand": "Lattafa Perfumes",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women and men",
+    "year": 2023,
+    "perfumer": null,
+    "topNotes": [
+      "Apple",
+      "Davana",
+      "Rose"
+    ],
+    "middleNotes": [
+      "Cedar",
+      "Osmanthus"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Tonka Bean",
+      "Patchouli"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.92036.jpg",
+    "rating": 4.36,
+    "ratingVotes": 387,
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 84
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 49
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 45
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 42
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 38
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 34
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 33
+      }
+    ],
+    "fragranticaId": 92036,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "La Collection D'antiquités 1910",
+    "brandFa": "Lattafa Perfumes",
+    "nameFa": "La Collection D'antiquités 1910",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "سیب",
+      "Davana",
+      "گل رز"
+    ],
+    "middleNotesFa": [
+      "سرو",
+      "اسمانتوس"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "لوبیا تونکا",
+      "پچولی"
+    ],
+    "seasons": [
+      "winter",
+      "spring",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "زمستان",
+      "بهار",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Sospiro-Perfumes/Il-Padrino-103313.html",
+    "extractedAt": "2026-11-29T12:48:11.021Z",
+    "name": "Il Padrino",
+    "brand": "Sospiro Perfumes",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": "Nathalie Templer and Salah Al Zarooni",
+    "topNotes": [
+      "Black Currant",
+      "Rum",
+      "Amaretto",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Amber",
+      "Patchouli",
+      "Sandalwood"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Siam Benzoin",
+      "Labdanum"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.103313.jpg",
+    "rating": 4.35,
+    "ratingVotes": 1471,
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 90
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 79
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 47
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 46
+      },
+      {
+        "nameEn": "almond",
+        "nameFa": "بادامی",
+        "percent": 43
+      },
+      {
+        "nameEn": "rum",
+        "nameFa": "rum",
+        "percent": 40
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 30
+      }
+    ],
+    "fragranticaId": 103313,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Il Padrino",
+    "brandFa": "Sospiro Perfumes",
+    "nameFa": "Il Padrino",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Nathalie Templer and Salah Al Zarooni",
+    "topNotesFa": [
+      "توت سیاه",
+      "رام",
+      "آمارتو",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "کهربا",
+      "پچولی",
+      "چوب صندل"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "Siam Benzoin",
+      "لابدانوم"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Dior/Poison-218.html",
+    "extractedAt": "2026-11-29T12:48:15.426Z",
+    "name": "Poison",
+    "brand": "Dior",
+    "family": "Oriental Floral",
+    "gender": "women",
+    "year": 1985,
+    "perfumer": "Edouard Flechier and Maurice Roger",
+    "topNotes": [
+      "Plum",
+      "Wild Berries",
+      "Coriander",
+      "Anise",
+      "Brazilian Rosewood"
+    ],
+    "middleNotes": [
+      "Tuberose",
+      "Incense",
+      "White Honey",
+      "Cinnamon",
+      "Opoponax",
+      "Carnation",
+      "Jasmine",
+      "African Orange Flower",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Vanille",
+      "Amber",
+      "Sandalwood",
+      "Heliotrope",
+      "Musk",
+      "Vetiver",
+      "Virginia Cedar"
+    ],
+    "description": "Forbidden fruit from the house of Dior, Poison is the revolutionary fragrance that became a legend since it has been launched in 1985. An unrivalled alchemy; spicy, fruity, woody fragrance of enigmatic profoundness that mesmerizes the senses…forever. Top notes include coriander, wildberries, orange honey, tuberose are at perfume’s heart, while base note features opopanar. This dark, mysterious and elegant perfume, which won a FiFi award in 1987, was created by Edouard Flechier. In 2006, the house of Dior released the Poison Amulets. These are limited edition 15 ml purse sprays available in Poison, Pure Poison, Tendre Poison and Hypnotic Poison; each comes with 2 refills and is packaged in a satin pouch with funnel. The bottles are very elegant while following the style and colors of the originals.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.218.jpg",
+    "rating": 3.92,
+    "ratingVotes": 16475,
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 95
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 92
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 83
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 79
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 71
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 58
+      },
+      {
+        "nameEn": "tuberose",
+        "nameFa": "گل شیپوری",
+        "percent": 58
+      }
+    ],
+    "fragranticaId": 218,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Poison",
+    "brandFa": "دیور",
+    "nameFa": "Poison",
+    "familyFa": "Oriental Floral",
+    "genderFa": "زنانه",
+    "perfumerFa": "Edouard Flechier and Maurice Roger",
+    "topNotesFa": [
+      "آلو",
+      "Wild Berries",
+      "گشنیز",
+      "انیسون",
+      "Brazilian Rosewood"
+    ],
+    "middleNotesFa": [
+      "گل شیپور",
+      "عود بخور",
+      "White Honey",
+      "دارچین",
+      "اوپوپناکس",
+      "میخک",
+      "یاسمن",
+      "African Orange Flower",
+      "گل رز"
+    ],
+    "baseNotesFa": [
+      "Vanille",
+      "کهربا",
+      "چوب صندل",
+      "گل هلیوتروپ",
+      "موش",
+      "وتیور",
+      "Virginia Cedar"
+    ],
+    "descriptionFa": "Poison، میوه ممنوعه از خانه دیور، عطر انقلابی‌ای است که از زمان عرضه در سال 1985 به یک افسانه تبدیل شده است. ترکیبی بی‌نظیر؛ رایحه‌ای تند، میوه‌ای و چوبی با عمقی اسرارآمیز که حواس را برای همیشه مسحور می‌کند. نت‌های اولیه شامل گشنیز، توت‌های وحشی، عسل پرتقال و مریم هستند که در قلب عطر قرار دارند، در حالی که نت پایه شامل اوپوپاناکس است. این عطر تیره، اسرارآمیز و شیک که در سال 1987 برنده جایزه FiFi شد،",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/By-Kilian/Moonlight-in-Heaven-35973.html",
+    "extractedAt": "2026-11-29T12:48:20.713Z",
+    "name": "Moonlight in Heaven",
+    "brand": "By Kilian",
+    "family": "Floral Fruity",
+    "gender": "women and men",
+    "year": 2016,
+    "perfumer": "Calice Becker",
+    "topNotes": [
+      "Grapefruit",
+      "Lemon",
+      "Pink Pepper",
+      "Green Notes",
+      "Peach",
+      "Clove"
+    ],
+    "middleNotes": [
+      "Mango",
+      "Coconut",
+      "Rice",
+      "Tuberose",
+      "Orris",
+      "Lactones"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Tonka Bean",
+      "Musk",
+      "Vanilla",
+      "Heliotrope"
+    ],
+    "description": "\"A dazzling beam of pearlized light dances on the ocean's belly, witnessed by two lovers who watch from a balcony draped in floating white opaque gauze that seems alive, responding to a warm wind that blows. The lovers, high above the world to almost touch the stars, with full hearts and bodies light as air.<br /> <br /> Omnipresent, Moonlight in Heaven sparkles with a citrus-forward opening, driven by a duo of lemon and grapefruit, spiced with pink pepper berry. Coconut milk and rice–white as the moon's face–rounds out creamy mango and powdery jasmine sambac, while a tonka bean drydown envelops delicate vetiver.<br /> <br /> <strong>Key notes:</strong> Grapefruit, Mango, Roasted Tonka Beans.\"",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.35973.jpg",
+    "rating": 4.01,
+    "ratingVotes": 5539,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 99
+      },
+      {
+        "nameEn": "tropical",
+        "nameFa": "استوایی",
+        "percent": 82
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 66
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 58
+      },
+      {
+        "nameEn": "coconut",
+        "nameFa": "نارگیلی",
+        "percent": 56
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 46
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 43
+      }
+    ],
+    "fragranticaId": 35973,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Moonlight in Heaven",
+    "brandFa": "بای کیلیان",
+    "nameFa": "Moonlight in Heaven",
+    "familyFa": "گلی میوه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Calice Becker",
+    "topNotesFa": [
+      "گریپ‌فروت",
+      "لیمو",
+      "فلفل صورتی",
+      "نت‌های سبز",
+      "هلو",
+      "میخک"
+    ],
+    "middleNotesFa": [
+      "مانگو",
+      "نارگیل",
+      "Rice",
+      "گل شیپور",
+      "ریشه زنبق",
+      "Lactones"
+    ],
+    "baseNotesFa": [
+      "وتیور",
+      "لوبیا تونکا",
+      "موش",
+      "وانیل",
+      "گل هلیوتروپ"
+    ],
+    "descriptionFa": "«یک پرتو خیره‌کننده از نور مرواریدگون بر سطح اقیانوس می‌رقصد و دو عاشق از بالکنی که با توری سفید مات و شناور پوشیده شده است، شاهد این منظره هستند. این توری که گویی زنده است، به نسیم گرمی که می‌وزد واکنش نشان می‌دهد. عاشقان، در جایی بسیار بالاتر از سطح زمین، آنقدر بالا که تقریباً می‌توانند ستارگان را لمس کنند، با قلب‌هایی سرشار از عشق و بدن‌هایی سبک همچون هوا.<br /> <br /> Moonlight in Heaven که همه جا حضور دارد، با رایحه‌ای مرکباتی آغاز می‌شود که ترکیبی از لیمو و گریپ‌فروت است و با فلفل طعم‌دار شده است.",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Versace/Eros-16657.html",
+    "extractedAt": "2026-11-29T12:48:26.249Z",
+    "name": "Eros",
+    "brand": "Versace",
+    "family": "Aromatic Fougere",
+    "gender": "men",
+    "year": 2012,
+    "perfumer": "Aurélien Guichard",
+    "topNotes": [
+      "Mint",
+      "Green Apple",
+      "Lemon"
+    ],
+    "middleNotes": [
+      "Tonka Bean",
+      "Ambroxan",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Madagascar Vanilla",
+      "Virginian Cedar",
+      "Atlas Cedar",
+      "Vetiver",
+      "Oakmoss"
+    ],
+    "description": "Versace is launching a new fragrance for men – Eros inspired by and deeply connected with Greek mythology. The aim of this edition is to reveal and release unrestrained passion and to accentuate desire. The fragrance was named after Greek god of love and son of goddess Aphrodite – Eros. Inspiration by ancient Greece has lasted since the time when Gianni Versace raised his fashion empire and took goddess Medusa as symbol of the brand to adorn numerous products of the house, among them also the new flacon of men's fragrance Eros.</p> <p>The new perfume Eros is the first in the past five years to be launched and aimed at men. Donatella Versace's desire was to fit the fragrance into the concept of the Versace brand and to depict style and significance of long-lasting design, quality and popularity. \"Eros is truly the DNA of the house of Versace\" - explains Donatella. \"We have a Greek motive making us think about ancient Greece, antiquities and mythology, while turquoise color represents the Mediterranean. That is Versace!\"</p> <p>Eros was created by Aurelien Guichard of Givaudan and it was announced as fresh, woody and slightly oriental. The fragrance includes mint oil combined with green apple and Italian lemon. Warmth is provided by tonka mixed with Venezuelan ambroxan and geranium flowers giving a fougere twist to the fragrance this way.</p> <p>Flacon of the new fragrance for men Eros is created of turquoise color glass with head of Medusa on the body of the bottle and on its top. The fragrance is available as 50 and 100 ml EDT, along with accompanying perfumed body care products. Face of the advertising campaign is Brian Shimansky, while photographers are Mert & Marcus. Donatella wanted a man-gladiator for the new campaign, who is fighting for what he wants, fighting for his goals. \"This is a fragrance for a man who is his own master. He is a hero: a man who defends their ideas and goals.\" - stated Donatella Versace.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.16657.jpg",
+    "rating": 4.05,
+    "ratingVotes": 31690,
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 91
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 85
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 52
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 46
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 37
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 37
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 33
+      }
+    ],
+    "fragranticaId": 16657,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Eros",
+    "brandFa": "ورساچه",
+    "nameFa": "Eros",
+    "familyFa": "Aromatic Fougere",
+    "genderFa": "مردانه",
+    "perfumerFa": "Aurélien Guichard",
+    "topNotesFa": [
+      "نعناع",
+      "سیب سبز",
+      "لیمو"
+    ],
+    "middleNotesFa": [
+      "لوبیا تونکا",
+      "آمبروکسان",
+      "گل جعفری"
+    ],
+    "baseNotesFa": [
+      "وانیل ماداگاسکار",
+      "سرو ویرجینیا",
+      "سرو اطلس",
+      "وتیور",
+      "خزه بلوط"
+    ],
+    "descriptionFa": "ورساچه عطر جدیدی را برای آقایان عرضه می‌کند - Eros که از اساطیر یونان الهام گرفته و عمیقاً با آن مرتبط است. هدف این نسخه، آشکارسازی و رها کردن شور و اشتیاق بی‌بند و بار و برجسته کردن میل است. این عطر به نام خدای عشق یونان و پسر الهه آفرودیت - اروس - نامگذاری شده است. الهام‌گیری از یونان باستان از زمانی آغاز شد که جیانی ورساچه امپراتوری مد خود را بنا نهاد و الهه مدوسا را به‌عنوان نماد برند خود انتخاب کرد تا بسیاری از محصولاتش را با آن تزئین کند.",
+    "seasons": [
+      "spring",
+      "winter",
+      "summer",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "تابستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Serge-Lutens/Vetiver-Oriental-469.html",
+    "extractedAt": "2026-11-29T12:48:31.866Z",
+    "name": "Vetiver Oriental",
+    "brand": "Serge Lutens",
+    "family": "Oriental Woody",
+    "gender": "women and men. <b>Vetiver Oriental</b> was launched in 2004. The nose behind this fragrance is Christopher Sheldrake. The fragrance features Vetiver, Dark Chocolate, Amber, Oakmoss, Iris, Guaiac Wood, Sandalwood, Labdanum and Musk",
+    "year": 2004,
+    "perfumer": "Christopher Sheldrake",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.469.jpg",
+    "rating": 4.1,
+    "ratingVotes": 1513,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 59
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 51
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 40
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 36
+      },
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 28
+      },
+      {
+        "nameEn": "chocolate",
+        "nameFa": "شکلاتی",
+        "percent": 27
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 27
+      }
+    ],
+    "fragranticaId": 469,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Vetiver Oriental",
+    "brandFa": "سرژ لوتنس",
+    "nameFa": "Vetiver Oriental",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "women and men. <b>Vetiver Oriental</b> was launched in 2004. The nose behind this fragrance is Christopher Sheldrake. The fragrance features Vetiver, Dark Chocolate, Amber, Oakmoss, Iris, Guaiac Wood, Sandalwood, Labdanum and Musk",
+    "perfumerFa": "Christopher Sheldrake",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Electimuss/Trajan-Noir-143078.html",
+    "extractedAt": "2026-11-29T12:48:35.522Z",
+    "name": "Trajan Noir",
+    "brand": "Electimuss",
+    "family": "Citrus Aromatic",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Marco Genovese",
+    "topNotes": [
+      "Lemon",
+      "Bergamot",
+      "Blood Orange",
+      "Mandarin Orange"
+    ],
+    "middleNotes": [
+      "Saffron",
+      "Sage",
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Cedar",
+      "Ambergris"
+    ],
+    "description": "Trajan Noir by Electimuss is a woody citrus fragrance in the Noir Collection, inspired by Emperor Trajan and the Roman ideal that distinction is earned. It opens with mandarin, lemon, bergamot and blood orange, followed by a heart of lavender, sage and saffron over a base of cedar, oakmoss and ambergris.</p> <p>“Trajan has always been defined by contrast: luminous citrus, aromatic clarity and a warm, structured base. Inspired by Emperor Trajan, who led the Roman Empire to its greatest expansion, Trajan Noir elevates the original fragrance to its fullest expression. More powerful, richer, and more complex, it unveils a multifaceted identity where strength and sophistication exist in perfect harmony.” — Marco Genovese, Perfumer.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.143078.jpg",
+    "rating": 4.56,
+    "ratingVotes": 18,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 57
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 39
+      },
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 38
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 37
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 31
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 30
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 27
+      }
+    ],
+    "fragranticaId": 143078,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Trajan Noir",
+    "brandFa": "Electimuss",
+    "nameFa": "Trajan Noir",
+    "familyFa": "مرکباتی معطر",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Marco Genovese",
+    "topNotesFa": [
+      "لیمو",
+      "برگاموت",
+      "پرتقال خونی",
+      "نارنگی"
+    ],
+    "middleNotesFa": [
+      "زعفران",
+      "مریم‌گلی",
+      "اسطوخودوس"
+    ],
+    "baseNotesFa": [
+      "خزه بلوط",
+      "سرو",
+      "کهربا خاکستری"
+    ],
+    "descriptionFa": "Trajan Noir از برند Electimuss یک عطر مرکباتی چوبی در مجموعه Noir است که از امپراتور تراجان و این آرمان رومی که تمایز باید کسب شود، الهام گرفته شده است. این عطر با رایحه نارنگی، لیمو، ترنج و پرتقال خونی آغاز می‌شود، سپس رایحه اصلی آن شامل اسطوخودوس، مریم‌گلی و زعفران است که بر پایه رایحه سدر، خزه بلوط و عنبر نهاده شده است.</p> <p>«Trajan همیشه با تضاد تعریف شده است: مرکبات درخشان، شفافیت معطر و رایحه‌ای گرم و ساختاریافته. الهام‌گرفته از امپراتور تراجان،",
+    "seasons": [
+      "summer",
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Ahmed-Al-Maghribi/Marj-104339.html",
+    "extractedAt": "2026-11-29T12:48:40.794Z",
+    "name": "Marj",
+    "brand": "Ahmed Al Maghribi",
+    "family": null,
+    "gender": "women and men",
+    "year": 2023,
+    "perfumer": null,
+    "topNotes": [
+      "Oud",
+      "Honey",
+      "elemi",
+      "Pink Pepper",
+      "Nutmeg",
+      "Bergamot",
+      "Mandarin"
+    ],
+    "middleNotes": [
+      "Cashmere Wood",
+      "Saffron",
+      "Orange Blossom",
+      "Jasmine",
+      "Cinnamon",
+      "Vetiver",
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "Agarwood",
+      "Leather",
+      "Saffron",
+      "Amber",
+      "Raspberry",
+      "Sandalwood",
+      "Ambergris",
+      "Musk",
+      "Pear",
+      "Violet",
+      "Oakmoss"
+    ],
+    "description": "Marj by Ahmed Al Maghribi is a complex fragrance that combines a rich tapestry of notes to create a unique scent experience. The perfume opens with a vibrant blend of bergamot, pink pepper, and mandarin, complemented by the warmth of nutmeg, elemi, oud, and honey. The heart reveals a floral and spicy mix of patchouli, roses, saffron, jasmine, vetiver, cinnamon, cashmere wood, and orange blossom. The base is a luxurious composition of pear, ambrette, golden amber, sweet musk, ambergris, raspberry, saffron, leather, sandalwood, oakmoss, agarwood, and violet.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.104339.jpg",
+    "rating": 4.22,
+    "ratingVotes": 450,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 89
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 88
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 79
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 77
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 71
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 69
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 69
+      }
+    ],
+    "fragranticaId": 104339,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Marj",
+    "brandFa": "Ahmed Al Maghribi",
+    "nameFa": "Marj",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "عود",
+      "عسل",
+      "elemi",
+      "فلفل صورتی",
+      "جوز هندی",
+      "برگاموت",
+      "Mandarin"
+    ],
+    "middleNotesFa": [
+      "Cashmere Wood",
+      "زعفران",
+      "گل پرتقال",
+      "یاسمن",
+      "دارچین",
+      "وتیور",
+      "پچولی"
+    ],
+    "baseNotesFa": [
+      "عود",
+      "چرم",
+      "زعفران",
+      "کهربا",
+      "تمشک",
+      "چوب صندل",
+      "کهربا خاکستری",
+      "موش",
+      "گلابی",
+      "بنفشه",
+      "خزه بلوط"
+    ],
+    "descriptionFa": "Marj از برند احمد مغربی یک عطر پیچیده است که ترکیبی غنی از رایحه‌ها را در هم می‌آمیزد تا تجربه‌ای بویایی منحصر‌به‌فرد ایجاد کند. این عطر با ترکیبی پرنشاط از ترنج، فلفل صورتی و نارنگی آغاز می‌شود که با گرمای جوز هندی، المی، عود و عسل تکمیل می‌شود. نت میانی ترکیبی گل‌دار و تند از نعناع هندی، گل رز، زعفران، یاس، وتیور، دارچین، چوب کشمیر و شکوفه پرتقال را آشکار می‌کند. رایحه پایه ترکیبی مجلل از گلابی و عنبر است.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
   }
 ]
