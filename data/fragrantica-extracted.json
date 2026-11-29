@@ -189086,5 +189086,1139 @@
     ],
     "timeOfDay": "day",
     "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Montale/Black-Aoud-1142.html",
+    "extractedAt": "2026-11-29T02:02:06.066Z",
+    "name": "Black Aoud",
+    "brand": "Montale",
+    "family": "Woody Floral Musk",
+    "gender": "men. <b>Black Aoud</b> was launched in 2006. The nose behind this fragrance is Pierre Montale. The fragrance features Rose, Agarwood (Oud), Patchouli, Musk, French labdanum and Mandarin Orange",
+    "year": 2006,
+    "perfumer": "Pierre Montale",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.1142.jpg",
+    "rating": 3.93,
+    "ratingVotes": 4021,
+    "accords": [
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 100
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 82
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 50
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 40
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 37
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 30
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 25
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 24
+      }
+    ],
+    "fragranticaId": 1142,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Black Aoud",
+    "brandFa": "مونتال",
+    "nameFa": "Black Aoud",
+    "familyFa": "Woody Floral Musk",
+    "genderFa": "men. <b>Black Aoud</b> was launched in 2006. The nose behind this fragrance is Pierre Montale. The fragrance features Rose, Agarwood (Oud), Patchouli, Musk, French labdanum and Mandarin Orange",
+    "perfumerFa": "Pierre Montale",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/L-Entropiste/Dorian-s-Spleen-102083.html",
+    "extractedAt": "2026-11-29T02:02:10.217Z",
+    "name": "Dorian's Spleen",
+    "brand": "L'Entropiste",
+    "family": "Oriental Vanilla",
+    "gender": "women and men. This is a new fragrance. <b>Dorian's Spleen</b> was launched in 2025. The nose behind this fragrance is Bertrand Duchaufour. The fragrance features Smoke, Whiskey, Coffee, Spices, Ash, Dark Chocolate and Caramel",
+    "year": 2025,
+    "perfumer": "Bertrand Duchaufour",
+    "description": "Fed by an eternal melancholy, Dorian spices up his life as best he can, indulging in strong drugs and alcohol. Dorian doesn’t question himself. He feeds off his eternal boredom, with neither desire nor pleasure stirring any inner drive. His soul is consumed by a darkness where nothing can be imagined beyond it. Even his debaucheries no longer bring him any satisfaction. He knows he's immortal, yet...</p> <p>It’s a rich whisky aroma, intertwined with the sweetness of caramel, coffee, and dark chocolate, that truly awakens our senses. Elegant and refined, it carries the sophistication of a dandy.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.102083.jpg",
+    "rating": 3.92,
+    "ratingVotes": 385,
+    "accords": [
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 100
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 96
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 54
+      },
+      {
+        "nameEn": "whiskey",
+        "nameFa": "whiskey",
+        "percent": 51
+      },
+      {
+        "nameEn": "coffee",
+        "nameFa": "قهوه‌ای",
+        "percent": 51
+      },
+      {
+        "nameEn": "caramel",
+        "nameFa": "کاراملی",
+        "percent": 29
+      },
+      {
+        "nameEn": "chocolate",
+        "nameFa": "شکلاتی",
+        "percent": 28
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 26
+      }
+    ],
+    "fragranticaId": 102083,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Dorian's Spleen",
+    "brandFa": "L'Entropiste",
+    "nameFa": "Dorian's Spleen",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "women and men. This is a new fragrance. <b>Dorian's Spleen</b> was launched in 2025. The nose behind this fragrance is Bertrand Duchaufour. The fragrance features Smoke, Whiskey, Coffee, Spices, Ash, Dark Chocolate and Caramel",
+    "perfumerFa": "Bertrand Duchaufour",
+    "descriptionFa": "دوریان که از یک ملال ابدی تغذیه می‌شود، تا جایی که می‌تواند زندگی‌اش را هیجان‌انگیز می‌کند و خود را درگیر مواد مخدر قوی و الکل می‌کند. دوریان از خودش سؤال نمی‌کند. او از کسالت ابدی خود تغذیه می‌کند، بدون اینکه هیچ میل یا لذتی انگیزه‌ای درونی در او ایجاد کند. روح او در تاریکی فرو رفته است، تاریکی‌ای که فراتر از آن هیچ چیز قابل تصور نیست. حتی عیاشی‌هایش دیگر هیچ رضایتی برای او به همراه ندارد. او می‌داند که جاودانه است، اما...</p> <p>این یک عطر ویسکی غنی است که با... در هم آمیخته است",
+    "seasons": [
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Burberry/Burberry-Brit-Rhythm-for-Women-22839.html",
+    "extractedAt": "2026-11-29T02:02:17.438Z",
+    "name": "Burberry Brit Rhythm for Women",
+    "brand": "Burberry",
+    "family": "Floral Woody Musk",
+    "gender": "women",
+    "year": 2014,
+    "perfumer": "Natalie Gracia-Cetto and Antoine Maisondieu",
+    "topNotes": [
+      "Lavender",
+      "Neroli",
+      "Pink Pepper",
+      "Aldehydes"
+    ],
+    "middleNotes": [
+      "Orris",
+      "Petalia",
+      "Orange Blossom",
+      "Blackberry leaf"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Woodsy Notes",
+      "Vetiver",
+      "Cedar",
+      "Coumarin"
+    ],
+    "description": "As a pair to this year's edition for men Burberry Brit Rhythm for Men, Burberry is presenting an edition for women signed by perfumers of the house of Givaudan, Nathalie Gracia-Cetto and Antoine Maisondieu. The new fragrances introduce \"aromatic and fresh English lavender from Kent that plays a key role in the composition, while orange and iris add a dose of sensuality.\"</p> <p>This is the first fragrance by Burberry that has lavender as a central note that plays the main role in the composition. English lavender is much more aromatic than French lavender, and its shades in this composition are more prominent. The creator's and the perfumer’s wish was to use the typical ingredient arriving from England, as pointed out by Nathalie Cetto. She also adds that the new Burberry perfume has a fundamental paradox in its essence – a confrontation of spicy ingredients such as pink pepper and floral notes of Petalia playing till the base notes. The scent of peony evokes youth and is somewhat lighter that the scent of rose, and the effect of the new Givaudan molecule provides the feeling that you are in a cloud of peony petals!</p> <p>Top notes are composed of English lavender, pink pepper, and neroli, taking us to the heart of orris absolute, blackberry leaves, and orange blossom combined with a specially patented molecule of the house of Givaudan named Petalia carrying the scent of peony accords. The base incorporates vetiver, musk, and vibrant wood. </p> <p>Burberry Brit Rhythm for Women arrives as 30, 50, and 90 ml EDT. The offer also included 150 ml body lotion, 50 ml hair scent, 150 ml body wash, and 100 ml deodorant.</p> <p>Just like the version for men Burberry Brit Rhythm for Men, the fragrance for women is closely connected with music and acoustic performance, explains Christopher Bailey. Like previous perfumes of the Burberry collection, the new fragrance for women features the DNA of the brand and follows the style of the house. Bailey adds, \"Rhythm for Women has the aim to capture emotion, excitement, and attitude that live music provides. That is truly a kind of adrenaline that you get from the music.\" The color of the new perfume's liquid is soft pink and contains a powdery softness.</p> <p>This fragrance was promoted and accompanied by a Burberry fashion line. The line included a special collection of leather jackets and smoky-eye make-up worn by Suki Waterhouse in a provocative video ad and black and white advertising campaign that also announced the new Burberry perfume edition. Bailey points out that from the launch of Burberry Brit Rhythm fragrance, clothes, purses, and nail polishes will be created to be wearable together, thanks to a new division in the house of Burberry.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.22839.jpg",
+    "rating": 3.77,
+    "ratingVotes": 3593,
+    "accords": [
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 88
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 76
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 75
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 74
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 64
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 64
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 59
+      }
+    ],
+    "fragranticaId": 22839,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Burberry Brit Rhythm for Women",
+    "brandFa": "بربری",
+    "nameFa": "Burberry Brit Rhythm for Women",
+    "familyFa": "Floral Woody Musk",
+    "genderFa": "زنانه",
+    "perfumerFa": "Natalie Gracia-Cetto and Antoine Maisondieu",
+    "topNotesFa": [
+      "اسطوخودوس",
+      "نرولی",
+      "فلفل صورتی",
+      "آلدهیدها"
+    ],
+    "middleNotesFa": [
+      "ریشه زنبق",
+      "Petalia",
+      "گل پرتقال",
+      "Blackberry leaf"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "Woodsy Notes",
+      "وتیور",
+      "سرو",
+      "Coumarin"
+    ],
+    "descriptionFa": "بربری، در کنار نسخه امسال خود برای آقایان، Burberry Brit Rhythm for Men، نسخه‌ای را برای خانم‌ها عرضه می‌کند که توسط عطرسازان شرکت Givaudan، ناتالی گراسیا-ستو و آنتوان میسوندیو، طراحی شده است. این عطر‌های جدید «اسطوخودوس انگلیسی معطر و تازه از کنت را معرفی می‌کنند که نقش کلیدی در ترکیب دارد، در حالی که پرتقال و زنبق دوزی حساسیتی را به آن اضافه می‌کنند.»</p> <p>این اولین عطر Burberry است که اسطوخودوس را به عنوان رایحه اصلی دارد.",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Fantome/Triton-99624.html",
+    "extractedAt": "2026-11-29T02:02:24.082Z",
+    "name": "Triton",
+    "brand": "Fantôme",
+    "family": "Aromatic Aquatic",
+    "gender": "women and men. This is a new fragrance. <b>Triton</b> was launched in 2024. The fragrance features Sea water, Ivy, Ozonic notes, Ambergris, Frankincense, Green Leaves, Resins, Moss and Citrus",
+    "year": 2024,
+    "description": "This fragrance captures the realistic scent of a stormy ocean, blending murky sea water with ambergris and ancient forest mosses. It features notes of crushed ivy leaves, frankincense, resins, and ozone, complemented by a hint of citrus.</p> <p>The realistic scent of a stormy ocean. Murky sea water, ambergris, ancient forest mosses, crushed ivy leaves, frankincense, resins, ozone, with a hint of citrus. </p> <p><em>So might I, standing on this pleasant lea,</em><br /> <em>Have glimpses that would make me less forlorn;</em><br /> <em>Have sight of Proteus rising from the sea;</em><br /> <em>Or hear old Triton blow his wreathèd horn.</em></p> <p>-William Wordsworth",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.99624.jpg",
+    "rating": 3.42,
+    "ratingVotes": 19,
+    "accords": [
+      {
+        "nameEn": "marine",
+        "nameFa": "دریایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "ozonic",
+        "nameFa": "اوزونی",
+        "percent": 85
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 79
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 77
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 63
+      },
+      {
+        "nameEn": "salty",
+        "nameFa": "شور",
+        "percent": 43
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 42
+      },
+      {
+        "nameEn": "aquatic",
+        "nameFa": "آبی",
+        "percent": 29
+      }
+    ],
+    "fragranticaId": 99624,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Triton",
+    "brandFa": "Fantôme",
+    "nameFa": "Triton",
+    "familyFa": "Aromatic Aquatic",
+    "genderFa": "women and men. This is a new fragrance. <b>Triton</b> was launched in 2024. The fragrance features Sea water, Ivy, Ozonic notes, Ambergris, Frankincense, Green Leaves, Resins, Moss and Citrus",
+    "descriptionFa": "این عطر رایحه واقعی اقیانوس طوفانی را در خود جای داده است و ترکیبی از آب تیره دریا با عنبر و خزه جنگل‌های کهن است. این عطر دارای رایحه‌های برگ‌های له شده پیچک، کندر، صمغ‌ها و ازن است که با کمی رایحه مرکبات تکمیل می‌شود.</p> <p>رایحه واقعی اقیانوس طوفانی. آب تیره دریا، عنبر سائل، خزه جنگل‌های کهن، برگ‌های له شده پیچک، کندر، صمغ‌ها، ازن، همراه با رایحه‌ای خفیف از مرکبات. </p> <p><em>من هم همینطور، در حالی که روی این مکان ایستاده‌ام",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Amouage/Line-618-121882.html",
+    "extractedAt": "2026-11-29T02:02:30.006Z",
+    "name": "Line 618",
+    "brand": "Amouage",
+    "family": "Woody",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Nathalie Lorson",
+    "topNotes": [
+      "Frankincense",
+      "Pineapple",
+      "Peach",
+      "Black Pepper",
+      "Plum"
+    ],
+    "middleNotes": [
+      "Coconut Milk",
+      "Pine",
+      "Heliotrope"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Leather",
+      "Guaiac Wood",
+      "Patchouli"
+    ],
+    "description": "Line 618 by Amouage is part of The Essences collection and is described as a woody, leathery incense composition. Created by perfumer Nathalie Lorson and released in 2026, it is presented in a rich pure perfume concentration (30%) and is said to undergo a six‑month ageing period before release. The fragrance opens with a resinous and spicy accord of Hojari frankincense, black pepper, and a fruity blend of pineapple, peach, and plum. The heart combines pine, heliotrope, and creamy coconut milk, introducing aromatic, soft floral, and milky facets. The base rests on patchouli, sandalwood, guaiac wood, and leather, giving the scent a woody, smoky, and leathery character that anchors the incense theme.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.121882.jpg",
+    "rating": 3.67,
+    "ratingVotes": 431,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "coconut",
+        "nameFa": "نارگیلی",
+        "percent": 60
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 59
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 49
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 47
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 44
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 42
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 41
+      }
+    ],
+    "fragranticaId": 121882,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Line 618",
+    "brandFa": "آموژ",
+    "nameFa": "Line 618",
+    "familyFa": "چوبی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Nathalie Lorson",
+    "topNotesFa": [
+      "کندر",
+      "آناناس",
+      "هلو",
+      "فلفل سیاه",
+      "آلو"
+    ],
+    "middleNotesFa": [
+      "شیر نارگیل",
+      "کاج",
+      "گل هلیوتروپ"
+    ],
+    "baseNotesFa": [
+      "چوب صندل",
+      "چرم",
+      "چوب گوئیک",
+      "پچولی"
+    ],
+    "descriptionFa": "Line 618 از Amouage بخشی از مجموعه The Essences است و به عنوان ترکیبی از رایحه‌های چوبی، چرمی و بخور توصیف می‌شود. این عطر که توسط عطرساز ناتالی لورسون ساخته شده و در سال 2026 عرضه شده است، با غلظت عطر خالص و غنی (30%) ارائه می‌شود و گفته می‌شود که قبل از عرضه، شش ماه دوره کهنگی را طی می‌کند. این عطر با ترکیبی رزینی و تند از کندر هوجاری، فلفل سیاه و ترکیبی میوه‌ای از آناناس، هلو و آلو آغاز می‌شود. نت میانی...",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Lush/Sticky-Dates-88995.html",
+    "extractedAt": "2026-11-29T02:02:35.878Z",
+    "name": "Sticky Dates",
+    "brand": "Lush",
+    "family": "Woody Aromatic",
+    "gender": "women and men. <b>Sticky Dates</b> was launched in 2023. The nose behind this fragrance is Alessandro Commisso. The fragrance features Caramel, Benzoin and Sandalwood",
+    "year": 2023,
+    "perfumer": "Alessandro Co",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88995.jpg",
+    "rating": 3.98,
+    "ratingVotes": 2695,
+    "accords": [
+      {
+        "nameEn": "caramel",
+        "nameFa": "کاراملی",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 40
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 40
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 28
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 22
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 20
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 14
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 10
+      }
+    ],
+    "fragranticaId": 88995,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Sticky Dates",
+    "brandFa": "لاش",
+    "nameFa": "Sticky Dates",
+    "familyFa": "چوبی معطر",
+    "genderFa": "women and men. <b>Sticky Dates</b> was launched in 2023. The nose behind this fragrance is Alessandro Commisso. The fragrance features Caramel, Benzoin and Sandalwood",
+    "perfumerFa": "Alessandro Co",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Rasasi/Hawas-Private-Luceo-140000.html",
+    "extractedAt": "2026-11-29T02:02:40.845Z",
+    "name": "Hawas Private Luceo",
+    "brand": "Rasasi",
+    "family": "Woody Spicy",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Christian Provenzano",
+    "topNotes": [
+      "Ginger",
+      "Bergamot",
+      "Lemon"
+    ],
+    "middleNotes": [
+      "Magnolia",
+      "Cardamom",
+      "Nutmeg"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Vetiver",
+      "Cedarwood",
+      "Patchouli"
+    ],
+    "description": "Hawas Private Luceo by Rasasi is a 2026 fragrance in the Hawas Private collection, a trio built around cyclical stages of desire. Created by Christian Provenzano, Luceo is presented as an expression of remembered illumination and quiet presence, combining citrus and ginger with a spiced floral heart and a woody-amber base of vetiver, patchouli, cedarwood, and amber.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.140000.jpg",
+    "rating": 4.51,
+    "ratingVotes": 88,
+    "accords": [
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 92
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 83
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 69
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 56
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 42
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 41
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 41
+      }
+    ],
+    "fragranticaId": 140000,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Hawas Private Luceo",
+    "brandFa": "Rasasi",
+    "nameFa": "Hawas Private Luceo",
+    "familyFa": "چوبی ادویه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Christian Provenzano",
+    "topNotesFa": [
+      "زنجبیل",
+      "برگاموت",
+      "لیمو"
+    ],
+    "middleNotesFa": [
+      "ماگنولیا",
+      "هل",
+      "جوز هندی"
+    ],
+    "baseNotesFa": [
+      "کهربا",
+      "وتیور",
+      "چوب سرو",
+      "پچولی"
+    ],
+    "descriptionFa": "Hawas Private Luceo از برند Rasasi یک عطر متعلق به سال 2026 در مجموعه Hawas Private است، سه‌گانه‌ای که بر اساس مراحل چرخه‌ای میل ساخته شده است. Luceo که توسط کریستین پروونزانو خلق شده است، به عنوان بیانگر روشنایی به یاد مانده و حضور آرام معرفی می‌شود و ترکیبی از مرکبات و زنجبیل با نت میانی گل‌های معطر و نت پایه‌ای چوبی-کهربایی از وتیور، نعناع هندی، چوب سدر و کهربا است.",
+    "seasons": [
+      "winter",
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "زمستان",
+      "بهار",
+      "تابستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Mancera/Eternal-Wood-93338.html",
+    "extractedAt": "2026-11-29T02:02:47.092Z",
+    "name": "Eternal Wood",
+    "brand": "Mancera",
+    "family": "Woody Aromatic",
+    "gender": "women and men",
+    "year": 2024,
+    "perfumer": "Pierre Montale",
+    "topNotes": [
+      "Laotian Oud",
+      "Saffron",
+      "Davana"
+    ],
+    "middleNotes": [
+      "Guaiac Wood",
+      "Palo Santo",
+      "Copal",
+      "Cashmere Wood"
+    ],
+    "baseNotes": [
+      "Toffee",
+      "Amber",
+      "Tonka Bean",
+      "Oakmoss"
+    ],
+    "description": "<strong>Eternal Wood</strong> evokes the awakening of a unique inspiration where Palo Santo and White Copal impregnate the air with mystical magic. At the heart of this experience, the humid warmth of the skin blends with this exotic fragrance. Burnt Oud and Davana accentuate the sensuality of the sillage, while Red Saffron imparts a passionate touch. Woody notes evoke the dense jungle, and the sweet scents of Toffee and Tonka remind one of tropical delights. This sensory adventure, extracted from Amelie’s memories, crystallizes a moment where nature, warmth, and magic unite in an enchanting perfume. 🤎</p> <p>As we journey from San Cristobal to the Chihuahuan deserts, the ethereal essence of Palo Alto gracefully envelops us, transcending the mundane. <strong>Eternal Wood</strong> materializes in our reverie, guided by Mayan incense and burnt Oud.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.93338.jpg",
+    "rating": 3.87,
+    "ratingVotes": 398,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 80
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 57
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 47
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 43
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 32
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 25
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 23
+      }
+    ],
+    "fragranticaId": 93338,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Eternal Wood",
+    "brandFa": "مانسرا",
+    "nameFa": "Eternal Wood",
+    "familyFa": "چوبی معطر",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Pierre Montale",
+    "topNotesFa": [
+      "Laotian Oud",
+      "زعفران",
+      "Davana"
+    ],
+    "middleNotesFa": [
+      "چوب گوئیک",
+      "Palo Santo",
+      "کوپال",
+      "Cashmere Wood"
+    ],
+    "baseNotesFa": [
+      "تافی",
+      "کهربا",
+      "لوبیا تونکا",
+      "خزه بلوط"
+    ],
+    "descriptionFa": "<strong>Eternal Wood</strong> یادآور بیداری الهامی منحصر به فرد است که در آن چوب مقدس و کوپال سفید هوا را با جادوی عرفانی آغشته می‌کنند. در قلب این تجربه، گرمای مرطوب پوست با این رایحهٔ عجیب‌وغریب آمیخته می‌شود. عود سوخته و داوانا بر حسی بودن رایحه تأکید می‌کنند، در حالی که زعفران قرمز لطمه‌ای پرشور به آن می‌بخشد. نت‌های چوبی یادآور جنگل انبوه هستند و رایحه‌های شیرین تافی و دانه‌ی تونکا انسان را به یاد مناطق گرمسیری می‌اندازند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Yves-Saint-Laurent/Tuxedo-32269.html",
+    "extractedAt": "2026-11-29T02:02:53.368Z",
+    "name": "Tuxedo",
+    "brand": "Yves Saint Laurent",
+    "family": "Chypre",
+    "gender": "women and men",
+    "year": 2015,
+    "perfumer": "Juliette Karagueuzoglou",
+    "topNotes": [
+      "Violet Leaf",
+      "Coriander",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Rose",
+      "Black Pepper",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Bourbon Vanilla",
+      "Ambergris"
+    ],
+    "description": "In November 2015, Yves Saint Laurent presents its new collection of luxury fragrances Le Vestiaire des Parfums, which includes five new releases: Caban, Caftan, Tuxedo, Saharienne and Trench. The \"perfume wardrobe\" collection is inspired by the iconic pieces of Yves Saint Laurent clothing. </p> <p> Tuxedo is a bit masculine, elegant and dark with accords of patchouli and spices. </p> <p> All the fragrances are unisex. They are available as 125 ml Eau de Parfum.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.32269.jpg",
+    "rating": 4.42,
+    "ratingVotes": 5069,
+    "accords": [
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 100
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 81
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 77
+      },
+      {
+        "nameEn": "ozonic",
+        "nameFa": "اوزونی",
+        "percent": 71
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 71
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 71
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 65
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 64
+      }
+    ],
+    "fragranticaId": 32269,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Tuxedo",
+    "brandFa": "ایو سن لوران",
+    "nameFa": "Tuxedo",
+    "familyFa": "شیپر",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Juliette Karagueuzoglou",
+    "topNotesFa": [
+      "برگ بنفشه",
+      "گشنیز",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "گل رز",
+      "فلفل سیاه",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotesFa": [
+      "پچولی",
+      "وانیل بوربن",
+      "کهربا خاکستری"
+    ],
+    "descriptionFa": "در نوامبر 2015، ایو سن لوران مجموعه جدید عطر‌های لوکس خود با نام Le Vestiaire des Parfums را عرضه کرد که شامل پنج محصول جدید بود: Caban، Caftan، Tuxedo، Saharienne و Trench. مجموعه «کمد عطر» از لباس‌های نمادین برند ایو سن لوران الهام گرفته شده است. </p> <p> Tuxedo کمی مردانه، شیک و تیره است و دارای رایحه‌های نعناع هندی و ادویه‌جات است. </p> <p> همه این عطرها یونیسکس هستند. این عطرها در بسته‌های ۱۲۵ میلی‌لیتری عرضه می‌شوند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Orto-Parisi/Megamare-53471.html",
+    "extractedAt": "2026-11-29T02:02:58.349Z",
+    "name": "Megamare",
+    "brand": "Orto Parisi",
+    "family": "Aromatic Aquatic",
+    "gender": "women and men",
+    "year": 2019,
+    "perfumer": "Alessandro Gualtieri",
+    "topNotes": [
+      "Bergamot",
+      "Lemon"
+    ],
+    "middleNotes": [
+      "Seaweed",
+      "Calone",
+      "Hedione"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Ambroxan",
+      "Cedar"
+    ],
+    "description": "\"Alessandro Gualtieri's new olfactory creation is Megamare. With this fragrance the master perfumer exploits the richness and originality of the marine notes. Marine accords know how to arouse emotions with a soothing effect. In addition to that, the watery essences are capable of recalling pleasant associations, releasing romance and making us happy. Alessandro Gualtieri does not discover the secret of the olfactory bouquet of his fragrance.\" - a note from the brand.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.53471.jpg",
+    "rating": 3.87,
+    "ratingVotes": 9181,
+    "accords": [
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 100
+      },
+      {
+        "nameEn": "marine",
+        "nameFa": "دریایی",
+        "percent": 78
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 67
+      },
+      {
+        "nameEn": "aquatic",
+        "nameFa": "آبی",
+        "percent": 62
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 58
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 51
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 49
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 40
+      }
+    ],
+    "fragranticaId": 53471,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Megamare",
+    "brandFa": "Orto Parisi",
+    "nameFa": "Megamare",
+    "familyFa": "Aromatic Aquatic",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Alessandro Gualtieri",
+    "topNotesFa": [
+      "برگاموت",
+      "لیمو"
+    ],
+    "middleNotesFa": [
+      "جلبک دریایی",
+      "Calone",
+      "Hedione"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "آمبروکسان",
+      "سرو"
+    ],
+    "descriptionFa": "«Megamare جدیدترین محصول عطری آلِساندرو گوالتیری است. در این عطر، استاد عطرساز از غنا و اصالت رایحه‌های دریایی بهره می‌برد. ترکیبات دریایی می‌دانند چگونه با اثری آرام‌بخش احساسات را برانگیزند. علاوه بر این، عصاره‌های دریایی می‌توانند تداعی‌گر خاطرات خوش باشند، حس عاشقانه را برانگیزند و ما را شاد کنند. آلساندرو گوالتیری راز رایحه معطر عطر خود را فاش نمی‌کند.» -",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Faviol-Seferi/Insomnia-61363.html",
+    "extractedAt": "2026-11-29T02:03:03.220Z",
+    "name": "Insomnia",
+    "brand": "Faviol Seferi",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2017,
+    "perfumer": "Sezer Sabah and Svetoslav Rusev",
+    "topNotes": [
+      "Chocolate",
+      "Rum",
+      "Caramel"
+    ],
+    "middleNotes": [
+      "Coffee",
+      "Ylang-Ylang"
+    ],
+    "baseNotes": [
+      "Tahitian Vanilla",
+      "Sandalwood",
+      "Patchouli",
+      "Cedar"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.61363.jpg",
+    "rating": 4.26,
+    "ratingVotes": 622,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 99
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 69
+      },
+      {
+        "nameEn": "caramel",
+        "nameFa": "کاراملی",
+        "percent": 53
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 48
+      },
+      {
+        "nameEn": "chocolate",
+        "nameFa": "شکلاتی",
+        "percent": 47
+      },
+      {
+        "nameEn": "coffee",
+        "nameFa": "قهوه‌ای",
+        "percent": 47
+      },
+      {
+        "nameEn": "rum",
+        "nameFa": "rum",
+        "percent": 45
+      }
+    ],
+    "fragranticaId": 61363,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Insomnia",
+    "brandFa": "Faviol Seferi",
+    "nameFa": "Insomnia",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Sezer Sabah and Svetoslav Rusev",
+    "topNotesFa": [
+      "شکلات",
+      "رام",
+      "کارامل"
+    ],
+    "middleNotesFa": [
+      "قهوه",
+      "ایلنگ‌ایلنگ"
+    ],
+    "baseNotesFa": [
+      "وانیل تاهیتی",
+      "چوب صندل",
+      "پچولی",
+      "سرو"
+    ],
+    "seasons": [
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
   }
 ]
