@@ -246520,5 +246520,1221 @@
     ],
     "timeOfDay": "night",
     "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Roberto-Greco/Nuques-149103.html",
+    "extractedAt": "2026-11-30T22:58:24.098Z",
+    "name": "Nuques",
+    "brand": "Roberto Greco",
+    "family": null,
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Christopher Sheldrake",
+    "topNotes": [
+      "Chamomile",
+      "Soap",
+      "Pollen",
+      "Thyme"
+    ],
+    "middleNotes": [
+      "Clove",
+      "Osmanthus",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Deer Musk",
+      "Encaustic Wax"
+    ],
+    "description": "Nuques is a fragrance created by Christopher Sheldrake and launched in 2026. It opens with chamomile soap, pollen and thyme, moves to clove, osmanthus and iris, and settles on animalic musks and encaustic wax.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149103.jpg",
+    "accords": [
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 93
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 79
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 71
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 71
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 71
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 64
+      },
+      {
+        "nameEn": "soapy",
+        "nameFa": "صابونی",
+        "percent": 57
+      }
+    ],
+    "fragranticaId": 149103,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Nuques",
+    "brandFa": "Roberto Greco",
+    "nameFa": "Nuques",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Christopher Sheldrake",
+    "topNotesFa": [
+      "بابونه",
+      "Soap",
+      "Pollen",
+      "پونه‌سان"
+    ],
+    "middleNotesFa": [
+      "میخک",
+      "اسمانتوس",
+      "زنبق"
+    ],
+    "baseNotesFa": [
+      "Deer Musk",
+      "Encaustic Wax"
+    ],
+    "descriptionFa": "Nuques عطری است که توسط کریستوفر شلدِرِیک ساخته شده و در سال ۲۰۲۶ عرضه شده است. این عطر با رایحه صابون بابونه، گرده گل و آویشن آغاز می‌شود، سپس به رایحه میخک، اوسمانتوس و زنبق تغییر می‌کند و در نهایت بر روی رایحه مشک حیوانی و موم انکوستیک می‌نشیند.",
+    "seasons": [
+      "spring",
+      "winter",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Francesca-Bianchi/Candy-from-Strangers-133235.html",
+    "extractedAt": "2026-11-30T22:58:30.464Z",
+    "name": "Candy from Strangers",
+    "brand": "Francesca Bianchi",
+    "family": "Woody Floral Musk",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Francesca Bianchi",
+    "topNotes": [
+      "Bergamot",
+      "Lavender",
+      "Green Mandarin"
+    ],
+    "middleNotes": [
+      "Violet",
+      "Iris",
+      "Raspberry",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Patchouli",
+      "Caramel",
+      "Amber",
+      "Sandalwood",
+      "Cedarwood"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.133235.jpg",
+    "rating": 4.02,
+    "ratingVotes": 133,
+    "accords": [
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 100
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 98
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 71
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 53
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 53
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 37
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 36
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 35
+      }
+    ],
+    "fragranticaId": 133235,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Candy from Strangers",
+    "brandFa": "Francesca Bianchi",
+    "nameFa": "Candy from Strangers",
+    "familyFa": "Woody Floral Musk",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Francesca Bianchi",
+    "topNotesFa": [
+      "برگاموت",
+      "اسطوخودوس",
+      "Green Mandarin"
+    ],
+    "middleNotesFa": [
+      "بنفشه",
+      "زنبق",
+      "تمشک",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "چرم",
+      "پچولی",
+      "کارامل",
+      "کهربا",
+      "چوب صندل",
+      "چوب سرو"
+    ],
+    "seasons": [
+      "autumn",
+      "winter",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "autumn",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "پاییز",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "پاییز",
+      "زمستان",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/PARIS-CORNER/Midnight-Sin-126942.html",
+    "extractedAt": "2026-11-30T22:58:33.861Z",
+    "name": "Midnight Sin",
+    "brand": "PARIS CORNER",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Leandro Petit and Daniel René",
+    "topNotes": [
+      "Cherry Liqueur",
+      "Tea",
+      "Mandarin"
+    ],
+    "middleNotes": [
+      "Gardenia",
+      "Orris",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Dark Chocolate",
+      "Patchouli",
+      "Vanilla"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.126942.jpg",
+    "rating": 3.92,
+    "ratingVotes": 398,
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "chocolate",
+        "nameFa": "شکلاتی",
+        "percent": 96
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 90
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 71
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 60
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 55
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 43
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 39
+      }
+    ],
+    "fragranticaId": 126942,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Midnight Sin",
+    "brandFa": "PARIS CORNER",
+    "nameFa": "Midnight Sin",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Leandro Petit and Daniel René",
+    "topNotesFa": [
+      "Cherry Liqueur",
+      "چای",
+      "Mandarin"
+    ],
+    "middleNotesFa": [
+      "گاردنیا",
+      "ریشه زنبق",
+      "گل پرتقال"
+    ],
+    "baseNotesFa": [
+      "Dark Chocolate",
+      "پچولی",
+      "وانیل"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Acqua-di-Parma/Oud-Eau-de-Parfum-55998.html",
+    "extractedAt": "2026-11-30T22:58:37.814Z",
+    "name": "Oud Eau de Parfum",
+    "brand": "Acqua di Parma",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2019,
+    "perfumer": null,
+    "topNotes": [
+      "Orange",
+      "Calabrian bergamot"
+    ],
+    "middleNotes": [
+      "Agarwood (Oud)",
+      "Amyris",
+      "Coriander"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Sandalwood",
+      "Cedar",
+      "Musk",
+      "Patchouli"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.55998.jpg",
+    "rating": 4.26,
+    "ratingVotes": 1731,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 71
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 65
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 53
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 49
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 39
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 37
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 30
+      }
+    ],
+    "fragranticaId": 55998,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Eau de Parfum",
+    "baseName": "Oud",
+    "brandFa": "آکوا دی پارما",
+    "nameFa": "Oud Eau de Parfum",
+    "concentrationFa": "ادو پرفیوم",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "پرتقال",
+      "Calabrian bergamot"
+    ],
+    "middleNotesFa": [
+      "Agarwood (Oud)",
+      "امیریس",
+      "گشنیز"
+    ],
+    "baseNotesFa": [
+      "چرم",
+      "چوب صندل",
+      "سرو",
+      "موش",
+      "پچولی"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Papillon-Artisan-Perfumes/Salome-32210.html",
+    "extractedAt": "2026-11-30T22:58:41.196Z",
+    "name": "Salome",
+    "brand": "Papillon Artisan Perfumes",
+    "family": "Chypre Floral",
+    "gender": "women and men",
+    "year": 2015,
+    "perfumer": null,
+    "topNotes": [
+      "Bitter Orange",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Hyrax",
+      "Jasmine",
+      "Carnation",
+      "Tobacco",
+      "Turkish Rose",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Castoreum",
+      "Cumin",
+      "Oakmoss",
+      "Hay",
+      "Patchouli",
+      "Styrax",
+      "Birch",
+      "Vanilla"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.32210.jpg",
+    "rating": 4.12,
+    "ratingVotes": 1380,
+    "accords": [
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 100
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 99
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 79
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 73
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 71
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 67
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 65
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 59
+      }
+    ],
+    "fragranticaId": 32210,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Salome",
+    "brandFa": "Papillon Artisan Perfumes",
+    "nameFa": "Salome",
+    "familyFa": "شیپر گلی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "پرتقال تلخ",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "Hyrax",
+      "یاسمن",
+      "میخک",
+      "تنباکو",
+      "گل رز ترکی",
+      "گل پرتقال"
+    ],
+    "baseNotesFa": [
+      "کاستوریوم",
+      "زیره",
+      "خزه بلوط",
+      "یونجه",
+      "پچولی",
+      "استیراکس",
+      "توس",
+      "وانیل"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/J-Scent/Roasted-Green-Tea-43733.html",
+    "extractedAt": "2026-11-30T22:58:44.878Z",
+    "name": "Roasted Green Tea",
+    "brand": "J-Scent",
+    "family": "Aromatic",
+    "gender": "women and men",
+    "year": 2015,
+    "perfumer": null,
+    "topNotes": [
+      "Japanese Green Tea",
+      "Peanut",
+      "Coconut"
+    ],
+    "middleNotes": [
+      "Mint",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Iris",
+      "Cedar",
+      "Clover"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.43733.jpg",
+    "rating": 3.82,
+    "ratingVotes": 798,
+    "accords": [
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 100
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 57
+      },
+      {
+        "nameEn": "coconut",
+        "nameFa": "نارگیلی",
+        "percent": 37
+      },
+      {
+        "nameEn": "nutty",
+        "nameFa": "آجیلی",
+        "percent": 36
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 29
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 29
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 28
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 28
+      }
+    ],
+    "fragranticaId": 43733,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Roasted Green Tea",
+    "brandFa": "J-Scent",
+    "nameFa": "Roasted Green Tea",
+    "familyFa": "معطر",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "Japanese Green Tea",
+      "Peanut",
+      "نارگیل"
+    ],
+    "middleNotesFa": [
+      "نعناع",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "زنبق",
+      "سرو",
+      "Clover"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Raghba-25807.html",
+    "extractedAt": "2026-11-30T22:58:49.819Z",
+    "name": "Raghba",
+    "brand": "Lattafa Perfumes",
+    "family": "Oriental Vanilla",
+    "gender": "women and men. The fragrance features Vanilla, Sugar, Agarwood (Oud), Incense, Sandalwood and Musk",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.25807.jpg",
+    "rating": 3.87,
+    "ratingVotes": 4365,
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 79
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 64
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 55
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 55
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 50
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 49
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 47
+      }
+    ],
+    "fragranticaId": 25807,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Raghba",
+    "brandFa": "Lattafa Perfumes",
+    "nameFa": "Raghba",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "women and men. The fragrance features Vanilla, Sugar, Agarwood (Oud), Incense, Sandalwood and Musk",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Ted-Lapidus/L-Homme-131309.html",
+    "extractedAt": "2026-11-30T22:58:53.555Z",
+    "name": "L’Homme",
+    "brand": "Ted Lapidus",
+    "family": "Woody Spicy",
+    "gender": "men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Cardamom",
+      "Mandarin",
+      "Nutmeg"
+    ],
+    "middleNotes": [
+      "Lavender",
+      "Saffron",
+      "Cedar"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Gurjun Balsam",
+      "Amberwood"
+    ],
+    "description": "L’Homme by Ted Lapidus is a men's Eau de Parfum with a warm, spicy-woody profile. It opens with nutmeg, cardamom, and mandarin, followed by a heart of cedar, saffron, and lavender that adds aromatic and lightly leathery facets. The base of tonka bean, gurjun balsam, and amberwood gives the composition a creamy, resinous, and mildly smoky finish.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.131309.jpg",
+    "rating": 4.8,
+    "ratingVotes": 5,
+    "accords": [
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 91
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 91
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 76
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 69
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 58
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 49
+      },
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 36
+      }
+    ],
+    "fragranticaId": 131309,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "L’Homme",
+    "brandFa": "Ted Lapidus",
+    "nameFa": "L’Homme",
+    "familyFa": "چوبی ادویه‌ای",
+    "genderFa": "مردانه",
+    "topNotesFa": [
+      "هل",
+      "Mandarin",
+      "جوز هندی"
+    ],
+    "middleNotesFa": [
+      "اسطوخودوس",
+      "زعفران",
+      "سرو"
+    ],
+    "baseNotesFa": [
+      "لوبیا تونکا",
+      "بلسام گورجون",
+      "چوب کهربایی"
+    ],
+    "descriptionFa": "L’Homme از برند تد لاپیدوس یک ادو پرفیوم مردانه با رایحه‌ای گرم، تند و چوبی است. این عطر با رایحه‌های جوز هندی، هل و نارنگی آغاز می‌شود و سپس رایحه‌های میانی سرو، زعفران و اسطوخودوس که جنبه‌های معطر و کمی چرمی به آن می‌افزایند، نمایان می‌شوند. رایحه پایه شامل دانه‌های تونکا، صمغ گورجون و چوب کهربایی است که به این ترکیب رایحه‌ای کرمی، صمغی و کمی دودی می‌دهد.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Lush/Cempasuchil-116600.html",
+    "extractedAt": "2026-11-30T22:59:00.062Z",
+    "name": "Cempasúchil",
+    "brand": "Lush",
+    "family": "Citrus Aromatic",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Grapefruit",
+      "Calabrian bergamot"
+    ],
+    "middleNotes": [
+      "Marigold"
+    ],
+    "baseNotes": [
+      "Benzoin",
+      "Balsamic Notes",
+      "Patchouli"
+    ],
+    "description": "Cempasúchil is inspired by the marigold flowers traditionally used in Día de Muertos (Day of the Dead) celebrations. According to Mexican tradition, these vibrant orange and yellow flowers are believed to attract the souls of the departed, with families scattering marigold petals to create pathways guiding spirits back home. The fragrance captures this cultural significance with a fruity and tropical scent profile featuring citrus and floral elements. The scent is described as irresistibly fruity with a tropical twist and sharp, icy tang, evoking notes of orange, passion fruit, mango, and possibly pineapple, creating a refreshing and mouth-watering experience.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.116600.jpg",
+    "rating": 4.11,
+    "ratingVotes": 47,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 59
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 55
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 36
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 29
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 24
+      },
+      {
+        "nameEn": "bitter",
+        "nameFa": "تلخ",
+        "percent": 22
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 22
+      }
+    ],
+    "fragranticaId": 116600,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Cempasúchil",
+    "brandFa": "لاش",
+    "nameFa": "Cempasúchil",
+    "familyFa": "مرکباتی معطر",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "گریپ‌فروت",
+      "Calabrian bergamot"
+    ],
+    "middleNotesFa": [
+      "گل داودی"
+    ],
+    "baseNotesFa": [
+      "بنزوئین",
+      "نت‌های بلسامی",
+      "پچولی"
+    ],
+    "descriptionFa": "Cempasúchil از گل‌های همیشه بهار الهام گرفته شده است که به‌طور سنتی در جشن‌های Día de Muertos (روز مردگان) استفاده می‌شوند. طبق سنت مکزیکی، اعتقاد بر این است که این گل‌های نارنجی و زرد پر جنب‌و‌جوش، ارواح مردگان را جذب می‌کنند و خانواده‌ها گلبرگ‌های گل همیشه بهار را پخش می‌کنند تا مسیرهایی ایجاد کنند که ارواح را به خانه هدایت کند. این عطر با رایحه‌ای میوه‌ای و استوایی که حاوی عناصر مرکباتی و گل‌دار است، این اهمیت فرهنگی را منعکس می‌کند.",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Guerlain/Mahora-2660.html",
+    "extractedAt": "2026-11-30T22:59:05.022Z",
+    "name": "Mahora",
+    "brand": "Guerlain",
+    "family": "Oriental Floral",
+    "gender": "women",
+    "year": 2000,
+    "perfumer": "Jean-Paul Guerlain",
+    "topNotes": [
+      "Almond Blossom",
+      "Green Notes",
+      "Orange"
+    ],
+    "middleNotes": [
+      "Tuberose",
+      "Ylang-Ylang",
+      "Jasmine",
+      "Neroli"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Vanilla",
+      "Vetiver"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.2660.jpg",
+    "rating": 4.11,
+    "ratingVotes": 1849,
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 80
+      },
+      {
+        "nameEn": "tuberose",
+        "nameFa": "گل شیپوری",
+        "percent": 75
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 61
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 59
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 55
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 44
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 40
+      }
+    ],
+    "fragranticaId": 2660,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Mahora",
+    "brandFa": "گرلن",
+    "nameFa": "Mahora",
+    "familyFa": "Oriental Floral",
+    "genderFa": "زنانه",
+    "perfumerFa": "Jean-Paul Guerlain",
+    "topNotesFa": [
+      "Almond Blossom",
+      "نت‌های سبز",
+      "پرتقال"
+    ],
+    "middleNotesFa": [
+      "گل شیپور",
+      "ایلنگ‌ایلنگ",
+      "یاسمن",
+      "نرولی"
+    ],
+    "baseNotesFa": [
+      "چوب صندل",
+      "وانیل",
+      "وتیور"
+    ],
+    "seasons": [
+      "spring",
+      "winter",
+      "summer",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "تابستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Bon-Parfumeur/107-Nappa-Tuberosa-97156.html",
+    "extractedAt": "2026-11-30T22:59:08.345Z",
+    "name": "107 Nappa Tuberosa",
+    "brand": "Bon Parfumeur",
+    "family": "Oriental Floral",
+    "gender": "women and men",
+    "year": 2024,
+    "perfumer": "Serge de Oliveira",
+    "topNotes": [
+      "Saffron",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Tuberose",
+      "Ylang-Ylang"
+    ],
+    "baseNotes": [
+      "Suede",
+      "Cashmeran",
+      "Papyrus",
+      "Patchouli"
+    ],
+    "description": "107 Nappa Tuberosa by Bon Parfumeur is a new fragrance for women and men, released in 2024. This perfume is part of the 'Les Extraits' collection and is available exclusively from Jovoy.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.97156.jpg",
+    "rating": 3.97,
+    "ratingVotes": 94,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "tuberose",
+        "nameFa": "گل شیپوری",
+        "percent": 88
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 70
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 70
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 63
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 49
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 46
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 45
+      }
+    ],
+    "fragranticaId": 97156,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "107 Nappa Tuberosa",
+    "brandFa": "Bon Parfumeur",
+    "nameFa": "107 Nappa Tuberosa",
+    "familyFa": "Oriental Floral",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Serge de Oliveira",
+    "topNotesFa": [
+      "زعفران",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "گل شیپور",
+      "ایلنگ‌ایلنگ"
+    ],
+    "baseNotesFa": [
+      "چرم جیر",
+      "کشماران",
+      "پاپیروس",
+      "پچولی"
+    ],
+    "descriptionFa": "107 Nappa Tuberosa از برند Bon Parfumeur یک عطر جدید برای زنان و مردان است که در سال 2024 عرضه شده است. این عطر بخشی از مجموعه «Les Extraits» است و به‌طور انحصاری از Jovoy عرضه می‌شود.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
   }
 ]
