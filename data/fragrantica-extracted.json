@@ -225731,5 +225731,2377 @@
     ],
     "timeOfDay": "night",
     "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Barzakh/1988-149034.html",
+    "extractedAt": "2026-11-30T09:21:02.193Z",
+    "name": "1988",
+    "brand": "Barzakh",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Bergamot",
+      "Petitgrain",
+      "Yuzu"
+    ],
+    "middleNotes": [
+      "Amber",
+      "Angelica",
+      "Black Pepper",
+      "Galbanum",
+      "Jasmine Sambac",
+      "Nutmeg",
+      "Orris Root",
+      "Rose",
+      "Vanilla",
+      "Violet Leaf"
+    ],
+    "baseNotes": [
+      "Ambergris",
+      "Atlas Cedar",
+      "Hyraceum",
+      "Juniper",
+      "Laotian Oud",
+      "Patchouli",
+      "Sandalwood",
+      "Silver",
+      "Birch",
+      "Vetiver"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149034.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 72
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 63
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 61
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 50
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 49
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 46
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 38
+      }
+    ],
+    "fragranticaId": 149034,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "1988",
+    "brandFa": "Barzakh",
+    "nameFa": "1988",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "برگاموت",
+      "پتیت‌گرین",
+      "یوزو"
+    ],
+    "middleNotesFa": [
+      "کهربا",
+      "Angelica",
+      "فلفل سیاه",
+      "گلبانوم",
+      "Jasmine Sambac",
+      "جوز هندی",
+      "ریشه زنبق",
+      "گل رز",
+      "وانیل",
+      "برگ بنفشه"
+    ],
+    "baseNotesFa": [
+      "کهربا خاکستری",
+      "سرو اطلس",
+      "هایرسیوم",
+      "عرعر",
+      "Laotian Oud",
+      "پچولی",
+      "چوب صندل",
+      "Silver",
+      "توس",
+      "وتیور"
+    ],
+    "seasons": [
+      "winter",
+      "spring",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "زمستان",
+      "بهار",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Luka-Milano/Fortuna-Triumph-149033.html",
+    "extractedAt": "2026-11-30T09:21:07.063Z",
+    "name": "Fortuna Triumph",
+    "brand": "Luka Milano",
+    "family": "Aromatic Spicy",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Bergamot",
+      "Apple",
+      "Pink Pepper",
+      "Cardamom"
+    ],
+    "middleNotes": [
+      "Geranium",
+      "Mint",
+      "Orange Blossom",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Ambroxan",
+      "Tonka Bean",
+      "Amber",
+      "White Musk"
+    ],
+    "description": "Fortuna Triumph by Luka Milano is a unisex eau de parfum. It opens with bergamot, apple, pink pepper and cardamom, followed by geranium, mint, orange blossom and rose over a base of Ambroxan, tonka bean, amber and white musk.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149033.jpg",
+    "accords": [
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 96
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 83
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 73
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 63
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 60
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 58
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 56
+      }
+    ],
+    "fragranticaId": 149033,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Fortuna Triumph",
+    "brandFa": "Luka Milano",
+    "nameFa": "Fortuna Triumph",
+    "familyFa": "Aromatic Spicy",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "برگاموت",
+      "سیب",
+      "فلفل صورتی",
+      "هل"
+    ],
+    "middleNotesFa": [
+      "گل جعفری",
+      "نعناع",
+      "گل پرتقال",
+      "گل رز"
+    ],
+    "baseNotesFa": [
+      "آمبروکسان",
+      "لوبیا تونکا",
+      "کهربا",
+      "موش سفید"
+    ],
+    "descriptionFa": "Fortuna Triumph از برند لوکا میلانو یک ادو پرفیوم یونیسکس است. این عطر با رایحه ترنج، سیب، فلفل صورتی و هل آغاز می‌شود و سپس رایحه شمعدانی، نعناع، شکوفه پرتقال و گل رز بر پایه آمبروکسان، دانه‌ تونکا، عنبر و مشک سفید ادامه می‌یابد.",
+    "seasons": [
+      "spring",
+      "winter",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Luka-Milano/Fortuna-Majestic-149032.html",
+    "extractedAt": "2026-11-30T09:21:12.075Z",
+    "name": "Fortuna Majestic",
+    "brand": "Luka Milano",
+    "family": "Floral Fruity",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Raspberry",
+      "Apple",
+      "Rhubarb"
+    ],
+    "middleNotes": [
+      "Rose",
+      "Geranium",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Cedarwood",
+      "Strawberry",
+      "Sugar",
+      "Musk"
+    ],
+    "description": "Fortuna Majestic by Luka Milano is a floral fruity eau de parfum for women and men. Raspberry, apple and rhubarb open the fragrance, followed by rose, geranium and violet over a base of cedarwood, strawberry, sugar and musk.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149032.jpg",
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 79
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 51
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 41
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 41
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 34
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 34
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 32
+      }
+    ],
+    "fragranticaId": 149032,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Fortuna Majestic",
+    "brandFa": "Luka Milano",
+    "nameFa": "Fortuna Majestic",
+    "familyFa": "گلی میوه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "تمشک",
+      "سیب",
+      "Rhubarb"
+    ],
+    "middleNotesFa": [
+      "گل رز",
+      "گل جعفری",
+      "بنفشه"
+    ],
+    "baseNotesFa": [
+      "چوب سرو",
+      "توت‌فرنگی",
+      "شکر",
+      "موش"
+    ],
+    "descriptionFa": "Fortuna Majestic از برند لوکا میلانو (Luka Milano) یک ادو پرفیوم گل‌دار و میوه‌ای برای خانم‌ها و آقایان است. تمشک، سیب و ریواس رایحه را آغاز می‌کنند، سپس گل رز، شمعدانی و بنفشه بر پایه چوب سدر، توت‌فرنگی، شکر و مشک قرار می‌گیرند.",
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/PK-Perfumes/Cuir-Moderne-149031.html",
+    "extractedAt": "2026-11-30T09:21:18.130Z",
+    "name": "Cuir Moderne",
+    "brand": "PK Perfumes",
+    "family": "Leather",
+    "gender": "women and men. <b>Cuir Moderne</b> was launched in 2016. The fragrance features Apricot, Brandy, Osmanthus, Iris, Orange Blossom, Jasmine, Patchouli, Tobacco, Spices, Woody Notes, Oud, Amber, Raspberry and Leather",
+    "year": 2016,
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149031.jpg",
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 92
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 80
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 70
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 60
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 48
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 42
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 42
+      }
+    ],
+    "fragranticaId": 149031,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Cuir Moderne",
+    "brandFa": "PK Perfumes",
+    "nameFa": "Cuir Moderne",
+    "familyFa": "چرمی",
+    "genderFa": "women and men. <b>Cuir Moderne</b> was launched in 2016. The fragrance features Apricot, Brandy, Osmanthus, Iris, Orange Blossom, Jasmine, Patchouli, Tobacco, Spices, Woody Notes, Oud, Amber, Raspberry and Leather",
+    "seasons": [
+      "spring",
+      "winter",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Luka-Milano/Fortuna-Jupiter-s-Fury-149030.html",
+    "extractedAt": "2026-11-30T09:21:23.045Z",
+    "name": "Fortuna Jupiter's Fury",
+    "brand": "Luka Milano",
+    "family": "Oriental Vanilla",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Pink Pepper",
+      "Raspberry"
+    ],
+    "middleNotes": [
+      "Heliotrope",
+      "Cotton Candy"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Amber",
+      "Patchouli"
+    ],
+    "description": "Fortuna Jupiter's Fury by Luka Milano is a unisex eau de parfum that opens with pink pepper and raspberry, develops into a heart of heliotrope and cotton candy, and settles on vanilla, amber and patchouli.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149030.jpg",
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 79
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 67
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 47
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 47
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 47
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 42
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 28
+      }
+    ],
+    "fragranticaId": 149030,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Fortuna Jupiter's Fury",
+    "brandFa": "Luka Milano",
+    "nameFa": "Fortuna Jupiter's Fury",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "فلفل صورتی",
+      "تمشک"
+    ],
+    "middleNotesFa": [
+      "گل هلیوتروپ",
+      "پشمک"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "کهربا",
+      "پچولی"
+    ],
+    "descriptionFa": "Fortuna Jupiter's Fury از برند لوکا میلانو یک ادو پرفیوم یونیسکس است که با فلفل صورتی و تمشک آغاز می‌شود، به نت‌های میانی هلیوتروپ و پشمک می‌رسد و در نهایت به نت‌های پایه وانیل، عنبر و نعناع هندی می‌نشیند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Luka-Milano/Fortuna-Essence-149029.html",
+    "extractedAt": "2026-11-30T09:21:28.820Z",
+    "name": "Fortuna Essence",
+    "brand": "Luka Milano",
+    "family": "Woody Aromatic",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Apple",
+      "Pineapple",
+      "Birch Leaf"
+    ],
+    "middleNotes": [
+      "Geranium",
+      "Violet Leaf",
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Sandalwood"
+    ],
+    "description": "Fortuna Essence by Luka Milano is an eau de parfum for women and men. It opens with apple, pineapple and birch leaf, followed by Egyptian geranium, lavandin and violet leaf over a base of amber and sandalwood.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149029.jpg",
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 85
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 82
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 76
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 59
+      },
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 59
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 59
+      },
+      {
+        "nameEn": "ozonic",
+        "nameFa": "اوزونی",
+        "percent": 56
+      }
+    ],
+    "fragranticaId": 149029,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Fortuna Essence",
+    "brandFa": "Luka Milano",
+    "nameFa": "Fortuna Essence",
+    "familyFa": "چوبی معطر",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "سیب",
+      "آناناس",
+      "Birch Leaf"
+    ],
+    "middleNotesFa": [
+      "گل جعفری",
+      "برگ بنفشه",
+      "اسطوخودوس"
+    ],
+    "baseNotesFa": [
+      "کهربا",
+      "چوب صندل"
+    ],
+    "descriptionFa": "Fortuna Essence از برند Luka Milano یک ادو پرفیوم برای خانم‌ها و آقایان است. این عطر با رایحه‌های سیب، آناناس و برگ درخت توس آغاز می‌شود، سپس رایحه‌های شمعدانی مصری، اسطوخودوس و برگ بنفشه بر روی پایه‌ای از عنبر و چوب صندل قرار می‌گیرند.",
+    "seasons": [
+      "spring",
+      "winter",
+      "summer",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "تابستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Luka-Milano/Fortuna-Nocturna-149028.html",
+    "extractedAt": "2026-11-30T09:21:35.309Z",
+    "name": "Fortuna Nocturna",
+    "brand": "Luka Milano",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Ginger",
+      "Mango",
+      "Lemon",
+      "Rhubarb"
+    ],
+    "middleNotes": [
+      "Jasmine",
+      "Violet",
+      "Praline",
+      "Pink Pepper"
+    ],
+    "baseNotes": [
+      "Cedarwood",
+      "Ambroxan",
+      "Tonka Bean",
+      "Moss"
+    ],
+    "description": "Fortuna Nocturna by Luka Milano is a unisex eau de parfum that opens with ginger, mango, lemon and rhubarb, followed by jasmine, violet, praline and pink pepper over a base of cedarwood, Ambroxan, tonka bean and moss.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149028.jpg",
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 63
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 61
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 61
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 47
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 47
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 39
+      },
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 39
+      }
+    ],
+    "fragranticaId": 149028,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Fortuna Nocturna",
+    "brandFa": "Luka Milano",
+    "nameFa": "Fortuna Nocturna",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "زنجبیل",
+      "مانگو",
+      "لیمو",
+      "Rhubarb"
+    ],
+    "middleNotesFa": [
+      "یاسمن",
+      "بنفشه",
+      "پرالین",
+      "فلفل صورتی"
+    ],
+    "baseNotesFa": [
+      "چوب سرو",
+      "آمبروکسان",
+      "لوبیا تونکا",
+      "خزه"
+    ],
+    "descriptionFa": "Fortuna Nocturna از برند لوکا میلانو یک ادو پرفیوم یونیسکس است که با رایحه زنجبیل، انبه، لیمو و ریواس آغاز می‌شود و سپس رایحه‌های یاس، بنفشه، پرالین و فلفل صورتی بر روی پایه‌ای از چوب سدر، آمبروکسان، دانه‌ تونکا و خزه قرار می‌گیرند.",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Luka-Milano/Fortuna-Golden-Legion-149027.html",
+    "extractedAt": "2026-11-30T09:21:41.977Z",
+    "name": "Fortuna Golden Legion",
+    "brand": "Luka Milano",
+    "family": "Oriental Vanilla",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Vanilla Flower",
+      "Milk",
+      "Anise"
+    ],
+    "middleNotes": [
+      "Vanilla",
+      "Toffee",
+      "Licorice"
+    ],
+    "baseNotes": [
+      "Madagascar Vanilla",
+      "Tonka Bean",
+      "Musk"
+    ],
+    "description": "Golden Legion by Luka Milano is a vanilla gourmand fragrance from the Fortuna collection, opening with vanilla flower, cotton milk and anise blossom, followed by vanilla icing, toffee and licorice over a base of Madagascar vanilla, tonka bean and musk.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149027.jpg",
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 74
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 74
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 57
+      },
+      {
+        "nameEn": "anis",
+        "nameFa": "anis",
+        "percent": 57
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 39
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 35
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 22
+      }
+    ],
+    "fragranticaId": 149027,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Fortuna Golden Legion",
+    "brandFa": "Luka Milano",
+    "nameFa": "Fortuna Golden Legion",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "Vanilla Flower",
+      "شیر",
+      "انیسون"
+    ],
+    "middleNotesFa": [
+      "وانیل",
+      "تافی",
+      "شیرین‌بیان"
+    ],
+    "baseNotesFa": [
+      "وانیل ماداگاسکار",
+      "لوبیا تونکا",
+      "موش"
+    ],
+    "descriptionFa": "Golden Legion از برند لوکا میلانو یک عطر گُرمند وانیلی از مجموعه Fortuna است که با رایحه گل وانیل، شیر پنبه و گل بادیان آغاز می‌شود و سپس رایحه کرم وانیلی، تافی و شیرین‌بیان بر پایه وانیل ماداگاسکار، دانه‌ تونکا و مشک ادامه می‌یابد.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/House-of-Ether/Lemon-Eyes-You-re-Mine-149026.html",
+    "extractedAt": "2026-11-30T09:21:48.562Z",
+    "name": "Lemon Eyes, You're Mine!",
+    "brand": "House of Ether",
+    "family": "Citrus Gourmand",
+    "gender": "women and men. The fragrance features Lemon, Mandarin Orange, Lace, Cake, Frosting and Vanilla",
+    "description": "Lemon Eyes, You're Mine! by House of Ether is a citrus gourmand eau de parfum from the Just a Girl collection. The composition combines sugared lemon and mandarin peel with lace, cake and vanilla frosting.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149026.jpg",
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 65
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 50
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 15
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 15
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 10
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 10
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 10
+      }
+    ],
+    "fragranticaId": 149026,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Lemon Eyes, You're Mine!",
+    "brandFa": "House of Ether",
+    "nameFa": "Lemon Eyes, You're Mine!",
+    "familyFa": "Citrus Gourmand",
+    "genderFa": "women and men. The fragrance features Lemon, Mandarin Orange, Lace, Cake, Frosting and Vanilla",
+    "descriptionFa": "Lemon Eyes, You're Mine! از برند House of Ether یک ادو پرفیوم مرکباتی گورماند از مجموعه Just a Girl است. این ترکیب، لیمو شیرین‌شده و پوست نارنگی را با تافت، کیک و کرم وانیلی ترکیب می‌کند.",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/RATING/Viagra-149025.html",
+    "extractedAt": "2026-11-30T09:21:53.909Z",
+    "name": "Viagra",
+    "brand": "RATING",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Iman Kassar and Marie-France",
+    "topNotes": [
+      "Cherry"
+    ],
+    "middleNotes": [
+      "Vanilla",
+      "Tobacco",
+      "Champaca"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Leather",
+      "Cedarwood"
+    ],
+    "description": "Viagra by RATING is a warm fragrance for women and men, launched in 2026. Wild cherry opens the composition, followed by a heart of vanilla, tobacco, rosewood and champaca over a base of amber, leather and cedarwood.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149025.jpg",
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 62
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 62
+      },
+      {
+        "nameEn": "tobacco",
+        "nameFa": "تنباکویی",
+        "percent": 62
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 62
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 62
+      },
+      {
+        "nameEn": "cherry",
+        "nameFa": "cherry",
+        "percent": 62
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 62
+      }
+    ],
+    "fragranticaId": 149025,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Viagra",
+    "brandFa": "RATING",
+    "nameFa": "Viagra",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Iman Kassar and Marie-France",
+    "topNotesFa": [
+      "گیلاس"
+    ],
+    "middleNotesFa": [
+      "وانیل",
+      "تنباکو",
+      "Champaca"
+    ],
+    "baseNotesFa": [
+      "کهربا",
+      "چرم",
+      "چوب سرو"
+    ],
+    "descriptionFa": "Viagra از برند RATING یک عطر گرم برای خانم‌ها و آقایان است که در سال 2026 عرضه شد. رایحه اولیه این عطر با گیلاس وحشی آغاز می‌شود، سپس رایحه میانی آن شامل وانیل، تنباکو، چوب رز و چامپاکا است و در نهایت رایحه پایه آن از کهربا، چرم و چوب سدر تشکیل شده است.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/SOULS-Fragrances/Nephele-149024.html",
+    "extractedAt": "2026-11-30T09:21:59.312Z",
+    "name": "Nephele",
+    "brand": "SOULS Fragrances",
+    "family": "Chypre Floral",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Abdullah Al-Hajri",
+    "topNotes": [
+      "Bergamot",
+      "Sweet Orange",
+      "Ginger",
+      "Apple"
+    ],
+    "middleNotes": [
+      "Black Currant",
+      "Jasmine Sambac",
+      "Cotton Candy"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Patchouli",
+      "Oakmoss",
+      "Cedarwood"
+    ],
+    "description": "Nephele by Souls Fragrances is a floral fruity gourmand fragrance launched in 2026. It opens with bergamot, sweet orange, ginger and apple, followed by black currant, jasmine sambac, cotton candy and soda over a base of musk, patchouli, oakmoss and cedarwood.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149024.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 96
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 85
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 76
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 61
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 48
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 48
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 43
+      }
+    ],
+    "fragranticaId": 149024,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Nephele",
+    "brandFa": "SOULS Fragrances",
+    "nameFa": "Nephele",
+    "familyFa": "شیپر گلی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Abdullah Al-Hajri",
+    "topNotesFa": [
+      "برگاموت",
+      "Sweet Orange",
+      "زنجبیل",
+      "سیب"
+    ],
+    "middleNotesFa": [
+      "توت سیاه",
+      "Jasmine Sambac",
+      "پشمک"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "پچولی",
+      "خزه بلوط",
+      "چوب سرو"
+    ],
+    "descriptionFa": "Nephele از برند Souls Fragrances یک عطر گلی میوه‌ای گورماند است که در سال 2026 عرضه شد. این عطر با رایحه‌های ترنج، پرتقال شیرین، زنجبیل و سیب آغاز می‌شود و سپس رایحه‌های انگور فرنگی سیاه، یاس سامباک، پشمک و نوشابه بر روی پایه‌ای از مشک، نعناع هندی، خزه بلوط و چوب سدر قرار می‌گیرند.",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/SOULS-Fragrances/P-Phyllis-149023.html",
+    "extractedAt": "2026-11-30T09:22:05.188Z",
+    "name": "P.Phyllis",
+    "brand": "SOULS Fragrances",
+    "family": "Floral Fruity",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Mohammed Abdulnoor",
+    "topNotes": [
+      "Grapefruit",
+      "Almond"
+    ],
+    "middleNotes": [
+      "Frangipani",
+      "Almond Blossom",
+      "Iris",
+      "Peach"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Sandalwood",
+      "Cashmeran",
+      "White Musk"
+    ],
+    "description": "P.Phyllis by SOULS Fragrances is a floral fruity gourmand fragrance for women and men, launched in 2026. It opens with grapefruit and almond, followed by frangipani, almond blossom, iris and peach, on a base of tonka bean, sandalwood, Cashmeran and white musk.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149023.jpg",
+    "accords": [
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 100
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 96
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 83
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 71
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 65
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 54
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 54
+      },
+      {
+        "nameEn": "almond",
+        "nameFa": "بادامی",
+        "percent": 54
+      }
+    ],
+    "fragranticaId": 149023,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "P.Phyllis",
+    "brandFa": "SOULS Fragrances",
+    "nameFa": "P.Phyllis",
+    "familyFa": "گلی میوه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Mohammed Abdulnoor",
+    "topNotesFa": [
+      "گریپ‌فروت",
+      "بادام"
+    ],
+    "middleNotesFa": [
+      "Frangipani",
+      "Almond Blossom",
+      "زنبق",
+      "هلو"
+    ],
+    "baseNotesFa": [
+      "لوبیا تونکا",
+      "چوب صندل",
+      "کشماران",
+      "موش سفید"
+    ],
+    "descriptionFa": "P.Phyllis از برند SOULS Fragrances یک عطر گلی میوه‌ای گورماند برای زنان و مردان است که در سال ۲۰۲۶ عرضه شد. این عطر با رایحه گریپ‌فروت و بادام آغاز می‌شود، سپس رایحه‌های پلومریا، شکوفه بادام، زنبق و هلو به مشام می‌رسند و در نهایت رایحه‌های دانه‌ی تونکا، چوب صندل، کشمیران و مشک سفید به عنوان رایحه‌های پایه حس می‌شوند.",
+    "seasons": [
+      "spring",
+      "winter",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/SOULS-Fragrances/C-Debussy-149022.html",
+    "extractedAt": "2026-11-30T09:22:12.167Z",
+    "name": "C.Debussy",
+    "brand": "SOULS Fragrances",
+    "family": "Chypre Floral",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Mohammed Abdulnoor",
+    "topNotes": [
+      "Dried Fruits",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Orris Root",
+      "Orange Blossom",
+      "Rose",
+      "Red Tea"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Iris",
+      "Amber",
+      "White Musk"
+    ],
+    "description": "C.Debussy by SOULS Fragrances is a 2026 fragrance opening with dried fruits and bergamot. The heart combines orris root, orange blossom, rose and red tea over a base of oakmoss, iris, amber and white musk.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149022.jpg",
+    "accords": [
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 100
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 98
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 76
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 73
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 54
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 49
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 49
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 49
+      }
+    ],
+    "fragranticaId": 149022,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "C.Debussy",
+    "brandFa": "SOULS Fragrances",
+    "nameFa": "C.Debussy",
+    "familyFa": "شیپر گلی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Mohammed Abdulnoor",
+    "topNotesFa": [
+      "Dried Fruits",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "ریشه زنبق",
+      "گل پرتقال",
+      "گل رز",
+      "Red Tea"
+    ],
+    "baseNotesFa": [
+      "خزه بلوط",
+      "زنبق",
+      "کهربا",
+      "موش سفید"
+    ],
+    "descriptionFa": "C.Debussy از SOULS Fragrances یک عطر محصول سال 2026 است که با رایحه میوه‌های خشک و ترنج آغاز می‌شود. نت میانی ترکیبی از ریشه زنبق، شکوفه پرتقال، گل رز و چای قرمز بر روی پایه‌ای از خزه بلوط، زنبق، عنبر و مشک سفید است.",
+    "seasons": [
+      "spring",
+      "autumn",
+      "summer",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "تابستان",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/M-like-Lara/Mesmeric-149021.html",
+    "extractedAt": "2026-11-30T09:22:17.980Z",
+    "name": "Mesmeric",
+    "brand": "M like Lara",
+    "family": "Floral Woody Musk",
+    "gender": "women",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Violet",
+      "Powdery Notes"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Tonka Bean",
+      "Cashmere Wood",
+      "Oakmoss"
+    ],
+    "description": "Mesmeric by M like Lara is a Floral Woody Musk fragrance for women, launched in 2025. It opens with bergamot, followed by violet and powdery notes over a base of musk, tonka bean, cashmere wood and oakmoss.</p> <p>Mesmeric is the first scent of M like Lara, an independent niche perfume brand from Hungary, produced in small, numbered editions. M stands for boldness. Mesmeric is built on the contrast between soft and strong: a powdery violet heart over a deep, balsamic base. It opens with fresh bergamot, then settles into violet and powder. The drydown brings musk, tonka bean, cashmere wood and a rare touch of French oakmoss, which gives the scent its depth and longevity. Feminine, but not delicate.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149021.jpg",
+    "accords": [
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 100
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 65
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 59
+      },
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 43
+      },
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 43
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 43
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 39
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 30
+      }
+    ],
+    "fragranticaId": 149021,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Mesmeric",
+    "brandFa": "M like Lara",
+    "nameFa": "Mesmeric",
+    "familyFa": "Floral Woody Musk",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "بنفشه",
+      "نت‌های پودری"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "لوبیا تونکا",
+      "Cashmere Wood",
+      "خزه بلوط"
+    ],
+    "descriptionFa": "Mesmeric از برند M like Lara یک عطر گل‌فام، چوبی و مشکی برای خانم‌ها است که در سال 2025 عرضه شد. این عطر با رایحه ترنج آغاز می‌شود و سپس رایحه‌های بنفشه و پودری بر روی پایه‌ای از مشک، دانه‌ی تونکا، چوب کشمیر و خزه بلوط ظاهر می‌شوند.</p> <p>Mesmeric اولین عطر M like Lara است، یک برند عطر خاص مستقل از مجارستان که در تیراژهای کوچک و شماره‌دار تولید می‌شود. M مخفف جسارت است. Mesmeric بر اساس تضاد بین ملایمت و قدرت ساخته شده است: رایحه اصلی بنفشه پودری",
+    "seasons": [
+      "autumn",
+      "winter",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "autumn",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "پاییز",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "پاییز",
+      "زمستان",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Chanel/Chance-Eau-Splendide-104610.html",
+    "extractedAt": "2026-11-30T09:22:24.590Z",
+    "name": "Chance Eau Splendide",
+    "brand": "Chanel",
+    "family": "Floral Fruity",
+    "gender": "women",
+    "year": 2025,
+    "perfumer": "Olivier Polge",
+    "topNotes": [
+      "Red Fruits",
+      "Raspberry",
+      "Rose",
+      "Violet",
+      "Peach"
+    ],
+    "middleNotes": [
+      "Iris",
+      "Rose Geranium"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Cedar"
+    ],
+    "description": "Chance Eau Splendide marks the inaugural fragrance under the leadership of Simona Cattaneo, president of Chanel Fragrance and Beauty. “I feel very honored and privileged to have joined such an iconic house that I have been looking at with a lot of respect for all of my career,” expressed Cattaneo, speaking in her first interview since joining Chanel in September 2024. </p> <p>A luminous new CHANCE radiating with splendour. CHANCE EAU SPLENDIDE is a magnetic fragrance that unleashes an olfactory whirlwind, diffusing an elegant and captivating fruity-floral trail.</p> <p><strong>COMPOSITION</strong></p> <p>For CHANCE EAU SPLENDIDE, Olivier Polge, CHANEL In-House Perfumer-Creator, crafted a radiant and magnetic scent. A vibrant, sparkling raspberry accord, enriched with crisp fruity nuances, delicate rose, and violet facets, gracefully rises, unveiling an opulent and luminous floral heart centered around rose geranium. This exquisite geranium, cultivated exclusively in CHANEL's fields in Grasse, is naturally imbued with rosy freshness and subtle minty undertones. Complemented by sophisticated, powdery iris and enveloped by a mysterious cedar-white musk accord, the fragrance creates an alluring, fruity-floral whirlwind that is both elegant and mesmerizing.</p> <p>Each fragrance in the Chance line is characterized by freshness and a distinctive olfactory signature. For Eau Splendide, perfumer Olivier Polge focused on an exploration of various fruity notes.<br /> “I ended up being interested in one accord that smells like raspberry,” Polge explained. “I showcased it in an accord because aside from the red fruit and this peach aspect it naturally carries, it sets itself apart from other berries due to its inherent violet and rosy nuances. I thought: ‘Ah, that’s the start of the perfume.’”<br /> The composition further highlights a pure extract of geranium rosat leaf, partially cultivated in Chanel’s own fields.<br /> “It has this rosy, very natural impression,” noted Polge, who also infused musks and cedarwood into the fragrance’s base, creating a refined and lasting trail.</p> <p><strong>INSPIRATION</strong></p> <p>\"Luck is my soul.\" Throughout her life, Gabrielle Chanel nurtured luck, believing passionately that anything was achievable and transforming dreams into reality. At CHANEL, luck is not chance—it is a state of mind, an intentional attitude. It signifies a powerful conviction to shape one's destiny. Sparkling, surprising, mystifying—Chance is never accidental; it emerges from timely encounters and intentional meetings, striking with exhilarating force. It captivates you, drawing you irresistibly into its whirlwind. Chance symbolizes audacious success, youthful spirit, and fate's playful invitation. Meant to be seized and treasured as a joy-scented talisman, it embodies continuous movement and renewal, perfectly reflected in its round, infinite bottle. It urges you to confidently bet on yourself, to choose your path, and embrace each new opportunity to play the game.<br /> <br /> CHANEL EAU SPLENDIDE will be available as 50ml and 100ml Eau de Parfum, starting April 15th 2025.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.104610.jpg",
+    "rating": 3.89,
+    "ratingVotes": 2591,
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 60
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 57
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 55
+      },
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 44
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 36
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 25
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 23
+      }
+    ],
+    "fragranticaId": 104610,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Chance Eau Splendide",
+    "brandFa": "شنل",
+    "nameFa": "Chance Eau Splendide",
+    "familyFa": "گلی میوه‌ای",
+    "genderFa": "زنانه",
+    "perfumerFa": "Olivier Polge",
+    "topNotesFa": [
+      "Red Fruits",
+      "تمشک",
+      "گل رز",
+      "بنفشه",
+      "هلو"
+    ],
+    "middleNotesFa": [
+      "زنبق",
+      "Rose Geranium"
+    ],
+    "baseNotesFa": [
+      "موش سفید",
+      "سرو"
+    ],
+    "descriptionFa": "Chance Eau Splendide اولین عطر تحت رهبری سیمونا کاتانئو، رئیس بخش عطر و زیبایی Chanel است. کاتانئو در اولین مصاحبه خود از زمان پیوستن به Chanel در سپتامبر 2024 گفت: «احساس می‌کنم بسیار مفتخرم و خوش‌شانس هستم که به چنین برند نمادینی پیوسته‌ام، برندی که در تمام دوران حرفه‌ای‌ام با احترام زیادی به آن نگاه کرده‌ام.» </p> <p>یک CHANCE جدید درخشان که شکوه را منعکس می‌کند. CHANCE EAU SPLENDIDE عبارت است از",
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/DS-Durga/Amber-Kiso-53002.html",
+    "extractedAt": "2026-11-30T09:22:29.823Z",
+    "name": "Amber Kiso",
+    "brand": "DS&Durga",
+    "family": "Woody Chypre",
+    "gender": "women and men",
+    "year": 2018,
+    "perfumer": "David Seth Moltz",
+    "topNotes": [
+      "Incense",
+      "Cypress",
+      "Cedar"
+    ],
+    "middleNotes": [
+      "Maple",
+      "Patchouli",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Hinoki",
+      "Moss"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.53002.jpg",
+    "rating": 4.07,
+    "ratingVotes": 1174,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 40
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 39
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 33
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 30
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 21
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 21
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 20
+      }
+    ],
+    "fragranticaId": 53002,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Amber Kiso",
+    "brandFa": "DS&Durga",
+    "nameFa": "Amber Kiso",
+    "familyFa": "چوبی شیپر",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "David Seth Moltz",
+    "topNotesFa": [
+      "عود بخور",
+      "سرو کوهی",
+      "سرو"
+    ],
+    "middleNotesFa": [
+      "Maple",
+      "پچولی",
+      "زنبق"
+    ],
+    "baseNotesFa": [
+      "چرم",
+      "Hinoki",
+      "خزه"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Maison-Martin-Margiela/Chasing-Sunsets-124286.html",
+    "extractedAt": "2026-11-30T09:22:34.433Z",
+    "name": "Chasing Sunsets",
+    "brand": "Maison Martin Margiela",
+    "family": "Floral Fruity",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Elise Benat, Dora Baghriche, Coralie Spicher and Gabriela Chelariu",
+    "topNotes": [
+      "Mango",
+      "Guatemalan Cardamom"
+    ],
+    "middleNotes": [
+      "Tuberose",
+      "Solar Notes"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Vanilla",
+      "Moss"
+    ],
+    "description": "Chasing Sunsets by Maison Margiela is a unisex fragrance from the Replica collection, introduced in 2026, reviving a moment in Ipanema in 1965. The composition highlights a fruity-floral character built around mango and tuberose, supported by a sandalwood base. Mango adds a soft, tropical fruit nuance, while tuberose brings creamy white-floral facets. Sandalwood grounds the blend with a smooth, woody warmth, resulting in a modern fragrance that balances fruit, florals, and woods.</p> <p>Crafted by four perfumers - Elise Benat, Dora Baghriche, Coralie Spicher, and Gabriela Chelariu – is an olfactory escape to Brazil's vibrant beach culture. This addictively tropical fragrance, built around a juicy mango accord and radiant, solar white flowers, transports you to iconic Ipanema Beach for a moment of bliss suspended in time under the sun’s endless golden glow.</p> <p>Top notes: Mango accord, Cardamom Heart Guatemala<br /> Middle notes: Tuberose, Solar White Flowers<br /> Base notes: Sandalwood Heart New Caledonia, Vanilla Accord, Crystal Moss",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.124286.jpg",
+    "rating": 3.96,
+    "ratingVotes": 1286,
+    "accords": [
+      {
+        "nameEn": "tropical",
+        "nameFa": "استوایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 80
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 78
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 64
+      },
+      {
+        "nameEn": "tuberose",
+        "nameFa": "گل شیپوری",
+        "percent": 42
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 39
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 38
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 33
+      }
+    ],
+    "fragranticaId": 124286,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Chasing Sunsets",
+    "brandFa": "Maison Martin Margiela",
+    "nameFa": "Chasing Sunsets",
+    "familyFa": "گلی میوه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Elise Benat, Dora Baghriche, Coralie Spicher and Gabriela Chelariu",
+    "topNotesFa": [
+      "مانگو",
+      "Guatemalan Cardamom"
+    ],
+    "middleNotesFa": [
+      "گل شیپور",
+      "Solar Notes"
+    ],
+    "baseNotesFa": [
+      "چوب صندل",
+      "وانیل",
+      "خزه"
+    ],
+    "descriptionFa": "Chasing Sunsets از Maison Margiela یک عطر یونیسکس از مجموعه Replica است که در سال 2026 عرضه شد و لحظه‌ای از ایپانما در سال 1965 را زنده می‌کند. این ترکیب دارای رایحه‌ای میوه‌ای-گل‌دار است که بر پایه انبه و مریم‌شب ساخته شده و با رایحه پایه چوب صندل تقویت می‌شود. انبه یک حس میوه‌ای گرمسیری ملایم به عطر می‌افزاید، در حالی که گل مریم جنبه‌های خامه مانند و گل‌های سفید را به آن اضافه می‌کند. چوب صندل با گرمای ملایم و چوبی خود، این ترکیب را تثبیت می‌کند و در نتیجه عطری مدرن ایجاد می‌شود که",
+    "seasons": [
+      "summer",
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "تابستان",
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/James-Heeley/Chiris-142342.html",
+    "extractedAt": "2026-11-30T09:22:39.471Z",
+    "name": "Chiris",
+    "brand": "James Heeley",
+    "family": "Leather",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "James Heeley",
+    "topNotes": [
+      "Osmanthus",
+      "Citruses",
+      "Peach"
+    ],
+    "middleNotes": [
+      "Iris Pallida",
+      "Olibanum"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Amber",
+      "Sandalwood",
+      "Cedar"
+    ],
+    "description": "Chiris by James Heeley is an iris and leather fragrance created by James Heeley and launched in 2026. It pays tribute to Chiris, the historic perfume-materials producer founded in Grasse in 1768, and to the Iris Pallida it cultivated in Tuscany. Osmanthus, citrus and peach open the composition, followed by Iris Pallida and olibanum over a base of leather, cedar, sandalwood and amber.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.142342.jpg",
+    "rating": 3.83,
+    "ratingVotes": 12,
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 43
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 33
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 33
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 29
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 27
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 20
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 18
+      }
+    ],
+    "fragranticaId": 142342,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Chiris",
+    "brandFa": "James Heeley",
+    "nameFa": "Chiris",
+    "familyFa": "چرمی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "James Heeley",
+    "topNotesFa": [
+      "اسمانتوس",
+      "مرکبات",
+      "هلو"
+    ],
+    "middleNotesFa": [
+      "Iris Pallida",
+      "کندر"
+    ],
+    "baseNotesFa": [
+      "چرم",
+      "کهربا",
+      "چوب صندل",
+      "سرو"
+    ],
+    "descriptionFa": "Chiris از برند James Heeley یک عطر با رایحه زنبق و چرم است که توسط جیمز هیلی ساخته شده و در سال 2026 عرضه شده است. این عطر ادای احترامی است به Chiris، تولیدکننده تاریخی مواد اولیه عطر که در سال 1768 در گراس تأسیس شد، و به Iris Pallida که در توسکانی کشت می‌شد. ترکیب رایحه با عطر اوسمانتوس، مرکبات و هلو آغاز می‌شود و سپس رایحه زنبق پالیدا و کندر بر پایه رایحه چرم، سرو، چوب صندل و عنبر قرار می‌گیرند.",
+    "seasons": [
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Viktor-Rolf/Flowerbomb-Pretty-Peony-116624.html",
+    "extractedAt": "2026-11-30T09:22:45.208Z",
+    "name": "Flowerbomb Pretty Peony",
+    "brand": "Viktor&Rolf",
+    "family": "Floral Fruity",
+    "gender": "women",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Strawberry"
+    ],
+    "middleNotes": [
+      "Peony"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Musk"
+    ],
+    "description": "Flowerbomb Pretty Peony is a 2025 addition to Viktor&Rolf’s Flowerbomb collection. The composition follows a floral‑fruity‑musky profile, opening with strawberry, focusing on peony at the heart, and resting on a soft musk base. It presents a light, modern interpretation of peony within the Flowerbomb line.</p> <p>\"Introducing Flowerbomb Pretty Peony Eau de Parfum by Viktor&Rolf. This is a bold, fruity and floral fragrance designed for confident, modern women. An unapologetically girly perfume for those who dare to be pretty powerful, pretty playful, and pretty provocative.<br /> <br /> Flowerbomb Pretty Peony Eau De Parfum opens with a burst of juicy strawberries, providing a fresh and fruity opening. This floral fruity fragrance is perfect for Spring and Summer seasons. At the heart you’ll find peony, enhancing the florality further and adding a touch of freshness. The EDP concludes with a comforting musk and sweet vanilla finish perfect for everyday wear and cuddling up on date nights.\"",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.116624.jpg",
+    "rating": 3.84,
+    "ratingVotes": 375,
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 90
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 80
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 70
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 56
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 50
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 49
+      }
+    ],
+    "fragranticaId": 116624,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Flowerbomb Pretty Peony",
+    "brandFa": "Viktor&Rolf",
+    "nameFa": "Flowerbomb Pretty Peony",
+    "familyFa": "گلی میوه‌ای",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "توت‌فرنگی"
+    ],
+    "middleNotesFa": [
+      "گل داوودی"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "موش"
+    ],
+    "descriptionFa": "Flowerbomb Pretty Peony در سال 2025 به مجموعه Flowerbomb برند Viktor&Rolf اضافه شد. این ترکیب دارای رایحه‌ای گل‌دار-میوه‌ای-مشکی است که با توت‌فرنگی آغاز می‌شود، در نت میانی بر گل صدتومانی تمرکز دارد و بر پایهٔ مشک ملایم استوار است. این عطر تفسیر سبک و مدرنی از رایحه گل صدتومانی در مجموعه Flowerbomb ارائه می‌دهد.</p> <p>«معرفی ادو پرفیوم Flowerbomb Pretty Peony از برند Viktor&Rolf. این یک عطر جسورانه، میوه‌ای و گلی است که برای زنان با اعتماد به نفس طراحی شده است،",
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Moschino/Cheap-Chic-727.html",
+    "extractedAt": "2026-11-30T09:22:51.771Z",
+    "name": "Cheap & Chic",
+    "brand": "Moschino",
+    "family": "Floral",
+    "gender": "women",
+    "year": 1995,
+    "perfumer": "IFF",
+    "topNotes": [
+      "Yuzu",
+      "Bergamot",
+      "Petitgrain",
+      "Brazilian Rosewood"
+    ],
+    "middleNotes": [
+      "Cyclamen",
+      "Water Lily",
+      "Rose",
+      "Violet",
+      "Peony",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Ambergris",
+      "Iris",
+      "Vetiver",
+      "Sandalwood",
+      "Orchid",
+      "Tonka Bean",
+      "Vanilla"
+    ],
+    "description": "This is a feminine and warm bouquet with dominating rose and violet notes. Top notes include the freshness of water flowers and Citrus. Heart note is composed of the sumptuous bouquet made of rose, jasmine, freesia, violet, and peony. The base includes the notes of cedar, musk, vanilla, orchid and grey amber.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.727.jpg",
+    "rating": 3.78,
+    "ratingVotes": 5499,
+    "accords": [
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 74
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 68
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 54
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 46
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 46
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 35
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 33
+      }
+    ],
+    "fragranticaId": 727,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Cheap & Chic",
+    "brandFa": "Moschino",
+    "nameFa": "Cheap & Chic",
+    "familyFa": "گلی",
+    "genderFa": "زنانه",
+    "perfumerFa": "IFF",
+    "topNotesFa": [
+      "یوزو",
+      "برگاموت",
+      "پتیت‌گرین",
+      "Brazilian Rosewood"
+    ],
+    "middleNotesFa": [
+      "Cyclamen",
+      "گل نیلوفر",
+      "گل رز",
+      "بنفشه",
+      "گل داوودی",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "کهربا خاکستری",
+      "زنبق",
+      "وتیور",
+      "چوب صندل",
+      "Orchid",
+      "لوبیا تونکا",
+      "وانیل"
+    ],
+    "descriptionFa": "این یک رایحه زنانه و گرم با نت‌های غالب گل رز و بنفشه است. نت‌های اولیه شامل طراوت گل‌های آبی و مرکبات است. نت میانی از دسته گلی باشکوه متشکل از گل رز، یاسمن، فریزا، بنفشه و گل صدتومانی تشکیل شده است. نت‌های پایه شامل نت‌های سدر، مشک، وانیل، ارکیده و عنبر خاکستری است.",
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Afnan/Pure-Musk-78614.html",
+    "extractedAt": "2026-11-30T09:22:58.071Z",
+    "name": "Pure Musk",
+    "brand": "Afnan",
+    "family": "Floral Woody Musk",
+    "gender": "women and men",
+    "year": 2022,
+    "perfumer": null,
+    "topNotes": [
+      "Musk",
+      "White Musk",
+      "Floral Notes"
+    ],
+    "middleNotes": [
+      "Musk"
+    ],
+    "baseNotes": [
+      "Natural Musk"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78614.jpg",
+    "rating": 3.96,
+    "ratingVotes": 577,
+    "accords": [
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 100
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 50
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 40
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 15
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 10
+      }
+    ],
+    "fragranticaId": 78614,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Pure Musk",
+    "brandFa": "افنان",
+    "nameFa": "Pure Musk",
+    "familyFa": "Floral Woody Musk",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "موش",
+      "موش سفید",
+      "Floral Notes"
+    ],
+    "middleNotesFa": [
+      "موش"
+    ],
+    "baseNotesFa": [
+      "Natural Musk"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "زمستان",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Imaginary-Authors/Memoirs-Of-A-Trespasser-16545.html",
+    "extractedAt": "2026-11-30T09:23:03.202Z",
+    "name": "Memoirs Of A Trespasser",
+    "brand": "Imaginary Authors",
+    "family": "Oriental Vanilla",
+    "gender": "women and men. <b>Memoirs Of A Trespasser</b> was launched in 2012. The nose behind this fragrance is Josh Meyer. The fragrance features Vanilla, Guaiac Wood, Oak, Myrrh, Benzoin, Clay and Ambrette (Musk Mallow)",
+    "year": 2012,
+    "perfumer": "Josh Meyer",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.16545.jpg",
+    "rating": 4.03,
+    "ratingVotes": 3080,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 75
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 74
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 35
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 31
+      },
+      {
+        "nameEn": "clay",
+        "nameFa": "clay",
+        "percent": 30
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 25
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 24
+      }
+    ],
+    "fragranticaId": 16545,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Memoirs Of A Trespasser",
+    "brandFa": "Imaginary Authors",
+    "nameFa": "Memoirs Of A Trespasser",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "women and men. <b>Memoirs Of A Trespasser</b> was launched in 2012. The nose behind this fragrance is Josh Meyer. The fragrance features Vanilla, Guaiac Wood, Oak, Myrrh, Benzoin, Clay and Ambrette (Musk Mallow)",
+    "perfumerFa": "Josh Meyer",
+    "seasons": [
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
   }
 ]
