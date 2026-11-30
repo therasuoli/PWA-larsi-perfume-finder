@@ -231942,5 +231942,2543 @@
     ],
     "timeOfDay": "night",
     "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Harith-Parfums/The-Ark-149071.html",
+    "extractedAt": "2026-11-30T12:57:02.546Z",
+    "name": "The Ark",
+    "brand": "Harith Parfums",
+    "family": "Oriental Woody",
+    "gender": "women and men. This is a new fragrance. <b>The Ark</b> was launched in 2026. The nose behind this fragrance is Daniel Pescio",
+    "year": 2026,
+    "perfumer": "Daniel Pescio",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149071.jpg",
+    "fragranticaId": 149071,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "The Ark",
+    "brandFa": "Harith Parfums",
+    "nameFa": "The Ark",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "women and men. This is a new fragrance. <b>The Ark</b> was launched in 2026. The nose behind this fragrance is Daniel Pescio",
+    "perfumerFa": "Daniel Pescio"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Fragrance-World/Orbit-Pour-Homme-149070.html",
+    "extractedAt": "2026-11-30T12:57:07.610Z",
+    "name": "Orbit Pour Homme",
+    "brand": "Fragrance World",
+    "family": "Oriental Spicy",
+    "gender": "men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Bergamot",
+      "Saffron",
+      "Apple",
+      "Cognac"
+    ],
+    "middleNotes": [
+      "Plum",
+      "Cinnamon",
+      "Cashmere Wood"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Benzoin",
+      "Ambergris",
+      "Tonka"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149070.jpg",
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 92
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 68
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 60
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 53
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 43
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 35
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 33
+      }
+    ],
+    "fragranticaId": 149070,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Orbit Pour Homme",
+    "brandFa": "Fragrance World",
+    "nameFa": "Orbit Pour Homme",
+    "familyFa": "شرقی ادویه‌ای",
+    "genderFa": "مردانه",
+    "topNotesFa": [
+      "برگاموت",
+      "زعفران",
+      "سیب",
+      "کوناک"
+    ],
+    "middleNotesFa": [
+      "آلو",
+      "دارچین",
+      "Cashmere Wood"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "بنزوئین",
+      "کهربا خاکستری",
+      "Tonka"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/French-Avenue/Sahara-Extrait-149069.html",
+    "extractedAt": "2026-11-30T12:57:12.388Z",
+    "name": "Sahara Extrait",
+    "brand": "French Avenue",
+    "family": "Oriental Spicy",
+    "gender": "men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Saffron",
+      "Cinnamon"
+    ],
+    "middleNotes": [
+      "Tobacco",
+      "Vanilla"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Patchouli"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149069.jpg",
+    "accords": [
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 100
+      },
+      {
+        "nameEn": "tobacco",
+        "nameFa": "تنباکویی",
+        "percent": 60
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 47
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 47
+      },
+      {
+        "nameEn": "cinnamon",
+        "nameFa": "دارچینی",
+        "percent": 47
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 47
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 33
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 28
+      }
+    ],
+    "fragranticaId": 149069,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Extrait",
+    "baseName": "Sahara",
+    "brandFa": "French Avenue",
+    "nameFa": "Sahara Extrait",
+    "concentrationFa": "اکستره",
+    "familyFa": "شرقی ادویه‌ای",
+    "genderFa": "مردانه",
+    "topNotesFa": [
+      "زعفران",
+      "دارچین"
+    ],
+    "middleNotesFa": [
+      "تنباکو",
+      "وانیل"
+    ],
+    "baseNotesFa": [
+      "کهربا",
+      "پچولی"
+    ],
+    "seasons": [
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Harith-Parfums/Peace-Unity-149068.html",
+    "extractedAt": "2026-11-30T12:57:16.330Z",
+    "name": "Peace & Unity",
+    "brand": "Harith Parfums",
+    "family": "Floral",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "John Stephen",
+    "topNotes": [
+      "Eucalyptus",
+      "Bergamot",
+      "Basil"
+    ],
+    "middleNotes": [
+      "Orris",
+      "Cypriol",
+      "Clove",
+      "Coriander",
+      "Rose",
+      "Lactones"
+    ],
+    "baseNotes": [
+      "Indian Sandalwood",
+      "Musk",
+      "Ambergris"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149068.jpg",
+    "accords": [
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 90
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 71
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 57
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 52
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 50
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 48
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 48
+      }
+    ],
+    "fragranticaId": 149068,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Peace & Unity",
+    "brandFa": "Harith Parfums",
+    "nameFa": "Peace & Unity",
+    "familyFa": "گلی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "John Stephen",
+    "topNotesFa": [
+      "اوکالیپتوس",
+      "برگاموت",
+      "ریحان"
+    ],
+    "middleNotesFa": [
+      "ریشه زنبق",
+      "سایپریول",
+      "میخک",
+      "گشنیز",
+      "گل رز",
+      "Lactones"
+    ],
+    "baseNotesFa": [
+      "Indian Sandalwood",
+      "موش",
+      "کهربا خاکستری"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "زمستان",
+      "تابستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/MYOP/The-Legend-149067.html",
+    "extractedAt": "2026-11-30T12:57:21.574Z",
+    "name": "The Legend",
+    "brand": "MYOP",
+    "family": "Aromatic",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Bergamot",
+      "Pineapple"
+    ],
+    "middleNotes": [
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Ambergris"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149067.jpg",
+    "accords": [
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 90
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 85
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 80
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 70
+      }
+    ],
+    "fragranticaId": 149067,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "The Legend",
+    "brandFa": "MYOP",
+    "nameFa": "The Legend",
+    "familyFa": "معطر",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "برگاموت",
+      "آناناس"
+    ],
+    "middleNotesFa": [
+      "اسطوخودوس"
+    ],
+    "baseNotesFa": [
+      "خزه بلوط",
+      "کهربا خاکستری"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/MYOP/Party-Smart-149066.html",
+    "extractedAt": "2026-11-30T12:57:25.308Z",
+    "name": "Party Smart",
+    "brand": "MYOP",
+    "family": "Woody Aromatic",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Green Apple",
+      "Lime"
+    ],
+    "middleNotes": [
+      "Pine",
+      "Cardamom"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Black Amber"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149066.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 88
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 76
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 59
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 59
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 59
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 53
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 47
+      }
+    ],
+    "fragranticaId": 149066,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Party Smart",
+    "brandFa": "MYOP",
+    "nameFa": "Party Smart",
+    "familyFa": "چوبی معطر",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "سیب سبز",
+      "لیمو سبز"
+    ],
+    "middleNotesFa": [
+      "کاج",
+      "هل"
+    ],
+    "baseNotesFa": [
+      "پچولی",
+      "کهربا سیاه"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/MYOP/Bangalore-Bloom-149065.html",
+    "extractedAt": "2026-11-30T12:57:28.619Z",
+    "name": "Bangalore Bloom",
+    "brand": "MYOP",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Mango",
+      "Blood Orange"
+    ],
+    "middleNotes": [
+      "Water Lily",
+      "Peony"
+    ],
+    "baseNotes": [
+      "Coconut",
+      "White Musk"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149065.jpg",
+    "accords": [
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "tropical",
+        "nameFa": "استوایی",
+        "percent": 72
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 69
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 67
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 56
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 56
+      },
+      {
+        "nameEn": "coconut",
+        "nameFa": "نارگیلی",
+        "percent": 56
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 56
+      }
+    ],
+    "fragranticaId": 149065,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Bangalore Bloom",
+    "brandFa": "MYOP",
+    "nameFa": "Bangalore Bloom",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "مانگو",
+      "پرتقال خونی"
+    ],
+    "middleNotesFa": [
+      "گل نیلوفر",
+      "گل داوودی"
+    ],
+    "baseNotesFa": [
+      "نارگیل",
+      "موش سفید"
+    ],
+    "seasons": [
+      "summer",
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/MYOP/Marshmallow-Fluff-149064.html",
+    "extractedAt": "2026-11-30T12:57:32.441Z",
+    "name": "Marshmallow Fluff",
+    "brand": "MYOP",
+    "family": "Oriental Vanilla",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Strawberry",
+      "Coconut",
+      "Whipped Cream"
+    ],
+    "middleNotes": [
+      "Marshmallow",
+      "Pink Pepper",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Musk",
+      "Tonka Bean"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149064.jpg",
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 68
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 34
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 34
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 26
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 26
+      },
+      {
+        "nameEn": "coconut",
+        "nameFa": "نارگیلی",
+        "percent": 26
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 21
+      }
+    ],
+    "fragranticaId": 149064,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Marshmallow Fluff",
+    "brandFa": "MYOP",
+    "nameFa": "Marshmallow Fluff",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "توت‌فرنگی",
+      "نارگیل",
+      "خامه زده"
+    ],
+    "middleNotesFa": [
+      "مارشمالو",
+      "فلفل صورتی",
+      "گل پرتقال"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "موش",
+      "لوبیا تونکا"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/MYOP/Purple-Mystique-149063.html",
+    "extractedAt": "2026-11-30T12:57:36.999Z",
+    "name": "Purple Mystique",
+    "brand": "MYOP",
+    "family": "Woody",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Nectarine",
+      "Orange",
+      "Pineapple"
+    ],
+    "middleNotes": [
+      "Lavender",
+      "Jasmine",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Agarwood",
+      "Vanilla",
+      "Amber"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149063.jpg",
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 76
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 57
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 57
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 54
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 54
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 54
+      },
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 54
+      }
+    ],
+    "fragranticaId": 149063,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Purple Mystique",
+    "brandFa": "MYOP",
+    "nameFa": "Purple Mystique",
+    "familyFa": "چوبی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "Nectarine",
+      "پرتقال",
+      "آناناس"
+    ],
+    "middleNotesFa": [
+      "اسطوخودوس",
+      "یاسمن",
+      "گل رز"
+    ],
+    "baseNotesFa": [
+      "عود",
+      "وانیل",
+      "کهربا"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/hi-dear/Ash-Amber-149062.html",
+    "extractedAt": "2026-11-30T12:57:41.590Z",
+    "name": "Ash & Amber",
+    "brand": "hi,dear",
+    "family": "Woody Spicy",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Black Pepper",
+      "Saffron",
+      "Spicy Notes"
+    ],
+    "middleNotes": [
+      "Suede",
+      "Guaiac Wood",
+      "Violet Leaf",
+      "Nutmeg",
+      "Petitgrain"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Bourbon Vanilla",
+      "White Musk",
+      "Ambergris",
+      "Peru Balsam",
+      "Cashmeran"
+    ],
+    "description": "Ash & Amber by hi,dear is a woody spicy fragrance launched in 2026. Black pepper, saffron and spicy notes open the composition, followed by a heart of suede, burning wood, guaiac wood, violet leaf, nutmeg and petitgrain over cedar, Bourbon vanilla, white musk, ambergris, Peru balsam and Cashmeran.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149062.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 66
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 66
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 66
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 63
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 58
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 46
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 33
+      }
+    ],
+    "fragranticaId": 149062,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Ash & Amber",
+    "brandFa": "hi,dear",
+    "nameFa": "Ash & Amber",
+    "familyFa": "چوبی ادویه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "فلفل سیاه",
+      "زعفران",
+      "Spicy Notes"
+    ],
+    "middleNotesFa": [
+      "چرم جیر",
+      "چوب گوئیک",
+      "برگ بنفشه",
+      "جوز هندی",
+      "پتیت‌گرین"
+    ],
+    "baseNotesFa": [
+      "سرو",
+      "وانیل بوربن",
+      "موش سفید",
+      "کهربا خاکستری",
+      "بلسام پرو",
+      "کشماران"
+    ],
+    "descriptionFa": "Ash & Amber از برند hi,dear یک عطر تند چوبی است که در سال 2026 عرضه شد. فلفل سیاه، زعفران و نت‌های تند مقدمه این ترکیب هستند، سپس نت‌های میانی شامل جیر، چوب سوخته، چوب گوایاک، برگ بنفشه، جوز هندی و پتی‌گرن بر روی نت‌های پایه سدر، وانیل بوربون، مشک سفید، عنبر، بلسان پرو و کشمیران قرار می‌گیرند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/hi-dear/Vanilla-Pink-Pepper-149061.html",
+    "extractedAt": "2026-11-30T12:57:48.636Z",
+    "name": "Vanilla & Pink Pepper",
+    "brand": "hi,dear",
+    "family": "Oriental Vanilla",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Pink Pepper",
+      "Saffron",
+      "Cardamom"
+    ],
+    "middleNotes": [
+      "Clove",
+      "Incense"
+    ],
+    "baseNotes": [
+      "Bourbon Vanilla",
+      "Suede",
+      "Musk"
+    ],
+    "description": "Vanilla & Pink Pepper by hi,dear is an oriental spicy fragrance launched in 2026. Pink pepper, saffron and cardamom open the composition, followed by clove and incense over a base of Bourbon vanilla, suede and musk.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149061.jpg",
+    "accords": [
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 100
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 55
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 34
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 34
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 31
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 28
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 26
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 25
+      }
+    ],
+    "fragranticaId": 149061,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Vanilla & Pink Pepper",
+    "brandFa": "hi,dear",
+    "nameFa": "Vanilla & Pink Pepper",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "فلفل صورتی",
+      "زعفران",
+      "هل"
+    ],
+    "middleNotesFa": [
+      "میخک",
+      "عود بخور"
+    ],
+    "baseNotesFa": [
+      "وانیل بوربن",
+      "چرم جیر",
+      "موش"
+    ],
+    "descriptionFa": "Vanilla & Pink Pepper از برند hi,dear یک عطر شرقی تند است که در سال 2026 عرضه شد. فلفل صورتی، زعفران و هل نت‌های ابتدایی این ترکیب را تشکیل می‌دهند، سپس میخک و بخور بر روی پایه‌ای از وانیل بوربون، جیر و مشک قرار می‌گیرند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/hi-dear/Jasmine-Cedar-149060.html",
+    "extractedAt": "2026-11-30T12:57:54.150Z",
+    "name": "Jasmine & Cedar",
+    "brand": "hi,dear",
+    "family": "Chypre Floral",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Sicilian Mandarin",
+      "Jasmine Sambac",
+      "Green Tea"
+    ],
+    "middleNotes": [
+      "Indonesian Patchouli Leaf",
+      "Damask Rose",
+      "Texas Cedar"
+    ],
+    "baseNotes": [
+      "Bourbon Vanilla",
+      "Moss",
+      "Burnt Sugar",
+      "Ambergris"
+    ],
+    "description": "Jasmine & Cedar by hi,dear is a fragrance launched in 2026. It opens with Sicilian mandarin, jasmine sambac and green tea, followed by Indonesian patchouli, Damask rose and Texas cedar, over a base of Bourbon vanilla, moss, burnt sugar and ambergris.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149060.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 58
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 55
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 53
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 53
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 53
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 53
+      },
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 53
+      }
+    ],
+    "fragranticaId": 149060,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Jasmine & Cedar",
+    "brandFa": "hi,dear",
+    "nameFa": "Jasmine & Cedar",
+    "familyFa": "شیپر گلی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "نارنگی سیسیلی",
+      "Jasmine Sambac",
+      "چای سبز"
+    ],
+    "middleNotesFa": [
+      "Indonesian Patchouli Leaf",
+      "گل رز دمشقی",
+      "Texas Cedar"
+    ],
+    "baseNotesFa": [
+      "وانیل بوربن",
+      "خزه",
+      "Burnt Sugar",
+      "کهربا خاکستری"
+    ],
+    "descriptionFa": "Jasmine & Cedar از برند hi,dear عطری است که در سال 2026 عرضه شد. این عطر با نارنگی سیسیل، یاس سامباک و چای سبز آغاز می‌شود، سپس نعناع هندی اندونزیایی، گل رز دمشقی و سرو تگزاس به مشام می‌رسند و در نهایت رایحه پایه شامل وانیل بوربون، خزه، شکر سوخته و عنبر است.",
+    "seasons": [
+      "autumn",
+      "winter",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "autumn",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "پاییز",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "پاییز",
+      "زمستان",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/hi-dear/Sage-Sandal-Wood-149059.html",
+    "extractedAt": "2026-11-30T12:58:00.217Z",
+    "name": "Sage & Sandal Wood",
+    "brand": "hi,dear",
+    "family": "Woody Aromatic",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Calabrian bergamot",
+      "Thyme",
+      "Bulgarian Rose"
+    ],
+    "middleNotes": [
+      "Sage",
+      "Vetiver",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Ambroxan",
+      "Sandalwood"
+    ],
+    "description": "Sage & Sandal Wood by hi,dear is a woody aromatic fragrance launched in 2026. It opens with Calabrian bergamot, thyme and Bulgarian rose, followed by sage, vetiver and geranium over a base of vanilla, Ambroxan and sandalwood.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149059.jpg",
+    "accords": [
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 54
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 49
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 41
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 39
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 28
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 27
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 27
+      }
+    ],
+    "fragranticaId": 149059,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Sage & Sandal Wood",
+    "brandFa": "hi,dear",
+    "nameFa": "Sage & Sandal Wood",
+    "familyFa": "چوبی معطر",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "Calabrian bergamot",
+      "پونه‌سان",
+      "گل رز بلغاری"
+    ],
+    "middleNotesFa": [
+      "مریم‌گلی",
+      "وتیور",
+      "گل جعفری"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "آمبروکسان",
+      "چوب صندل"
+    ],
+    "descriptionFa": "Sage & Sandal Wood از برند hi,dear یک عطر آروماتیک چوبی است که در سال ۲۰۲۶ عرضه شد. این عطر با رایحه ترنج کالابریایی، آویشن و گل رز بلغاری آغاز می‌شود، سپس رایحه مریم‌گلی، وتیور و شمعدانی بر پایه وانیل، آمبروکسان و چوب صندل ادامه می‌یابد.",
+    "seasons": [
+      "spring",
+      "winter",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Dior/Miss-Dior-Parfum-2024-89584.html",
+    "extractedAt": "2026-11-30T12:58:07.069Z",
+    "name": "Miss Dior Parfum (2024)",
+    "brand": "Dior",
+    "family": "Chypre Fruity",
+    "gender": "women. <b>Miss Dior Parfum (2024)</b> was launched in 2024. Miss Dior Parfum (2024) was created by Francis Kurkdjian and François Demachy. Top notes are Apricot, Peach and Mandarin Orange; middle notes are Wild Strawberry, Floral Notes and Jasmine; base notes are Patchouli, Amberwood, Amber, Moss and Atlas Cedar",
+    "year": 2024,
+    "perfumer": "Francis Kurkdjian and François Demachy",
+    "topNotes": [
+      "Apricot",
+      "Peach",
+      "Mandarin Orange"
+    ],
+    "middleNotes": [
+      "Wild Strawberry",
+      "Floral Notes",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Amberwood",
+      "Amber",
+      "Moss",
+      "Atlas Cedar"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.89584.jpg",
+    "rating": 4.02,
+    "ratingVotes": 2671,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 94
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 58
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 55
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 50
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 46
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 36
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 33
+      }
+    ],
+    "fragranticaId": 89584,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Parfum",
+    "baseName": "Miss Dior (2024)",
+    "brandFa": "دیور",
+    "nameFa": "Miss Dior Parfum (2024)",
+    "concentrationFa": "پرفیوم",
+    "familyFa": "شیپر میوه‌ای",
+    "genderFa": "women. <b>Miss Dior Parfum (2024)</b> was launched in 2024. Miss Dior Parfum (2024) was created by Francis Kurkdjian and François Demachy. Top notes are Apricot, Peach and Mandarin Orange; middle notes are Wild Strawberry, Floral Notes and Jasmine; base notes are Patchouli, Amberwood, Amber, Moss and Atlas Cedar",
+    "perfumerFa": "Francis Kurkdjian and François Demachy",
+    "topNotesFa": [
+      "زردآلو",
+      "هلو",
+      "نارنگی"
+    ],
+    "middleNotesFa": [
+      "Wild Strawberry",
+      "Floral Notes",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "پچولی",
+      "چوب کهربایی",
+      "کهربا",
+      "خزه",
+      "سرو اطلس"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Tubbees/Tira-Miss-You-121292.html",
+    "extractedAt": "2026-11-30T12:58:12.126Z",
+    "name": "Tira Miss You",
+    "brand": "Tubbees",
+    "family": null,
+    "gender": "women and men. This is a new fragrance. <b>Tira Miss You</b> was launched in 2025. The fragrance features Coffee, Milk, Licorice and Sweet Almond",
+    "year": 2025,
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.121292.jpg",
+    "rating": 3.95,
+    "ratingVotes": 73,
+    "accords": [
+      {
+        "nameEn": "coffee",
+        "nameFa": "قهوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 60
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 50
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 40
+      },
+      {
+        "nameEn": "almond",
+        "nameFa": "بادامی",
+        "percent": 37
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 36
+      },
+      {
+        "nameEn": "nutty",
+        "nameFa": "آجیلی",
+        "percent": 22
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 19
+      }
+    ],
+    "fragranticaId": 121292,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Tira Miss You",
+    "brandFa": "Tubbees",
+    "nameFa": "Tira Miss You",
+    "genderFa": "women and men. This is a new fragrance. <b>Tira Miss You</b> was launched in 2025. The fragrance features Coffee, Milk, Licorice and Sweet Almond",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Montale/Crazy-In-Love-67108.html",
+    "extractedAt": "2026-11-30T12:58:17.062Z",
+    "name": "Crazy In Love",
+    "brand": "Montale",
+    "family": "Oriental Floral",
+    "gender": "women",
+    "year": 2021,
+    "perfumer": null,
+    "topNotes": [
+      "Wild Rose",
+      "Violet Leaves"
+    ],
+    "middleNotes": [
+      "Saffron",
+      "Brown sugar"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Vanilla Bean"
+    ],
+    "description": "\"Inspired by the wondrous Kingdom of Montale emotions, this fragrance opens itself to mystery and wonder with Wild Roses, Violet Leaves, Saffron and Intense Oriental. Recalling the nostalgic goodness of brown sugar infused with the sensual warmth of a vanilla bean - that kind of \"signature\" scent that we love to create, will warm your soul.</p> <p>Rich with contrast, dreamlike in its serenity, Crazy in Love will brings you subtle energies and passion in your life.\"",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.67108.jpg",
+    "rating": 3.56,
+    "ratingVotes": 761,
+    "accords": [
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 100
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 76
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 61
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 60
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 47
+      },
+      {
+        "nameEn": "metallic",
+        "nameFa": "فلزی",
+        "percent": 45
+      },
+      {
+        "nameEn": "ozonic",
+        "nameFa": "اوزونی",
+        "percent": 36
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 36
+      }
+    ],
+    "fragranticaId": 67108,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Crazy In Love",
+    "brandFa": "مونتال",
+    "nameFa": "Crazy In Love",
+    "familyFa": "Oriental Floral",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "Wild Rose",
+      "Violet Leaves"
+    ],
+    "middleNotesFa": [
+      "زعفران",
+      "Brown sugar"
+    ],
+    "baseNotesFa": [
+      "کهربا",
+      "Vanilla Bean"
+    ],
+    "descriptionFa": "«این عطر که از قلمرو شگفت‌انگیز احساسات مونتال الهام گرفته است، با رایحه گل رز وحشی، برگ‌های بنفشه، زعفران و رایحه شرقی قوی، خود را به رمز و راز و شگفتی می‌سپارد. این عطر که یادآور طعم دلنشین و نوستالژیک شکر قهوه‌ای است که با گرمای حسی دانه‌های وانیل آمیخته شده است - همان نوع رایحه «منحصربه‌فردی» که ما عاشق خلق آن هستیم - روح شما را گرم خواهد کرد.</p> <p>Crazy in Love که سرشار از تضاد و رویایی در آرامش خود است، انرژی‌ها و احساسات ظریفی را برای شما به ارمغان می‌آورد.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Bruno-Banani/Vanilla-Muse-127016.html",
+    "extractedAt": "2026-11-30T12:58:22.591Z",
+    "name": "Vanilla Muse",
+    "brand": "Bruno Banani",
+    "family": "Oriental Vanilla",
+    "gender": "women. Top notes are Lemon, Heliotrope and Fresh note; middle notes are Vanilla, Ylang-Ylang and Peach; base notes are Creme Brulee, Musk and Benzoin",
+    "topNotes": [
+      "Lemon",
+      "Heliotrope",
+      "Fresh note"
+    ],
+    "middleNotes": [
+      "Vanilla",
+      "Ylang-Ylang",
+      "Peach"
+    ],
+    "baseNotes": [
+      "Creme Brulee",
+      "Musk",
+      "Benzoin"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.127016.jpg",
+    "rating": 3.65,
+    "ratingVotes": 37,
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 86
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 72
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 49
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 43
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 26
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 25
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 21
+      }
+    ],
+    "fragranticaId": 127016,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Vanilla Muse",
+    "brandFa": "Bruno Banani",
+    "nameFa": "Vanilla Muse",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "women. Top notes are Lemon, Heliotrope and Fresh note; middle notes are Vanilla, Ylang-Ylang and Peach; base notes are Creme Brulee, Musk and Benzoin",
+    "topNotesFa": [
+      "لیمو",
+      "گل هلیوتروپ",
+      "Fresh note"
+    ],
+    "middleNotesFa": [
+      "وانیل",
+      "ایلنگ‌ایلنگ",
+      "هلو"
+    ],
+    "baseNotesFa": [
+      "Creme Brulee",
+      "موش",
+      "بنزوئین"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Toskovat/Silent-at-The-Theme-Park-75423.html",
+    "extractedAt": "2026-11-30T12:58:27.348Z",
+    "name": "Silent at The Theme Park",
+    "brand": "Toskovat'",
+    "family": null,
+    "gender": "women and men",
+    "year": 2022,
+    "perfumer": "David-Lev Jipa-Slivinschi",
+    "topNotes": [
+      "Lemon",
+      "Lime (Linden) Blossom",
+      "Orange Blossom",
+      "Lilac"
+    ],
+    "middleNotes": [
+      "Ylang-Ylang",
+      "Lily-of-the-Valley",
+      "Linen",
+      "Cashmere Musk",
+      "Cacao"
+    ],
+    "baseNotes": [
+      "Balsam Fir",
+      "Olibanum",
+      "Patchouli",
+      "Oakmoss",
+      "Cedar",
+      "Labdanum",
+      "Vanilla"
+    ],
+    "description": "Today I remembered my mother and her sweater. I remember eating this small lemon tart on my first flight ever. They took me to a theme park when I was 5 and I smudged it.<br /> There are lilacs knocking on the windows now, just like then. The rooms used to seem so big back then, and life so colorful. The linens smelled so calm. It was spring and the garden by our hotel room was in full blossom.<br /> I remember playing with my toys, staying inside… It was never-ending, unlike the rides.</p> <p>I remember the screams and their hugs. Twenty years fly by but I don’t seem to…",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.75423.jpg",
+    "rating": 4.13,
+    "ratingVotes": 236,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 75
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 68
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 63
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 63
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 62
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 54
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 52
+      }
+    ],
+    "fragranticaId": 75423,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Silent at The Theme Park",
+    "brandFa": "Toskovat'",
+    "nameFa": "Silent at The Theme Park",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "David-Lev Jipa-Slivinschi",
+    "topNotesFa": [
+      "لیمو",
+      "Lime (Linden) Blossom",
+      "گل پرتقال",
+      "گل یاس"
+    ],
+    "middleNotesFa": [
+      "ایلنگ‌ایلنگ",
+      "Lily-of-the-Valley",
+      "Linen",
+      "Cashmere Musk",
+      "کاکائو"
+    ],
+    "baseNotesFa": [
+      "نراد بلسام",
+      "کندر",
+      "پچولی",
+      "خزه بلوط",
+      "سرو",
+      "لابدانوم",
+      "وانیل"
+    ],
+    "descriptionFa": "امروز مادرم و ژاکتش به یادم آمد. یادم می‌آید که در اولین پروازم این تارت لیمویی کوچک را خوردم. وقتی 5 سالم بود، من را به یک پارک موضوعی بردند و من آن را لکه‌دار کردم.<br /> حالا هم مثل آن موقع، درختان یاس بنفش به پنجره‌ها می‌کوبند. آن زمان اتاق‌ها خیلی بزرگ به نظر می‌رسیدند و زندگی خیلی رنگارنگ بود. ملحفه‌ها بوی آرامش می‌دادند. بهار بود و باغ کنار اتاق هتل ما پر از شکوفه بود.<br /> یادم می‌آید که با اسباب‌بازی‌هایم بازی می‌کردم و داخل می‌ماندم.",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Bvlgari/Gyan-41221.html",
+    "extractedAt": "2026-11-30T12:58:34.519Z",
+    "name": "Gyan",
+    "brand": "Bvlgari",
+    "family": "Oriental Woody",
+    "gender": "men. <b>Gyan</b> was launched in 2016. The nose behind this fragrance is Jacques Cavallier Belletrud. The fragrance features Patchouli, Jasmine Sambac and Incense",
+    "year": 2016,
+    "perfumer": "Jacques Cavallier Belletrud",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.41221.jpg",
+    "rating": 4.47,
+    "ratingVotes": 971,
+    "accords": [
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 100
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 96
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 84
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 77
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 73
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 69
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 68
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 40
+      }
+    ],
+    "fragranticaId": 41221,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Gyan",
+    "brandFa": "بولگاری",
+    "nameFa": "Gyan",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "men. <b>Gyan</b> was launched in 2016. The nose behind this fragrance is Jacques Cavallier Belletrud. The fragrance features Patchouli, Jasmine Sambac and Incense",
+    "perfumerFa": "Jacques Cavallier Belletrud",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Histoires-de-Parfums/1472-La-Divina-Commedia-71225.html",
+    "extractedAt": "2026-11-30T12:58:38.225Z",
+    "name": "1472 La Divina Commedia",
+    "brand": "Histoires de Parfums",
+    "family": "Floral",
+    "gender": "women and men",
+    "year": 2021,
+    "perfumer": null,
+    "topNotes": [
+      "Solar Notes",
+      "Ylang-Ylang",
+      "Artemisia"
+    ],
+    "middleNotes": [
+      "Jasmine",
+      "Olibanum",
+      "Cinnamon"
+    ],
+    "baseNotes": [
+      "Rum",
+      "Benzoin",
+      "Amber"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.71225.jpg",
+    "rating": 3.83,
+    "ratingVotes": 411,
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 72
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 53
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 51
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 45
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 44
+      },
+      {
+        "nameEn": "cinnamon",
+        "nameFa": "دارچینی",
+        "percent": 43
+      },
+      {
+        "nameEn": "rum",
+        "nameFa": "rum",
+        "percent": 41
+      }
+    ],
+    "fragranticaId": 71225,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "1472 La Divina Commedia",
+    "brandFa": "Histoires de Parfums",
+    "nameFa": "1472 La Divina Commedia",
+    "familyFa": "گلی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "Solar Notes",
+      "ایلنگ‌ایلنگ",
+      "افسنتین"
+    ],
+    "middleNotesFa": [
+      "یاسمن",
+      "کندر",
+      "دارچین"
+    ],
+    "baseNotesFa": [
+      "رام",
+      "بنزوئین",
+      "کهربا"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Zoologist-Perfumes/Cow-72365.html",
+    "extractedAt": "2026-11-30T12:58:41.656Z",
+    "name": "Cow",
+    "brand": "Zoologist Perfumes",
+    "family": "Floral Green",
+    "gender": "women and men",
+    "year": 2022,
+    "perfumer": "Nathalie Feisthauer",
+    "topNotes": [
+      "Apple",
+      "Sage"
+    ],
+    "middleNotes": [
+      "Milk",
+      "Heliotrope",
+      "Lily-of-the-Valley",
+      "Violet",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Vetiver",
+      "Benzoin",
+      "Amber",
+      "Cedar"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.72365.jpg",
+    "rating": 3.81,
+    "ratingVotes": 2008,
+    "accords": [
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 100
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 70
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 67
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 63
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 57
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 53
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 50
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 49
+      }
+    ],
+    "fragranticaId": 72365,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Cow",
+    "brandFa": "Zoologist Perfumes",
+    "nameFa": "Cow",
+    "familyFa": "گلی سبز",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Nathalie Feisthauer",
+    "topNotesFa": [
+      "سیب",
+      "مریم‌گلی"
+    ],
+    "middleNotesFa": [
+      "شیر",
+      "گل هلیوتروپ",
+      "Lily-of-the-Valley",
+      "بنفشه",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "وتیور",
+      "بنزوئین",
+      "کهربا",
+      "سرو"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Hermes/Eau-des-Merveilles-9.html",
+    "extractedAt": "2026-11-30T12:58:45.896Z",
+    "name": "Eau des Merveilles",
+    "brand": "Hermès",
+    "family": "Woody",
+    "gender": "women",
+    "year": 2004,
+    "perfumer": "Ralf Schwieger and Nathalie Feisthauer",
+    "topNotes": [
+      "Orange",
+      "Elemi resin",
+      "Lemon"
+    ],
+    "middleNotes": [
+      "Amber",
+      "Pepper",
+      "Pink Pepper",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Fir",
+      "Cedar",
+      "Madagascar Vetiver",
+      "Oakmoss",
+      "Benzoin"
+    ],
+    "description": "Eau des Merveilles: from surprise to magic and from magic to enchantment, Eau des Merveilles wraps us around its finger on a cloud of fancy. Imagined with an amber woody chord that rings up to the top notes, this fragrance, created by Ralph Schwieger and Nathalie Feisthauer, wins the bet to portray a sparkling femininity without a noticeable floral scent. Paradoxical, contrasted, intimate and delicate, a skin-deep infusion of happiness to savor.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.9.jpg",
+    "rating": 4.05,
+    "ratingVotes": 8216,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 82
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 82
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 77
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 47
+      },
+      {
+        "nameEn": "conifer",
+        "nameFa": "conifer",
+        "percent": 39
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 33
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 31
+      }
+    ],
+    "fragranticaId": 9,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Eau des Merveilles",
+    "brandFa": "هرمس",
+    "nameFa": "Eau des Merveilles",
+    "familyFa": "چوبی",
+    "genderFa": "زنانه",
+    "perfumerFa": "Ralf Schwieger and Nathalie Feisthauer",
+    "topNotesFa": [
+      "پرتقال",
+      "Elemi resin",
+      "لیمو"
+    ],
+    "middleNotesFa": [
+      "کهربا",
+      "فلفل",
+      "فلفل صورتی",
+      "بنفشه"
+    ],
+    "baseNotesFa": [
+      "نراد",
+      "سرو",
+      "Madagascar Vetiver",
+      "خزه بلوط",
+      "بنزوئین"
+    ],
+    "descriptionFa": "Eau des Merveilles: از شگفتی تا جادو و از جادو تا افسون، Eau des Merveilles ما را در ابر خیال‌انگیزی به دور انگشت خود می‌پیچاند. این عطر که توسط رالف شویگر و ناتالی فایستهاور خلق شده است، با آکوردی چوبی-کهربایی که تا نت‌های اولیه ادامه می‌یابد، تصور شده است و موفق می‌شود بدون رایحه گل قابل‌توجهی، زنانگی درخشان را به تصویر بکشد. متناقض، متضاد، صمیمی و ظریف، ترکیبی از شادی که تا اعماق پوست نفوذ می‌کند و باید طعم آن را چشید.",
+    "seasons": [
+      "winter",
+      "summer",
+      "spring",
+      "autumn"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "زمستان",
+      "تابستان",
+      "بهار",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Jean-Paul-Gaultier/Scandal-Pour-Homme-68074.html",
+    "extractedAt": "2026-11-30T12:58:52.953Z",
+    "name": "Scandal Pour Homme",
+    "brand": "Jean Paul Gaultier",
+    "family": "Oriental Woody",
+    "gender": "men",
+    "year": 2021,
+    "perfumer": "Quentin Bisch, Christophe Raynaud and Natalie Gracia-Cetto",
+    "topNotes": [
+      "Mandarin Orange",
+      "Clary Sage"
+    ],
+    "middleNotes": [
+      "Caramel",
+      "Tonka Bean"
+    ],
+    "baseNotes": [
+      "Vetiver"
+    ],
+    "description": "\"Oh how you loved him, that boxer Jean Paul Gaultier!</p> <p>A boxer can come out swinging but never throws in the towel even when he’s as pleased as punch. A boxer has the aura of a King. A boxer is so much more than his punches in the ring. Because a boxer - oh how scandalous can soothe the world in a second. This boxer, he’s all that, and more!</p> <p>It’s at 325 rue Saint Martin, the Jean Paul HQ, that we find him today. In a huge hall, but this time, a ring instead of a catwalk.</p> <p>So it’s as if surrounded by family that our boxer arrives: conquering and adored! Around him, the craziest, freest tribe you could ever imagine: Here, everyone can be what they want to be! Here, beauty is in the eye of the beholder. Here, life, but better. A mixing of styles, a mix of lifestyles, JPG always and forever at your service!</p> <p>A clique, dressed in the most iconic looks of the House to celebrate yesterday, today, and especially tomorrow because “a beautiful piece of clothing is alive” as said by Mr. Gaultier himself. And of course, it’s a story of desire.</p> <p>In the ring, the scandalous Imaan Hammam waits for the unbeatable Parker Van Noord. He, torrid dimples. Her, an incomparable punch and endless legs. The King of the Ring finds himself here with a challenge where he knows the ropes. If our Scandals reach KO - it’ll be a love match!</p> <p>The fragrance: Quentin Bisch, Christophe Raynaud and Natalie Cetto took as their starting point a fragrance that would be a true reflection of everything that Jean Paul Gaultier is. A very modern woody oriental.</p> <p>As the starting point they took a “knock-out” freshness, sage and the full-fruit mandarin, pulp and seeds included. That’s the head. Next, they brought in an uppercut “contact” with an overdose of totally addictive tonka bean, to create a truly delectable skin note. That’s the heart. Finally, they summoned into the ring a sensual vetiver to introduce the vibrant force of freshly cut wood. That’s the base. In all these points of delicious tension, a fragrance that boxes in all categories.</p> <p>The bottle: Almost a self-portrait, it says so much about our boxer. Luxurious, a significant weight in the hand, imposing, clear, and like a boxing ring, not square. It’s the deciding scene where anything could happen… and the matches will go on for several rounds because, of course… it’s refillable! The lid is our champion’s crown, and there is nothing traditional about this king: who has the cheeky excess of a Freddie Mercury. Un-pining this bottle every morning is quite tempting. Perfect to hold, like a talisman. He’s got some luck this King of the Ring!<br /> <br /> The case: A box for boxing. Red velvet, but you could say crimson, bordeaux, ruby, garnet. Red is the thrust and speaks to lust. Just stroking it sends you crazy. The hand is placed above, for full, immediate contact. Live and direct to the senses. The crown is engraved, like a seal of victory, a most royal hook. This box tells a story.</p> <p>Directed by Jonas Lindstroem. Casting: Imaan Hammam & Parker Van Noord. Rossy De Palma, Raya Martigny, Dustin Muchuvitz, Nicola Lecourt Mansion, Mounia Nassangar, Naomi Janumala, Nina Marker, Anna Cleveland, Kim Dohyun, Lizette Pinto e Melo, Marjan Jonkman, Nicolas Huchard, Vladimir McCrary, Sid Oudainia, Alexis Chaparro, Mehdi Douache, Lorenzo Sutto, Vetle Majambere, Chun Soot, Jean-Paul Roy.</p> <p>SCANDAL POUR HOMME is available as a 50ml, 100ml, and 150ml Eau de Toilette, and in refill flacons in the size of 200ml. The collection offers body care products as well: 150ml deodorant spray, deo stick, and 150ml all-over shower gel.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68074.jpg",
+    "rating": 4.26,
+    "ratingVotes": 7872,
+    "accords": [
+      {
+        "nameEn": "caramel",
+        "nameFa": "کاراملی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 76
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 70
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 52
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 44
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 31
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 23
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 22
+      }
+    ],
+    "fragranticaId": 68074,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Scandal Pour Homme",
+    "brandFa": "ژان پل گوتیه",
+    "nameFa": "Scandal Pour Homme",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه",
+    "perfumerFa": "Quentin Bisch, Christophe Raynaud and Natalie Gracia-Cetto",
+    "topNotesFa": [
+      "نارنگی",
+      "مریم‌گلی"
+    ],
+    "middleNotesFa": [
+      "کارامل",
+      "لوبیا تونکا"
+    ],
+    "baseNotesFa": [
+      "وتیور"
+    ],
+    "descriptionFa": "«وای، چقدر عاشقش بودی، آن بوکسور ژان پل گوتیه!</p> <p>یک بوکسور می‌تواند با مشت‌زنی وارد رینگ شود، اما هرگز تسلیم نمی‌شود، حتی زمانی که از خوشحالی در پوست خود نمی‌گنجد. یک بوکسور هالهٔ یک پادشاه را دارد. یک بوکسور خیلی بیشتر از مشت‌هایش در رینگ است. چون یک بوکسور - آه، چقدر رسوا - می‌تواند در یک لحظه دنیا را آرام کند. این بوکسور، همه اینها و حتی بیشتر از اینهاست!</p> <p>امروز او را در خیابان سنت مارتین شماره 325، دفتر مرکزی ژان پل، ملاقات می‌کنیم. در یک سالن بزرگ، اما",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Zoologist-Perfumes/Tyrannosaurus-Rex-51353.html",
+    "extractedAt": "2026-11-30T12:58:58.859Z",
+    "name": "Tyrannosaurus Rex",
+    "brand": "Zoologist Perfumes",
+    "family": "Woody",
+    "gender": "women and men",
+    "year": 2018,
+    "perfumer": "Antonio Gardoni",
+    "topNotes": [
+      "Fir",
+      "Black Pepper",
+      "Bay Leaf",
+      "Nutmeg",
+      "Bergamot",
+      "Neroli"
+    ],
+    "middleNotes": [
+      "Champaca",
+      "Geranium",
+      "Rose",
+      "Ylang-Ylang",
+      "Osmanthus",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Resins",
+      "Leather",
+      "Cade oil",
+      "Kyara Incense",
+      "Civet",
+      "Cedar",
+      "Patchouli",
+      "Sandalowood",
+      "Vanilla"
+    ],
+    "description": "\"A sultry heat wafts across the land, lapped up greedily by the abundant flora that thrives in its midst. Trees soar to majestic heights and plants flower for the first time, their petals spreading to give birth to a world rich in diversity. The Cretaceous period comes of age against a backdrop scorched by wildfire and lightning strikes. Over this turbulent landscape, a massive predator looms. Giants rule the earth, but even giants can be cut down within the powerful jaws of the fearsome tyrannosaur. Standing tall, the terrifying beast fears nothing, until that pivotal moment when a fire in the sky signals the end of their deadly reign.</p> <p>Zoologist Tyrannosaurus Rex is a gargantuan scent that sinks its teeth into the world of delicate fragrances and rips it wide open. Primitive woods and florals seize you and snatch you away to an ancient era. Smoky, charred wood warns of the danger of smouldering fire, setting your senses on edge, while droplets of metallic rose oxide offer a chilling premonition of blood-lust. The mighty Tyrannosaurus Rex is sometimes menacing, sometimes fascinating, but never, ever ordinary.\"</p> <p>TOP NOTES<br /> Bergamot, Black Pepper, Fir, Laurel Leaf, Neroli, Nutmeg</p> <p>HEART NOTES<br /> Champaca, Geranium, Jasmine, Osmanthus, Rose, Ylang Ylang</p> <p>BASE NOTES<br /> Resins, Cade, Cedar, Civet, Frankincense, Leather, Patchouli, Sandalwood, Vanilla",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.51353.jpg",
+    "rating": 3.6,
+    "ratingVotes": 2782,
+    "accords": [
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 72
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 59
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 56
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 30
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 29
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 28
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 24
+      }
+    ],
+    "fragranticaId": 51353,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Tyrannosaurus Rex",
+    "brandFa": "Zoologist Perfumes",
+    "nameFa": "Tyrannosaurus Rex",
+    "familyFa": "چوبی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Antonio Gardoni",
+    "topNotesFa": [
+      "نراد",
+      "فلفل سیاه",
+      "برگ غار",
+      "جوز هندی",
+      "برگاموت",
+      "نرولی"
+    ],
+    "middleNotesFa": [
+      "Champaca",
+      "گل جعفری",
+      "گل رز",
+      "ایلنگ‌ایلنگ",
+      "اسمانتوس",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "رزین‌ها",
+      "چرم",
+      "Cade oil",
+      "Kyara Incense",
+      "گربه سروتی",
+      "سرو",
+      "پچولی",
+      "Sandalowood",
+      "وانیل"
+    ],
+    "descriptionFa": "«گرمای شرجی بر فراز سرزمین می‌وزد و پوشش گیاهی انبوهی که در میان آن رشد می‌کند، با ولع آن را می‌بلعد. درختان به ارتفاعات باشکوهی می‌رسند و گیاهان برای اولین بار گل می‌دهند و گلبرگ‌هایشان باز می‌شوند تا دنیایی سرشار از تنوع را پدید آورند. دوره کرتاسه در پس‌زمینه‌ای که توسط آتش‌سوزی‌های جنگلی و صاعقه‌ها سوزانده شده است، به بلوغ می‌رسد. در این چشم‌انداز پرآشوب، یک شکارچی عظیم‌الجثه در حال نزدیک شدن است. غول‌ها بر زمین حکومت می‌کنند، اما حتی غول‌ها هم می‌توانند از پا درآیند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
   }
 ]
