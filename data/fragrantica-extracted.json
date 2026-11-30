@@ -237192,5 +237192,752 @@
     ],
     "timeOfDay": "night",
     "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Mancera/Amberful-93337.html",
+    "extractedAt": "2026-11-30T16:53:51.425Z",
+    "name": "Amberful",
+    "brand": "Mancera",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2024,
+    "perfumer": null,
+    "topNotes": [
+      "Yuzu",
+      "Calabrian bergamot",
+      "Pink Pepper",
+      "Nutmeg"
+    ],
+    "middleNotes": [
+      "Amberwood",
+      "Violet",
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Amber",
+      "Moss"
+    ],
+    "description": "Let Oriental’s complexity cradle you in a concerto of origins and richness. From the first spray, silence prevails. Brazilian Pink Pepper and Japanese Yuzu lead in a lively staccato, guided by Calabrian Bergamot. Warmth rises, embracing Cedar, Sandalwood, Violet. Oriental’s melody crescendos, enveloping in warmth.<br /> <br /> In this golden moment, <strong>Orientalful</strong> resonates endlessly, inspiring peace and balance.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.93337.jpg",
+    "rating": 4.15,
+    "ratingVotes": 776,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 81
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 70
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 48
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 35
+      },
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 26
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 26
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 25
+      }
+    ],
+    "fragranticaId": 93337,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Amberful",
+    "brandFa": "مانسرا",
+    "nameFa": "Amberful",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "یوزو",
+      "Calabrian bergamot",
+      "فلفل صورتی",
+      "جوز هندی"
+    ],
+    "middleNotesFa": [
+      "چوب کهربایی",
+      "بنفشه",
+      "پچولی"
+    ],
+    "baseNotesFa": [
+      "سرو",
+      "کهربا",
+      "خزه"
+    ],
+    "descriptionFa": "اجازه دهید پیچیدگی Oriental شما را در کنسرتو‌ای از ریشه‌ها و غنا غرق کند. از اولین اسپری، سکوت حاکم می‌شود. فلفل صورتی برزیلی و یوزو ژاپنی در یک استاکاتو پر جنب‌و‌جوش، تحت هدایت ترنج کالابریایی، پیش‌قدم می‌شوند. گرما بالا می‌رود و سرو، چوب صندل و بنفشه را در آغوش می‌گیرد. ملودی Oriental اوج می‌گیرد و شما را در گرمای خود می‌پیچد.<br /> <br /> در این لحظه طلایی، <strong>Orientalful</strong> بی‌وقفه طنین‌انداز می‌شود و آرامش و تعادل را القا می‌کند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Mizensir/Golden-Oud-64278.html",
+    "extractedAt": "2026-11-30T16:53:58.038Z",
+    "name": "Golden Oud",
+    "brand": "Mizensir",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2020,
+    "perfumer": "Alberto Morillas",
+    "topNotes": [
+      "Bulgarian Rose",
+      "Olibanum"
+    ],
+    "middleNotes": [
+      "Agarwood (Oud)",
+      "Papyrus"
+    ],
+    "baseNotes": [
+      "Cetalox",
+      "Amyris"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64278.jpg",
+    "rating": 4.5,
+    "ratingVotes": 294,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 88
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 60
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 59
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 29
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 28
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 26
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 22
+      }
+    ],
+    "fragranticaId": 64278,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Golden Oud",
+    "brandFa": "Mizensir",
+    "nameFa": "Golden Oud",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Alberto Morillas",
+    "topNotesFa": [
+      "گل رز بلغاری",
+      "کندر"
+    ],
+    "middleNotesFa": [
+      "Agarwood (Oud)",
+      "پاپیروس"
+    ],
+    "baseNotesFa": [
+      "ستالوکس",
+      "امیریس"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Le-Labo/The-Noir-29-31872.html",
+    "extractedAt": "2026-11-30T16:54:01.932Z",
+    "name": "The Noir 29",
+    "brand": "Le Labo",
+    "family": "Aromatic",
+    "gender": "women and men",
+    "year": 2015,
+    "perfumer": "Frank Voelkl",
+    "topNotes": [
+      "Fig",
+      "Bay Leaf",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Cedar",
+      "Vetiver",
+      "Musk"
+    ],
+    "baseNotes": [
+      "Tobacco",
+      "Hay"
+    ],
+    "description": "The Noir 29 is inspired by black tea. Main notes are: black pepper, amber and black rose.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.31872.jpg",
+    "rating": 4.2,
+    "ratingVotes": 7741,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 79
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 62
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 61
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 53
+      },
+      {
+        "nameEn": "tobacco",
+        "nameFa": "تنباکویی",
+        "percent": 52
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 49
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 29
+      }
+    ],
+    "fragranticaId": 31872,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "The Noir 29",
+    "brandFa": "ل لابو",
+    "nameFa": "The Noir 29",
+    "familyFa": "معطر",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Frank Voelkl",
+    "topNotesFa": [
+      "انجیر",
+      "برگ غار",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "سرو",
+      "وتیور",
+      "موش"
+    ],
+    "baseNotesFa": [
+      "تنباکو",
+      "یونجه"
+    ],
+    "descriptionFa": "Noir 29 از چای سیاه الهام گرفته شده است. نت‌های اصلی عبارتند از: فلفل سیاه، عنبر و گل رز سیاه.",
+    "seasons": [
+      "spring",
+      "winter",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Pineward-Perfumes/Caravansary-93734.html",
+    "extractedAt": "2026-11-30T16:54:07.056Z",
+    "name": "Caravansary",
+    "brand": "Pineward Perfumes",
+    "family": "Aromatic",
+    "gender": "women and men. <b>Caravansary</b> was launched in 2024. The fragrance features Fir, Balsam Fir, Spruce, Black Tea, Smoke, Chamomile, Incense, Lavender, Vanilla, Musk and Oakmoss",
+    "year": 2024,
+    "description": "Caravansary by Pinewardperfume is a rich and evocative fragrance that brings to mind caravans circled around a crackling fire on a snowy night. This scent features notes of fir balsam, deer musk (botanic accord), vanilla, black tea, lavender, blue spruce, blue chamomile, treemoss, incense, mulched pinecone, and campfire smoke.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.93734.jpg",
+    "rating": 4.03,
+    "ratingVotes": 177,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 87
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 59
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 58
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 56
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 39
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 31
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 30
+      }
+    ],
+    "fragranticaId": 93734,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Caravansary",
+    "brandFa": "Pineward Perfumes",
+    "nameFa": "Caravansary",
+    "familyFa": "معطر",
+    "genderFa": "women and men. <b>Caravansary</b> was launched in 2024. The fragrance features Fir, Balsam Fir, Spruce, Black Tea, Smoke, Chamomile, Incense, Lavender, Vanilla, Musk and Oakmoss",
+    "descriptionFa": "Caravansary از برند Pinewardperfume یک عطر غنی و خاطره‌انگیز است که یادآور کاروان‌هایی است که در یک شب برفی دور آتشی سوزان جمع شده‌اند. این عطر دارای رایحه‌های صمغ درخت صنوبر، مشک آهو (ترکیب گیاهی)، وانیل، چای سیاه، اسطوخودوس، صنوبر آبی، بابونه آبی، خزه درخت، بخور، مخروط کاج پوشیده شده با مالچ و دود آتش اردوگاه است.",
+    "seasons": [
+      "winter",
+      "spring",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "زمستان",
+      "بهار",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Perry-Ellis/3600-White-for-Men-1908.html",
+    "extractedAt": "2026-11-30T16:54:12.896Z",
+    "name": "360° White for Men",
+    "brand": "Perry Ellis",
+    "family": null,
+    "gender": "men",
+    "year": 2005,
+    "perfumer": null,
+    "topNotes": [
+      "Lime",
+      "Bergamot",
+      "Cardamom"
+    ],
+    "middleNotes": [
+      "Orange Blossom",
+      "Lily-of-the-Valley",
+      "Orris Root"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "White Musk",
+      "Tonka Bean",
+      "Cedar"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.1908.jpg",
+    "rating": 3.99,
+    "ratingVotes": 359,
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 88
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 70
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 63
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 52
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 40
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 37
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 36
+      }
+    ],
+    "fragranticaId": 1908,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "360° White for Men",
+    "brandFa": "Perry Ellis",
+    "nameFa": "360° White for Men",
+    "genderFa": "مردانه",
+    "topNotesFa": [
+      "لیمو سبز",
+      "برگاموت",
+      "هل"
+    ],
+    "middleNotesFa": [
+      "گل پرتقال",
+      "Lily-of-the-Valley",
+      "ریشه زنبق"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "موش سفید",
+      "لوبیا تونکا",
+      "سرو"
+    ],
+    "seasons": [
+      "spring",
+      "winter",
+      "summer",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "تابستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/L-Erbolario/Alba-in-Asia-86860.html",
+    "extractedAt": "2026-11-30T16:54:17.014Z",
+    "name": "Alba in Asia",
+    "brand": "L'Erbolario",
+    "family": "Floral Woody Musk",
+    "gender": "women",
+    "year": 2023,
+    "perfumer": null,
+    "topNotes": [
+      "Lotus",
+      "Lemon"
+    ],
+    "middleNotes": [
+      "Watery Notes",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Cedar"
+    ],
+    "description": "A gentle awakening for the senses evoking still waters at the first light of dawn, when silence reigns and Lotus Flowers delicately unfold their dew-speckled petals.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.86860.jpg",
+    "rating": 3.66,
+    "ratingVotes": 264,
+    "accords": [
+      {
+        "nameEn": "aquatic",
+        "nameFa": "آبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 57
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 37
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 37
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 31
+      },
+      {
+        "nameEn": "ozonic",
+        "nameFa": "اوزونی",
+        "percent": 28
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 22
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 16
+      }
+    ],
+    "fragranticaId": 86860,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Alba in Asia",
+    "brandFa": "L'Erbolario",
+    "nameFa": "Alba in Asia",
+    "familyFa": "Floral Woody Musk",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "نیلوفر آبی",
+      "لیمو"
+    ],
+    "middleNotesFa": [
+      "Watery Notes",
+      "گل پرتقال"
+    ],
+    "baseNotesFa": [
+      "موش سفید",
+      "سرو"
+    ],
+    "descriptionFa": "بیدار‌کردن ملایم حواس که یادآور آب‌های آرام در اولین نور سپیده‌دم است، زمانی که سکوت حاکم است و گل‌های نیلوفر به آرامی گلبرگ‌های شبنم‌آلود خود را باز می‌کنند.",
+    "seasons": [
+      "summer",
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/EDIT-h/Cocktail-Lane-81154.html",
+    "extractedAt": "2026-11-30T16:54:22.987Z",
+    "name": "Cocktail Lane",
+    "brand": "ÉDIT(h)",
+    "family": null,
+    "gender": "women and men",
+    "year": 2023,
+    "perfumer": "Alexandra Carlin",
+    "topNotes": [
+      "Cucumber",
+      "Grapefruit",
+      "Ginger"
+    ],
+    "middleNotes": [
+      "Watery Notes",
+      "Basil",
+      "Liquor",
+      "Floral Notes"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Musk",
+      "Sandalwood"
+    ],
+    "description": "The fragrance of bitter liqueur gradually emerges from the sparkling green cocktail acord. This is the story of a bar in Metropolis where ordering a cocktail suddenly made you think back on your life's journey.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.81154.jpg",
+    "rating": 4.12,
+    "ratingVotes": 41,
+    "accords": [
+      {
+        "nameEn": "aquatic",
+        "nameFa": "آبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 87
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 60
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 56
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 48
+      },
+      {
+        "nameEn": "ozonic",
+        "nameFa": "اوزونی",
+        "percent": 43
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 42
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 41
+      }
+    ],
+    "fragranticaId": 81154,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Cocktail Lane",
+    "brandFa": "ÉDIT(h)",
+    "nameFa": "Cocktail Lane",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Alexandra Carlin",
+    "topNotesFa": [
+      "خیار",
+      "گریپ‌فروت",
+      "زنجبیل"
+    ],
+    "middleNotesFa": [
+      "Watery Notes",
+      "ریحان",
+      "مشروب",
+      "Floral Notes"
+    ],
+    "baseNotesFa": [
+      "سرو",
+      "موش",
+      "چوب صندل"
+    ],
+    "descriptionFa": "رایحه لیکور تلخ به تدریج از آکورد کوکتل سبز درخشان بیرون می‌آید. این داستان یک بار در متروپلیس است که در آن سفارش یک کوکتل ناگهان باعث می‌شود به مسیر زندگی‌تان فکر کنید.",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
   }
 ]
