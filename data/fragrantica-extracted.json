@@ -15043,7 +15043,7 @@
   },
   {
     "fragranticaUrl": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Asad-Bourbon-101124.html",
-    "extractedAt": "2026-11-23T20:44:20.618Z",
+    "extractedAt": "2026-11-30T23:56:26.769Z",
     "name": "Asad Bourbon",
     "brand": "Lattafa Perfumes",
     "family": "Oriental Spicy",
@@ -15068,7 +15068,7 @@
     "description": "Following the success of <strong>Asad</strong> and <strong>Asad Zanzibar</strong>, Lattafa introduces the third chapter in the Asad collection. This latest creation opens with a captivating blend of <strong>Pink Pepper</strong>, <strong>Lavender</strong>, and juicy <strong>Mirabelle Plum</strong>, setting the stage for its rich and indulgent heart. At its core, warm notes of <strong>Cacao</strong>, <strong>Davana</strong>, and <strong>Nutmeg</strong> create an opulent depth. The fragrance concludes with an alluring base of <strong>Vetiver</strong>, <strong>Bourbon Vanilla</strong>, and golden <strong>Amber</strong>, leaving an unforgettable trail of sophistication and allure.",
     "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101124.jpg",
     "rating": 4.39,
-    "ratingVotes": 7341,
+    "ratingVotes": 7435,
     "accords": [
       {
         "nameEn": "vanilla",
@@ -15078,16 +15078,16 @@
       {
         "nameEn": "cacao",
         "nameFa": "cacao",
-        "percent": 88
-      },
-      {
-        "nameEn": "sweet",
-        "nameFa": "شیرین",
-        "percent": 66
+        "percent": 87
       },
       {
         "nameEn": "lavender",
         "nameFa": "اسطوخودوسی",
+        "percent": 66
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
         "percent": 66
       },
       {
@@ -15098,12 +15098,12 @@
       {
         "nameEn": "warm spicy",
         "nameFa": "ادویه‌ای گرم",
-        "percent": 53
+        "percent": 52
       },
       {
         "nameEn": "amber",
         "nameFa": "کهربایی",
-        "percent": 51
+        "percent": 52
       },
       {
         "nameEn": "aromatic",
@@ -15135,7 +15135,7 @@
       "کهربا",
       "وتیور"
     ],
-    "descriptionFa": "پس از موفقیت <strong>Asad</strong> و <strong>Asad Zanzibar</strong>، Lattafa سومین فصل از مجموعه Asad را معرفی می‌کند. این آخرین محصول با ترکیبی جذاب از <strong>فلفل صورتی</strong> <strong>،</strong> اسطوخودوس و <strong>آلو میرابل</strong> آبدار آغاز می‌شود و مقدمه‌ای برای رایحه میانی غنی و لذت‌بخش آن است. در رایحه اصلی آن، نت‌های گرم <strong>کاکائو</strong>، <strong>داوانا</strong> و <strong>جوز هندی حس می‌شوند.&lt;/str",
+    "descriptionFa": "Following the success of <strong>Asad</strong> and <strong>Asad Zanzibar</strong>, Lattafa introduces the third chapter in the Asad collection. This latest creation opens with a captivating blend of <strong>Pink Pepper</strong>, <strong>Lavender</strong>, and juicy <strong>Mirabelle Plum</strong>, setting the stage for its rich and indulgent heart. At its core, warm notes of <strong>Cacao</strong>, <strong>Davana</strong>, and <strong>Nutmeg</strong> create an opulent depth. The fragrance concludes with an alluring base of <strong>Vetiver</strong>, <strong>Bourbon Vanilla</strong>, and golden <strong>Amber</strong>, leaving an unforgettable trail of sophistication and allure.",
     "seasons": [
       "winter",
       "autumn",
@@ -247736,5 +247736,1213 @@
     ],
     "timeOfDay": "night",
     "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Afnan/Stardust-143018.html",
+    "extractedAt": "2026-11-30T23:55:50.578Z",
+    "name": "Stardust",
+    "brand": "Afnan",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Arturetto Landi",
+    "topNotes": [
+      "Grapefruit",
+      "Aldehydes",
+      "Mandarin Orange",
+      "Orange",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Cognac",
+      "Cinnamon",
+      "Caramel"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Myrrh",
+      "Sandalwood",
+      "Musk",
+      "Tonka Bean",
+      "Woody Notes",
+      "Oak"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.143018.jpg",
+    "rating": 4.18,
+    "ratingVotes": 161,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 39
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 38
+      },
+      {
+        "nameEn": "aldehydic",
+        "nameFa": "آلدهیدی",
+        "percent": 33
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 31
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 26
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 23
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 21
+      }
+    ],
+    "fragranticaId": 143018,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Stardust",
+    "brandFa": "افنان",
+    "nameFa": "Stardust",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Arturetto Landi",
+    "topNotesFa": [
+      "گریپ‌فروت",
+      "آلدهیدها",
+      "نارنگی",
+      "پرتقال",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "کوناک",
+      "دارچین",
+      "کارامل"
+    ],
+    "baseNotesFa": [
+      "کهربا",
+      "مور",
+      "چوب صندل",
+      "موش",
+      "لوبیا تونکا",
+      "Woody Notes",
+      "Oak"
+    ],
+    "seasons": [
+      "winter",
+      "summer",
+      "spring",
+      "autumn"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "زمستان",
+      "تابستان",
+      "بهار",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Chanel/Allure-Homme-Sport-Superleggera-95753.html",
+    "extractedAt": "2026-11-30T23:55:55.788Z",
+    "name": "Allure Homme Sport Superleggera",
+    "brand": "Chanel",
+    "family": "Woody Aromatic",
+    "gender": "men",
+    "year": 2024,
+    "perfumer": "Olivier Polge",
+    "topNotes": [
+      "Citrus",
+      "Mandarin",
+      "Grapefruit"
+    ],
+    "middleNotes": [
+      "Woody Notes",
+      "Cedarwood"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Amber",
+      "Patchouli",
+      "Sandalwood"
+    ],
+    "description": "Allure Homme Sport Superleggera by Chanel is a limited-edition fragrance inspired by the Italian concept of <em>superleggera</em>, which emphasizes lightness and power. This scent is a rethinking of the classic Allure Homme Sport, featuring a lighter mix of woods, less amber, and an 'engine' of patchouli.</p> <p>The “Superleggera” means “super light” in Italian, and was a nod to the innovative construction technique used by Carrozzeria Touring of Milan. This technique involved wrapping a lightweight aluminum body over a steel frame, resulting in both very light and structurally sound construction of a car.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.95753.jpg",
+    "rating": 4.28,
+    "ratingVotes": 2358,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 66
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 37
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 33
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 23
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 21
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 17
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 16
+      }
+    ],
+    "fragranticaId": 95753,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Allure Homme Sport Superleggera",
+    "brandFa": "شنل",
+    "nameFa": "Allure Homme Sport Superleggera",
+    "familyFa": "چوبی معطر",
+    "genderFa": "مردانه",
+    "perfumerFa": "Olivier Polge",
+    "topNotesFa": [
+      "مرکبات",
+      "Mandarin",
+      "گریپ‌فروت"
+    ],
+    "middleNotesFa": [
+      "Woody Notes",
+      "چوب سرو"
+    ],
+    "baseNotesFa": [
+      "موش سفید",
+      "کهربا",
+      "پچولی",
+      "چوب صندل"
+    ],
+    "descriptionFa": "Allure Homme Sport Superleggera by Chanel is a limited-edition fragrance inspired by the Italian concept of <em>superleggera</em>, which emphasizes lightness and power. This scent is a rethinking of the classic Allure Homme Sport, featuring a lighter mix of woods, less amber, and an 'engine' of patchouli.</p> <p>The “Superleggera” means “super light” in Italian, and was a nod to the innovative construction technique used by Carrozzeria Touring of Milan. This technique involved wrapping a lightweight aluminum body over a steel frame, resulting in both very light and structurally sound construction of a car.",
+    "seasons": [
+      "summer",
+      "winter",
+      "spring",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "تابستان",
+      "زمستان",
+      "بهار",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Asad-Elixir-117616.html",
+    "extractedAt": "2026-11-30T23:56:00.581Z",
+    "name": "Asad Elixir",
+    "brand": "Lattafa Perfumes",
+    "family": "Oriental",
+    "gender": "men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Pink Pepper",
+      "Saffron",
+      "Grapefruit"
+    ],
+    "middleNotes": [
+      "Tobacco",
+      "Vanilla",
+      "Cedar"
+    ],
+    "baseNotes": [
+      "Light Amber",
+      "Frankincense",
+      "Patchouli",
+      "Cashmeran"
+    ],
+    "description": "A deeper, more concentrated evolution of the original Asad. The opening is sharp, spicy, and full of tension, with notes of pink pepper, saffron, and grapefruit. The heart reveals a smoky blend of tobacco and cedarwood, softened by a touch of vanilla. At its base: earthy patchouli, resinous olibanum, smooth cashmeran, and dry amber. This is trouble. And you were made for it.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.117616.jpg",
+    "rating": 4.4,
+    "ratingVotes": 3136,
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 82
+      },
+      {
+        "nameEn": "tobacco",
+        "nameFa": "تنباکویی",
+        "percent": 74
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 54
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 53
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 49
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 43
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 35
+      }
+    ],
+    "fragranticaId": 117616,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Elixir",
+    "baseName": "Asad",
+    "brandFa": "Lattafa Perfumes",
+    "nameFa": "Asad Elixir",
+    "concentrationFa": "اکسیر",
+    "familyFa": "شرقی",
+    "genderFa": "مردانه",
+    "topNotesFa": [
+      "فلفل صورتی",
+      "زعفران",
+      "گریپ‌فروت"
+    ],
+    "middleNotesFa": [
+      "تنباکو",
+      "وانیل",
+      "سرو"
+    ],
+    "baseNotesFa": [
+      "Light Amber",
+      "کندر",
+      "پچولی",
+      "کشماران"
+    ],
+    "descriptionFa": "A deeper, more concentrated evolution of the original Asad. The opening is sharp, spicy, and full of tension, with notes of pink pepper, saffron, and grapefruit. The heart reveals a smoky blend of tobacco and cedarwood, softened by a touch of vanilla. At its base: earthy patchouli, resinous olibanum, smooth cashmeran, and dry amber. This is trouble. And you were made for it.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Pearfat-Parfum/Bread-Roses-79998.html",
+    "extractedAt": "2026-11-30T23:56:04.261Z",
+    "name": "Bread + Roses",
+    "brand": "Pearfat Parfum",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women and men. <b>Bread + Roses</b> was launched in 2022. The nose behind this fragrance is Alie Kiral. The fragrance features Bread, Rose, Nutmeg, Sweet Orange, Labdanum and Cacao",
+    "year": 2022,
+    "perfumer": "Alie Kiral",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.79998.jpg",
+    "rating": 3.67,
+    "ratingVotes": 256,
+    "accords": [
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 50
+      },
+      {
+        "nameEn": "savory",
+        "nameFa": "خوشمزه",
+        "percent": 47
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 46
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 38
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 26
+      },
+      {
+        "nameEn": "cacao",
+        "nameFa": "cacao",
+        "percent": 23
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 22
+      }
+    ],
+    "fragranticaId": 79998,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Bread + Roses",
+    "brandFa": "Pearfat Parfum",
+    "nameFa": "Bread + Roses",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "women and men. <b>Bread + Roses</b> was launched in 2022. The nose behind this fragrance is Alie Kiral. The fragrance features Bread, Rose, Nutmeg, Sweet Orange, Labdanum and Cacao",
+    "perfumerFa": "Alie Kiral",
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Heretic-Parfum/Smudge-48825.html",
+    "extractedAt": "2026-11-30T23:56:08.917Z",
+    "name": "Smudge",
+    "brand": "Heretic Parfum",
+    "family": "Oriental Woody",
+    "gender": "women and men. <b>Smudge</b> was launched during the 2018's. The nose behind this fragrance is Douglas Little. The fragrance features Sage, Patchouli, Myrrh, Cedar, Agarwood (Oud), Labdanum, Benzoin and Vanilla Absolute",
+    "perfumer": "Douglas Little",
+    "description": "\"Heretic’s Smudge, a liquid version of the traditional smudge stick features ample amounts of sacred ingredients including sage, oud, labdanum, cade, patchouli, myrrh, benzoin and vanilla absolute. Despite these power punching notes Smudge is an inspiring smooth, subtle concoction. \"</p> <p>Fragrance Notes: Sage, Oud, Labdanum, Cade, Patchouli, Myrrh, Benzoin, Vanilla Absolute.</p> <p>Available as a 50 ml EDP.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.48825.jpg",
+    "rating": 3.52,
+    "ratingVotes": 355,
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 81
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 62
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 58
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 52
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 45
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 43
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 33
+      }
+    ],
+    "fragranticaId": 48825,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Smudge",
+    "brandFa": "Heretic Parfum",
+    "nameFa": "Smudge",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "women and men. <b>Smudge</b> was launched during the 2018's. The nose behind this fragrance is Douglas Little. The fragrance features Sage, Patchouli, Myrrh, Cedar, Agarwood (Oud), Labdanum, Benzoin and Vanilla Absolute",
+    "perfumerFa": "Douglas Little",
+    "descriptionFa": "\"Heretic’s Smudge, a liquid version of the traditional smudge stick features ample amounts of sacred ingredients including sage, oud, labdanum, cade, patchouli, myrrh, benzoin and vanilla absolute. Despite these power punching notes Smudge is an inspiring smooth, subtle concoction. \"</p> <p>Fragrance Notes: Sage, Oud, Labdanum, Cade, Patchouli, Myrrh, Benzoin, Vanilla Absolute.</p> <p>Available as a 50 ml EDP.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Ella-K-Parfums/Ghibli-77062.html",
+    "extractedAt": "2026-11-30T23:56:14.317Z",
+    "name": "Ghibli",
+    "brand": "Ella K Parfums",
+    "family": "Leather",
+    "gender": "women and men",
+    "year": 2021,
+    "perfumer": "Sonia Constant",
+    "topNotes": [
+      "Nougat",
+      "Saffron",
+      "Neroli"
+    ],
+    "middleNotes": [
+      "Jasmine",
+      "Barley",
+      "Hawthorn"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Honey",
+      "Tonka Bean"
+    ],
+    "description": "According to the legend, amorous intentions placed on the wings of the Ghibli will arrive as surely as Cupid’s arrow. I whispered tender words for it to carry across the Mediterranean and entrust them to you in a caressing sigh. I know that my messenger will be true because believing in a myth is sure to revive it and thus our love will be alive and well!</p> <p>The sweetness of nougat accompanied by the scent emanating from imperial jasmine rises into the air in a warm perfumed breeze. This subtle blend is based on a note of leather which, riding on the wings of the Ghibli, transports us into the heart of the myriad markets that flourish throughout the Maghreb.</p> <p>Nougat, neroli, saffron<br /> Imperial Arabian jasmine, hawthorn, toasted barley<br /> Leather, tonka bean, honey",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.77062.jpg",
+    "rating": 4.08,
+    "ratingVotes": 402,
+    "accords": [
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 93
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 58
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 52
+      },
+      {
+        "nameEn": "nutty",
+        "nameFa": "آجیلی",
+        "percent": 42
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 29
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 16
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 11
+      }
+    ],
+    "fragranticaId": 77062,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Ghibli",
+    "brandFa": "Ella K Parfums",
+    "nameFa": "Ghibli",
+    "familyFa": "چرمی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Sonia Constant",
+    "topNotesFa": [
+      "نوگا",
+      "زعفران",
+      "نرولی"
+    ],
+    "middleNotesFa": [
+      "یاسمن",
+      "Barley",
+      "Hawthorn"
+    ],
+    "baseNotesFa": [
+      "چرم",
+      "عسل",
+      "لوبیا تونکا"
+    ],
+    "descriptionFa": "According to the legend, amorous intentions placed on the wings of the Ghibli will arrive as surely as Cupid’s arrow. I whispered tender words for it to carry across the Mediterranean and entrust them to you in a caressing sigh. I know that my messenger will be true because believing in a myth is sure to revive it and thus our love will be alive and well!</p> <p>The sweetness of nougat accompanied by the scent emanating from imperial jasmine rises into the air in a warm perfumed breeze. This subtle blend is based on a note of leather which, riding on the wings of the Ghibli, transports us into the heart of the myriad markets that flourish throughout the Maghreb.</p> <p>Nougat, neroli, saffron<br /> Imperial Arabian jasmine, hawthorn, toasted barley<br /> Leather, tonka bean, honey",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Hermes/Twilly-d-Hermes-46145.html",
+    "extractedAt": "2026-11-30T23:56:19.638Z",
+    "name": "Twilly d’Hermès",
+    "brand": "Hermès",
+    "family": "Floral",
+    "gender": "women",
+    "year": 2017,
+    "perfumer": "Christine Nagel",
+    "topNotes": [
+      "Ginger",
+      "Bitter Orange",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Tuberose",
+      "Orange Blossom",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Vanilla"
+    ],
+    "description": "Twilly d'Hermès is the new women's perfume inspired by the iconic narrow silk scarves available in colorful prints. Twilly d'Hermès is developed by perfumer Christine Nagel with the desire to make an optimistic, lively and youthful fresh floral but not ordinary scent.</p> <p>For this creation, the perfumer was inspired by the free, bold and unpredictable spirit of young girls. It is made of ginger, tuberose and sandalwood notes.</p> <p>The fragrance is available as a 30, 50 and 85 ml Eau de Parfum.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.46145.jpg",
+    "rating": 3.73,
+    "ratingVotes": 7133,
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 76
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 66
+      },
+      {
+        "nameEn": "tuberose",
+        "nameFa": "گل شیپوری",
+        "percent": 62
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 45
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 43
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 28
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 25
+      }
+    ],
+    "fragranticaId": 46145,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Twilly d’Hermès",
+    "brandFa": "هرمس",
+    "nameFa": "Twilly d’Hermès",
+    "familyFa": "گلی",
+    "genderFa": "زنانه",
+    "perfumerFa": "Christine Nagel",
+    "topNotesFa": [
+      "زنجبیل",
+      "پرتقال تلخ",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "گل شیپور",
+      "گل پرتقال",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "چوب صندل",
+      "وانیل"
+    ],
+    "descriptionFa": "Twilly d'Hermès is the new women's perfume inspired by the iconic narrow silk scarves available in colorful prints. Twilly d'Hermès is developed by perfumer Christine Nagel with the desire to make an optimistic, lively and youthful fresh floral but not ordinary scent.</p> <p>For this creation, the perfumer was inspired by the free, bold and unpredictable spirit of young girls. It is made of ginger, tuberose and sandalwood notes.</p> <p>The fragrance is available as a 30, 50 and 85 ml Eau de Parfum.",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Guerlain/La-Petite-Robe-Noire-14681.html",
+    "extractedAt": "2026-11-30T23:56:23.339Z",
+    "name": "La Petite Robe Noire",
+    "brand": "Guerlain",
+    "family": "Oriental Vanilla",
+    "gender": "women",
+    "year": 2012,
+    "perfumer": "Thierry Wasser",
+    "topNotes": [
+      "Sour Cherry",
+      "Almond",
+      "Red Berries",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Licorice",
+      "Rose",
+      "Tea",
+      "Taif Rose"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Anise",
+      "Tonka Bean",
+      "Patchouli",
+      "Iris"
+    ],
+    "description": "The house of Guerlain launched an exclusive and limited edition La Petite Robe Noire in February 2009. In February 2011, it also presented the second limited edition of the line—La Petite Robe Noire 2. In early 2012, Guerlain decides to relaunch the debut and to offer the fragrance to a broad market. The new La Petite Robe Noire is modified, developed by the in-house perfumer Thierry Wasser.</p> <p>Inspired by the elegance and eternity of a little black dress, the perfume exudes Parisian chic and gracefulness. It opens with playful and sparkling aromas of black cherry, bergamot, red berries and almond. Bulgarian and Turkish roses rule the heart, further developing with notes of licorice and smoked black tea. Aniseed, tonka bean, vanilla, iris and patchouli form the base.</p> <p>The bottles of La Petite Robe Noire collection are replicas of the classical vials of the house, such as L'Heure Bleue. The dress print has been altered so that each of the past three bottles shows a different shape of this clothing. The animated ad campaign was created by French artists Olivier Kuntzel and Florence Deygas.</p> <p>The new La Petite Robe Noire is available as 30, 50 and 75 ml Eau de Parfum.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.14681.jpg",
+    "rating": 3.67,
+    "ratingVotes": 11963,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "cherry",
+        "nameFa": "cherry",
+        "percent": 67
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 65
+      },
+      {
+        "nameEn": "almond",
+        "nameFa": "بادامی",
+        "percent": 58
+      },
+      {
+        "nameEn": "nutty",
+        "nameFa": "آجیلی",
+        "percent": 52
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 41
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 32
+      },
+      {
+        "nameEn": "anis",
+        "nameFa": "anis",
+        "percent": 26
+      }
+    ],
+    "fragranticaId": 14681,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "La Petite Robe Noire",
+    "brandFa": "گرلن",
+    "nameFa": "La Petite Robe Noire",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "زنانه",
+    "perfumerFa": "Thierry Wasser",
+    "topNotesFa": [
+      "گیلاس ترش",
+      "بادام",
+      "Red Berries",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "شیرین‌بیان",
+      "گل رز",
+      "چای",
+      "Taif Rose"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "انیسون",
+      "لوبیا تونکا",
+      "پچولی",
+      "زنبق"
+    ],
+    "descriptionFa": "The house of Guerlain launched an exclusive and limited edition La Petite Robe Noire in February 2009. In February 2011, it also presented the second limited edition of the line—La Petite Robe Noire 2. In early 2012, Guerlain decides to relaunch the debut and to offer the fragrance to a broad market. The new La Petite Robe Noire is modified, developed by the in-house perfumer Thierry Wasser.</p> <p>Inspired by the elegance and eternity of a little black dress, the perfume exudes Parisian chic and gracefulness. It opens with playful and sparkling aromas of black cherry, bergamot, red berries and almond. Bulgarian and Turkish roses rule the heart, further developing with notes of licorice and smoked black tea. Aniseed, tonka bean, vanilla, iris and patchouli form the base.</p> <p>The bottles of La Petite Robe Noire collection are replicas of the classical vials of the house, such as L'Heure Bleue. The dress print has been altered so that each of the past three bottles shows a different shape of this clothing. The animated ad campaign was created by French artists Olivier Kuntzel and Florence Deygas.</p> <p>The new La Petite Robe Noire is available as 30, 50 and 75 ml Eau de Parfum.",
+    "seasons": [
+      "winter",
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "زمستان",
+      "بهار",
+      "تابستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/d-grayi/Mochi-Mooncake-147291.html",
+    "extractedAt": "2026-11-30T23:56:30.375Z",
+    "name": "Mochi Mooncake",
+    "brand": "d.grayi",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "James Nguyen",
+    "topNotes": [
+      "Flour",
+      "Rice",
+      "Pomelo",
+      "Water",
+      "Pink Lotus"
+    ],
+    "middleNotes": [
+      "Mochi",
+      "Taro",
+      "Red Beans"
+    ],
+    "baseNotes": [
+      "Salt",
+      "Benzoin",
+      "Egg",
+      "Coconut Milk",
+      "Lotus Seed"
+    ],
+    "description": "Mochi Mooncake by D.Grayi is created by James Nguyen and launched in 2026. Inspired by Vietnamese bánh dẻo, a snow-skin mooncake associated with the Mid-Autumn Festival, it opens with roasted rice flour, pomelo blossom water and pink lotus, develops through mochi, red bean paste and taro, and settles into salt, benzoin, egg, coconut milk and lotus seed. The composition contains 22.5% perfume and 23% tinctures.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.147291.jpg",
+    "rating": 4,
+    "ratingVotes": 4,
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 80
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 50
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 45
+      },
+      {
+        "nameEn": "ozonic",
+        "nameFa": "اوزونی",
+        "percent": 40
+      },
+      {
+        "nameEn": "coconut",
+        "nameFa": "نارگیلی",
+        "percent": 33
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 20
+      },
+      {
+        "nameEn": "aquatic",
+        "nameFa": "آبی",
+        "percent": 17
+      }
+    ],
+    "fragranticaId": 147291,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Mochi Mooncake",
+    "brandFa": "d.grayi",
+    "nameFa": "Mochi Mooncake",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "James Nguyen",
+    "topNotesFa": [
+      "Flour",
+      "Rice",
+      "پوملو",
+      "آب",
+      "Pink Lotus"
+    ],
+    "middleNotesFa": [
+      "Mochi",
+      "Taro",
+      "Red Beans"
+    ],
+    "baseNotesFa": [
+      "نمک",
+      "بنزوئین",
+      "Egg",
+      "شیر نارگیل",
+      "Lotus Seed"
+    ],
+    "descriptionFa": "Mochi Mooncake by D.Grayi is created by James Nguyen and launched in 2026. Inspired by Vietnamese bánh dẻo, a snow-skin mooncake associated with the Mid-Autumn Festival, it opens with roasted rice flour, pomelo blossom water and pink lotus, develops through mochi, red bean paste and taro, and settles into salt, benzoin, egg, coconut milk and lotus seed. The composition contains 22.5% perfume and 23% tinctures.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Clive-Christian/Inox-120987.html",
+    "extractedAt": "2026-11-30T23:56:33.983Z",
+    "name": "Inox",
+    "brand": "Clive Christian",
+    "family": "Woody Spicy",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": "Julien Rasquinet",
+    "topNotes": [
+      "Saffron",
+      "Cassis",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Ozonic notes",
+      "Gurjan balsam",
+      "Lily of the Valley"
+    ],
+    "baseNotes": [
+      "Oud",
+      "Leather",
+      "Sandalwood"
+    ],
+    "description": "Inox by Clive Christian is described as a contemporary composition that contrasts cool, metallic impressions with a deeper woody and leathery base.</p> <p>The fragrance opens with bright, slightly tart notes of cassis and bergamot, accented by the warm, aromatic edge of saffron. At the heart, lily of the valley, gurjun, and an ozonic accord introduce a fresh, airy, and gently resinous character. The base rests on a dense combination of leather, oud, and sandalwood, giving the scent a smooth, woody, and slightly smoky drydown.</p> <p>It is exclusively available at the brand's New Bond Street store.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.120987.jpg",
+    "rating": 4.12,
+    "ratingVotes": 42,
+    "accords": [
+      {
+        "nameEn": "ozonic",
+        "nameFa": "اوزونی",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 89
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 80
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 78
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 59
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 52
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 48
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 38
+      }
+    ],
+    "fragranticaId": 120987,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Inox",
+    "brandFa": "Clive Christian",
+    "nameFa": "Inox",
+    "familyFa": "چوبی ادویه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Julien Rasquinet",
+    "topNotesFa": [
+      "زعفران",
+      "توت سیاه فرانسوی",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "Ozonic notes",
+      "Gurjan balsam",
+      "لاله سفید"
+    ],
+    "baseNotesFa": [
+      "عود",
+      "چرم",
+      "چوب صندل"
+    ],
+    "descriptionFa": "Inox by Clive Christian is described as a contemporary composition that contrasts cool, metallic impressions with a deeper woody and leathery base.</p> <p>The fragrance opens with bright, slightly tart notes of cassis and bergamot, accented by the warm, aromatic edge of saffron. At the heart, lily of the valley, gurjun, and an ozonic accord introduce a fresh, airy, and gently resinous character. The base rests on a dense combination of leather, oud, and sandalwood, giving the scent a smooth, woody, and slightly smoky drydown.</p> <p>It is exclusively available at the brand's New Bond Street store.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Dior/Dior-Homme-Intense-2011-13016.html",
+    "extractedAt": "2026-11-30T23:56:38.176Z",
+    "name": "Dior Homme Intense 2011",
+    "brand": "Dior",
+    "family": "Woody Floral Musk",
+    "gender": "men",
+    "year": 2011,
+    "perfumer": "François Demachy",
+    "topNotes": [
+      "Lavender"
+    ],
+    "middleNotes": [
+      "Iris",
+      "Ambrette (Musk Mallow)",
+      "Pear"
+    ],
+    "baseNotes": [
+      "Virginia Cedar",
+      "Vetiver"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.13016.jpg",
+    "rating": 4.49,
+    "ratingVotes": 25148,
+    "accords": [
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 75
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 68
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 55
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 51
+      },
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 50
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 48
+      },
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 47
+      }
+    ],
+    "fragranticaId": 13016,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Intense",
+    "baseName": "Dior Homme 2011",
+    "brandFa": "دیور",
+    "nameFa": "Dior Homme Intense 2011",
+    "concentrationFa": "انتنس",
+    "familyFa": "Woody Floral Musk",
+    "genderFa": "مردانه",
+    "perfumerFa": "François Demachy",
+    "topNotesFa": [
+      "اسطوخودوس"
+    ],
+    "middleNotesFa": [
+      "زنبق",
+      "Ambrette (Musk Mallow)",
+      "گلابی"
+    ],
+    "baseNotesFa": [
+      "Virginia Cedar",
+      "وتیور"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "زمستان",
+      "تابستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
   }
 ]
