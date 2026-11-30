@@ -222183,5 +222183,435 @@
     ],
     "timeOfDay": "day",
     "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Matiere-Premiere/Radical-Rose-Extrait-96552.html",
+    "extractedAt": "2026-11-30T04:06:12.911Z",
+    "name": "Radical Rose Extrait",
+    "brand": "Matière Première",
+    "family": "Oriental Floral",
+    "gender": "women and men. This is a new fragrance. <b>Radical Rose Extrait</b> was launched in 2024. The nose behind this fragrance is Aurélien Guichard. The fragrance features May Rose, Patchouli, Saffron, Pepper, Immortelle and Spanish Labdanum",
+    "year": 2024,
+    "perfumer": "Aurélien Guichard",
+    "description": "Radical Rose Extrait is transformed by Immortelle Absolute from Croatia, a guest ingredient known for its pronounced character that blends salt and flower. This addition deepens the rose note, adding a darker, more mineral aspect to the fragrance, making it robust and unique.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.96552.jpg",
+    "rating": 4.47,
+    "ratingVotes": 694,
+    "accords": [
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 100
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 70
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 57
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 40
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 33
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 28
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 25
+      },
+      {
+        "nameEn": "metallic",
+        "nameFa": "فلزی",
+        "percent": 25
+      }
+    ],
+    "fragranticaId": 96552,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Extrait",
+    "baseName": "Radical Rose",
+    "brandFa": "Matière Première",
+    "nameFa": "Radical Rose Extrait",
+    "concentrationFa": "اکستره",
+    "familyFa": "Oriental Floral",
+    "genderFa": "women and men. This is a new fragrance. <b>Radical Rose Extrait</b> was launched in 2024. The nose behind this fragrance is Aurélien Guichard. The fragrance features May Rose, Patchouli, Saffron, Pepper, Immortelle and Spanish Labdanum",
+    "perfumerFa": "Aurélien Guichard",
+    "descriptionFa": "عصاره گل رز رادیکال با عصاره خالص گل همیشه بهار از کرواسی، یک ماده افزودنی مهم که به خاطر ویژگی بارز خود که ترکیبی از رایحه نمک و گل است شناخته می‌شود، تغییر می‌یابد. این افزودنی رایحه گل رز را عمیق‌تر می‌کند و جنبه‌ای تیره‌تر و معدنی‌تر به عطر می‌بخشد و آن را قوی و منحصر‌به‌فرد می‌کند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Marrakech-Imperial/Royal-Sultana-134040.html",
+    "extractedAt": "2026-11-30T04:06:19.576Z",
+    "name": "Royal Sultana",
+    "brand": "Marrakech Imperial",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Christian Carbonnel",
+    "topNotes": [
+      "Apple",
+      "Lime",
+      "Mango",
+      "Pink Pepper",
+      "Orange"
+    ],
+    "middleNotes": [
+      "Chocolate",
+      "Cedarwood",
+      "Jasmine",
+      "Violet",
+      "Ginger"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Oakmoss",
+      "Caramel",
+      "Amber"
+    ],
+    "description": "Royal Sultana is an extrait de parfum by Marrakech Imperial. Described by the brand as a fruity, gourmand, woody oriental composition, it opens with lime, apple, mango, pink pepper, and orange, leading into a heart of ginger, jasmine, violet, cedarwood, and chocolate. The base combines caramel, tonka bean, amber, and oakmoss for a warm, sweet, and woody trail. The brand links the fragrance to the image of an oasis in the Drâa Valley after a crossing of the desert dunes.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.134040.jpg",
+    "rating": 4.57,
+    "ratingVotes": 30,
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 94
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 90
+      },
+      {
+        "nameEn": "tropical",
+        "nameFa": "استوایی",
+        "percent": 52
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 49
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 43
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 42
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 38
+      }
+    ],
+    "fragranticaId": 134040,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Royal Sultana",
+    "brandFa": "Marrakech Imperial",
+    "nameFa": "Royal Sultana",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Christian Carbonnel",
+    "topNotesFa": [
+      "سیب",
+      "لیمو سبز",
+      "مانگو",
+      "فلفل صورتی",
+      "پرتقال"
+    ],
+    "middleNotesFa": [
+      "شکلات",
+      "چوب سرو",
+      "یاسمن",
+      "بنفشه",
+      "زنجبیل"
+    ],
+    "baseNotesFa": [
+      "لوبیا تونکا",
+      "خزه بلوط",
+      "کارامل",
+      "کهربا"
+    ],
+    "descriptionFa": "Royal Sultana یک عصاره عطر از برند Marrakech Imperial است. این عطر که توسط برند به عنوان ترکیبی میوه‌ای، خوراکی، چوبی و شرقی توصیف شده است، با رایحه‌های لیمو، سیب، انبه، فلفل صورتی و پرتقال آغاز می‌شود و به رایحه‌های میانی زنجبیل، یاس، بنفشه، چوب سدر و شکلات می‌رسد. رایحه پایه ترکیبی از کارامل، دانه‌ تونکا، عنبر و خزه بلوط است که اثری گرم، شیرین و چوبی از خود به جا می‌گذارد. این برند رایحه را به تصویر یک واحه در دره درعه پس از یک سفر طولانی در صحرا مرتبط می‌کند.",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Calvin-Klein/Eternity-Flame-For-Women-52855.html",
+    "extractedAt": "2026-11-30T04:06:24.956Z",
+    "name": "Eternity Flame For Women",
+    "brand": "Calvin Klein",
+    "family": "Oriental Floral",
+    "gender": "women",
+    "year": 2019,
+    "perfumer": "Laurent Le Guernec",
+    "topNotes": [
+      "Mandarin Orange"
+    ],
+    "middleNotes": [
+      "Sweet Pea"
+    ],
+    "baseNotes": [
+      "Labdanum"
+    ],
+    "description": "Eternity Flame For Women is announced as an unexpected mix of bright fruits and delicate flowers contrasted with oriental flavours. The creation is signed by perfumer Laurent Le Guernec.</p> <p>Top notes: mandarin<br /> Heart: sweet pea <br /> Base: labdanum</p> <p>It is available as a 30, 50 and 100ml Eau de Parfum.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.52855.jpg",
+    "rating": 3.73,
+    "ratingVotes": 804,
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 56
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 51
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 49
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 40
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 30
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 20
+      },
+      {
+        "nameEn": "honey",
+        "nameFa": "عسلی",
+        "percent": 11
+      }
+    ],
+    "fragranticaId": 52855,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Eternity Flame For Women",
+    "brandFa": "کلوین کلین",
+    "nameFa": "Eternity Flame For Women",
+    "familyFa": "Oriental Floral",
+    "genderFa": "زنانه",
+    "perfumerFa": "Laurent Le Guernec",
+    "topNotesFa": [
+      "نارنگی"
+    ],
+    "middleNotesFa": [
+      "گیاه نخود فرنگی شیرین"
+    ],
+    "baseNotesFa": [
+      "لابدانوم"
+    ],
+    "descriptionFa": "Eternity Flame For Women به عنوان ترکیبی غیرمنتظره از میوه‌های خوش‌رنگ و گل‌های ظریف در تضاد با رایحه‌های شرقی معرفی شده است. این عطر توسط عطرساز Laurent Le Guernec ساخته شده است.</p> <p>نت‌های اولیه: نارنگی<br /> نت میانی: نخود معطر <br /> نت پایه: لادن</p> <p>این محصول به صورت ادو پرفیوم در اندازه‌های 30، 50 و 100 میلی‌لیتر عرضه می‌شود.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Caesars-World/Caesars-Woman-9086.html",
+    "extractedAt": "2026-11-30T04:06:30.841Z",
+    "name": "Caesars Woman",
+    "brand": "Caesars World",
+    "family": "Floral",
+    "gender": "women",
+    "year": 1988,
+    "perfumer": null,
+    "topNotes": [
+      "African Orange Flower",
+      "Jasmine",
+      "Bergamot",
+      "Rose"
+    ],
+    "middleNotes": [
+      "Tuberose",
+      "Geranium",
+      "Orris Root",
+      "Mimosa",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Patchouli",
+      "Musk"
+    ],
+    "description": "Caesars Woman, launched in 1988, is a floral spicy fragrance that summons all the elegance and luxury of life in the Ancient Rome. </p> <p> Top notes: orange blossom, bergamot, rose and Egyptian jasmine. Heart: tuberose, geranium, lily-of-the-valley, orris root and mimosa. Base: patchouli, sandalwood and musk. </p> <p> It is available as 100 ml EDP.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.9086.jpg",
+    "rating": 3.95,
+    "ratingVotes": 254,
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 57
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 53
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 41
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 37
+      },
+      {
+        "nameEn": "tuberose",
+        "nameFa": "گل شیپوری",
+        "percent": 35
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 34
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 33
+      }
+    ],
+    "fragranticaId": 9086,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Caesars Woman",
+    "brandFa": "Caesars World",
+    "nameFa": "Caesars Woman",
+    "familyFa": "گلی",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "African Orange Flower",
+      "یاسمن",
+      "برگاموت",
+      "گل رز"
+    ],
+    "middleNotesFa": [
+      "گل شیپور",
+      "گل جعفری",
+      "ریشه زنبق",
+      "میموزا",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotesFa": [
+      "چوب صندل",
+      "پچولی",
+      "موش"
+    ],
+    "descriptionFa": "Caesars Woman که در سال 1988 عرضه شد، یک عطر گل‌دار تند است که تمام ظرافت و تجمل زندگی در روم باستان را تداعی می‌کند. </p> <p> نت‌های اولیه: شکوفه پرتقال، ترنج، گل رز و یاس مصری. نت میانی: گل مریم، شمعدانی، گل برف، ریشه زنبق و میموزا. رایحه پایه: نعناع هندی، چوب صندل و مشک. </p> <p> این عطر به صورت EDP در حجم 100 میلی‌لیتر عرضه می‌شود.",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
   }
 ]
