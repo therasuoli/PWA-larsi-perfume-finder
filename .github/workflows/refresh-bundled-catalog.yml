@@ -54,6 +54,14 @@ jobs:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
 
+      - name: Merge Fragrantica data into catalogue (real images, notes, accords, ratings)
+        # Bridges the schema gap: normalises data/fragrantica-extracted.json (camelCase
+        # Fragrantica fields) to the PWA schema, enriches existing owner stubs by brand+name
+        # (preserving their ids so user favourites/wardrobe stay intact), adds genuinely new
+        # perfumes, drops soft-deleted and nameless records, and rebuilds chunked files in
+        # place. Reads only committed JSON — no Supabase secret required.
+        run: node scripts/merge-fragrantica-into-catalog.mjs
+
       - name: Show generated data summary
         run: |
           echo "### Catalogue refresh" >> $GITHUB_STEP_SUMMARY
