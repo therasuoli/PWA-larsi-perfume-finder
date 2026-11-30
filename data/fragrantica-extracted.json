@@ -14032,7 +14032,7 @@
   },
   {
     "fragranticaUrl": "https://www.fragrantica.com/perfume/Giorgio-Armani/Power-Of-You-121870.html",
-    "extractedAt": "2026-11-23T20:43:31.651Z",
+    "extractedAt": "2026-11-30T20:45:00.415Z",
     "name": "Power Of You",
     "brand": "Giorgio Armani",
     "family": "Floral Fruity Gourmand",
@@ -14055,7 +14055,7 @@
     ],
     "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.121870.jpg",
     "rating": 4.15,
-    "ratingVotes": 5781,
+    "ratingVotes": 5903,
     "accords": [
       {
         "nameEn": "tropical",
@@ -14065,7 +14065,7 @@
       {
         "nameEn": "vanilla",
         "nameFa": "وانیلی",
-        "percent": 82
+        "percent": 81
       },
       {
         "nameEn": "sweet",
@@ -14080,7 +14080,7 @@
       {
         "nameEn": "citrus",
         "nameFa": "مرکباتی",
-        "percent": 63
+        "percent": 64
       },
       {
         "nameEn": "fresh",
@@ -14090,7 +14090,7 @@
       {
         "nameEn": "floral",
         "nameFa": "گلی",
-        "percent": 30
+        "percent": 31
       },
       {
         "nameEn": "powdery",
@@ -244386,6 +244386,1205 @@
     "baseNotesFa": [
       "چوب سرو",
       "پچولی"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Stradivarius/Moka-Sun-149102.html",
+    "extractedAt": "2026-11-30T20:44:28.768Z",
+    "name": "Moka Sun",
+    "brand": "Stradivarius",
+    "family": null,
+    "gender": "women and men. This is a new fragrance. <b>Moka Sun</b> was launched in 2026. The fragrance features Floral Notes and Vanilla",
+    "year": 2026,
+    "perfumer": "the brazilian perfume writer specialist Daniel Barros",
+    "description": "Moka Sun by Stradivarius is a body mist featuring floral notes and vanilla.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149102.jpg",
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 30
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 20
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 15
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 10
+      }
+    ],
+    "fragranticaId": 149102,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Moka Sun",
+    "brandFa": "Stradivarius",
+    "nameFa": "Moka Sun",
+    "genderFa": "women and men. This is a new fragrance. <b>Moka Sun</b> was launched in 2026. The fragrance features Floral Notes and Vanilla",
+    "perfumerFa": "the brazilian perfume writer specialist Daniel Barros",
+    "descriptionFa": "Moka Sun از Stradivarius یک اسپری بدن با رایحه‌های گل و وانیل است.",
+    "seasons": [
+      "spring",
+      "winter",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Fugazzi/Raspberry-Ketone-Santal-146368.html",
+    "extractedAt": "2026-11-30T20:44:33.543Z",
+    "name": "Raspberry Ketone Santal",
+    "brand": "Fugazzi",
+    "family": "Oriental Spicy",
+    "gender": "women and men. This is a new fragrance. <b>Raspberry Ketone Santal</b> was launched in 2026. The fragrance features Sandalwood, Saffron, Raspberry, Pink Pepper, Cinnamon, Jasmine, Tobacco and Rum",
+    "year": 2026,
+    "description": "Raspberry Ketone Santal by Fugazzi is a fragrance launched in 2026, featuring pink pepper, cinnamon, saffron, raspberry, rum, jasmine, tobacco and sandalwood.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.146368.jpg",
+    "rating": 4.14,
+    "ratingVotes": 29,
+    "accords": [
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 68
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 61
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 54
+      },
+      {
+        "nameEn": "tobacco",
+        "nameFa": "تنباکویی",
+        "percent": 44
+      },
+      {
+        "nameEn": "cinnamon",
+        "nameFa": "دارچینی",
+        "percent": 34
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 32
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 29
+      }
+    ],
+    "fragranticaId": 146368,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Raspberry Ketone Santal",
+    "brandFa": "Fugazzi",
+    "nameFa": "Raspberry Ketone Santal",
+    "familyFa": "شرقی ادویه‌ای",
+    "genderFa": "women and men. This is a new fragrance. <b>Raspberry Ketone Santal</b> was launched in 2026. The fragrance features Sandalwood, Saffron, Raspberry, Pink Pepper, Cinnamon, Jasmine, Tobacco and Rum",
+    "descriptionFa": "Raspberry Ketone Santal از برند Fugazzi عطری است که در سال 2026 عرضه شد و دارای رایحه‌های فلفل صورتی، دارچین، زعفران، تمشک، عرق نیشکر، یاس، تنباکو و چوب صندل است.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Afnan/Tribute-Blue-71174.html",
+    "extractedAt": "2026-11-30T20:44:39.407Z",
+    "name": "Tribute Blue",
+    "brand": "Afnan",
+    "family": "Oriental Fougere",
+    "gender": "women and men",
+    "year": 2016,
+    "perfumer": "Imran Fazlani",
+    "topNotes": [
+      "Nutmeg",
+      "Pimento Seeds",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Amber",
+      "Cashmere Wood"
+    ],
+    "baseNotes": [
+      "Incense",
+      "White Wood",
+      "Musk",
+      "Vetiver"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.71174.jpg",
+    "rating": 4.19,
+    "ratingVotes": 402,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 95
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 63
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 56
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 56
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 40
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 35
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 34
+      }
+    ],
+    "fragranticaId": 71174,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Tribute Blue",
+    "brandFa": "افنان",
+    "nameFa": "Tribute Blue",
+    "familyFa": "شرقی فرگر",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Imran Fazlani",
+    "topNotesFa": [
+      "جوز هندی",
+      "Pimento Seeds",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "کهربا",
+      "Cashmere Wood"
+    ],
+    "baseNotesFa": [
+      "عود بخور",
+      "White Wood",
+      "موش",
+      "وتیور"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/AXE/Phoenix-29938.html",
+    "extractedAt": "2026-11-30T20:44:43.814Z",
+    "name": "Phoenix",
+    "brand": "AXE",
+    "family": "Oriental Fougere",
+    "gender": "men",
+    "year": 2000,
+    "perfumer": "Ann Gottlieb",
+    "topNotes": [
+      "Lavender",
+      "Geranium",
+      "Citruses"
+    ],
+    "middleNotes": [
+      "Soil Tincture",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Leather"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.29938.jpg",
+    "rating": 3.57,
+    "ratingVotes": 168,
+    "accords": [
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 86
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 78
+      },
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 77
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 73
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 70
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 44
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 38
+      }
+    ],
+    "fragranticaId": 29938,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Phoenix",
+    "brandFa": "AXE",
+    "nameFa": "Phoenix",
+    "familyFa": "شرقی فرگر",
+    "genderFa": "مردانه",
+    "perfumerFa": "Ann Gottlieb",
+    "topNotesFa": [
+      "اسطوخودوس",
+      "گل جعفری",
+      "مرکبات"
+    ],
+    "middleNotesFa": [
+      "Soil Tincture",
+      "بنفشه"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "چرم"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "زمستان",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Granado/Amazonico-114258.html",
+    "extractedAt": "2026-11-30T20:44:47.372Z",
+    "name": "Amazônico",
+    "brand": "Granado",
+    "family": "Floral Woody Musk",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": "Ilias Ermenidis",
+    "topNotes": [
+      "Raspberry",
+      "Orange",
+      "Olibanum"
+    ],
+    "middleNotes": [
+      "Mate",
+      "Cocoa",
+      "Ylang Ylang"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Patchouli",
+      "Sandalwood"
+    ],
+    "description": "<strong>Amazônico Granado</strong> is inspired by the mysteries and contrasts of the Amazon rainforest. The fragrance balances woody, green, and earthy elements, blending warm and humid nuances. Its composition features woody notes enveloped by tonka bean and cocoa, while patchouli evokes the sensation of dew on moist earth. The perfume is noted for its equilibrium between freshness, creaminess, and intensity.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.114258.jpg",
+    "rating": 4.18,
+    "ratingVotes": 670,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 74
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 73
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 54
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 53
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 49
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 48
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 46
+      }
+    ],
+    "fragranticaId": 114258,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Amazônico",
+    "brandFa": "Granado",
+    "nameFa": "Amazônico",
+    "familyFa": "Floral Woody Musk",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Ilias Ermenidis",
+    "topNotesFa": [
+      "تمشک",
+      "پرتقال",
+      "کندر"
+    ],
+    "middleNotesFa": [
+      "گل ماته",
+      "کاکائو",
+      "Ylang Ylang"
+    ],
+    "baseNotesFa": [
+      "لوبیا تونکا",
+      "پچولی",
+      "چوب صندل"
+    ],
+    "descriptionFa": "<strong>Amazônico Granado</strong> از رمز و رازها و تضادهای جنگل‌های بارانی آمازون الهام گرفته شده است. این عطر تعادلی بین عناصر چوبی، سبز و خاکی ایجاد می‌کند و ظرافت‌های گرم و مرطوب را با هم ترکیب می‌کند. ترکیب آن شامل رایحه‌های چوبی است که در هاله‌ای از دانه‌های تونکا و کاکائو قرار دارند، در حالی که نعناع هندی حس شبنم روی خاک مرطوب را تداعی می‌کند. این عطر به دلیل تعادل بین طراوت، لطافت و شدت شناخته می‌شود.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Noyz/Only-Human-115414.html",
+    "extractedAt": "2026-11-30T20:44:53.909Z",
+    "name": "Only Human",
+    "brand": "Noyz",
+    "family": "Floral Woody Musk",
+    "gender": "women and men. This is a new fragrance. <b>Only Human</b> was launched in 2025. The fragrance features Vanilla, Ambroxan, Cedar, Pink Pepper, Bamboo, Water Lily and Bergamot",
+    "year": 2025,
+    "description": "Only Human by NOYZ is a vanilla-centered release from 2025. It blends bright bergamot and pink pepper with a fresh, watery heart of bamboo and water lily, anchored by cedar and ambroxan for a clean, woody-amber base. The brand presents the scent with a theme of embracing human imperfections and individuality, positioning it as a close-to-skin interpretation of vanilla.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.115414.jpg",
+    "rating": 4.22,
+    "ratingVotes": 575,
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 94
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 91
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 70
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 47
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 44
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 32
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 18
+      }
+    ],
+    "fragranticaId": 115414,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Only Human",
+    "brandFa": "Noyz",
+    "nameFa": "Only Human",
+    "familyFa": "Floral Woody Musk",
+    "genderFa": "women and men. This is a new fragrance. <b>Only Human</b> was launched in 2025. The fragrance features Vanilla, Ambroxan, Cedar, Pink Pepper, Bamboo, Water Lily and Bergamot",
+    "descriptionFa": "Only Human از برند NOYZ یک عطر با محوریت وانیل است که در سال 2025 عرضه شده است. این عطر ترکیبی از رایحه درخشان ترنج و فلفل صورتی با رایحه میانی تازه و آبی بامبو و نیلوفر آبی است که با رایحه پایه سدر و آمبروکسان برای ایجاد یک رایحه پایه تمیز، چوبی-کهربایی تثبیت می‌شود. این برند عطر را با موضوع پذیرش نقص‌ها و فردیت انسان ارائه می‌دهد و آن را به‌عنوان تفسیری نزدیک به پوست از رایحه وانیل معرفی می‌کند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Athena-Club/Golden-Vanilla-126622.html",
+    "extractedAt": "2026-11-30T20:45:03.638Z",
+    "name": "Golden Vanilla",
+    "brand": "Athena Club",
+    "family": null,
+    "gender": "women and men. The fragrance features Vanilla, Cashmere Musk, Cream, Sandalwood and Tonka Bean",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.126622.jpg",
+    "rating": 4.32,
+    "ratingVotes": 183,
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 58
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 52
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 49
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 24
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 17
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 14
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 12
+      }
+    ],
+    "fragranticaId": 126622,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Golden Vanilla",
+    "brandFa": "Athena Club",
+    "nameFa": "Golden Vanilla",
+    "genderFa": "women and men. The fragrance features Vanilla, Cashmere Musk, Cream, Sandalwood and Tonka Bean",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Armaf/Odyssey-Diam-148037.html",
+    "extractedAt": "2026-11-30T20:45:07.505Z",
+    "name": "Odyssey Diam",
+    "brand": "Armaf",
+    "family": "Oriental Woody",
+    "gender": "men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Mineral notes",
+      "Grapefruit",
+      "Salt",
+      "Green Notes"
+    ],
+    "middleNotes": [
+      "Mint",
+      "Lavender",
+      "Coconut",
+      "Cypress"
+    ],
+    "baseNotes": [
+      "Vanilla Caviar",
+      "Cedar",
+      "Patchouli",
+      "Benzoin",
+      "Moss"
+    ],
+    "description": "A fragrance defined by the intrigue of the unknown, where sharp intensity meets the magnetic pull of the midnight hour. DIAM draws inspiration from the enigmatic character of midnight, translated into the deep, onyx-black finish of its flacon. Dark, commanding and instinctively magnetic, it reflects a masculine presence that carries an unmistakable sense of authority without ever demanding attention.<br /> Unapologetic in character and assured in its expression, DIAM is made for those who command attention through an undeniable, magnetic presence. The night is young, and anything is possible.<br /> </p> <p><strong>Top Notes:</strong> Grapefruit, Green Notes, Salt, Mineral Notes</p> <p><strong>Middle Notes:</strong> Mint, Lavender, Cypress, Coconut</p> <p><strong>Base Notes:</strong> Patchouli, Vanilla Caviar, Benzoin, Cedar, Moss",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.148037.jpg",
+    "rating": 3.2,
+    "ratingVotes": 5,
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 68
+      },
+      {
+        "nameEn": "mineral",
+        "nameFa": "معدنی",
+        "percent": 35
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 31
+      },
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 23
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 23
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 22
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 18
+      }
+    ],
+    "fragranticaId": 148037,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Odyssey Diam",
+    "brandFa": "Armaf",
+    "nameFa": "Odyssey Diam",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه",
+    "topNotesFa": [
+      "Mineral notes",
+      "گریپ‌فروت",
+      "نمک",
+      "نت‌های سبز"
+    ],
+    "middleNotesFa": [
+      "نعناع",
+      "اسطوخودوس",
+      "نارگیل",
+      "سرو کوهی"
+    ],
+    "baseNotesFa": [
+      "Vanilla Caviar",
+      "سرو",
+      "پچولی",
+      "بنزوئین",
+      "خزه"
+    ],
+    "descriptionFa": "عطری که با جذابیت ناشناخته‌ها تعریف می‌شود، جایی که شدت تند با جاذبه مغناطیسی نیمه‌شب پیوند می‌خورد. DIAM از ویژگی اسرارآمیز نیمه‌شب الهام می‌گیرد که در پوشش مشکی عمیق و اونیکس‌مانند شیشه‌اش تجلی یافته است. این عطر که تاریک، نافذ و ذاتاً جذاب است، بیانگر حضور مردانه‌ای است که حس بی‌چون‌وچرای اقتدار را با خود دارد، بدون اینکه هرگز توجه را به خود جلب کند.<br /> با شخصیتی بی‌پروا و مطمئن در",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Mango/Verbena-de-Porto-Vecchio-134242.html",
+    "extractedAt": "2026-11-30T20:45:14.219Z",
+    "name": "Verbena de Porto Vecchio",
+    "brand": "Mango",
+    "family": "Floral Woody Musk",
+    "gender": "women. Top notes are Bergamot, Mandarin and Pear; middle notes are Orange Blossom, Jasmine, Neroli and Cedar; base notes are Tonka Bean, Vanilla and Musk",
+    "topNotes": [
+      "Bergamot",
+      "Mandarin",
+      "Pear"
+    ],
+    "middleNotes": [
+      "Orange Blossom",
+      "Jasmine",
+      "Neroli",
+      "Cedar"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Vanilla",
+      "Musk"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.134242.jpg",
+    "rating": 4.18,
+    "ratingVotes": 11,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 83
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 57
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 53
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 37
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 37
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 33
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 32
+      }
+    ],
+    "fragranticaId": 134242,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Verbena de Porto Vecchio",
+    "brandFa": "Mango",
+    "nameFa": "Verbena de Porto Vecchio",
+    "familyFa": "Floral Woody Musk",
+    "genderFa": "women. Top notes are Bergamot, Mandarin and Pear; middle notes are Orange Blossom, Jasmine, Neroli and Cedar; base notes are Tonka Bean, Vanilla and Musk",
+    "topNotesFa": [
+      "برگاموت",
+      "Mandarin",
+      "گلابی"
+    ],
+    "middleNotesFa": [
+      "گل پرتقال",
+      "یاسمن",
+      "نرولی",
+      "سرو"
+    ],
+    "baseNotesFa": [
+      "لوبیا تونکا",
+      "وانیل",
+      "موش"
+    ],
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Salvatore-Ferragamo/Hollywood-145793.html",
+    "extractedAt": "2026-11-30T20:45:18.613Z",
+    "name": "Hollywood",
+    "brand": "Salvatore Ferragamo",
+    "family": "Aromatic Fruity",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Fig Leaf",
+      "Bergamot",
+      "Blood Orange",
+      "Grapefruit"
+    ],
+    "middleNotes": [
+      "Orange Blossom",
+      "Rosemary",
+      "Fig"
+    ],
+    "baseNotes": [
+      "Immortelle",
+      "Amber",
+      "Red Fruits",
+      "Musk"
+    ],
+    "description": "A collection of fragrances rooted in the timeless heritage and living spirit of Florence, <em>Firenze Collezione</em> translates the brand’s most defining values: glamour, passion, creativity, family. Each scented story reflects a distinct facet of the brand's identity, bridging the founder's visionary spirit with a contemporary aesthetic. </p> <p><strong>Hollywood</strong> is a dazzling tribute to Ferragamo's cinematic heritage – vibrant, magnetic, and alive with modern glamour. An effervescent scent echoing the brilliance of iconic moments in the spotlight, weaving together sun-drenched Bergamot, the green plushness of Fig, and the spicy warmth of Everlasting Flower.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.145793.jpg",
+    "rating": 3.75,
+    "ratingVotes": 4,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 94
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 67
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 59
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 57
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 55
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 50
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 49
+      }
+    ],
+    "fragranticaId": 145793,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Hollywood",
+    "brandFa": "سالواتوره فراگامو",
+    "nameFa": "Hollywood",
+    "familyFa": "Aromatic Fruity",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "Fig Leaf",
+      "برگاموت",
+      "پرتقال خونی",
+      "گریپ‌فروت"
+    ],
+    "middleNotesFa": [
+      "گل پرتقال",
+      "رزماری",
+      "انجیر"
+    ],
+    "baseNotesFa": [
+      "Immortelle",
+      "کهربا",
+      "Red Fruits",
+      "موش"
+    ],
+    "descriptionFa": "<em>Firenze Collezione</em>، مجموعه‌ای از عطرها که ریشه در میراث جاودانه و روح زنده فلورانس دارد، مظهر بارزترین ارزش‌های برند است: جذابیت، شور، خلاقیت، خانواده. هر داستان معطر، جنبه متمایزی از هویت برند را منعکس می‌کند و روح رویایی بنیانگذار را با زیبایی‌شناسی معاصر پیوند می‌دهد. </p> <p><strong>هالیوود</strong> ادای احترامی خیره‌کننده به میراث سینمایی فرگامو است - پر جنب‌و‌جوش، جذاب",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Fugazzi/Orange-Blossom-Absolute-Musk-146372.html",
+    "extractedAt": "2026-11-30T20:45:23.958Z",
+    "name": "Orange Blossom Absolute Musk",
+    "brand": "Fugazzi",
+    "family": "Floral",
+    "gender": "women and men. This is a new fragrance. <b>Orange Blossom Absolute Musk</b> was launched in 2026. The fragrance features Orange Blossom, Neroli, White Tea, White Musk, White Amber, Mandarin Orange, Bergamot, Patchouli and Tonka Bean",
+    "year": 2026,
+    "description": "Orange Blossom Absolute Musk by Fugazzi is a unisex floral fragrance announced for 2026 as part of Archives, a collection of six previously unreleased formulas. Its composition combines mandarin orange, bergamot, orange blossom, neroli, white tea, white amber, patchouli, tonka bean and white musk.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.146372.jpg",
+    "rating": 4.21,
+    "ratingVotes": 28,
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 96
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 30
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 29
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 26
+      },
+      {
+        "nameEn": "soapy",
+        "nameFa": "صابونی",
+        "percent": 24
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 23
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 22
+      }
+    ],
+    "fragranticaId": 146372,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Absolu",
+    "baseName": "Orange Blossom te Musk",
+    "brandFa": "Fugazzi",
+    "nameFa": "Orange Blossom Absolute Musk",
+    "concentrationFa": "ابسولو",
+    "familyFa": "گلی",
+    "genderFa": "women and men. This is a new fragrance. <b>Orange Blossom Absolute Musk</b> was launched in 2026. The fragrance features Orange Blossom, Neroli, White Tea, White Musk, White Amber, Mandarin Orange, Bergamot, Patchouli and Tonka Bean",
+    "descriptionFa": "Orange Blossom Absolute Musk از برند Fugazzi یک عطر گل‌فام یونیسکس است که برای سال 2026 به عنوان بخشی از مجموعه Archives، شامل شش فرمول قبلاً منتشرنشده، معرفی شده است. ترکیبات آن شامل نارنگی، ترنج، شکوفه پرتقال، نرولی، چای سفید، عنبر سفید، نعناع هندی، دانه‌ی تونکا و مشک سفید است.",
+    "seasons": [
+      "summer",
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Narcotica/Happy-Dust-88451.html",
+    "extractedAt": "2026-11-30T20:45:29.400Z",
+    "name": "Happy Dust",
+    "brand": "Narcotica",
+    "family": "Oriental Vanilla",
+    "gender": "women and men",
+    "year": 2023,
+    "perfumer": "Claude Dir",
+    "topNotes": [
+      "Bourbon Vanilla",
+      "Mango",
+      "Coconut Water",
+      "Mate"
+    ],
+    "middleNotes": [
+      "Vanilla",
+      "Brown sugar",
+      "Matcha Tea",
+      "Amber",
+      "Star Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Tonka",
+      "White Musk",
+      "Sandalwood",
+      "Peru Balsam"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88451.jpg",
+    "rating": 4.35,
+    "ratingVotes": 1083,
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 90
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 70
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 46
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 33
+      },
+      {
+        "nameEn": "tropical",
+        "nameFa": "استوایی",
+        "percent": 31
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 28
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 27
+      }
+    ],
+    "fragranticaId": 88451,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Happy Dust",
+    "brandFa": "Narcotica",
+    "nameFa": "Happy Dust",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Claude Dir",
+    "topNotesFa": [
+      "وانیل بوربن",
+      "مانگو",
+      "Coconut Water",
+      "گل ماته"
+    ],
+    "middleNotesFa": [
+      "وانیل",
+      "Brown sugar",
+      "Matcha Tea",
+      "کهربا",
+      "Star Jasmine"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "Tonka",
+      "موش سفید",
+      "چوب صندل",
+      "بلسام پرو"
     ],
     "seasons": [
       "winter",
