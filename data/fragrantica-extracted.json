@@ -222613,5 +222613,1556 @@
     ],
     "timeOfDay": "night",
     "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Nous-Tous/Fumee-Polonaise-149014.html",
+    "extractedAt": "2026-11-30T05:08:34.103Z",
+    "name": "Fumée Polonaise",
+    "brand": "Nous Tous",
+    "family": "Oriental Spicy",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Mateusz Załęski",
+    "topNotes": [
+      "Wheat",
+      "Davana",
+      "Fruity Notes"
+    ],
+    "middleNotes": [
+      "Rose",
+      "Cinnamon",
+      "Liquor"
+    ],
+    "baseNotes": [
+      "Tobacco",
+      "Cedarwood",
+      "Amber",
+      "Saffron"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149014.jpg",
+    "accords": [
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 97
+      },
+      {
+        "nameEn": "tobacco",
+        "nameFa": "تنباکویی",
+        "percent": 79
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 79
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 61
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 61
+      },
+      {
+        "nameEn": "cinnamon",
+        "nameFa": "دارچینی",
+        "percent": 61
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 61
+      }
+    ],
+    "fragranticaId": 149014,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Fumée Polonaise",
+    "brandFa": "Nous Tous",
+    "nameFa": "Fumée Polonaise",
+    "familyFa": "شرقی ادویه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Mateusz Załęski",
+    "topNotesFa": [
+      "Wheat",
+      "Davana",
+      "Fruity Notes"
+    ],
+    "middleNotesFa": [
+      "گل رز",
+      "دارچین",
+      "مشروب"
+    ],
+    "baseNotesFa": [
+      "تنباکو",
+      "چوب سرو",
+      "کهربا",
+      "زعفران"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Nikos/Sculpture-Homme-925.html",
+    "extractedAt": "2026-11-30T05:08:39.499Z",
+    "name": "Sculpture Homme",
+    "brand": "Nikos",
+    "family": "Oriental Fougere",
+    "gender": "men",
+    "year": 1995,
+    "perfumer": "Michel Almairac",
+    "topNotes": [
+      "Orange Blossom",
+      "Lemon",
+      "Bergamot",
+      "Mandarin Orange"
+    ],
+    "middleNotes": [
+      "Jasmine",
+      "Lily-of-the-Valley",
+      "Geranium",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Benzoin",
+      "Amber",
+      "Cedar"
+    ],
+    "description": "After Sculpture for women, Nikos launched Sculpture pour Homme, a fragrance for men. The perfume is quite unusual, just like the version for women, and it is really difficult to sort it into one category. The fragrance is very sensual, with a scent of light, moderate sweetness, fresh opening and an aromatic heart. The top notes contain bergamot, lemon, mandarin and orange blossom. The heart encompasses cedar, balmy notes of Tonka bean, ambergris and benzoin. Its bottle is shaped like a sail, in accordance with the designer’s idea. The fragrance is aimed at reminding you of Mediterranean wind and a slow seaside walk and was created in 1995.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.925.jpg",
+    "rating": 4.06,
+    "ratingVotes": 4537,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 81
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 57
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 38
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 30
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 28
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 25
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 21
+      }
+    ],
+    "fragranticaId": 925,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Sculpture Homme",
+    "brandFa": "Nikos",
+    "nameFa": "Sculpture Homme",
+    "familyFa": "شرقی فرگر",
+    "genderFa": "مردانه",
+    "perfumerFa": "Michel Almairac",
+    "topNotesFa": [
+      "گل پرتقال",
+      "لیمو",
+      "برگاموت",
+      "نارنگی"
+    ],
+    "middleNotesFa": [
+      "یاسمن",
+      "Lily-of-the-Valley",
+      "گل جعفری",
+      "گل رز"
+    ],
+    "baseNotesFa": [
+      "لوبیا تونکا",
+      "بنزوئین",
+      "کهربا",
+      "سرو"
+    ],
+    "descriptionFa": "پس از Sculpture برای خانم‌ها، نیکوس Sculpture pour Homme، عطری برای آقایان را عرضه کرد. این عطر درست مانند نسخه زنانه آن کاملاً غیرمعمول است و طبقه‌بندی آن در یک دسته واقعاً دشوار است. این عطر بسیار حسی است و دارای رایحه‌ای سبک، شیرینی ملایم، نت ابتدایی تازه و نت میانی معطر است. نت‌های اولیه شامل ترنج، لیمو، نارنگی و شکوفه پرتقال هستند. نت‌های میانی شامل سدر، نت‌های معطر دانه‌ی تونکا و عنبر است.",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Aromatix-X-French-Avenue/Carnal-Desire-99331.html",
+    "extractedAt": "2026-11-30T05:08:45.247Z",
+    "name": "Carnal Desire",
+    "brand": "Aromatix X French Avenue",
+    "family": "Leather",
+    "gender": "women and men",
+    "year": 2024,
+    "perfumer": null,
+    "topNotes": [
+      "Raspberry",
+      "Cinnamon",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Cotton Candy",
+      "Rose",
+      "Orris"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Oud",
+      "Patchouli",
+      "Cedar",
+      "Vanilla"
+    ],
+    "description": "Carnal Desire (Aromatix) unveils its charm with enchanting top notes of cinnamon, raspberry, and bergamot. These lively and fresh aromas set the stage for a truly mesmerizing experience. As the fragrance unfolds, the heart notes of cotton candy, orris, and rose weave a sweet and floral tapestry that enchants with every breath. Finally, the scent deepens with a rich base of leather, vanilla, oud, patchouli, and cedar, leaving a lasting impression of warmth and mystery.</p> <p>Designed by the prestigious French Avenue, this fragrance epitomizes the art of perfumery with its unique blend of ingredients and refined composition. Carnal Desire (Aromatix) is a testament to timeless elegance, making it a perfect choice for anyone seeking a scent that is both bold and versatile.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.99331.jpg",
+    "rating": 4.04,
+    "ratingVotes": 655,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 82
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 77
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 67
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 43
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 41
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 38
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 34
+      }
+    ],
+    "fragranticaId": 99331,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Carnal Desire",
+    "brandFa": "Aromatix X French Avenue",
+    "nameFa": "Carnal Desire",
+    "familyFa": "چرمی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "تمشک",
+      "دارچین",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "پشمک",
+      "گل رز",
+      "ریشه زنبق"
+    ],
+    "baseNotesFa": [
+      "چرم",
+      "عود",
+      "پچولی",
+      "سرو",
+      "وانیل"
+    ],
+    "descriptionFa": "Carnal Desire (Aromatix) جذابیت خود را با نت‌های ابتدایی دل‌فریب دارچین، تمشک و ترنج آشکار می‌کند. این رایحه‌های پرنشاط و تازه، زمینه را برای تجربه‌ای واقعاً مسحورکننده فراهم می‌کنند. همانطور که رایحه باز می‌شود، نت‌های میانی پشمک، زنبق و رز، تابلویی شیرین و گل‌دار را می‌آفرینند که با هر نفس، فریبنده است. در نهایت، رایحه با نت‌های پایه‌ای غنی از چرم، وانیل، عود، نعناع هندی و سرو عمیق‌تر می‌شود و اثری ماندگار بر جای می‌گذارد.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Loree-Rodkin/Gothic-III-18333.html",
+    "extractedAt": "2026-11-30T05:08:50.182Z",
+    "name": "Gothic III",
+    "brand": "Loree Rodkin",
+    "family": "Floral",
+    "gender": "women and men. <b>Gothic III</b> was launched in 2013. The fragrance features White Flowers, Amber, Moss, Musk and Grass",
+    "year": 2013,
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.18333.jpg",
+    "rating": 3.81,
+    "ratingVotes": 43,
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 64
+      },
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 64
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 64
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 45
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 42
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 41
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 35
+      }
+    ],
+    "fragranticaId": 18333,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Gothic III",
+    "brandFa": "Loree Rodkin",
+    "nameFa": "Gothic III",
+    "familyFa": "گلی",
+    "genderFa": "women and men. <b>Gothic III</b> was launched in 2013. The fragrance features White Flowers, Amber, Moss, Musk and Grass",
+    "seasons": [
+      "autumn",
+      "spring",
+      "winter",
+      "summer"
+    ],
+    "primarySeason": "autumn",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "پاییز",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "پاییز",
+      "بهار",
+      "زمستان",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/DedCool/Mochi-Milk-104275.html",
+    "extractedAt": "2026-11-30T05:08:54.237Z",
+    "name": "Mochi Milk",
+    "brand": "DedCool",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Marshmallow",
+      "Peach",
+      "Incense"
+    ],
+    "middleNotes": [
+      "Vanilla Bean",
+      "Milk",
+      "Rice",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Australian Sandalwood",
+      "Amber"
+    ],
+    "description": "DedCool's Mochi Milk Eau de Parfum is a genderless, vegan fragrance offering a gourmand interpretation of the brand's signature skin scents. The composition blends sweet rice milk and marshmallow with peach nectar, jasmine petals, and vanilla bean, balanced by deeper base notes of Australian sandalwood, amber, and white musk. Designed to interact with individual body chemistry, it creates a personalized scent experience while maintaining compatibility for layering with other fragrances.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.104275.jpg",
+    "rating": 4.31,
+    "ratingVotes": 1810,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 91
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 60
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 54
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 39
+      },
+      {
+        "nameEn": "savory",
+        "nameFa": "خوشمزه",
+        "percent": 30
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 29
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 28
+      }
+    ],
+    "fragranticaId": 104275,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Mochi Milk",
+    "brandFa": "DedCool",
+    "nameFa": "Mochi Milk",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "مارشمالو",
+      "هلو",
+      "عود بخور"
+    ],
+    "middleNotesFa": [
+      "Vanilla Bean",
+      "شیر",
+      "Rice",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "موش سفید",
+      "Australian Sandalwood",
+      "کهربا"
+    ],
+    "descriptionFa": "ادو پرفیوم Mochi Milk از DedCool یک عطر بدون جنسیت و وگان است که تفسیر گورماندی از رایحه‌های مخصوص پوست این برند ارائه می‌دهد. این ترکیب، شیر برنج شیرین و مارشمالو را با شهد هلو، گلبرگ‌های یاسمن و دانه‌های وانیل ترکیب می‌کند که با نت‌های پایه‌ای عمیق‌تر چوب صندل استرالیایی، عنبر و مشک سفید متعادل می‌شود. این عطر که برای تعامل با شیمی بدن هر فرد طراحی شده است، در عین حفظ سازگاری، یک تجربه رایحه شخصی ایجاد می‌کند.",
+    "seasons": [
+      "autumn",
+      "winter",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "autumn",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "پاییز",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "پاییز",
+      "زمستان",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/House-of-Brandt/London-Fog-101100.html",
+    "extractedAt": "2026-11-30T05:09:02.127Z",
+    "name": "London Fog",
+    "brand": "House of Brandt",
+    "family": "Oriental Vanilla",
+    "gender": "women and men",
+    "year": 2024,
+    "perfumer": "Jean-Charles Mignon",
+    "topNotes": [
+      "Bergamot",
+      "Earl Grey Tea",
+      "Smoke"
+    ],
+    "middleNotes": [
+      "Milk",
+      "Lavender",
+      "Honey"
+    ],
+    "baseNotes": [
+      "Vanilla Absolute",
+      "Sandalwood",
+      "White Musk",
+      "Ambergris"
+    ],
+    "description": "The House of Brandt introduces London Fog - an ode to cherished rituals and moments of calm, quiet luxury.</p> <p>Imagine a cup of freshly brewed Earl Grey tea, bright with bergamot yet deep and ever so slightly smoky. Silky steamed milk frothed with rich decadent vanilla bean and a hint of lavender sweetened with whipped honey - enjoyed at a cozy cafe on a quiet London street as the remaining morning fog mingles with a gentle rain.</p> <p>Let London Fog be your invitation to pause and indulge in the serenity of a moment of warmth and quiet luxury.</p> <p>This fragrance name has been discontinued and is now known as \"Porcelain Fog.\"",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101100.jpg",
+    "rating": 3.84,
+    "ratingVotes": 553,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 73
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 68
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 66
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 63
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 55
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 53
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 51
+      }
+    ],
+    "fragranticaId": 101100,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "London Fog",
+    "brandFa": "House of Brandt",
+    "nameFa": "London Fog",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Jean-Charles Mignon",
+    "topNotesFa": [
+      "برگاموت",
+      "Earl Grey Tea",
+      "دود"
+    ],
+    "middleNotesFa": [
+      "شیر",
+      "اسطوخودوس",
+      "عسل"
+    ],
+    "baseNotesFa": [
+      "Vanilla Absolute",
+      "چوب صندل",
+      "موش سفید",
+      "کهربا خاکستری"
+    ],
+    "descriptionFa": "خانه برانت London Fog را معرفی می‌کند - سرودی برای آیین‌های دوست‌داشتنی و لحظات آرامش و تجمل بی‌صدا.</p> <p>یک فنجان چای ارل گری تازه دم را تصور کنید، پر از عطر برگاموت اما عمیق و کمی دودی. شیر بخارپز ابریشمی که با دانه وانیل غنی و لذیذ و کمی اسطوخودوس طعم‌دار شده و با عسل زده‌شده شیرین شده است - در یک کافه دنج در خیابانی آرام در لندن، در حالی که مه باقی‌مانده صبح با باران ملایمی در هم می‌آمیزد، نوشیده می‌شود.</p> <p>اجازه دهید Lo",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Sorce/A-Dream-of-Stars-147425.html",
+    "extractedAt": "2026-11-30T05:09:08.669Z",
+    "name": "A Dream of Stars",
+    "brand": "Sorce",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women and men. This is a new fragrance. <b>A Dream of Stars</b> was launched in 2026. The nose behind this fragrance is Caitlin Hayes. The fragrance features Suede, Almond, Tuberose, Cookie, Maraschino Cherry, Mysore Sandalwood, Cardamom and Musk",
+    "year": 2026,
+    "perfumer": "Caitlin Hayes",
+    "description": "A Dream of Stars by Sorce is a unisex extrait de parfum launched in 2026 and inspired by a winter dreamscape. Cardamom and tuberose are blended with almond cookie, maraschino cherry and suede before settling into Mysore sandalwood and milky musk.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.147425.jpg",
+    "rating": 2.09,
+    "ratingVotes": 11,
+    "accords": [
+      {
+        "nameEn": "almond",
+        "nameFa": "بادامی",
+        "percent": 100
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 93
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 93
+      },
+      {
+        "nameEn": "tuberose",
+        "nameFa": "گل شیپوری",
+        "percent": 67
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 67
+      },
+      {
+        "nameEn": "nutty",
+        "nameFa": "آجیلی",
+        "percent": 60
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 60
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 53
+      }
+    ],
+    "fragranticaId": 147425,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "A Dream of Stars",
+    "brandFa": "Sorce",
+    "nameFa": "A Dream of Stars",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "women and men. This is a new fragrance. <b>A Dream of Stars</b> was launched in 2026. The nose behind this fragrance is Caitlin Hayes. The fragrance features Suede, Almond, Tuberose, Cookie, Maraschino Cherry, Mysore Sandalwood, Cardamom and Musk",
+    "perfumerFa": "Caitlin Hayes",
+    "descriptionFa": "A Dream of Stars از برند Sorce یک عطر یونیسکس با غلظت عصاره است که در سال 2026 عرضه شده و از یک منظره رویایی زمستانی الهام گرفته است. هل و مریم هندی با رایحه بیسکویت بادامی، گیلاس ماراسکینو و جیر ترکیب می‌شوند و سپس به رایحه چوب صندل میسور و مشک شیری می‌رسند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Intelligent/Helio-146230.html",
+    "extractedAt": "2026-11-30T05:09:14.257Z",
+    "name": "Helio",
+    "brand": "Intelligent",
+    "family": "Woody Aromatic",
+    "gender": "men",
+    "year": 2026,
+    "perfumer": "Camille Chemardin",
+    "topNotes": [
+      "Bergamot",
+      "Aldehydes",
+      "Pineapple",
+      "elemi",
+      "Ginger"
+    ],
+    "middleNotes": [
+      "Passionfruit",
+      "Mango",
+      "Lavender",
+      "Solar Notes",
+      "Clary Sage",
+      "White Flowers"
+    ],
+    "baseNotes": [
+      "Haitian Vetiver",
+      "Oakmoss",
+      "White Musk",
+      "Cedarwood"
+    ],
+    "description": "<em>\"Helio redefines tropical fragrance – bright and vivid, yet grounded by depth and masculine structure. With an elemental identity derived from Helios, god of the sun, Helio embodies radiance, brilliance, and controlled intensity.\"</em>, press release.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.146230.jpg",
+    "rating": 5,
+    "ratingVotes": 5,
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "tropical",
+        "nameFa": "استوایی",
+        "percent": 98
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 84
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 66
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 61
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 60
+      },
+      {
+        "nameEn": "aldehydic",
+        "nameFa": "آلدهیدی",
+        "percent": 50
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 46
+      }
+    ],
+    "fragranticaId": 146230,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Helio",
+    "brandFa": "Intelligent",
+    "nameFa": "Helio",
+    "familyFa": "چوبی معطر",
+    "genderFa": "مردانه",
+    "perfumerFa": "Camille Chemardin",
+    "topNotesFa": [
+      "برگاموت",
+      "آلدهیدها",
+      "آناناس",
+      "elemi",
+      "زنجبیل"
+    ],
+    "middleNotesFa": [
+      "Passionfruit",
+      "مانگو",
+      "اسطوخودوس",
+      "Solar Notes",
+      "مریم‌گلی",
+      "گل‌های سفید"
+    ],
+    "baseNotesFa": [
+      "Haitian Vetiver",
+      "خزه بلوط",
+      "موش سفید",
+      "چوب سرو"
+    ],
+    "descriptionFa": "<em>«Helio تعریف جدیدی از عطر گرمسیری ارائه می‌دهد - روشن و پرنشاط، اما در عین حال با عمق و ساختار مردانه. Helio با هویت عنصری برگرفته از هلیوس، خدای خورشید، تجسم درخشش، شکوه و شدت کنترل‌شده است.</em> »، بیانیه مطبوعاتی.",
+    "seasons": [
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Atelier-des-Ors/Bois-Sikar-49526.html",
+    "extractedAt": "2026-11-30T05:09:19.508Z",
+    "name": "Bois Sikar",
+    "brand": "Atelier des Ors",
+    "family": "Woody Spicy",
+    "gender": "women and men",
+    "year": 2018,
+    "perfumer": "Marie Salamagne",
+    "topNotes": [
+      "Precious Woods",
+      "Nutmeg"
+    ],
+    "middleNotes": [
+      "Styrax",
+      "Guaiac Wood",
+      "Cedar Leaves"
+    ],
+    "baseNotes": [
+      "Tobacco Leaf",
+      "Java vetiver oil"
+    ],
+    "description": "\"A beguiling smoky tobacco scent with robust woody tonalities swirling against the heady vapours.</p> <p>The unique, smoky, peaty character of Islay’s single malt whisky is simultaneously conjured to create the essence of Bois Sikar. These addictive facets entwine with cedar leaf creating an intensely intoxicating fragrance.\" - a note from the brand.\" - a note from the brand.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.49526.jpg",
+    "rating": 3.53,
+    "ratingVotes": 556,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "tobacco",
+        "nameFa": "تنباکویی",
+        "percent": 43
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 42
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 22
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 19
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 17
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 17
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 13
+      }
+    ],
+    "fragranticaId": 49526,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Bois Sikar",
+    "brandFa": "Atelier des Ors",
+    "nameFa": "Bois Sikar",
+    "familyFa": "چوبی ادویه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Marie Salamagne",
+    "topNotesFa": [
+      "Precious Woods",
+      "جوز هندی"
+    ],
+    "middleNotesFa": [
+      "استیراکس",
+      "چوب گوئیک",
+      "Cedar Leaves"
+    ],
+    "baseNotesFa": [
+      "برگ تنباکو",
+      "Java vetiver oil"
+    ],
+    "descriptionFa": "«رایحه‌ای فریبنده از تنباکوی دودی با تونالیته‌های چوبی قوی که در برابر بخارهای مست‌کننده می‌چرخد.</p> <p>ویژگی منحصربه‌فرد، دودی و توربی ویسکی تک‌مالت جزیرهٔ آیلای به طور همزمان تداعی می‌شود تا عصارهٔ Bois Sikar را خلق کند. این جنبه‌های اعتیادآور با برگ درخت سرو آمیخته می‌شوند و رایحه‌ای شدیداً مست‌کننده ایجاد می‌کنند.» - یادداشتی از برند.» - یادداشتی از برند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Victoria-s-Secret/Tease-Strawberry-Bisou-139154.html",
+    "extractedAt": "2026-11-30T05:09:24.672Z",
+    "name": "Tease Strawberry Bisou",
+    "brand": "Victoria's Secret",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Strawberry"
+    ],
+    "middleNotes": [
+      "Vanilla Orchid"
+    ],
+    "baseNotes": [
+      "Marshmallow"
+    ],
+    "description": "Tease Strawberry Bisou by Victoria's Secret is a fruity gourmand fragrance for women, released in 2026 as part of the Tease line. It opens with strawberry, moves into a soft vanilla orchid heart, and finishes with marshmallow, creating a sweet, playful composition with creamy floral nuances.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.139154.jpg",
+    "rating": 4.38,
+    "ratingVotes": 138,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 69
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 33
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 18
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 5
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 3
+      }
+    ],
+    "fragranticaId": 139154,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Tease Strawberry Bisou",
+    "brandFa": "Victoria's Secret",
+    "nameFa": "Tease Strawberry Bisou",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "توت‌فرنگی"
+    ],
+    "middleNotesFa": [
+      "Vanilla Orchid"
+    ],
+    "baseNotesFa": [
+      "مارشمالو"
+    ],
+    "descriptionFa": "Tease Strawberry Bisou از برند Victoria's Secret یک عطر میوه‌ای گورماند برای خانم‌ها است که در سال 2026 به‌عنوان بخشی از مجموعه Tease عرضه شد. این عطر با رایحه توت‌فرنگی آغاز می‌شود، به قلب ملایم ارکیده وانیلی می‌رسد و با رایحه مارشمالو به پایان می‌رسد و ترکیبی شیرین و شاداب با ظرافت‌های گل‌دار خامه مانند ایجاد می‌کند.",
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Sisley/Soir-de-Lune-605.html",
+    "extractedAt": "2026-11-30T05:09:30.893Z",
+    "name": "Soir de Lune",
+    "brand": "Sisley",
+    "family": "Chypre Floral",
+    "gender": "women",
+    "year": 2006,
+    "perfumer": "Dominique Ropion",
+    "topNotes": [
+      "Coriander",
+      "Pepper Oil",
+      "Nutmeg",
+      "Bergamot",
+      "Lemon",
+      "Mandarin Orange"
+    ],
+    "middleNotes": [
+      "May Rose",
+      "Mimosa",
+      "Iris",
+      "Jasmine",
+      "Lily-of-the-Valley",
+      "Peach"
+    ],
+    "baseNotes": [
+      "Honey",
+      "Oakmoss",
+      "Patchouli",
+      "Musk",
+      "Sandalwood"
+    ],
+    "description": "Soir de Lune is a pefume for those who are chosen; it’s elegant, intense, a modern fruity-chypre. The moon illuminates the sky, the night is mysterious and magnetic. Dominique Ropion used a sharp chypre essence for its main composition; a voloptous floral heart made of rose, mimosa, jasmine and lily-of-the-valley, while the trail is a more intense and richer thanks to the sweet and darker base. At its heart, a cool freshness of iris is opposed to a honey-sweet mimosa note. Main notes are: lemon, bergamot, orange, mandarine, coriander, nutmeg, pimento as top notes; the heart note is composed of May rose absolute, mimosa absolute, jasmine, lily-of-the-valley, peach and the base note includes moss, musk, patchouli, honey, sandalwood. A bottle both rounded and facetted, and topped with a metal cap designed by Polish sculptor Bronislaw Krzysztof. Soir de Lune is available in 30ml, 50ml and 100ml Eau de Parfum bottles. It was created in 2006.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.605.jpg",
+    "rating": 3.99,
+    "ratingVotes": 6034,
+    "accords": [
+      {
+        "nameEn": "honey",
+        "nameFa": "عسلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 93
+      },
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 92
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 87
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 80
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 75
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 72
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 68
+      }
+    ],
+    "fragranticaId": 605,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Soir de Lune",
+    "brandFa": "Sisley",
+    "nameFa": "Soir de Lune",
+    "familyFa": "شیپر گلی",
+    "genderFa": "زنانه",
+    "perfumerFa": "Dominique Ropion",
+    "topNotesFa": [
+      "گشنیز",
+      "Pepper Oil",
+      "جوز هندی",
+      "برگاموت",
+      "لیمو",
+      "نارنگی"
+    ],
+    "middleNotesFa": [
+      "گل رز میانی",
+      "میموزا",
+      "زنبق",
+      "یاسمن",
+      "Lily-of-the-Valley",
+      "هلو"
+    ],
+    "baseNotesFa": [
+      "عسل",
+      "خزه بلوط",
+      "پچولی",
+      "موش",
+      "چوب صندل"
+    ],
+    "descriptionFa": "Soir de Lune عطری است برای افراد برگزیده؛ عطری ظریف، قوی و مدرن با رایحه میوه‌ای-شیپری. ماه آسمان را روشن می‌کند، شب اسرارآمیز و جذاب است. دومینیک روپیون از یک عصاره چیپر تند برای ترکیب اصلی آن استفاده کرد؛ یک رایحه میانی گل‌فام دل‌انگیز متشکل از گل رز، میموزا، یاسمن و گل‌سوسن دره، در حالی که رایحه پایانی آن به لطف نت پایه شیرین و تیره، شدیدتر و غنی‌تر است. در قلب آن، طراوت خنک زنبق در مقابل",
+    "seasons": [
+      "autumn",
+      "winter",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "autumn",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "پاییز",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "پاییز",
+      "زمستان",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Gulf-Orchid/Angel-Musk-103522.html",
+    "extractedAt": "2026-11-30T05:09:36.680Z",
+    "name": "Angel Musk",
+    "brand": "Gulf Orchid",
+    "family": "Oriental Floral",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Spicy Notes",
+      "Dried Fruits",
+      "Davana"
+    ],
+    "middleNotes": [
+      "Rose",
+      "Gourmand Accord",
+      "Sandalwood"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Vanilla",
+      "Tonka"
+    ],
+    "description": "Angel Musk by Gulf Orchid is a fragrance that speaks in warmth and whispers. Creamy vanilla and smooth musk create a delicate, lingering trail, while tonka and sandalwood add depth, wrapping the scent in quiet sophistication. A touch of dry fruits brings a subtle sweetness, making it effortlessly elegant.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.103522.jpg",
+    "rating": 3.7,
+    "ratingVotes": 152,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 99
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 99
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 91
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 91
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 69
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 65
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 43
+      }
+    ],
+    "fragranticaId": 103522,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Angel Musk",
+    "brandFa": "Gulf Orchid",
+    "nameFa": "Angel Musk",
+    "familyFa": "Oriental Floral",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "Spicy Notes",
+      "Dried Fruits",
+      "Davana"
+    ],
+    "middleNotesFa": [
+      "گل رز",
+      "Gourmand Accord",
+      "چوب صندل"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "وانیل",
+      "Tonka"
+    ],
+    "descriptionFa": "Angel Musk از برند Gulf Orchid عطری است که با گرما و زمزمه صحبت می‌کند. وانیل خامه ای و مشک ملایم، رایحه‌ای ظریف و ماندگار ایجاد می‌کنند، در حالی که دانه‌های تونکا و چوب صندل عمق بیشتری به عطر می‌بخشند و آن را در هاله‌ای از ظرافت آرام می‌پیچند. وجود اندکی میوه‌های خشک، شیرینی ملایمی به عطر می‌بخشد و آن را به شکلی بی‌تکلف و ظریف، شیک می‌کند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Ard-Al-Zaafaran/Shafaq-84308.html",
+    "extractedAt": "2026-11-30T05:09:42.749Z",
+    "name": "Shafaq",
+    "brand": "Ard Al Zaafaran",
+    "family": "Floral Fruity",
+    "gender": "women and men",
+    "year": 2022,
+    "perfumer": null,
+    "topNotes": [
+      "Almond",
+      "Tangerine"
+    ],
+    "middleNotes": [
+      "Coconut",
+      "Orchid"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Heliotrope",
+      "Cedarwood"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.84308.jpg",
+    "rating": 4.42,
+    "ratingVotes": 223,
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 65
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 58
+      },
+      {
+        "nameEn": "almond",
+        "nameFa": "بادامی",
+        "percent": 53
+      },
+      {
+        "nameEn": "coconut",
+        "nameFa": "نارگیلی",
+        "percent": 46
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 39
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 32
+      },
+      {
+        "nameEn": "nutty",
+        "nameFa": "آجیلی",
+        "percent": 31
+      }
+    ],
+    "fragranticaId": 84308,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Shafaq",
+    "brandFa": "Ard Al Zaafaran",
+    "nameFa": "Shafaq",
+    "familyFa": "گلی میوه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "بادام",
+      "تانجرین"
+    ],
+    "middleNotesFa": [
+      "نارگیل",
+      "Orchid"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "گل هلیوتروپ",
+      "چوب سرو"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Trussardi/Trussardi-Uomo-1039.html",
+    "extractedAt": "2026-11-30T05:09:47.205Z",
+    "name": "Trussardi Uomo",
+    "brand": "Trussardi",
+    "family": "Leather",
+    "gender": "men",
+    "year": 1983,
+    "perfumer": "Beatrice Piquet",
+    "topNotes": [
+      "Aldehydes",
+      "Lavender",
+      "Bergamot",
+      "Basil",
+      "Juniper Berries",
+      "Caraway",
+      "Marjoram"
+    ],
+    "middleNotes": [
+      "Honey",
+      "Carnation",
+      "Vetiver",
+      "Rose",
+      "Cedar",
+      "Cinnamon",
+      "Orris Root"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Oakmoss",
+      "Patchouli",
+      "Musk",
+      "Labdanum",
+      "Tonka Bean"
+    ],
+    "description": "This is a real Italian, masculine fragrance that continuous the tradition of Trussardi, who are known for their leather products. The composition of this perfume is delightful and of high quality, just like Trussardi leather belt or portmone. Aromatic, masculine notes of lavender, basil and spruce are in the top, and they lead to the heart of the fragrance which is more spicy that floral: note of rose is followed by bay leaf, cinnamon and carnation. The sharp masculine base is made of patchouli, labdanum, Tonka bean and, of course, leather. The perfume was created by Beatrice Piquet in 1983, and the bottle was designed by Nicola Trussardi.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.1039.jpg",
+    "rating": 4.13,
+    "ratingVotes": 826,
+    "accords": [
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 86
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 80
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 64
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 61
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 50
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 48
+      },
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 44
+      }
+    ],
+    "fragranticaId": 1039,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Trussardi Uomo",
+    "brandFa": "Trussardi",
+    "nameFa": "Trussardi Uomo",
+    "familyFa": "چرمی",
+    "genderFa": "مردانه",
+    "perfumerFa": "Beatrice Piquet",
+    "topNotesFa": [
+      "آلدهیدها",
+      "اسطوخودوس",
+      "برگاموت",
+      "ریحان",
+      "زغالک عرعر",
+      "زیره کوهی",
+      "Marjoram"
+    ],
+    "middleNotesFa": [
+      "عسل",
+      "میخک",
+      "وتیور",
+      "گل رز",
+      "سرو",
+      "دارچین",
+      "ریشه زنبق"
+    ],
+    "baseNotesFa": [
+      "چرم",
+      "خزه بلوط",
+      "پچولی",
+      "موش",
+      "لابدانوم",
+      "لوبیا تونکا"
+    ],
+    "descriptionFa": "این یک عطر کاملاً ایتالیایی و مردانه است که سنت Trussardi را ادامه می‌دهد؛ برندی که به خاطر محصولات چرمی‌اش شناخته می‌شود. ترکیب این عطر دلپذیر و با کیفیت بالا است، دقیقاً مانند کمربند چرمی یا کیف پول Trussardi. نت‌های معطر و مردانه اسطوخودوس، ریحان و صنوبر در نت‌های اولیه قرار دارند و به نت‌های میانی عطر می‌رسند که بیشتر تند هستند تا گل‌دار: پس از نت گل رز، نت‌های برگ بو، دارچین و میخک قرار دارند.",
+    "seasons": [
+      "autumn",
+      "winter",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "autumn",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "پاییز",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "پاییز",
+      "زمستان",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
   }
 ]
