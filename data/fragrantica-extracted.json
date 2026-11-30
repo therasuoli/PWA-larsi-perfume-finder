@@ -239319,5 +239319,2604 @@
     ],
     "timeOfDay": "night",
     "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/HSI/Dumangan-149087.html",
+    "extractedAt": "2026-11-30T18:55:46.545Z",
+    "name": "Dumangan",
+    "brand": "HSI",
+    "family": "Woody Aromatic",
+    "gender": "men",
+    "year": 2026,
+    "perfumer": "Gib Osbert",
+    "topNotes": [
+      "Bergamot",
+      "Apple",
+      "Ginger"
+    ],
+    "middleNotes": [
+      "Juniper Berries",
+      "Clary Sage",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Cedar",
+      "Vetiver",
+      "Guaiac Wood"
+    ],
+    "description": "Dumangan is a fresh and aromatic men’s fragrance that combines crisp apple, bergamot, and ginger. Juniper and clary sage bring a herbal freshness, while rose adds a subtle floral layer. Tonka bean, cedar, vetiver, and guaiac wood create a smooth woody base with gentle warmth. It has a clean, energetic scent suited for everyday wear.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149087.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 65
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 38
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 32
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 30
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 29
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 24
+      }
+    ],
+    "fragranticaId": 149087,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Dumangan",
+    "brandFa": "HSI",
+    "nameFa": "Dumangan",
+    "familyFa": "چوبی معطر",
+    "genderFa": "مردانه",
+    "perfumerFa": "Gib Osbert",
+    "topNotesFa": [
+      "برگاموت",
+      "سیب",
+      "زنجبیل"
+    ],
+    "middleNotesFa": [
+      "زغالک عرعر",
+      "مریم‌گلی",
+      "گل رز"
+    ],
+    "baseNotesFa": [
+      "لوبیا تونکا",
+      "سرو",
+      "وتیور",
+      "چوب گوئیک"
+    ],
+    "descriptionFa": "Dumangan is a fresh and aromatic men’s fragrance that combines crisp apple, bergamot, and ginger. Juniper and clary sage bring a herbal freshness, while rose adds a subtle floral layer. Tonka bean, cedar, vetiver, and guaiac wood create a smooth woody base with gentle warmth. It has a clean, energetic scent suited for everyday wear.",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/HSI/Mapulon-149086.html",
+    "extractedAt": "2026-11-30T18:55:52.303Z",
+    "name": "Mapulon",
+    "brand": "HSI",
+    "family": "Floral Woody Musk",
+    "gender": "men",
+    "year": 2026,
+    "perfumer": "Gib Osbert",
+    "topNotes": [
+      "Neroli",
+      "Cardamom",
+      "Pink Pepper"
+    ],
+    "middleNotes": [
+      "Iris",
+      "Ginger",
+      "Heliotrope",
+      "Orris Root"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Cedar",
+      "Ambroxan",
+      "Patchouli"
+    ],
+    "description": "Mapulon is a clean and powdery men’s fragrance with a smooth floral and woody character. Neroli, cardamom, and pink pepper give it a fresh opening with a mild spicy touch. Iris, ginger, heliotrope, and orris root create a soft, powdery heart. Sandalwood, cedar, ambroxan, and patchouli bring a warm woody finish, giving the fragrance a neat and polished feel.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149086.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 89
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 66
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 63
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 40
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 33
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 33
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 33
+      }
+    ],
+    "fragranticaId": 149086,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Mapulon",
+    "brandFa": "HSI",
+    "nameFa": "Mapulon",
+    "familyFa": "Floral Woody Musk",
+    "genderFa": "مردانه",
+    "perfumerFa": "Gib Osbert",
+    "topNotesFa": [
+      "نرولی",
+      "هل",
+      "فلفل صورتی"
+    ],
+    "middleNotesFa": [
+      "زنبق",
+      "زنجبیل",
+      "گل هلیوتروپ",
+      "ریشه زنبق"
+    ],
+    "baseNotesFa": [
+      "چوب صندل",
+      "سرو",
+      "آمبروکسان",
+      "پچولی"
+    ],
+    "descriptionFa": "Mapulon is a clean and powdery men’s fragrance with a smooth floral and woody character. Neroli, cardamom, and pink pepper give it a fresh opening with a mild spicy touch. Iris, ginger, heliotrope, and orris root create a soft, powdery heart. Sandalwood, cedar, ambroxan, and patchouli bring a warm woody finish, giving the fragrance a neat and polished feel.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/HSI/Kaptan-149085.html",
+    "extractedAt": "2026-11-30T18:55:56.206Z",
+    "name": "Kaptan",
+    "brand": "HSI",
+    "family": "Oriental Spicy",
+    "gender": "men",
+    "year": 2025,
+    "perfumer": "Gib Osbert",
+    "topNotes": [
+      "Cardamom",
+      "Mandarin Orange",
+      "Calabrian bergamot"
+    ],
+    "middleNotes": [
+      "Lavender",
+      "Honey",
+      "Cedar"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Tobacco",
+      "Benzoin",
+      "Patchouli"
+    ],
+    "description": "Kaptan is a warm and spicy men’s fragrance with a mix of fresh citrus and rich sweetness. Cardamom, mandarin orange, and bergamot create an energetic opening. Lavender, honey, and cedar give the heart an aromatic and slightly sweet character. Tobacco, tonka bean, benzoin, and patchouli add warmth and depth, creating a bold and masculine finish.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149085.jpg",
+    "accords": [
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 91
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 77
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 73
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 70
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 68
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 48
+      },
+      {
+        "nameEn": "tobacco",
+        "nameFa": "تنباکویی",
+        "percent": 45
+      }
+    ],
+    "fragranticaId": 149085,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Kaptan",
+    "brandFa": "HSI",
+    "nameFa": "Kaptan",
+    "familyFa": "شرقی ادویه‌ای",
+    "genderFa": "مردانه",
+    "perfumerFa": "Gib Osbert",
+    "topNotesFa": [
+      "هل",
+      "نارنگی",
+      "Calabrian bergamot"
+    ],
+    "middleNotesFa": [
+      "اسطوخودوس",
+      "عسل",
+      "سرو"
+    ],
+    "baseNotesFa": [
+      "لوبیا تونکا",
+      "تنباکو",
+      "بنزوئین",
+      "پچولی"
+    ],
+    "descriptionFa": "Kaptan is a warm and spicy men’s fragrance with a mix of fresh citrus and rich sweetness. Cardamom, mandarin orange, and bergamot create an energetic opening. Lavender, honey, and cedar give the heart an aromatic and slightly sweet character. Tobacco, tonka bean, benzoin, and patchouli add warmth and depth, creating a bold and masculine finish.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/HSI/Dumakulem-149084.html",
+    "extractedAt": "2026-11-30T18:56:00.252Z",
+    "name": "Dumakulem",
+    "brand": "HSI",
+    "family": "Woody Floral Musk",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Gib Osbert",
+    "topNotes": [
+      "Pear",
+      "Bergamot",
+      "Mandarin Orange"
+    ],
+    "middleNotes": [
+      "Mandarin Orange Blossom",
+      "Timbersilk™"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Ambrofix™",
+      "Cedar",
+      "Clearwood"
+    ],
+    "description": "Dumakulem has a crisp and refreshing scent that starts with juicy pear, bergamot, and mandarin orange. Mandarin orange blossom adds a light floral touch, while timbersilk introduces a soft woody feel. Musk, ambrofix, cedar, and clearwood create a clean and smooth finish. Its fresh character makes it easy to wear in different settings.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149084.jpg",
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 81
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 38
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 37
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 31
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 27
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 27
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 19
+      }
+    ],
+    "fragranticaId": 149084,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Dumakulem",
+    "brandFa": "HSI",
+    "nameFa": "Dumakulem",
+    "familyFa": "Woody Floral Musk",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Gib Osbert",
+    "topNotesFa": [
+      "گلابی",
+      "برگاموت",
+      "نارنگی"
+    ],
+    "middleNotesFa": [
+      "Mandarin Orange Blossom",
+      "Timbersilk™"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "Ambrofix™",
+      "سرو",
+      "Clearwood"
+    ],
+    "descriptionFa": "Dumakulem has a crisp and refreshing scent that starts with juicy pear, bergamot, and mandarin orange. Mandarin orange blossom adds a light floral touch, while timbersilk introduces a soft woody feel. Musk, ambrofix, cedar, and clearwood create a clean and smooth finish. Its fresh character makes it easy to wear in different settings.",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/HSI/Apo-Laki-149083.html",
+    "extractedAt": "2026-11-30T18:56:04.076Z",
+    "name": "Apo Laki",
+    "brand": "HSI",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": "Gib Osbert",
+    "topNotes": [
+      "Mango",
+      "Lemon",
+      "Rhubarb",
+      "Ginger"
+    ],
+    "middleNotes": [
+      "Jasmine",
+      "Heliotrope",
+      "Agarwood (Oud)"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Oakmoss",
+      "Ambergris",
+      "Vanilla"
+    ],
+    "description": "Apo Laki combines ripe mango with fresh lemon, tart rhubarb, and spicy ginger. Jasmine and heliotrope add a gentle floral sweetness, while agarwood brings a darker woody touch. Tonka bean, oakmoss, ambergris, and vanilla complete the scent with a warm and rich finish. It offers a bold mix of tropical fruit, spice, and woods.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149083.jpg",
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 65
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 62
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 62
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 52
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 46
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 46
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 42
+      }
+    ],
+    "fragranticaId": 149083,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Apo Laki",
+    "brandFa": "HSI",
+    "nameFa": "Apo Laki",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Gib Osbert",
+    "topNotesFa": [
+      "مانگو",
+      "لیمو",
+      "Rhubarb",
+      "زنجبیل"
+    ],
+    "middleNotesFa": [
+      "یاسمن",
+      "گل هلیوتروپ",
+      "Agarwood (Oud)"
+    ],
+    "baseNotesFa": [
+      "لوبیا تونکا",
+      "خزه بلوط",
+      "کهربا خاکستری",
+      "وانیل"
+    ],
+    "descriptionFa": "Apo Laki combines ripe mango with fresh lemon, tart rhubarb, and spicy ginger. Jasmine and heliotrope add a gentle floral sweetness, while agarwood brings a darker woody touch. Tonka bean, oakmoss, ambergris, and vanilla complete the scent with a warm and rich finish. It offers a bold mix of tropical fruit, spice, and woods.",
+    "seasons": [
+      "winter",
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "زمستان",
+      "بهار",
+      "تابستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/HSI/Ikapati-149082.html",
+    "extractedAt": "2026-11-30T18:56:08.573Z",
+    "name": "Ikapati",
+    "brand": "HSI",
+    "family": "Woody Floral Musk",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Gib Osbert",
+    "topNotes": [
+      "Aldehydes",
+      "Citruses"
+    ],
+    "middleNotes": [
+      "Hedione",
+      "Ambrette (Musk Mallow)"
+    ],
+    "baseNotes": [
+      "Ambrettolide",
+      "Timbersilk™",
+      "Helvetolide",
+      "Cetalox"
+    ],
+    "description": "Ikapati is a light and airy fragrance with a clean, skin-like scent. Aldehydes and citrus notes introduce a gentle freshness, while hedione and ambrette add a soft floral-musky feel. Ambrettolide, timbersilk, helvetolide, and cetalox create a smooth woody and musky finish that stays subtle and close to the skin.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149082.jpg",
+    "accords": [
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 74
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 74
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 61
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 43
+      },
+      {
+        "nameEn": "aldehydic",
+        "nameFa": "آلدهیدی",
+        "percent": 43
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 35
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 30
+      }
+    ],
+    "fragranticaId": 149082,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Ikapati",
+    "brandFa": "HSI",
+    "nameFa": "Ikapati",
+    "familyFa": "Woody Floral Musk",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Gib Osbert",
+    "topNotesFa": [
+      "آلدهیدها",
+      "مرکبات"
+    ],
+    "middleNotesFa": [
+      "Hedione",
+      "Ambrette (Musk Mallow)"
+    ],
+    "baseNotesFa": [
+      "Ambrettolide",
+      "Timbersilk™",
+      "Helvetolide",
+      "ستالوکس"
+    ],
+    "descriptionFa": "Ikapati is a light and airy fragrance with a clean, skin-like scent. Aldehydes and citrus notes introduce a gentle freshness, while hedione and ambrette add a soft floral-musky feel. Ambrettolide, timbersilk, helvetolide, and cetalox create a smooth woody and musky finish that stays subtle and close to the skin.",
+    "seasons": [
+      "spring",
+      "winter",
+      "summer",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "تابستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/HSI/Mayari-149081.html",
+    "extractedAt": "2026-11-30T18:56:12.345Z",
+    "name": "Mayari",
+    "brand": "HSI",
+    "family": "Oriental Vanilla",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": "Gib Osbert",
+    "topNotes": [
+      "Caramel",
+      "Coconut",
+      "Creamy notes"
+    ],
+    "middleNotes": [
+      "Jasmine",
+      "Honey",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Musk",
+      "Amber"
+    ],
+    "description": "Mayari has a creamy and sweet character built around caramel, coconut, and milky notes. Jasmine, honey, and orange blossom add a delicate floral sweetness. As it settles, vanilla blends with musk and amber, creating a soft and comforting scent with a warm dessert-like feel.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149081.jpg",
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 91
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 59
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 45
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 45
+      },
+      {
+        "nameEn": "honey",
+        "nameFa": "عسلی",
+        "percent": 45
+      },
+      {
+        "nameEn": "coconut",
+        "nameFa": "نارگیلی",
+        "percent": 45
+      },
+      {
+        "nameEn": "caramel",
+        "nameFa": "کاراملی",
+        "percent": 45
+      }
+    ],
+    "fragranticaId": 149081,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Mayari",
+    "brandFa": "HSI",
+    "nameFa": "Mayari",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Gib Osbert",
+    "topNotesFa": [
+      "کارامل",
+      "نارگیل",
+      "Creamy notes"
+    ],
+    "middleNotesFa": [
+      "یاسمن",
+      "عسل",
+      "گل پرتقال"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "موش",
+      "کهربا"
+    ],
+    "descriptionFa": "Mayari has a creamy and sweet character built around caramel, coconut, and milky notes. Jasmine, honey, and orange blossom add a delicate floral sweetness. As it settles, vanilla blends with musk and amber, creating a soft and comforting scent with a warm dessert-like feel.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/HSI/Bathala-149080.html",
+    "extractedAt": "2026-11-30T18:56:16.108Z",
+    "name": "Bathala",
+    "brand": "HSI",
+    "family": "Oriental",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": "Gib Osbert",
+    "topNotes": [
+      "Sicilian Orange",
+      "Bergamot",
+      "Grapefruit"
+    ],
+    "middleNotes": [
+      "Fruity Notes",
+      "Mango",
+      "Passionfruit"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Ambroxan",
+      "Amber"
+    ],
+    "description": "Bathala is a bright tropical fragrance filled with juicy fruits and fresh citrus. Sicilian orange, bergamot, and grapefruit create a lively opening. Mango and passionfruit bring a rich fruity sweetness, followed by musk, ambroxan, and amber for a warm and smooth finish. Its tropical character makes it both playful and refreshing.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149080.jpg",
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 80
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 67
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 67
+      },
+      {
+        "nameEn": "tropical",
+        "nameFa": "استوایی",
+        "percent": 57
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 53
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 33
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 25
+      }
+    ],
+    "fragranticaId": 149080,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Bathala",
+    "brandFa": "HSI",
+    "nameFa": "Bathala",
+    "familyFa": "شرقی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Gib Osbert",
+    "topNotesFa": [
+      "Sicilian Orange",
+      "برگاموت",
+      "گریپ‌فروت"
+    ],
+    "middleNotesFa": [
+      "Fruity Notes",
+      "مانگو",
+      "Passionfruit"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "آمبروکسان",
+      "کهربا"
+    ],
+    "descriptionFa": "Bathala is a bright tropical fragrance filled with juicy fruits and fresh citrus. Sicilian orange, bergamot, and grapefruit create a lively opening. Mango and passionfruit bring a rich fruity sweetness, followed by musk, ambroxan, and amber for a warm and smooth finish. Its tropical character makes it both playful and refreshing.",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Faberlic/Primo-Bacio-Angelo-149079.html",
+    "extractedAt": "2026-11-30T18:56:19.564Z",
+    "name": "Primo Bacio Angelo",
+    "brand": "Faberlic",
+    "family": "Floral Fruity",
+    "gender": "women",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Red Currant",
+      "Pink Freesia",
+      "Mandarin"
+    ],
+    "middleNotes": [
+      "Raspberry",
+      "Blackberry",
+      "Jasmine",
+      "Violet",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Heliotrope",
+      "Whipped Cream",
+      "Musk",
+      "Vanilla"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149079.jpg",
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 77
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 67
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 52
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 46
+      },
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 38
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 32
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 24
+      }
+    ],
+    "fragranticaId": 149079,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Primo Bacio Angelo",
+    "brandFa": "Faberlic",
+    "nameFa": "Primo Bacio Angelo",
+    "familyFa": "گلی میوه‌ای",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "Red Currant",
+      "Pink Freesia",
+      "Mandarin"
+    ],
+    "middleNotesFa": [
+      "تمشک",
+      "توت سیاه",
+      "یاسمن",
+      "بنفشه",
+      "زنبق"
+    ],
+    "baseNotesFa": [
+      "گل هلیوتروپ",
+      "خامه زده",
+      "موش",
+      "وانیل"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/HSI/Aring-Sinukuan-149078.html",
+    "extractedAt": "2026-11-30T18:56:23.011Z",
+    "name": "Aring Sinukuan",
+    "brand": "HSI",
+    "family": "Chypre Fruity",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": "Gib Osbert",
+    "topNotes": [
+      "Pineapple",
+      "Bergamot",
+      "Pink Pepper"
+    ],
+    "middleNotes": [
+      "Orange Blossom",
+      "Hedione",
+      "Jasmine Sambac"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Clearwood",
+      "Oakmoss"
+    ],
+    "description": "Aring Sinukuan brings together the sweetness of pineapple, the freshness of bergamot, and a gentle kick of pink pepper. Orange blossom and jasmine add a soft floral touch, while vetiver, clearwood, and oakmoss give the fragrance a woody and earthy finish. It has a fresh fruity character balanced by smooth woods.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149078.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 95
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 71
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 64
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 62
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 55
+      },
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 48
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 48
+      }
+    ],
+    "fragranticaId": 149078,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Aring Sinukuan",
+    "brandFa": "HSI",
+    "nameFa": "Aring Sinukuan",
+    "familyFa": "شیپر میوه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Gib Osbert",
+    "topNotesFa": [
+      "آناناس",
+      "برگاموت",
+      "فلفل صورتی"
+    ],
+    "middleNotesFa": [
+      "گل پرتقال",
+      "Hedione",
+      "Jasmine Sambac"
+    ],
+    "baseNotesFa": [
+      "وتیور",
+      "Clearwood",
+      "خزه بلوط"
+    ],
+    "descriptionFa": "Aring Sinukuan brings together the sweetness of pineapple, the freshness of bergamot, and a gentle kick of pink pepper. Orange blossom and jasmine add a soft floral touch, while vetiver, clearwood, and oakmoss give the fragrance a woody and earthy finish. It has a fresh fruity character balanced by smooth woods.",
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Faberlic/O-Feerique-Passionelle-149077.html",
+    "extractedAt": "2026-11-30T18:56:27.630Z",
+    "name": "O'Feerique Passionelle",
+    "brand": "Faberlic",
+    "family": null,
+    "gender": "women",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Lemon",
+      "Bergamot",
+      "White Tea"
+    ],
+    "middleNotes": [
+      "Orchid",
+      "Tiare",
+      "Night Blooming Jasmine",
+      "Cardamom",
+      "Marine notes"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Vanilla",
+      "Woodsy Notes"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149077.jpg",
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 67
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 59
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 47
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 45
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 40
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 37
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 33
+      }
+    ],
+    "fragranticaId": 149077,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "O'Feerique Passionelle",
+    "brandFa": "Faberlic",
+    "nameFa": "O'Feerique Passionelle",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "لیمو",
+      "برگاموت",
+      "White Tea"
+    ],
+    "middleNotesFa": [
+      "Orchid",
+      "گل تیاره",
+      "Night Blooming Jasmine",
+      "هل",
+      "Marine notes"
+    ],
+    "baseNotesFa": [
+      "کهربا",
+      "وانیل",
+      "Woodsy Notes"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Faberlic/Mur-Mur-Glamour-149076.html",
+    "extractedAt": "2026-11-30T18:56:31.833Z",
+    "name": "Mur Mur Glamour",
+    "brand": "Faberlic",
+    "family": null,
+    "gender": "women",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Peach",
+      "Mirabelle",
+      "Acai Berry",
+      "Palestinian Sweet Lime"
+    ],
+    "middleNotes": [
+      "Pistachio",
+      "Chocolate",
+      "Peony",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Tonka Bean",
+      "Meringue",
+      "Vanilla",
+      "Cedar"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149076.jpg",
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 82
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 61
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 61
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 61
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 54
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 46
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 36
+      }
+    ],
+    "fragranticaId": 149076,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Mur Mur Glamour",
+    "brandFa": "Faberlic",
+    "nameFa": "Mur Mur Glamour",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "هلو",
+      "آلو زرد",
+      "Acai Berry",
+      "Palestinian Sweet Lime"
+    ],
+    "middleNotesFa": [
+      "پسته",
+      "شکلات",
+      "گل داوودی",
+      "گل رز"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "لوبیا تونکا",
+      "Meringue",
+      "وانیل",
+      "سرو"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "زمستان",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Carolina-Herrera/Bad-Boy-Cobalt-Absolute-121025.html",
+    "extractedAt": "2026-11-30T18:56:36.789Z",
+    "name": "Bad Boy Cobalt Absolute",
+    "brand": "Carolina Herrera",
+    "family": "Oriental Woody",
+    "gender": "men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Blue Lavender",
+      "Blue Sage",
+      "elemi"
+    ],
+    "middleNotes": [
+      "Truffle",
+      "Geranium",
+      "Oud"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Oak",
+      "Vetiver"
+    ],
+    "description": "Bad Boy Cobalt Absolute redefines seduction, unveiling the most intense and captivating expression of Bad Boy to date. This aromatic woody fragrance reveals a richer, more opulent vision of modern masculinity. Cool, vibrant notes of blue lavender and sage ignite the opening with aromatic freshness, seamlessly melting into the earthy allure of white truffle. Warm golden vanilla and refined oakwood add depth and sensuality, leaving behind a smooth, lingering trail of effortless sophistication.</p> <p><strong>The Bottle</strong><br /> Bold and architectural, the iconic lightning-bolt bottle is reimagined in deep cobalt-blue glass, accented with ribbed gold detailing. Striking and magnetic, its powerful geometric form embodies elevated masculine luxury and irresistible allure.</p> <p><strong>Key Ingredients: </strong>Lavender, Vanilla & Oakwood</p> <p><strong>Olfactive family:</strong>AROMATIC Woody Ambery</p> <p><strong>Top Notes:</strong>Elemi, Blue Sage & Blue Lavender</p> <p><strong>Heart Notes: </strong>Mineral Blue Oud, Geranium & White Truffle</p> <p><strong>Base Notes:</strong> Golden Vanilla, Oakwood & Vetiver",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.121025.jpg",
+    "rating": 3.93,
+    "ratingVotes": 444,
+    "accords": [
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 100
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 68
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 65
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 56
+      },
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 48
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 44
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 40
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 22
+      }
+    ],
+    "fragranticaId": 121025,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Absolu",
+    "baseName": "Bad Boy Cobalt te",
+    "brandFa": "کارولینا هررا",
+    "nameFa": "Bad Boy Cobalt Absolute",
+    "concentrationFa": "ابسولو",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه",
+    "topNotesFa": [
+      "Blue Lavender",
+      "Blue Sage",
+      "elemi"
+    ],
+    "middleNotesFa": [
+      "ترافل",
+      "گل جعفری",
+      "عود"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "Oak",
+      "وتیور"
+    ],
+    "descriptionFa": "Bad Boy Cobalt Absolute redefines seduction, unveiling the most intense and captivating expression of Bad Boy to date. This aromatic woody fragrance reveals a richer, more opulent vision of modern masculinity. Cool, vibrant notes of blue lavender and sage ignite the opening with aromatic freshness, seamlessly melting into the earthy allure of white truffle. Warm golden vanilla and refined oakwood add depth and sensuality, leaving behind a smooth, lingering trail of effortless sophistication.</p> <p><strong>The Bottle</strong><br /> Bold and architectural, the iconic lightning-bolt bottle is reimagined in deep cobalt-blue glass, accented with ribbed gold detailing. Striking and magnetic, its powerful geometric form embodies elevated masculine luxury and irresistible allure.</p> <p><strong>Key Ingredients: </strong>Lavender, Vanilla & Oakwood</p> <p><strong>Olfactive family:</strong>AROMATIC Woody Ambery</p> <p><strong>Top Notes:</strong>Elemi, Blue Sage & Blue Lavender</p> <p><strong>Heart Notes: </strong>Mineral Blue Oud, Geranium & White Truffle</p> <p><strong>Base Notes:</strong> Golden Vanilla, Oakwood & Vetiver",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Fragrance-One/Black-Tie-64101.html",
+    "extractedAt": "2026-11-30T18:56:41.951Z",
+    "name": "Black Tie",
+    "brand": "Fragrance One",
+    "family": "Woody Spicy",
+    "gender": "men",
+    "year": 2020,
+    "perfumer": "Alberto Morillas",
+    "topNotes": [
+      "Orange Oil",
+      "Brazilian Mandarin",
+      "Italian Lemon"
+    ],
+    "middleNotes": [
+      "Guaiac Wood"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Vetiver",
+      "Cardamom"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64101.jpg",
+    "rating": 3.38,
+    "ratingVotes": 641,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 95
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 42
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 42
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 34
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 32
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 14
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 12
+      }
+    ],
+    "fragranticaId": 64101,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Black Tie",
+    "brandFa": "Fragrance One",
+    "nameFa": "Black Tie",
+    "familyFa": "چوبی ادویه‌ای",
+    "genderFa": "مردانه",
+    "perfumerFa": "Alberto Morillas",
+    "topNotesFa": [
+      "Orange Oil",
+      "Brazilian Mandarin",
+      "Italian Lemon"
+    ],
+    "middleNotesFa": [
+      "چوب گوئیک"
+    ],
+    "baseNotesFa": [
+      "پچولی",
+      "وتیور",
+      "هل"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Asad-Polar-146528.html",
+    "extractedAt": "2026-11-30T18:56:47.052Z",
+    "name": "Asad Polar",
+    "brand": "Lattafa Perfumes",
+    "family": "Aromatic Fougere",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Paul Guerlain",
+    "topNotes": [
+      "Violet Leaves",
+      "Blackcurrant",
+      "Mandarin",
+      "Nutmeg",
+      "Artemisia"
+    ],
+    "middleNotes": [
+      "Pineapple",
+      "Lavender",
+      "Cashmeran"
+    ],
+    "baseNotes": [
+      "Balsam Fir",
+      "Amber",
+      "Cedarwood"
+    ],
+    "description": "Asad Polar is the new fresh and bold scent, an exploration of masculinity at altitude, controlled, quieter yet adventurous.</p> <p>Top: Blackcurrant, Mandarin, Artemisia, Violet leaves, Nutmeg<br /> Heart: White Lavender, Cashmeran, Frozen Pineapple<br /> Base: Fir Balsam, Dry Amber, Cedarwood",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.146528.jpg",
+    "rating": 4.09,
+    "ratingVotes": 53,
+    "accords": [
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 98
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 96
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 70
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 55
+      },
+      {
+        "nameEn": "ozonic",
+        "nameFa": "اوزونی",
+        "percent": 48
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 46
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 42
+      }
+    ],
+    "fragranticaId": 146528,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Asad Polar",
+    "brandFa": "Lattafa Perfumes",
+    "nameFa": "Asad Polar",
+    "familyFa": "Aromatic Fougere",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Paul Guerlain",
+    "topNotesFa": [
+      "Violet Leaves",
+      "Blackcurrant",
+      "Mandarin",
+      "جوز هندی",
+      "افسنتین"
+    ],
+    "middleNotesFa": [
+      "آناناس",
+      "اسطوخودوس",
+      "کشماران"
+    ],
+    "baseNotesFa": [
+      "نراد بلسام",
+      "کهربا",
+      "چوب سرو"
+    ],
+    "descriptionFa": "Asad Polar is the new fresh and bold scent, an exploration of masculinity at altitude, controlled, quieter yet adventurous.</p> <p>Top: Blackcurrant, Mandarin, Artemisia, Violet leaves, Nutmeg<br /> Heart: White Lavender, Cashmeran, Frozen Pineapple<br /> Base: Fir Balsam, Dry Amber, Cedarwood",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Natura/Una-Senses-52569.html",
+    "extractedAt": "2026-11-30T18:56:51.491Z",
+    "name": "Una Senses",
+    "brand": "Natura",
+    "family": "Floral Woody Musk",
+    "gender": "women",
+    "year": 2018,
+    "perfumer": "Verônica Kato, Yves Cassar and Pascal Gaurin",
+    "topNotes": [
+      "Cassis",
+      "Tangerine"
+    ],
+    "middleNotes": [
+      "Tuberose",
+      "Jasmine",
+      "Floral Notes"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Amber",
+      "Vanilla",
+      "Sandalwood",
+      "Sweet Notes",
+      "Cedar",
+      "Musk",
+      "Patchouli",
+      "Benzoin",
+      "Cashmeran"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.52569.jpg",
+    "rating": 4.43,
+    "ratingVotes": 1064,
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 78
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 77
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 61
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 56
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 54
+      },
+      {
+        "nameEn": "tuberose",
+        "nameFa": "گل شیپوری",
+        "percent": 42
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 40
+      }
+    ],
+    "fragranticaId": 52569,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Una Senses",
+    "brandFa": "Natura",
+    "nameFa": "Una Senses",
+    "familyFa": "Floral Woody Musk",
+    "genderFa": "زنانه",
+    "perfumerFa": "Verônica Kato, Yves Cassar and Pascal Gaurin",
+    "topNotesFa": [
+      "توت سیاه فرانسوی",
+      "تانجرین"
+    ],
+    "middleNotesFa": [
+      "گل شیپور",
+      "یاسمن",
+      "Floral Notes"
+    ],
+    "baseNotesFa": [
+      "لوبیا تونکا",
+      "کهربا",
+      "وانیل",
+      "چوب صندل",
+      "Sweet Notes",
+      "سرو",
+      "موش",
+      "پچولی",
+      "بنزوئین",
+      "کشماران"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Katy-Perry/Royal-Revolution-25864.html",
+    "extractedAt": "2026-11-30T18:56:55.752Z",
+    "name": "Royal Revolution",
+    "brand": "Katy Perry",
+    "family": "Floral Fruity",
+    "gender": "women",
+    "year": 2014,
+    "perfumer": null,
+    "topNotes": [
+      "Pomegranate",
+      "Pink Freesia"
+    ],
+    "middleNotes": [
+      "Orange Blossom",
+      "Sandalwood",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Blackthorn",
+      "Vanilla Orchid",
+      "Leather",
+      "Musk"
+    ],
+    "description": "Katy Perry Royal Revolution is the third fragrance that was created in collaboration with Coty. Royal Revolution arrives on the market in a blue bottle. It is an irresistible floral fragrance inspired by the beauty of blue diamond. </p> <p> The composition is floral and slightly fruity. The top notes include aromas of red pomegranate and pink freesia. Jasmine and orange flower are enriched with sandalwood in the heart, while the base includes unusually mystical notes of blackthorn with addition of vanilla orchid, leather and skin musk. </p> <p> The fragrance is available as 50 and 100 ml Eau de Parfum with an accompanying collection for body care.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.25864.jpg",
+    "rating": 3.88,
+    "ratingVotes": 1437,
+    "accords": [
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 85
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 60
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 58
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 55
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 54
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 36
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 32
+      }
+    ],
+    "fragranticaId": 25864,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Royal Revolution",
+    "brandFa": "Katy Perry",
+    "nameFa": "Royal Revolution",
+    "familyFa": "گلی میوه‌ای",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "Pomegranate",
+      "Pink Freesia"
+    ],
+    "middleNotesFa": [
+      "گل پرتقال",
+      "چوب صندل",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "Blackthorn",
+      "Vanilla Orchid",
+      "چرم",
+      "موش"
+    ],
+    "descriptionFa": "Katy Perry Royal Revolution is the third fragrance that was created in collaboration with Coty. Royal Revolution arrives on the market in a blue bottle. It is an irresistible floral fragrance inspired by the beauty of blue diamond. </p> <p> The composition is floral and slightly fruity. The top notes include aromas of red pomegranate and pink freesia. Jasmine and orange flower are enriched with sandalwood in the heart, while the base includes unusually mystical notes of blackthorn with addition of vanilla orchid, leather and skin musk. </p> <p> The fragrance is available as 50 and 100 ml Eau de Parfum with an accompanying collection for body care.",
+    "seasons": [
+      "spring",
+      "winter",
+      "summer",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "تابستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Granado/Figo-Confit-134054.html",
+    "extractedAt": "2026-11-30T18:57:00.998Z",
+    "name": "Figo Confit",
+    "brand": "Granado",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Nathalie Benareau",
+    "topNotes": [
+      "Fig",
+      "Davana",
+      "Plum"
+    ],
+    "middleNotes": [
+      "Cashmeran",
+      "Lily-of-the-Valley",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Dates",
+      "Cedar",
+      "Labdanum"
+    ],
+    "description": "Figo Confit reveals the fruit at its ripest. An enveloping fragrance that presents a candied green fig: dense, soft, slowly warmed. Under the heat, its exotic sweetness intensifies. Each note evokes the succulence of the fruit!",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.134054.jpg",
+    "rating": 3.44,
+    "ratingVotes": 425,
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 85
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 55
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 21
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 21
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 20
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 17
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 16
+      }
+    ],
+    "fragranticaId": 134054,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Figo Confit",
+    "brandFa": "Granado",
+    "nameFa": "Figo Confit",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Nathalie Benareau",
+    "topNotesFa": [
+      "انجیر",
+      "Davana",
+      "آلو"
+    ],
+    "middleNotesFa": [
+      "کشماران",
+      "Lily-of-the-Valley",
+      "گل رز"
+    ],
+    "baseNotesFa": [
+      "Dates",
+      "سرو",
+      "لابدانوم"
+    ],
+    "descriptionFa": "Figo Confit reveals the fruit at its ripest. An enveloping fragrance that presents a candied green fig: dense, soft, slowly warmed. Under the heat, its exotic sweetness intensifies. Each note evokes the succulence of the fruit!",
+    "seasons": [
+      "spring",
+      "winter",
+      "summer",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "تابستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Sanya/Dilemma-109631.html",
+    "extractedAt": "2026-11-30T18:57:05.001Z",
+    "name": "Dilemma",
+    "brand": "Sanya",
+    "family": "Oriental Floral",
+    "gender": "women and men",
+    "year": 2024,
+    "perfumer": "Rosalie Moulet",
+    "topNotes": [
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Turkish Rose",
+      "Clove",
+      "Cinnamon",
+      "Saffron"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Tobacco",
+      "Patchouli",
+      "Amber",
+      "Honey",
+      "Sandalwood",
+      "Vanilla",
+      "Leather"
+    ],
+    "description": "Dilemma by Sanya is a smoky rose extrait that explores the emotional richness of Istanbul. The fragrance presents a contrast between tradition and modernity, featuring spiced rose, honey, and leather notes.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.109631.jpg",
+    "rating": 3.94,
+    "ratingVotes": 18,
+    "accords": [
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 72
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 67
+      },
+      {
+        "nameEn": "tobacco",
+        "nameFa": "تنباکویی",
+        "percent": 62
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 40
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 37
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 33
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 33
+      }
+    ],
+    "fragranticaId": 109631,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Dilemma",
+    "brandFa": "Sanya",
+    "nameFa": "Dilemma",
+    "familyFa": "Oriental Floral",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Rosalie Moulet",
+    "topNotesFa": [
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "گل رز ترکی",
+      "میخک",
+      "دارچین",
+      "زعفران"
+    ],
+    "baseNotesFa": [
+      "موش سفید",
+      "تنباکو",
+      "پچولی",
+      "کهربا",
+      "عسل",
+      "چوب صندل",
+      "وانیل",
+      "چرم"
+    ],
+    "descriptionFa": "Dilemma by Sanya is a smoky rose extrait that explores the emotional richness of Istanbul. The fragrance presents a contrast between tradition and modernity, featuring spiced rose, honey, and leather notes.",
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "زمستان",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/KST-SCENT/Rice-Cake-104565.html",
+    "extractedAt": "2026-11-30T18:57:09.658Z",
+    "name": "Rice Cake",
+    "brand": "KST SCENT",
+    "family": "Floral Woody Musk",
+    "gender": "women and men",
+    "year": 2024,
+    "perfumer": "James Nguyen",
+    "topNotes": [
+      "Rice",
+      "Fig Leaf",
+      "Steam Accord"
+    ],
+    "middleNotes": [
+      "Rice Cake",
+      "Sesame"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Amber"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.104565.jpg",
+    "rating": 3.77,
+    "ratingVotes": 66,
+    "accords": [
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 100
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 85
+      },
+      {
+        "nameEn": "savory",
+        "nameFa": "خوشمزه",
+        "percent": 83
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 77
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 70
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 69
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 54
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 47
+      }
+    ],
+    "fragranticaId": 104565,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Rice Cake",
+    "brandFa": "KST SCENT",
+    "nameFa": "Rice Cake",
+    "familyFa": "Floral Woody Musk",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "James Nguyen",
+    "topNotesFa": [
+      "Rice",
+      "Fig Leaf",
+      "Steam Accord"
+    ],
+    "middleNotesFa": [
+      "Rice Cake",
+      "Sesame"
+    ],
+    "baseNotesFa": [
+      "موش سفید",
+      "کهربا"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Dior/Dior-Homme-Cologne-2022-72062.html",
+    "extractedAt": "2026-11-30T18:57:13.604Z",
+    "name": "Dior Homme Cologne 2022",
+    "brand": "Dior",
+    "family": "Citrus Aromatic",
+    "gender": "men",
+    "year": 2022,
+    "perfumer": "François Demachy",
+    "topNotes": [
+      "Calabrian bergamot"
+    ],
+    "middleNotes": [
+      "Grapefruit blossom"
+    ],
+    "baseNotes": [
+      "White Musk"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.72062.jpg",
+    "rating": 4.51,
+    "ratingVotes": 5628,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 43
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 38
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 34
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 29
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 23
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 14
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 11
+      }
+    ],
+    "fragranticaId": 72062,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Cologne",
+    "baseName": "Dior Homme 2022",
+    "brandFa": "دیور",
+    "nameFa": "Dior Homme Cologne 2022",
+    "concentrationFa": "کلن",
+    "familyFa": "مرکباتی معطر",
+    "genderFa": "مردانه",
+    "perfumerFa": "François Demachy",
+    "topNotesFa": [
+      "Calabrian bergamot"
+    ],
+    "middleNotesFa": [
+      "Grapefruit blossom"
+    ],
+    "baseNotesFa": [
+      "موش سفید"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Jovoy-Paris/Fire-At-Will-70289.html",
+    "extractedAt": "2026-11-30T18:57:18.599Z",
+    "name": "Fire At Will",
+    "brand": "Jovoy Paris",
+    "family": "Oriental Vanilla",
+    "gender": "women and men",
+    "year": 2021,
+    "perfumer": "Vanina Muracciole",
+    "topNotes": [
+      "Vanilla",
+      "Mimosa"
+    ],
+    "middleNotes": [
+      "Vanilla",
+      "Brown sugar"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Musk",
+      "Vetiver"
+    ],
+    "description": "“Vanilla and Mimosa, intensity and subtlety, seduction and enchantment, a duo set to perfume by the independent perfumer Vanina Murraciole, who delivers the promise of enticing encounters and a return to more lightness.” In the beginning there’s vanilla, of course, but it’s an unexpected vanilla — subtle, ethereal, as if suspended, with a unique note of honeyed, powdery mimosa. Next comes a vanilla that’s gourmand but not heady, fruity but not baked, poised between a “real” vanilla ice cream and sweet promises that echo like languorous kisses. An unambiguous fragrance trail, conceived like a beckon, arousing the appetite, and casting a spotlight on whoever wears it. Whether your personality is discreet or, to the contrary, completely intense, this perfume is made for those who wish never to go unnoticed again. “By day, I wear it like a signature: you know I’m there, my perfume identifies me. By night, it envelops me in sweet promises. It fills the space, slips into every corner of the mind — and makes others feel a void when I move away.” And if I’m no longer around and my absence has not yet become overpowering, it must be that I left something behind — a scarf, a jacket, a little bit of myself.”",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.70289.jpg",
+    "rating": 4.24,
+    "ratingVotes": 2250,
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 72
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 35
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 32
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 30
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 15
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 14
+      }
+    ],
+    "fragranticaId": 70289,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Fire At Will",
+    "brandFa": "Jovoy Paris",
+    "nameFa": "Fire At Will",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Vanina Muracciole",
+    "topNotesFa": [
+      "وانیل",
+      "میموزا"
+    ],
+    "middleNotesFa": [
+      "وانیل",
+      "Brown sugar"
+    ],
+    "baseNotesFa": [
+      "کهربا",
+      "موش",
+      "وتیور"
+    ],
+    "descriptionFa": "“Vanilla and Mimosa, intensity and subtlety, seduction and enchantment, a duo set to perfume by the independent perfumer Vanina Murraciole, who delivers the promise of enticing encounters and a return to more lightness.” In the beginning there’s vanilla, of course, but it’s an unexpected vanilla — subtle, ethereal, as if suspended, with a unique note of honeyed, powdery mimosa. Next comes a vanilla that’s gourmand but not heady, fruity but not baked, poised between a “real” vanilla ice cream and sweet promises that echo like languorous kisses. An unambiguous fragrance trail, conceived like a beckon, arousing the appetite, and casting a spotlight on whoever wears it. Whether your personality is discreet or, to the contrary, completely intense, this perfume is made for those who wish never to go unnoticed again. “By day, I wear it like a signature: you know I’m there, my perfume identifies me. By night, it envelops me in sweet promises. It fills the space, slips into every corner of the mind — and makes others feel a void when I move away.” And if I’m no longer around and my absence has not yet become overpowering, it must be that I left something behind — a scarf, a jacket, a little bit of myself.”",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Giorgio-Armani/Emporio-Armani-Stronger-With-You-45258.html",
+    "extractedAt": "2026-11-30T18:57:24.569Z",
+    "name": "Emporio Armani Stronger With You",
+    "brand": "Giorgio Armani",
+    "family": "Aromatic Fougere",
+    "gender": "men",
+    "year": 2017,
+    "perfumer": "Cecile Matton",
+    "topNotes": [
+      "Chestnut",
+      "Sugar"
+    ],
+    "middleNotes": [
+      "Lavender",
+      "Sage"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Smoke"
+    ],
+    "description": "Armani announces a new fragrant pair and a new pillar of the Emporio Armani line which is supposed to represent \"an olfactive embodiment of authentic modern-day love.\" The feminine edition Because It's You and the masculine Stronger With You come out in June 2017.</p> <p>Top notes: cardamom, pink pepper, violet leaves. Heart: sage. Base: crystallized chestnut, Vanilla Jungle Essence, Orientalwood.</p> <p>Stronger With You comes in quantities of a 30, 50 and 100 ml Eau de Toilette.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.45258.jpg",
+    "rating": 4.29,
+    "ratingVotes": 11452,
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 44
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 37
+      },
+      {
+        "nameEn": "nutty",
+        "nameFa": "آجیلی",
+        "percent": 34
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 32
+      },
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 27
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 27
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 24
+      }
+    ],
+    "fragranticaId": 45258,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Emporio Armani Stronger With You",
+    "brandFa": "Giorgio Armani",
+    "nameFa": "Emporio Armani Stronger With You",
+    "familyFa": "Aromatic Fougere",
+    "genderFa": "مردانه",
+    "perfumerFa": "Cecile Matton",
+    "topNotesFa": [
+      "Chestnut",
+      "شکر"
+    ],
+    "middleNotesFa": [
+      "اسطوخودوس",
+      "مریم‌گلی"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "دود"
+    ],
+    "descriptionFa": "Armani announces a new fragrant pair and a new pillar of the Emporio Armani line which is supposed to represent \"an olfactive embodiment of authentic modern-day love.\" The feminine edition Because It's You and the masculine Stronger With You come out in June 2017.</p> <p>Top notes: cardamom, pink pepper, violet leaves. Heart: sage. Base: crystallized chestnut, Vanilla Jungle Essence, Orientalwood.</p> <p>Stronger With You comes in quantities of a 30, 50 and 100 ml Eau de Toilette.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
   }
 ]
