@@ -219564,5 +219564,1440 @@
     ],
     "timeOfDay": "night",
     "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Bujairami/Smoke-Gold-149013.html",
+    "extractedAt": "2026-11-30T02:16:18.519Z",
+    "name": "Smoke & Gold",
+    "brand": "Bujairami",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Adam Bujairami",
+    "topNotes": [
+      "Saffron",
+      "Pink Pepper"
+    ],
+    "middleNotes": [
+      "Laotian Oud",
+      "Spices",
+      "Sandalwood",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Myrrh",
+      "Incense",
+      "Amber",
+      "Guaiac Wood",
+      "Patchouli",
+      "Vanilla"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149013.jpg",
+    "accords": [
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 98
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 86
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 46
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 34
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 32
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 31
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 31
+      }
+    ],
+    "fragranticaId": 149013,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Smoke & Gold",
+    "brandFa": "Bujairami",
+    "nameFa": "Smoke & Gold",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Adam Bujairami",
+    "topNotesFa": [
+      "زعفران",
+      "فلفل صورتی"
+    ],
+    "middleNotesFa": [
+      "Laotian Oud",
+      "Spices",
+      "چوب صندل",
+      "گل رز"
+    ],
+    "baseNotesFa": [
+      "مور",
+      "عود بخور",
+      "کهربا",
+      "چوب گوئیک",
+      "پچولی",
+      "وانیل"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Bujairami/Calabrian-Wear-149012.html",
+    "extractedAt": "2026-11-30T02:16:22.407Z",
+    "name": "Calabrian Wear",
+    "brand": "Bujairami",
+    "family": "Citrus Aromatic",
+    "gender": "men",
+    "year": 2022,
+    "perfumer": "Adam Bujairami",
+    "topNotes": [
+      "Calabrian bergamot"
+    ],
+    "middleNotes": [
+      "Grapefruit blossom"
+    ],
+    "baseNotes": [
+      "White Musk"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149012.jpg",
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 67
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 47
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 40
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 33
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 20
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 20
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 10
+      }
+    ],
+    "fragranticaId": 149012,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Calabrian Wear",
+    "brandFa": "Bujairami",
+    "nameFa": "Calabrian Wear",
+    "familyFa": "مرکباتی معطر",
+    "genderFa": "مردانه",
+    "perfumerFa": "Adam Bujairami",
+    "topNotesFa": [
+      "Calabrian bergamot"
+    ],
+    "middleNotesFa": [
+      "Grapefruit blossom"
+    ],
+    "baseNotesFa": [
+      "موش سفید"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Bujairami/Rockland-149011.html",
+    "extractedAt": "2026-11-30T02:16:26.229Z",
+    "name": "Rockland",
+    "brand": "Bujairami",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2021,
+    "perfumer": "Adam Bujairami",
+    "topNotes": [
+      "Bergamot",
+      "Neroli",
+      "Black Pepper"
+    ],
+    "middleNotes": [
+      "Labdanum",
+      "Lavender",
+      "Clary Sage",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Cocoa",
+      "Patchouli",
+      "Amber",
+      "Vetiver"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149011.jpg",
+    "accords": [
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 78
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 78
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 73
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 59
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 59
+      },
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 39
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 39
+      }
+    ],
+    "fragranticaId": 149011,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Rockland",
+    "brandFa": "Bujairami",
+    "nameFa": "Rockland",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Adam Bujairami",
+    "topNotesFa": [
+      "برگاموت",
+      "نرولی",
+      "فلفل سیاه"
+    ],
+    "middleNotesFa": [
+      "لابدانوم",
+      "اسطوخودوس",
+      "مریم‌گلی",
+      "بنفشه"
+    ],
+    "baseNotesFa": [
+      "کاکائو",
+      "پچولی",
+      "کهربا",
+      "وتیور"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Abel/Cyan-Nori-63919.html",
+    "extractedAt": "2026-11-30T02:16:30.369Z",
+    "name": "Cyan Nori",
+    "brand": "Abel",
+    "family": "Aromatic Fruity",
+    "gender": "women and men",
+    "year": 2020,
+    "perfumer": "Isaac Sinclair",
+    "topNotes": [
+      "Tangerine",
+      "White Peach"
+    ],
+    "middleNotes": [
+      "Musk"
+    ],
+    "baseNotes": [
+      "Seaweed"
+    ],
+    "description": "\"Sweet, salty and effervescent - juicy tangerine and white peach with a salty deep-sea dry down. Coveted for its moisture enriching amino acid content, Nori blurs the line of functional and fragrant in this hyper modern scent.\" - Brand Info.</p> <p>New bottle in 2025.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.63919.jpg",
+    "rating": 3.83,
+    "ratingVotes": 169,
+    "accords": [
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 94
+      },
+      {
+        "nameEn": "marine",
+        "nameFa": "دریایی",
+        "percent": 91
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 71
+      },
+      {
+        "nameEn": "aquatic",
+        "nameFa": "آبی",
+        "percent": 64
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 62
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 56
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 36
+      }
+    ],
+    "fragranticaId": 63919,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Cyan Nori",
+    "brandFa": "Abel",
+    "nameFa": "Cyan Nori",
+    "familyFa": "Aromatic Fruity",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Isaac Sinclair",
+    "topNotesFa": [
+      "تانجرین",
+      "White Peach"
+    ],
+    "middleNotesFa": [
+      "موش"
+    ],
+    "baseNotesFa": [
+      "جلبک دریایی"
+    ],
+    "descriptionFa": "«شیرین، شور و درخشان - نارنگی آبدار و هلو سفید با رایحه پایانی شور عمیق دریایی. نوری که به دلیل داشتن اسیدهای آمینه مرطوب‌کننده مورد توجه است، در این عطر فوق‌العاده مدرن مرز بین کاربردی بودن و خوشبو بودن را محو می‌کند.» - اطلاعات برند.</p> <p>بطری جدید در سال ۲۰۲۵.",
+    "seasons": [
+      "summer",
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Zara/Musk-Confidential-95907.html",
+    "extractedAt": "2026-11-30T02:16:36.182Z",
+    "name": "Musk Confidential",
+    "brand": "Zara",
+    "family": "Floral Fruity",
+    "gender": "women",
+    "year": 2024,
+    "perfumer": null,
+    "topNotes": [
+      "Mandarin Orange"
+    ],
+    "middleNotes": [
+      "Magnolia"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Vanilla"
+    ],
+    "description": "Eau de parfum. Textured musks accentuate the velvety sensation of a blooming magnolia, enveloped in the fused sweetness of candied mandarin orange and the sensuality of vanilla.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.95907.jpg",
+    "rating": 3.73,
+    "ratingVotes": 60,
+    "accords": [
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 90
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 50
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 28
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 15
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 12
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 10
+      },
+      {
+        "nameEn": "ozonic",
+        "nameFa": "اوزونی",
+        "percent": 10
+      }
+    ],
+    "fragranticaId": 95907,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Musk Confidential",
+    "brandFa": "Zara",
+    "nameFa": "Musk Confidential",
+    "familyFa": "گلی میوه‌ای",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "نارنگی"
+    ],
+    "middleNotesFa": [
+      "ماگنولیا"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "وانیل"
+    ],
+    "descriptionFa": "ادو پرفیوم. رایحه‌های مشک بافت‌دار، حس مخملی مگنولیا در حال شکوفه‌دهی را برجسته می‌کنند که در شیرینی ترکیبی نارنگی شیرین و حس شهوانی وانیل پیچیده شده است.",
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/EIGHT-BOB/Serenite-en-Bourgogne-108383.html",
+    "extractedAt": "2026-11-30T02:16:40.873Z",
+    "name": "Sérénité en Bourgogne",
+    "brand": "EIGHT & BOB",
+    "family": "Oriental Vanilla",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Saffron",
+      "Pink Pepper"
+    ],
+    "middleNotes": [
+      "Myrrh",
+      "Vietnamese Oud"
+    ],
+    "baseNotes": [
+      "Bourbon Vanilla",
+      "Patchouli"
+    ],
+    "description": "Sérénité en Bourgogne by Eight & Bob is a unisex fragrance inspired by the tranquil atmosphere of Burgundy during the grape harvest. The scent opens with vibrant saffron and pink pepper, transitions to a warm heart of Vietnamese oud and myrrh, and settles on a rich base of Madagascar patchouli and Bourbon vanilla. The composition aims to evoke the sophistication and serenity of Burgundy’s vineyards.</p> <p>\"For Albert Fouquet, September was the most eagerly anticipated month of the year. From the first week until well into October, he would settle in the château his family owned in Burgundy to personally oversee the harvest of their estate.</p> <p>The Fouquet family had owned some of the finest vineyards for many years. Though not the largest in Burgundy, they undoubtedly produced the most exquisite grapes. Their harvest was highly sought after by the region's top winemakers, who competed each year to secure their production. The family reserved only 10% of the yield to produce their own wine.</p> <p>They spared no resources or effort in this endeavor. Albert, with his refined sense of smell and taste, relied on the invaluable expertise of Simon, who managed the estate masterfully. Following the advice of a landowner from La Rioja, they hired Thomas Bodes, a talented Spanish expert in viticulture, forming a key committee for the season's success. </p> <p>Fouquet's time in Burgundy was divided into two distinct phases. The first extended up to the start of the harvest, a period during which the region displayed its full splendor, captivating the senses of any visitor.</p> <p>For most winemakers, these were days of tense anticipation, but for Fouquet, they were days of fulfillment and contentment.\"",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.108383.jpg",
+    "rating": 4.38,
+    "ratingVotes": 121,
+    "accords": [
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 100
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 85
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 61
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 52
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 49
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 46
+      },
+      {
+        "nameEn": "metallic",
+        "nameFa": "فلزی",
+        "percent": 34
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 31
+      }
+    ],
+    "fragranticaId": 108383,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Sérénité en Bourgogne",
+    "brandFa": "EIGHT & BOB",
+    "nameFa": "Sérénité en Bourgogne",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "زعفران",
+      "فلفل صورتی"
+    ],
+    "middleNotesFa": [
+      "مور",
+      "Vietnamese Oud"
+    ],
+    "baseNotesFa": [
+      "وانیل بوربن",
+      "پچولی"
+    ],
+    "descriptionFa": "Sérénité en Bourgogne از برند Eight & Bob یک عطر یونیسکس است که از فضای آرام بورگونی در زمان برداشت انگور الهام گرفته شده است. این عطر با رایحه پرطراوت زعفران و فلفل صورتی آغاز می‌شود، به رایحه گرم نت میانی عود ویتنامی و مر می‌رسد و در نهایت بر پایه غنی نعناع هندی ماداگاسکار و وانیل بوربون می‌نشیند. هدف این ترکیب، تداعی ظرافت و آرامش تاکستان‌های بورگونی است.</p> <p>«برای آلبرت فوکه، سپتامبر ماه... بود.»",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Chanel/Paris-Paris-73411.html",
+    "extractedAt": "2026-11-30T02:16:46.653Z",
+    "name": "Paris – Paris",
+    "brand": "Chanel",
+    "family": "Chypre Floral",
+    "gender": "women",
+    "year": 2022,
+    "perfumer": "Olivier Polge",
+    "topNotes": [
+      "Pink Pepper",
+      "Citruses",
+      "Lemon"
+    ],
+    "middleNotes": [
+      "Damask Rose"
+    ],
+    "baseNotes": [
+      "Patchouli"
+    ],
+    "description": "Paris - Paris comes out in the spring of 2022 as the sixth edition of the line. Olivier Polge described it as a vibrant olfactory journey, full of freshness and lightness. It depicts the vibrant and timeless Paris of Gabrielle Chanel; the authenticity of her character and the modernity of her soul. It is a dreamy Paris on a carefree morning on the terrace of a Parisian cafe.</p> <p>The sparkling floral composition includes Damask rose refreshed by citruses and pink pepper, on a background of patchouli. </p> <p>Paris-Paris is available as a 125 ml Eau de Toilette.<br />",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.73411.jpg",
+    "rating": 4.12,
+    "ratingVotes": 1139,
+    "accords": [
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 86
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 71
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 43
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 36
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 36
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 30
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 28
+      }
+    ],
+    "fragranticaId": 73411,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Paris – Paris",
+    "brandFa": "شنل",
+    "nameFa": "Paris – Paris",
+    "familyFa": "شیپر گلی",
+    "genderFa": "زنانه",
+    "perfumerFa": "Olivier Polge",
+    "topNotesFa": [
+      "فلفل صورتی",
+      "مرکبات",
+      "لیمو"
+    ],
+    "middleNotesFa": [
+      "گل رز دمشقی"
+    ],
+    "baseNotesFa": [
+      "پچولی"
+    ],
+    "descriptionFa": "Paris - Paris در بهار ۲۰۲۲ به عنوان ششمین نسخه از این خط تولید عرضه می‌شود. اولیویه پولژ آن را به عنوان یک سفر بویایی پر جنب‌وجوش، سرشار از طراوت و سبکی توصیف کرد. این عطر پاریس پر جنب‌وجوش و جاودانه گابریل شانل را به تصویر می‌کشد؛ اصالت شخصیت او و مدرنیته روح او را. این عطر، پاریس رویایی در یک صبح بی‌دغدغه در تراس یک کافه پاریسی است.</p> <p>ترکیب گل‌های درخشان شامل گل رز دمشقی است که با",
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "زمستان",
+      "تابستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Snif/Crumb-Couture-Almond-119837.html",
+    "extractedAt": "2026-11-30T02:16:52.309Z",
+    "name": "Crumb Couture Almond",
+    "brand": "Snif",
+    "family": "Oriental Vanilla",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Croissant",
+      "Almond Cream"
+    ],
+    "middleNotes": [
+      "Powdered Sugar",
+      "Vanilla"
+    ],
+    "baseNotes": [
+      "Buttercream",
+      "Musk",
+      "Sandalwood"
+    ],
+    "description": "Crumb Couture Almond by Sniff is a gourmand fragrance built around the idea of a warm almond pastry. The scent focuses on notes that suggest a freshly baked croissant, layering an almond cream nuance with a croissant accord and a dusting of powdered sugar. Vanilla and buttery musks add sweetness and richness, while creamy sandalwood provides a soft, woody backbone that rounds out the composition. Overall, Crumb Couture Almond is centered on edible, bakery-inspired accords with a smooth musky-woody base, making it a suitable choice for those who enjoy warm, sweet, and pastry-like fragrances.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.119837.jpg",
+    "rating": 4.28,
+    "ratingVotes": 141,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "almond",
+        "nameFa": "بادامی",
+        "percent": 78
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 50
+      },
+      {
+        "nameEn": "nutty",
+        "nameFa": "آجیلی",
+        "percent": 47
+      },
+      {
+        "nameEn": "savory",
+        "nameFa": "خوشمزه",
+        "percent": 43
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 39
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 26
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 17
+      }
+    ],
+    "fragranticaId": 119837,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Crumb Couture Almond",
+    "brandFa": "Snif",
+    "nameFa": "Crumb Couture Almond",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "Croissant",
+      "Almond Cream"
+    ],
+    "middleNotesFa": [
+      "Powdered Sugar",
+      "وانیل"
+    ],
+    "baseNotesFa": [
+      "Buttercream",
+      "موش",
+      "چوب صندل"
+    ],
+    "descriptionFa": "Crumb Couture Almond از برند Sniff یک عطر گورماند است که بر اساس ایده یک شیرینی بادامی گرم ساخته شده است. این عطر بر نت‌هایی متمرکز است که یادآور یک کروسان تازه پخته شده هستند و ترکیبی از رایحه کرم بادام با نت کروسان و کمی پودر شکر را در خود جای داده است. وانیل و مشک‌های روغنی شیرینی و غنا را افزایش می‌دهند، در حالی که چوب صندل خامه ای یک پایه ملایم و چوبی ایجاد می‌کند که ترکیب را کامل می‌کند. به طور کلی، Crumb Couture Almond بر روی رایحه‌های خوراکی متمرکز است.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Maison-Martin-Margiela/Afternoon-Delight-95923.html",
+    "extractedAt": "2026-11-30T02:16:57.849Z",
+    "name": "Afternoon Delight",
+    "brand": "Maison Martin Margiela",
+    "family": "Oriental Vanilla",
+    "gender": "women and men. This is a new fragrance. <b>Afternoon Delight</b> was launched in 2024. The nose behind this fragrance is Carlos Benaïm. The fragrance features Vanilla, Whipped Cream, Madeleine, Sandalwood and Musk",
+    "year": 2024,
+    "perfumer": "Carlos Benaïm",
+    "description": "Afternoon Delight is a gourmand, sweet perfume that captures the memory of delectable self-indulgences. The madeleine accord blends with the woody notes of sandalwood, whipped vanilla, and musk to create a rich and creamy unisex fragrance that will evoke your sweetest memories.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.95923.jpg",
+    "rating": 3.51,
+    "ratingVotes": 3448,
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 56
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 46
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 27
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 25
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 23
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 15
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 11
+      }
+    ],
+    "fragranticaId": 95923,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Afternoon Delight",
+    "brandFa": "Maison Martin Margiela",
+    "nameFa": "Afternoon Delight",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "women and men. This is a new fragrance. <b>Afternoon Delight</b> was launched in 2024. The nose behind this fragrance is Carlos Benaïm. The fragrance features Vanilla, Whipped Cream, Madeleine, Sandalwood and Musk",
+    "perfumerFa": "Carlos Benaïm",
+    "descriptionFa": "Afternoon Delight یک عطر شیرین و خوش‌بو است که خاطره لذت‌های خوشایند را تداعی می‌کند. ترکیب مادِلِن با رایحه‌های چوبی چوب صندل، وانیل زده‌شده و مشک، یک عطر یونیسکس غنی و خامه مانند ایجاد می‌کند که شیرین‌ترین خاطرات شما را تداعی خواهد کرد.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Floral-Street/Black-Lotus-47208.html",
+    "extractedAt": "2026-11-30T02:17:04.304Z",
+    "name": "Black Lotus",
+    "brand": "Floral Street",
+    "family": null,
+    "gender": "women and men. <b>Black Lotus</b> was launched in 2017. The nose behind this fragrance is Jérôme Epinette. The fragrance features Saffron, Rose, Rose de Mai, Patchouli, Pink Pepper, Musk, Black Violet, Papyrus, Black Cherry, Flowers and Jasmine",
+    "year": 2017,
+    "perfumer": "Jérôme Epinette",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.47208.jpg",
+    "rating": 2.9,
+    "ratingVotes": 635,
+    "accords": [
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 100
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 84
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 61
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 50
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 48
+      },
+      {
+        "nameEn": "metallic",
+        "nameFa": "فلزی",
+        "percent": 41
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 39
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 37
+      }
+    ],
+    "fragranticaId": 47208,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Black Lotus",
+    "brandFa": "Floral Street",
+    "nameFa": "Black Lotus",
+    "genderFa": "women and men. <b>Black Lotus</b> was launched in 2017. The nose behind this fragrance is Jérôme Epinette. The fragrance features Saffron, Rose, Rose de Mai, Patchouli, Pink Pepper, Musk, Black Violet, Papyrus, Black Cherry, Flowers and Jasmine",
+    "perfumerFa": "Jérôme Epinette",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Clue-Perfumery/Dandelion-Butter-108129.html",
+    "extractedAt": "2026-11-30T02:17:09.308Z",
+    "name": "Dandelion Butter",
+    "brand": "Clue Perfumery",
+    "family": "Floral",
+    "gender": "women and men. This is a new fragrance. <b>Dandelion Butter</b> was launched in 2025. The nose behind this fragrance is Laura Oberwetter. The fragrance features Dandelion, Sap, Butter, Pollen and Skin",
+    "year": 2025,
+    "perfumer": "Laura Oberwetter",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.108129.jpg",
+    "rating": 4.36,
+    "ratingVotes": 743,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 97
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 67
+      },
+      {
+        "nameEn": "bitter",
+        "nameFa": "تلخ",
+        "percent": 58
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 28
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 24
+      },
+      {
+        "nameEn": "honey",
+        "nameFa": "عسلی",
+        "percent": 21
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 9
+      }
+    ],
+    "fragranticaId": 108129,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Dandelion Butter",
+    "brandFa": "Clue Perfumery",
+    "nameFa": "Dandelion Butter",
+    "familyFa": "گلی",
+    "genderFa": "women and men. This is a new fragrance. <b>Dandelion Butter</b> was launched in 2025. The nose behind this fragrance is Laura Oberwetter. The fragrance features Dandelion, Sap, Butter, Pollen and Skin",
+    "perfumerFa": "Laura Oberwetter",
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "زمستان",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Gucci/Gucci-Guilty-Intense-Pour-Homme-13075.html",
+    "extractedAt": "2026-11-30T02:17:14.362Z",
+    "name": "Gucci Guilty Intense Pour Homme",
+    "brand": "Gucci",
+    "family": "Woody Aromatic",
+    "gender": "men",
+    "year": 2011,
+    "perfumer": null,
+    "topNotes": [
+      "Lavender",
+      "Amalfi Lemon",
+      "Coriander"
+    ],
+    "middleNotes": [
+      "African Orange Flower",
+      "Neroli"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Patchouli",
+      "Virginia Cedar"
+    ],
+    "description": "Gucci Guilty Pour Homme Intense, provocative and a strong fragrance, introduces accords of amalfi lemon, coriander and lavender in its top notes. The heart of orange blossom and neroli settles in a trace of patchouli, cedar and amber.</p> <p></p> <p>The fragrance is available in 50 and 90 ml Eau de Toilette.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.13075.jpg",
+    "rating": 3.84,
+    "ratingVotes": 1294,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 85
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 75
+      },
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 64
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 64
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 61
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 47
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 28
+      }
+    ],
+    "fragranticaId": 13075,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Intense",
+    "baseName": "Gucci Guilty Pour Homme",
+    "brandFa": "گوشی",
+    "nameFa": "Gucci Guilty Intense Pour Homme",
+    "concentrationFa": "انتنس",
+    "familyFa": "چوبی معطر",
+    "genderFa": "مردانه",
+    "topNotesFa": [
+      "اسطوخودوس",
+      "لیمو آمالفی",
+      "گشنیز"
+    ],
+    "middleNotesFa": [
+      "African Orange Flower",
+      "نرولی"
+    ],
+    "baseNotesFa": [
+      "کهربا",
+      "پچولی",
+      "Virginia Cedar"
+    ],
+    "descriptionFa": "Gucci Guilty Pour Homme Intense، عطری تحریک‌آمیز و قوی، در نت‌های اولیه خود ترکیبی از رایحه لیموی آمالفی، گشنیز و اسطوخودوس را ارائه می‌دهد. رایحه میانی گل پرتقال و نرولی در ردپایی از نعناع هندی، سرو و عنبر قرار می‌گیرد.</p> <p></p> <p>این عطر به صورت ادوتویلت در بسته‌های 50 و 90 میلی‌لیتری عرضه می‌شود.",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Memo-Paris/Lalibela-2783.html",
+    "extractedAt": "2026-11-30T02:17:19.652Z",
+    "name": "Lalibela",
+    "brand": "Memo Paris",
+    "family": "Chypre Floral",
+    "gender": "women",
+    "year": 2007,
+    "perfumer": "Alienor Massenet",
+    "topNotes": [
+      "Jasmine",
+      "Freesia",
+      "Green Notes"
+    ],
+    "middleNotes": [
+      "Rose",
+      "Ylang Ylang",
+      "Orange Blossom",
+      "Heliotrope"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Vanilla",
+      "Musk"
+    ],
+    "description": "A place of pilgrimage and celebration, located at over 2,500 meters in altitude, the Christian city of Lalibela in Ethiopia is shrouded in mystery. Legend has it that angels came down from heaven to build its twelve churches, hewn from the rock, in a single night, in the 12th century. Lalibela is the scent of joyous fervor. The fragrance included Rose, Frankincense and Patchouli among its ingredients, its own way of prolonging the mystical moment.</p> <p>Twelve churches hewn from the Ethiopian rock in a single night. Vanilla. Mineral rocks, sculpted, cloaked in pink, emerge from the earth. Labdanum resin. Heavenly builders driven by a mystical fervour. Jasmine absolute. Mysterious sanctuaries, protected by the frankincense of an age-old ritual. Oil of patchouli. The hum of bees in the flowers, a joyous zeal. Rose. The fate that makes a fragrance a story. Lalibela.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.2783.jpg",
+    "rating": 3.95,
+    "ratingVotes": 2220,
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 35
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 23
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 19
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 18
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 16
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 15
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 14
+      }
+    ],
+    "fragranticaId": 2783,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Lalibela",
+    "brandFa": "Memo Paris",
+    "nameFa": "Lalibela",
+    "familyFa": "شیپر گلی",
+    "genderFa": "زنانه",
+    "perfumerFa": "Alienor Massenet",
+    "topNotesFa": [
+      "یاسمن",
+      "فریزیا",
+      "نت‌های سبز"
+    ],
+    "middleNotesFa": [
+      "گل رز",
+      "Ylang Ylang",
+      "گل پرتقال",
+      "گل هلیوتروپ"
+    ],
+    "baseNotesFa": [
+      "پچولی",
+      "وانیل",
+      "موش"
+    ],
+    "descriptionFa": "شهر مسیحی لالیبلا در اتیوپی که مکانی برای زیارت و جشن است و در ارتفاع بیش از 2500 متری واقع شده، در هاله‌ای از ابهام قرار دارد. طبق افسانه‌ها، فرشتگان در قرن دوازدهم از آسمان فرود آمدند تا دوازده کلیسای آن را که از دل صخره تراشیده شده بودند، در یک شب بسازند. لالیبلا عطر شور و شوق شادمانه است. این عطر حاوی رایحه‌های گل رز، کندر و نعناع هندی بود که به شیوه‌ای خاص لحظه عرفانی را طولانی‌تر می‌کرد.",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Acqua-di-Parma/Acqua-di-Parma-Blu-Mediterraneo-Bergamotto-di-Calabria-7826.html",
+    "extractedAt": "2026-11-30T02:17:25.806Z",
+    "name": "Acqua di Parma Blu Mediterraneo Bergamotto di Calabria",
+    "brand": "Acqua di Parma",
+    "family": "Woody Aromatic",
+    "gender": "women and men",
+    "year": 2010,
+    "perfumer": null,
+    "topNotes": [
+      "Bergamot",
+      "Citron"
+    ],
+    "middleNotes": [
+      "Ginger",
+      "Cedar",
+      "Flowers"
+    ],
+    "baseNotes": [
+      "Vetyver",
+      "Musk",
+      "Benzoin"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.7826.jpg",
+    "rating": 4.13,
+    "ratingVotes": 3041,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 45
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 31
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 29
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 19
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 17
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 14
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 12
+      }
+    ],
+    "fragranticaId": 7826,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Acqua di Parma Blu Mediterraneo Bergamotto di Calabria",
+    "brandFa": "آکوا دی پارما",
+    "nameFa": "Acqua di Parma Blu Mediterraneo Bergamotto di Calabria",
+    "familyFa": "چوبی معطر",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "برگاموت",
+      "Citron"
+    ],
+    "middleNotesFa": [
+      "زنجبیل",
+      "سرو",
+      "Flowers"
+    ],
+    "baseNotesFa": [
+      "Vetyver",
+      "موش",
+      "بنزوئین"
+    ],
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
   }
 ]
