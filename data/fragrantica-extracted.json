@@ -224164,5 +224164,1572 @@
     ],
     "timeOfDay": "night",
     "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Bold-Label/TEXXAS-149020.html",
+    "extractedAt": "2026-11-30T07:13:08.751Z",
+    "name": "TEXXAS",
+    "brand": "Bold Label",
+    "family": "Floral Woody Musk",
+    "gender": "men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Neroli",
+      "Blood Orange",
+      "Ginger"
+    ],
+    "middleNotes": [
+      "Incense",
+      "Tulip",
+      "Bamboo",
+      "White Flowers",
+      "Moroccan Rose",
+      "Bulgarian Rose"
+    ],
+    "baseNotes": [
+      "Labdanum",
+      "Amberwood",
+      "Vanilla Absolute",
+      "Musk",
+      "Orange Blossom"
+    ],
+    "description": "Parfum 20%.</p> <p>\"This is the Wild West as seen through modern perfumery. Inspired by 1800’s American Cowboy culture, TEXXAS is an unapologetic, powerful, and historic statement piece meant to replicate traditional “barbershop” qualities with 21st Century ingredients. This fragrance is undeniably a collector’s item and a time capsule of the Old World.\" -Bold Label.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149020.jpg",
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 86
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 78
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 66
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 48
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 41
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 41
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 34
+      }
+    ],
+    "fragranticaId": 149020,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "TEXXAS",
+    "brandFa": "Bold Label",
+    "nameFa": "TEXXAS",
+    "familyFa": "Floral Woody Musk",
+    "genderFa": "مردانه",
+    "topNotesFa": [
+      "نرولی",
+      "پرتقال خونی",
+      "زنجبیل"
+    ],
+    "middleNotesFa": [
+      "عود بخور",
+      "گل لاله",
+      "بامبو",
+      "گل‌های سفید",
+      "Moroccan Rose",
+      "گل رز بلغاری"
+    ],
+    "baseNotesFa": [
+      "لابدانوم",
+      "چوب کهربایی",
+      "Vanilla Absolute",
+      "موش",
+      "گل پرتقال"
+    ],
+    "descriptionFa": "عطر 20%.</p> <p>«این غرب وحشی است که از دریچه عطر مدرن دیده می‌شود. TEXXAS که از فرهنگ کابوی‌های آمریکایی قرن نوزدهم الهام گرفته است، یک عطر جسورانه، قدرتمند و تاریخی است که هدفش بازآفرینی ویژگی‌های سنتی «آرایشگاه‌های مردانه» با استفاده از مواد اولیه قرن بیست و یکم است. این عطر بدون شک یک کالای کلکسیونی و کپسول زمانی از دنیای قدیم است.» -Bold Label.",
+    "seasons": [
+      "winter",
+      "spring",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "زمستان",
+      "بهار",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Bold-Label/RJXO-149019.html",
+    "extractedAt": "2026-11-30T07:13:14.508Z",
+    "name": "RJXO",
+    "brand": "Bold Label",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Raspberry",
+      "Maraschino Cherry",
+      "Liquor"
+    ],
+    "middleNotes": [
+      "Red Amber",
+      "Almond",
+      "Musk"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Incense",
+      "Cashmere Wood",
+      "Jasmine"
+    ],
+    "description": "Parfum 23%.</p> <p>\"RJXO is an ultra-modern reinterpretation of our Award-Winning ROMEO & JULIET Parfum.Wild raspberry opens the fragrance with a vivid sweetness, drenched in the rich, intoxicating character of Maraschino cherry liqueur. As the opening settles, toasted almond and red amber emerge beneath the fruit, while a carefully balanced musk gives the fragrance its smooth, intimate character. Vanilla incense and delicate, golden woods gradually take over, creating an incredibly smooth, velvety drydown accented by the fresh sweetness of crystallized jasmine. Boozy and vibrant in its opening before becoming increasingly soft and sensual on skin, RJXO is slowly intoxicating, addictive, and designed to be experienced up close.\" -Bold Label.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149019.jpg",
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 91
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 72
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 65
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 43
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 43
+      },
+      {
+        "nameEn": "almond",
+        "nameFa": "بادامی",
+        "percent": 43
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 41
+      }
+    ],
+    "fragranticaId": 149019,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "RJXO",
+    "brandFa": "Bold Label",
+    "nameFa": "RJXO",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "تمشک",
+      "Maraschino Cherry",
+      "مشروب"
+    ],
+    "middleNotesFa": [
+      "Red Amber",
+      "بادام",
+      "موش"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "عود بخور",
+      "Cashmere Wood",
+      "یاسمن"
+    ],
+    "descriptionFa": "عطر 23%.</p> <p>«RJXO تفسیر مجدد فوق‌العاده مدرنی از عطر برنده جایزه ما، ROMEO & JULIET است. تمشک وحشی این عطر را با شیرینی پرطراوتی آغاز می‌کند که در طبع غنی و مست‌کننده لیکور گیلاس ماراسکینو غوطه‌ور شده است. همانطور که رایحه اولیه جا می‌افتد، بادام برشته و کهربای قرمز در زیر میوه ظاهر می‌شوند، در حالی که مشک به‌دقت متعادل‌شده، ماهیت ملایم و صمیمی را به عطر می‌بخشد. عود وانیلی و رایحه ظریف و طلایی چوب‌ها به تدریج نمایان می‌شوند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Bold-Label/MONACO-149018.html",
+    "extractedAt": "2026-11-30T07:13:20.922Z",
+    "name": "MONACO",
+    "brand": "Bold Label",
+    "family": "Citrus Aromatic",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Calabrian bergamot",
+      "Pepper",
+      "Lemon",
+      "elemi",
+      "Ginger",
+      "Blood Orange"
+    ],
+    "middleNotes": [
+      "Basil",
+      "Clary Sage",
+      "Lilac",
+      "Rose",
+      "Geranium",
+      "Violet",
+      "Powdery Notes"
+    ],
+    "baseNotes": [
+      "Sea water",
+      "Musk",
+      "Olibanum",
+      "Floral Notes",
+      "Woody Notes",
+      "Amber"
+    ],
+    "description": "Parfum 20%.</p> <p>\"Step into effortless luxury with this Mediterranean-inspired fragrance—a fresh, modern scent crafted for those who move with quiet confidence and undeniable presence. The opening bursts to life with vibrant Calabrian bergamot, Italian blood orange, and a spark of lemon pepper, delivering a crisp citrus energy that feels like golden sunlight on the coast. Madagascar ginger and rare elemi resin add a refined spice, creating a dynamic and invigorating first impression.</p> <p>At its heart, an aromatic blend of basil and clary sage meets soft florals like lilac, rose, and geranium, balanced by a smooth violet powder finish. This layer is clean, sophisticated, and effortlessly wearable—bridging fresh masculinity with a subtle, modern elegance. The dry down settles into a sensual base of sea musk, Mediterranean amber, and olibanum resin, wrapped in a refined floral woods accord. The result is a long-lasting, airy warmth that lingers like salt-kissed skin after a day on the water.</p> <p>Designed for versatility, this luxury fragrance transitions seamlessly from day to night—fresh enough for warm weather, yet deep enough to leave a lasting impression.\" -Bold Label.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149018.jpg",
+    "accords": [
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 89
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 64
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 53
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 44
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 31
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 29
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 28
+      }
+    ],
+    "fragranticaId": 149018,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "MONACO",
+    "brandFa": "Bold Label",
+    "nameFa": "MONACO",
+    "familyFa": "مرکباتی معطر",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "Calabrian bergamot",
+      "فلفل",
+      "لیمو",
+      "elemi",
+      "زنجبیل",
+      "پرتقال خونی"
+    ],
+    "middleNotesFa": [
+      "ریحان",
+      "مریم‌گلی",
+      "گل یاس",
+      "گل رز",
+      "گل جعفری",
+      "بنفشه",
+      "نت‌های پودری"
+    ],
+    "baseNotesFa": [
+      "Sea water",
+      "موش",
+      "کندر",
+      "Floral Notes",
+      "Woody Notes",
+      "کهربا"
+    ],
+    "descriptionFa": "عطر 20%.</p> <p>«با این عطر الهام‌گرفته از مدیترانه، وارد دنیای تجمل بی‌زحمتی شوید—یک رایحهٔ تازه و مدرن که برای کسانی ساخته شده است که با اعتمادبه‌نفس آرام و حضور غیرقابل‌انکار حرکت می‌کنند. نت ابتدایی با رایحه پرنشاط ترنج کالابریایی، پرتقال خونی ایتالیایی و تلنگری از فلفل لیمویی زنده می‌شود و انرژی مرکباتی طراوت‌بخشی را القا می‌کند که مانند نور طلایی خورشید در ساحل احساس می‌شود. زنجبیل ماداگاسکار و صمغ کمیاب المی تندی ظریفی به عطر می‌بخشند و رایحه‌ای پویا ایجاد می‌کنند.",
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Bold-Label/HIM-149017.html",
+    "extractedAt": "2026-11-30T07:13:27.653Z",
+    "name": "HIM",
+    "brand": "Bold Label",
+    "family": "Woody Aquatic",
+    "gender": "men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "White Grapefruit",
+      "Ginger",
+      "Palisander Rosewood"
+    ],
+    "middleNotes": [
+      "Jasmine",
+      "Lemon Zest",
+      "Sea water"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Bark",
+      "Musk",
+      "Electricity",
+      "Ozonic notes",
+      "Ambrette"
+    ],
+    "description": "Parfum 20%.</p> <p>\"HIM is the calm before the storm. Confident, sophisticated, and the definition of legend energy. HIM opens with a timeless pairing of citrus and ginger before exposing layers of clean jasmine, beach notes, and a continuation of citrusy waves into the heart of the fragrance. This composition dries down into something revolutionary, depicting the beginning of a thunderstorm on the coast. This fragrance trails off into a familiar, yet distinctly modern interpretation of a masculine 'blue'.\" -Bold Label.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149017.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 85
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 69
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 42
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 42
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 38
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 38
+      },
+      {
+        "nameEn": "ozonic",
+        "nameFa": "اوزونی",
+        "percent": 38
+      }
+    ],
+    "fragranticaId": 149017,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "HIM",
+    "brandFa": "Bold Label",
+    "nameFa": "HIM",
+    "familyFa": "Woody Aquatic",
+    "genderFa": "مردانه",
+    "topNotesFa": [
+      "White Grapefruit",
+      "زنجبیل",
+      "Palisander Rosewood"
+    ],
+    "middleNotesFa": [
+      "یاسمن",
+      "Lemon Zest",
+      "Sea water"
+    ],
+    "baseNotesFa": [
+      "چوب صندل",
+      "Bark",
+      "موش",
+      "Electricity",
+      "Ozonic notes",
+      "دانه ابرکفش"
+    ],
+    "descriptionFa": "عطر ۲۰٪.</p> <p>«HIM آرامش قبل از طوفان است. با اعتماد به نفس، پیچیده و مظهر انرژی افسانه‌ای. HIM با ترکیبی جاودانه از مرکبات و زنجبیل آغاز می‌شود و سپس لایه‌هایی از رایحه خالص یاس، نت‌های ساحلی و امواج مداوم مرکبات را در قلب این عطر آشکار می‌کند. این ترکیب به چیزی انقلابی تبدیل می‌شود و آغاز رعد و برق در ساحل را به تصویر می‌کشد. این عطر به سمت یک رایحه آشنا محو می‌شود",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Bold-Label/BOUGIE-149016.html",
+    "extractedAt": "2026-11-30T07:13:32.950Z",
+    "name": "BOUGIE",
+    "brand": "Bold Label",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Banana",
+      "Caramel",
+      "Cognac",
+      "Honeycomb"
+    ],
+    "middleNotes": [
+      "Raspberry",
+      "Pear",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Coconut Milk",
+      "Butter",
+      "Maple",
+      "Vanilla",
+      "Oakmoss",
+      "Amber"
+    ],
+    "description": "Parfum 20%.</p> <p>\"BOUGIE is the most unapologetic of our Parfums. Luxurious and silky, the opening is distinctly banana-forward which softens over time. A hint of “boozy” brings this work to a next-level gourmand. The heart notes become noticeable through the tartness of raspberry and pear elements, but balanced by the floral freshness of jasmine. As the final drydown begins, BOUGIE’s more lactonic or “milky” qualities begin to emerge. The density of maple butter and coconut notes are sharpened by amber and a touch of moss for a refined, sweet, yet sophisticated finish.\" -Bold Label.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149016.jpg",
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 64
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 52
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 34
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 29
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 26
+      },
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 26
+      },
+      {
+        "nameEn": "honey",
+        "nameFa": "عسلی",
+        "percent": 26
+      }
+    ],
+    "fragranticaId": 149016,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "BOUGIE",
+    "brandFa": "Bold Label",
+    "nameFa": "BOUGIE",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "موز",
+      "کارامل",
+      "کوناک",
+      "کندو عسل"
+    ],
+    "middleNotesFa": [
+      "تمشک",
+      "گلابی",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "شیر نارگیل",
+      "کره",
+      "Maple",
+      "وانیل",
+      "خزه بلوط",
+      "کهربا"
+    ],
+    "descriptionFa": "عطر 20%.</p> <p>«BOUGIE» بی‌پرده‌ترین عطر ماست. نت آغازین این عطر که لوکس و ابریشمی است، به وضوح رایحه موز را در خود دارد که با گذشت زمان ملایم‌تر می‌شود. رایحه‌ای «الکلی» این عطر را به یک عطر گُرمَند در سطح بالاتر تبدیل می‌کند. نت‌های میانی از طریق ترشی تمشک و عناصر گلابی قابل تشخیص می‌شوند، اما طراوت گل‌مانند یاس آنها را متعادل می‌کند. با شروع مرحله نهایی خشک شدن، ویژگی‌های لاکتونیک یا «شیری» BOUGIE شروع به ظهور می‌کنند. غلظت",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Bold-Label/BADDIE-149015.html",
+    "extractedAt": "2026-11-30T07:13:39.160Z",
+    "name": "BADDIE",
+    "brand": "Bold Label",
+    "family": "Oriental Vanilla",
+    "gender": "women",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Raspberry",
+      "Tangerine",
+      "Tulip"
+    ],
+    "middleNotes": [
+      "Violet",
+      "Rose Oil",
+      "Jasmine",
+      "Lavender",
+      "Chamomile",
+      "Cotton Candy"
+    ],
+    "baseNotes": [
+      "Coconut Milk",
+      "Vanilla Absolute",
+      "Amber",
+      "Musk",
+      "Vanilla Bean",
+      "Benzoin"
+    ],
+    "description": "Parfum 20%.</p> <p>\"Bad ideas are always the most tempting. Baddie is a modern interpretation of a vanilla dominant fragrance, using the highly sought after Vanilla Absolute. BADDIE opens up incredibly clean through the use of natural raspberry essence, tangerine, and soapy tulip. An intentional, yet delicate floral heart emerges as the initial notes soften. BADDIE dries down into something truly therapy-worthy: a semi-musky, narcotic, powdery vanilla base supported by notes of coumarin, coconut milk, and bad intentions.\" -Bold Label.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149015.jpg",
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 73
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 73
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 67
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 60
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 47
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 44
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 40
+      }
+    ],
+    "fragranticaId": 149015,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "BADDIE",
+    "brandFa": "Bold Label",
+    "nameFa": "BADDIE",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "تمشک",
+      "تانجرین",
+      "گل لاله"
+    ],
+    "middleNotesFa": [
+      "بنفشه",
+      "Rose Oil",
+      "یاسمن",
+      "اسطوخودوس",
+      "بابونه",
+      "پشمک"
+    ],
+    "baseNotesFa": [
+      "شیر نارگیل",
+      "Vanilla Absolute",
+      "کهربا",
+      "موش",
+      "Vanilla Bean",
+      "بنزوئین"
+    ],
+    "descriptionFa": "عطر 20%.</p> <p>«ایده‌های بد همیشه وسوسه‌انگیزترین ایده‌ها هستند. Baddie تفسیر مدرنی از یک عطر با رایحه غالب وانیل است که از وانیل خالص بسیار مورد توجه استفاده می‌کند. BADDIE با استفاده از عصاره طبیعی تمشک، نارنگی و لاله صابونی، رایحه‌ای فوق‌العاده تمیز ایجاد می‌کند. همانطور که نت‌های اولیه ملایم می‌شوند، یک رایحه میانی گل‌دار هدفمند و در عین حال ظریف نمایان می‌شود. BADDIE به رایحه‌ای تبدیل می‌شود که واقعاً ارزش درمانی دارد: رایحه‌ای نیمه‌مشک‌آمیز، مخدر و پودری.",
+    "seasons": [
+      "spring",
+      "winter",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/MiZNAR-Essencials/Musk-Massalia-96743.html",
+    "extractedAt": "2026-11-30T07:13:45.191Z",
+    "name": "Musk Massalia",
+    "brand": "MiZNAR Essencials",
+    "family": "Aromatic",
+    "gender": "women and men",
+    "year": 2024,
+    "perfumer": null,
+    "topNotes": [
+      "Soap",
+      "Citron",
+      "Orange",
+      "Ginger",
+      "Neroli"
+    ],
+    "middleNotes": [
+      "Pear",
+      "White Musk",
+      "Violet",
+      "Iso E Super"
+    ],
+    "baseNotes": [
+      "Black Tea",
+      "Coffee",
+      "Frankincense",
+      "Vanilla"
+    ],
+    "description": "Meet Musk Massalia, a creation by Miznar Essentials. This fresh scent embodies purity and freshness. It is reminiscent of the foam of the seaside water, with the scent of wet amber stones drying in the sun. Composed of the finest materials such as Madagascar vanilla, Omani frankincense resin and refined coffee, Musk Massalia is a symphony of aromas that evoke well-being and natural beauty.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.96743.jpg",
+    "rating": 4.55,
+    "ratingVotes": 22,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 75
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 71
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 59
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 55
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 50
+      },
+      {
+        "nameEn": "soapy",
+        "nameFa": "صابونی",
+        "percent": 48
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 48
+      }
+    ],
+    "fragranticaId": 96743,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Musk Massalia",
+    "brandFa": "MiZNAR Essencials",
+    "nameFa": "Musk Massalia",
+    "familyFa": "معطر",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "Soap",
+      "Citron",
+      "پرتقال",
+      "زنجبیل",
+      "نرولی"
+    ],
+    "middleNotesFa": [
+      "گلابی",
+      "موش سفید",
+      "بنفشه",
+      "Iso E Super"
+    ],
+    "baseNotesFa": [
+      "چای سیاه",
+      "قهوه",
+      "کندر",
+      "وانیل"
+    ],
+    "descriptionFa": "با Musk Massalia، محصولی از Miznar Essentials آشنا شوید. این رایحهٔ تازه مظهر پاکی و طراوت است. این عطر یادآور کف آب دریا و رایحه سنگ‌های کهربایی خیس است که در آفتاب خشک می‌شوند. Musk Massalia که از بهترین مواد مانند وانیل ماداگاسکار، صمغ کندر عمان و قهوه تصفیه‌شده تشکیل شده است، سمفونی از رایحه‌هاست که حس سلامت و زیبایی طبیعی را تداعی می‌کند.",
+    "seasons": [
+      "summer",
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Tom-Ford/Black-Orchid-Parfum-62199.html",
+    "extractedAt": "2026-11-30T07:13:50.875Z",
+    "name": "Black Orchid Parfum",
+    "brand": "Tom Ford",
+    "family": "Oriental Floral",
+    "gender": "women and men",
+    "year": 2020,
+    "perfumer": null,
+    "topNotes": [
+      "Truffle",
+      "Plum"
+    ],
+    "middleNotes": [
+      "Rum",
+      "Ylang-Ylang",
+      "Black Orchid"
+    ],
+    "baseNotes": [
+      "Patchouli"
+    ],
+    "description": "Black Orchid is the lavish and luxurious debut of designer Tom Ford from 2006; the extremely sensual scent of imaginary black orchid, flowers, spices, chocolate, balsamic notes and black truffle. Very potent and long-lasting, this fragrance gets its \"most powerful version so far\" in the summer of 2020 in the form of the Black Orchid Parfum edition.</p> <p>Tom Ford Black Orchid Parfum emphasizes the iconic sensuality of the original and its aphrodisiac effect of the black orchid with a new, potent seductive accords - ylang-ylang flower dipped in golden rum. It offers an enhanced presence of precious essential oils and reveals the new olfactory dimension of black orchid and ylang-ylang with accords of black plum, black truffle and patchouli.</p> <p>Tom Ford Black Orchid Perfume is presented in an all-over gold bottle of 50 and 100 ml.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.62199.jpg",
+    "rating": 4.07,
+    "ratingVotes": 3386,
+    "accords": [
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 82
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 81
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 68
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 55
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 54
+      },
+      {
+        "nameEn": "rum",
+        "nameFa": "rum",
+        "percent": 50
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 47
+      }
+    ],
+    "fragranticaId": 62199,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Parfum",
+    "baseName": "Black Orchid",
+    "brandFa": "تام فورد",
+    "nameFa": "Black Orchid Parfum",
+    "concentrationFa": "پرفیوم",
+    "familyFa": "Oriental Floral",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "ترافل",
+      "آلو"
+    ],
+    "middleNotesFa": [
+      "رام",
+      "ایلنگ‌ایلنگ",
+      "Black Orchid"
+    ],
+    "baseNotesFa": [
+      "پچولی"
+    ],
+    "descriptionFa": "Black Orchid اولین عطر مجلل و باشکوه طراح مد، تام فورد، در سال 2006 است؛ عطری بسیار شهوانی با رایحه ارکیده سیاه خیالی، گل‌ها، ادویه‌ها، شکلات، نت‌های بالزامیک و ترافل سیاه. این عطر که بسیار قوی و ماندگار است، «قوی‌ترین نسخه خود را تاکنون» در تابستان ۲۰۲۰ به شکل نسخه Black Orchid Parfum عرضه می‌کند.</p> <p>عطر Black Orchid Parfum از تام فورد بر شهوانی نمادین عطر اصلی و خاصیت برانگیزاننده آن تأکید می‌کند.",
+    "seasons": [
+      "autumn",
+      "winter",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "autumn",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "پاییز",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "پاییز",
+      "زمستان",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Bath-Body-Works/Merry-Cookie-74738.html",
+    "extractedAt": "2026-11-30T07:13:56.634Z",
+    "name": "Merry Cookie",
+    "brand": "Bath & Body Works",
+    "family": "Oriental Vanilla",
+    "gender": "women. <b>Merry Cookie</b> was launched in 2021. The fragrance features Sugar, Cupcake, Bourbon Vanilla, Frosting [Glacé], Coconut and Lemon",
+    "year": 2021,
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.74738.jpg",
+    "rating": 4.17,
+    "ratingVotes": 120,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 51
+      },
+      {
+        "nameEn": "coconut",
+        "nameFa": "نارگیلی",
+        "percent": 11
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 10
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 9
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 5
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 4
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 3
+      }
+    ],
+    "fragranticaId": 74738,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Merry Cookie",
+    "brandFa": "Bath & Body Works",
+    "nameFa": "Merry Cookie",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "women. <b>Merry Cookie</b> was launched in 2021. The fragrance features Sugar, Cupcake, Bourbon Vanilla, Frosting [Glacé], Coconut and Lemon",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Casamorati-1888/Dama-Bianca-15555.html",
+    "extractedAt": "2026-11-30T07:14:01.191Z",
+    "name": "Dama Bianca",
+    "brand": "Casamorati 1888",
+    "family": "Floral Woody Musk",
+    "gender": "women",
+    "year": 2012,
+    "perfumer": null,
+    "topNotes": [
+      "Kumquat",
+      "Lime"
+    ],
+    "middleNotes": [
+      "Violet",
+      "Italian Iris",
+      "Lilac",
+      "Egyptian Jasmine",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Malt",
+      "White Musk",
+      "Ambrette (Musk Mallow)",
+      "Sandalwood",
+      "Cedar"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.15555.jpg",
+    "rating": 4.08,
+    "ratingVotes": 5998,
+    "accords": [
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 100
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 70
+      },
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 62
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 60
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 53
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 52
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 46
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 37
+      }
+    ],
+    "fragranticaId": 15555,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Dama Bianca",
+    "brandFa": "Casamorati 1888",
+    "nameFa": "Dama Bianca",
+    "familyFa": "Floral Woody Musk",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "کومکوات",
+      "لیمو سبز"
+    ],
+    "middleNotesFa": [
+      "بنفشه",
+      "Italian Iris",
+      "گل یاس",
+      "Egyptian Jasmine",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "Malt",
+      "موش سفید",
+      "Ambrette (Musk Mallow)",
+      "چوب صندل",
+      "سرو"
+    ],
+    "seasons": [
+      "spring",
+      "winter",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/EIGHT-BOB/Guethary-76583.html",
+    "extractedAt": "2026-11-30T07:14:04.489Z",
+    "name": "Guéthary",
+    "brand": "EIGHT & BOB",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2022,
+    "perfumer": null,
+    "topNotes": [
+      "Salt",
+      "Pear Blossom",
+      "Marigold"
+    ],
+    "middleNotes": [
+      "Suede",
+      "Ink",
+      "Jasmine Sambac"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Sugar"
+    ],
+    "description": "Guéthary is the name of the charming, romantic French village that inspired this fragrance. A place of relaxation, savoir-vivre and exclusivity. A place infused with salty and floral aromas and long since a place of rest for the Parisian elite.</p> <p>An ode to the ambergris washed up on Atlantic coastlines, which highlights the mysterious addiction of this compellingly creamy fragrance infused with the seductive tones of marigold and dusted with pear blossom.</p> <p>A work of passion inspired by a lifestyle, with an aroma that brings a sense of peace and tranquillity. An exaltation of ambergris, powerful to the core and yet elegant with musky and woody tones.</p> <p>This fragrance reveals a unique personality that plays upon the contrast between freshness and intensity.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.76583.jpg",
+    "rating": 3.56,
+    "ratingVotes": 45,
+    "accords": [
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 89
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 86
+      },
+      {
+        "nameEn": "salty",
+        "nameFa": "شور",
+        "percent": 73
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 57
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 54
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 51
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 45
+      }
+    ],
+    "fragranticaId": 76583,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Guéthary",
+    "brandFa": "EIGHT & BOB",
+    "nameFa": "Guéthary",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "نمک",
+      "Pear Blossom",
+      "گل داودی"
+    ],
+    "middleNotesFa": [
+      "چرم جیر",
+      "Ink",
+      "Jasmine Sambac"
+    ],
+    "baseNotesFa": [
+      "موش سفید",
+      "شکر"
+    ],
+    "descriptionFa": "گوئیتاری نام روستای جذاب و رمانتیک فرانسوی است که الهام‌بخش این عطر بوده است. مکانی برای آرامش، آداب معاشرت و تجمل. مکانی آغشته به رایحه‌های شور و گل‌فام که از دیرباز محل استراحت نخبگان پاریس بوده است.</p> <p>سرودی برای عنبرسنگی که در سواحل اقیانوس اطلس به ساحل می‌رسد، که اعتیاد مرموز این عطر بسیار خامه مانند را که آغشته به رایحه‌های اغواکننده گل همیشه بهار و پوشیده از",
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Oakcha/Desert-Glass-92983.html",
+    "extractedAt": "2026-11-30T07:14:09.715Z",
+    "name": "Desert Glass",
+    "brand": "Oakcha",
+    "family": null,
+    "gender": "women and men. Top notes are Ambrette and Sapodilla; middle notes are Violet, Sandalwood and Magnolia; base notes are Ambergris and Cedarwood",
+    "topNotes": [
+      "Ambrette",
+      "Sapodilla"
+    ],
+    "middleNotes": [
+      "Violet",
+      "Sandalwood",
+      "Magnolia"
+    ],
+    "baseNotes": [
+      "Ambergris",
+      "Cedarwood"
+    ],
+    "description": "Desert Glass by Oakcha is inspired by Byredo's Mojave Ghost. This unisex fragrance opens with an intriguing blend of ambrette seed and sapodilla fruit, creating a unique and inviting introduction. The heart notes combine the gentle floral elegance of violet, the woody richness of sandalwood, and the delicate sweetness of magnolia, adding depth and sophistication. As the fragrance settles, the base notes of ambergris and cedarwood create a subtle yet enduring foundation, leaving a delicate and lingering trail that's both comforting and enchanting.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.92983.jpg",
+    "rating": 4.02,
+    "ratingVotes": 101,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 82
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 78
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 77
+      },
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 69
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 53
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 47
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 34
+      }
+    ],
+    "fragranticaId": 92983,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Desert Glass",
+    "brandFa": "Oakcha",
+    "nameFa": "Desert Glass",
+    "genderFa": "women and men. Top notes are Ambrette and Sapodilla; middle notes are Violet, Sandalwood and Magnolia; base notes are Ambergris and Cedarwood",
+    "topNotesFa": [
+      "دانه ابرکفش",
+      "Sapodilla"
+    ],
+    "middleNotesFa": [
+      "بنفشه",
+      "چوب صندل",
+      "ماگنولیا"
+    ],
+    "baseNotesFa": [
+      "کهربا خاکستری",
+      "چوب سرو"
+    ],
+    "descriptionFa": "Desert Glass از Oakcha الهام‌گرفته از Mojave Ghost از برند Byredo است. این عطر یونیسکس با ترکیبی جذاب از دانه آمبرت و میوه ساپودیلا آغاز می‌شود و مقدمه‌ای منحصربه‌فرد و دلپذیر ایجاد می‌کند. نت‌های میانی ترکیبی از ظرافت ملایم گل بنفشه، غنای چوبی چوب صندل و شیرینی ظریف مگنولیا هستند که عمق و پیچیدگی به عطر می‌بخشند. با تثبیت رایحه، نت‌های پایه عنبر سائل و چوب سدر یک رایحه ظریف ایجاد می‌کنند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Bujairami/Psycho-123003.html",
+    "extractedAt": "2026-11-30T07:14:14.982Z",
+    "name": "Psycho",
+    "brand": "Bujairami",
+    "family": "Aromatic Spicy",
+    "gender": "men. This is a new fragrance. <b>Psycho</b> was launched in 2025. The nose behind this fragrance is Adam Bujairami. The fragrance features Grapefruit, Bergamot and Ginger",
+    "year": 2025,
+    "perfumer": "Adam",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.123003.jpg",
+    "rating": 4.38,
+    "ratingVotes": 195,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 62
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 22
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 17
+      },
+      {
+        "nameEn": "bitter",
+        "nameFa": "تلخ",
+        "percent": 6
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 6
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 5
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 5
+      }
+    ],
+    "fragranticaId": 123003,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Psycho",
+    "brandFa": "Bujairami",
+    "nameFa": "Psycho",
+    "familyFa": "Aromatic Spicy",
+    "genderFa": "men. This is a new fragrance. <b>Psycho</b> was launched in 2025. The nose behind this fragrance is Adam Bujairami. The fragrance features Grapefruit, Bergamot and Ginger",
+    "perfumerFa": "Adam",
+    "seasons": [
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Calvin-Klein/CK-One-Shock-For-Him-12520.html",
+    "extractedAt": "2026-11-30T07:14:18.807Z",
+    "name": "CK One Shock For Him",
+    "brand": "Calvin Klein",
+    "family": "Oriental Spicy",
+    "gender": "men",
+    "year": 2011,
+    "perfumer": "Ann Gottlieb and IFF",
+    "topNotes": [
+      "Lavender",
+      "Clementine",
+      "Cucumber"
+    ],
+    "middleNotes": [
+      "Cardamom",
+      "Pepper",
+      "Basil",
+      "Osmanthus"
+    ],
+    "baseNotes": [
+      "Tobacco",
+      "Amber",
+      "Patchouli",
+      "Woodsy Notes",
+      "Musk"
+    ],
+    "description": "One of the most successful fragrances from Calvin Klein is CK One, the citrus unisex fragrance from 1994. CK One Shock is a surprise for all the fans of CK One line. It is not an unisex edition, but two separate oriental compositions: CK One Shock For Her and CK One Shock For Him. </p> <p> CK One Shock For Him is built around aromatic, spicy and deep oriental nuances. It opens with citrusy clementine, fresh cucumber and energy drink accord. The heart of black pepper, black basil and cardamom is placed on the base of masculine tobacco, musk, patchouli and ambrene wood.</p> <p> Available as 50 and 100 ml EDT, shower gel, deodorant and after shave lotion.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.12520.jpg",
+    "rating": 4.04,
+    "ratingVotes": 7933,
+    "accords": [
+      {
+        "nameEn": "tobacco",
+        "nameFa": "تنباکویی",
+        "percent": 100
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 82
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 72
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 69
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 66
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 56
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 56
+      },
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 42
+      }
+    ],
+    "fragranticaId": 12520,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "CK One Shock For Him",
+    "brandFa": "کلوین کلین",
+    "nameFa": "CK One Shock For Him",
+    "familyFa": "شرقی ادویه‌ای",
+    "genderFa": "مردانه",
+    "perfumerFa": "Ann Gottlieb and IFF",
+    "topNotesFa": [
+      "اسطوخودوس",
+      "کلمانتین",
+      "خیار"
+    ],
+    "middleNotesFa": [
+      "هل",
+      "فلفل",
+      "ریحان",
+      "اسمانتوس"
+    ],
+    "baseNotesFa": [
+      "تنباکو",
+      "کهربا",
+      "پچولی",
+      "Woodsy Notes",
+      "موش"
+    ],
+    "descriptionFa": "یکی از موفق‌ترین عطر‌های کالوین کلاین، CK One است که عطری مرکباتی و یونیسکس است و در سال 1994 عرضه شد. CK One Shock برای همه طرفداران خط تولید CK One یک سورپرایز است. این یک نسخه یونیسکس نیست، بلکه دو ترکیب شرقی جداگانه است: CK One Shock For Her و CK One Shock For Him. </p> <p> CK One Shock For Him بر پایه رایحه‌های معطر، تند و عمیق شرقی ساخته شده است. این عطر با نت‌های مرکباتی نارنگی، خیار تازه و رایحه نوشیدنی انرژی‌زا آغاز می‌شود.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
   }
 ]
