@@ -10241,7 +10241,7 @@
   },
   {
     "fragranticaUrl": "https://www.fragrantica.com/perfume/Etat-Libre-d-Orange/You-Or-Someone-Like-You-43531.html",
-    "extractedAt": "2026-11-23T18:48:54.944Z",
+    "extractedAt": "2026-11-30T21:46:14.031Z",
     "name": "You Or Someone Like You",
     "brand": "Etat Libre d'Orange",
     "family": "Citrus Aromatic",
@@ -10265,7 +10265,7 @@
     ],
     "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.43531.jpg",
     "rating": 4.07,
-    "ratingVotes": 7982,
+    "ratingVotes": 8014,
     "accords": [
       {
         "nameEn": "green",
@@ -245601,6 +245601,922 @@
       "پاییز",
       "بهار",
       "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Le-Monde-Gourmand/Creme-Vanille-72647.html",
+    "extractedAt": "2026-11-30T21:46:17.693Z",
+    "name": "Crème Vanille",
+    "brand": "Le Monde Gourmand",
+    "family": "Oriental Floral",
+    "gender": "women and men",
+    "year": 2015,
+    "perfumer": null,
+    "topNotes": [
+      "Apricot"
+    ],
+    "middleNotes": [
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Brown sugar",
+      "Amber"
+    ],
+    "description": "Warm and sweet, Crème Vanille is an elevated vanilla that becomes an extension of you. With inviting notes of <strong>Creamy Apricot</strong>, <strong>Jasmine Petals</strong> and <strong>Brown Sugar & Oriental</strong>, this fragrance leaves you with feelings of warmth, softness and comfort.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.72647.jpg",
+    "rating": 3.79,
+    "ratingVotes": 669,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 78
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 40
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 33
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 32
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 24
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 20
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 8
+      }
+    ],
+    "fragranticaId": 72647,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Crème Vanille",
+    "brandFa": "Le Monde Gourmand",
+    "nameFa": "Crème Vanille",
+    "familyFa": "Oriental Floral",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "زردآلو"
+    ],
+    "middleNotesFa": [
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "Brown sugar",
+      "کهربا"
+    ],
+    "descriptionFa": "Crème Vanille با رایحه‌ای گرم و شیرین، یک عطر وانیلی ممتاز است که به بخشی از وجود شما تبدیل می‌شود. این عطر با رایحه‌های دلپذیر <strong>زردآلوی خامه</strong>‌ای، <strong>گلبرگ‌های یاس</strong> و <strong>شکر قهوه‌ای و رایحه‌های شرقی</strong>، احساس گرما، لطافت و آرامش را در شما ایجاد می‌کند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Aesop/Evoking-Eidesis-146453.html",
+    "extractedAt": "2026-11-30T21:46:23.139Z",
+    "name": "Evoking Eidesis",
+    "brand": "Aesop",
+    "family": "Woody Spicy",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Olibanum",
+      "Petitgrain",
+      "Black Pepper"
+    ],
+    "middleNotes": [
+      "Olibanum",
+      "Cumin",
+      "Cedar"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Cedar",
+      "Vetiver"
+    ],
+    "description": "A fragrant fable of woody, spicy, ambery notes evoking a timber- framed mirror, readied for self-reflection.<br /> <br /> Evoking Eidesis invites us to question what lies beyond surface reflections. A fable about authenticity told through scent, it creates an impression of iridescence with brilliant notes of Neroli, Petitgrain and Black Pepper, grounded by earthy Sandalwood.<br /> <br /> All of this is contained in a newly redesigned bottle with an embossed Aesop insignia, and a pleasingly textured cap inspired by basalt—a rock on which our hometown of Melbourne was quite literally built",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.146453.jpg",
+    "rating": 4.11,
+    "ratingVotes": 9,
+    "accords": [
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 77
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 68
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 48
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 36
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 27
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 23
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 23
+      }
+    ],
+    "fragranticaId": 146453,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Evoking Eidesis",
+    "brandFa": "ایسوپ",
+    "nameFa": "Evoking Eidesis",
+    "familyFa": "چوبی ادویه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "کندر",
+      "پتیت‌گرین",
+      "فلفل سیاه"
+    ],
+    "middleNotesFa": [
+      "کندر",
+      "زیره",
+      "سرو"
+    ],
+    "baseNotesFa": [
+      "چوب صندل",
+      "سرو",
+      "وتیور"
+    ],
+    "descriptionFa": "داستانی معطر از نت‌های چوبی، تند و کهربایی که یادآور آینه‌ای با قاب چوبی است که برای خودنگری آماده شده است.<br /> <br /> Evoking Eidesis ما را دعوت می‌کند تا آنچه را که فراتر از بازتاب‌های سطحی است، زیر سؤال ببریم. این عطر که داستانی درباره اصالت را از طریق رایحه بیان می‌کند، با نت‌های درخشان نرولی، پتی‌گرن و فلفل سیاه، که با چوب صندل خاکی متعادل شده‌اند، جلوه‌ای از رنگین‌کمانی را ایجاد می‌کند.<br /> <br /> همه اینها در یک بطری با طراحی جدید قرار گرفته‌اند که",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Phlur/Missing-Person-72665.html",
+    "extractedAt": "2026-11-30T21:46:28.841Z",
+    "name": "Missing Person",
+    "brand": "Phlur",
+    "family": "Floral Woody Musk",
+    "gender": "women and men",
+    "year": 2022,
+    "perfumer": "Constance Georges-Picot",
+    "topNotes": [
+      "Musk",
+      "Jasmine",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Cyclamen",
+      "Neroli",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Australian Sandalwood",
+      "White Wood"
+    ],
+    "description": "\"If nude were a perfume, this is it. A delicate, yet addictive fragrance that evokes the lingering scent of your lover’s skin. Brought to life by comforting accords of white musk, enhanced by sheer floral nuances of jasmine and glowing orange blossom and fused with a light trail of soft transparent woods, MISSING PERSON is pure, provocative and undeniably familiar.\" -Brand info.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.72665.jpg",
+    "rating": 3.78,
+    "ratingVotes": 4231,
+    "accords": [
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 84
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 77
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 63
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 51
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 37
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 25
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 21
+      }
+    ],
+    "fragranticaId": 72665,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Missing Person",
+    "brandFa": "Phlur",
+    "nameFa": "Missing Person",
+    "familyFa": "Floral Woody Musk",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Constance Georges-Picot",
+    "topNotesFa": [
+      "موش",
+      "یاسمن",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "Cyclamen",
+      "نرولی",
+      "گل پرتقال"
+    ],
+    "baseNotesFa": [
+      "موش سفید",
+      "Australian Sandalwood",
+      "White Wood"
+    ],
+    "descriptionFa": "«اگر برهنگی عطر بود، همین بود. عطری ظریف و در عین حال اعتیادآور که رایحه ماندگار پوست معشوق شما را تداعی می‌کند. MISSING PERSON که با ترکیبات آرامش‌بخش مشک سفید جان می‌گیرد، با ظرافت‌های گل‌مانند یاس و شکوفه پرتقال درخشان تقویت می‌شود و با رایحه‌ای ملایم از چوب‌های لطیف و شفاف ترکیب می‌شود، عطری خالص، تحریک‌کننده و قطعاً آشنا است.» - اطلاعات برند.",
+    "seasons": [
+      "spring",
+      "winter",
+      "summer",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "تابستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Celine/Zouzou-92290.html",
+    "extractedAt": "2026-11-30T21:46:35.777Z",
+    "name": "Zouzou",
+    "brand": "Celine",
+    "family": "Oriental Vanilla",
+    "gender": "women. <b>Zouzou</b> was launched in 2024. The fragrance features Vanilla, Tonka Bean, Benzoin, Musk, Patchouli and Labdanum",
+    "year": 2024,
+    "description": "I wished to create a perfume about utopic adolescence, capturing an ideal of eternal youth. The recklessness of the young French writer Françoise Sagan, the ingenue boyishness of Jean Seberg filmed by Jean Luc Godard, the magnificent heroines of the Velvet Underground, together with the young women I was able to photograph more than 20 years ago.</p> <p>I called my new perfume for Celine “Zouzou”, an affectionate and child-like nickname that appeared in the last century to describe a young woman with short hair. — Hedi Slimane",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.92290.jpg",
+    "rating": 4.17,
+    "ratingVotes": 663,
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 83
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 44
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 43
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 35
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 34
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 33
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 27
+      }
+    ],
+    "fragranticaId": 92290,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Zouzou",
+    "brandFa": "Celine",
+    "nameFa": "Zouzou",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "women. <b>Zouzou</b> was launched in 2024. The fragrance features Vanilla, Tonka Bean, Benzoin, Musk, Patchouli and Labdanum",
+    "descriptionFa": "من می‌خواستم عطری دربارهٔ نوجوانی آرمانی بسازم که تصویری از آرمان جوانی ابدی را به تصویر بکشد. بی‌احتیاطی فرانسواز ساگان، نویسنده جوان فرانسوی، پسرانگی معصومانه‌ی ژان سِبِرگ که ژان لوک گدار از او فیلمبرداری کرده، قهرمانان باشکوه Velvet Underground، همراه با زنان جوانی که بیش از ۲۰ سال پیش توانستم از آنها عکس بگیرم.</p> <p>من عطر جدید خود را برای سلین «Zouzou» نامیدم، لقبی محبت‌آمیز و کودکانه که",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Le-Monde-Gourmand/Miel-Bebe-72657.html",
+    "extractedAt": "2026-11-30T21:46:42.656Z",
+    "name": "Miel Bébé",
+    "brand": "Le Monde Gourmand",
+    "family": "Woody Aromatic",
+    "gender": "women",
+    "year": 2018,
+    "perfumer": null,
+    "topNotes": [
+      "Mandarin Orange"
+    ],
+    "middleNotes": [
+      "Honey"
+    ],
+    "baseNotes": [
+      "Praline",
+      "Sandalwood"
+    ],
+    "description": "Miel Bébé features lush notes of <strong>Juicy Mandarin</strong>, <strong>Honey Blossom</strong>, <strong>Sandalwood</strong> and <strong>Praline</strong>.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.72657.jpg",
+    "rating": 3.9,
+    "ratingVotes": 870,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 82
+      },
+      {
+        "nameEn": "honey",
+        "nameFa": "عسلی",
+        "percent": 81
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 46
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 27
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 24
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 20
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 18
+      }
+    ],
+    "fragranticaId": 72657,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Miel Bébé",
+    "brandFa": "Le Monde Gourmand",
+    "nameFa": "Miel Bébé",
+    "familyFa": "چوبی معطر",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "نارنگی"
+    ],
+    "middleNotesFa": [
+      "عسل"
+    ],
+    "baseNotesFa": [
+      "پرالین",
+      "چوب صندل"
+    ],
+    "descriptionFa": "Miel Bébé دارای رایحه‌های دلپذیر <strong>نارنگی آبدار</strong>، <strong>شکوفه عسل</strong>، <strong>چوب صندل</strong> و <strong>پرالین</strong> است.",
+    "seasons": [
+      "winter",
+      "summer",
+      "spring",
+      "autumn"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "زمستان",
+      "تابستان",
+      "بهار",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/By-Kilian/Black-Phantom-Memento-Mori-Anniversary-Edition-77058.html",
+    "extractedAt": "2026-11-30T21:46:49.096Z",
+    "name": "Black Phantom Memento Mori Anniversary Edition",
+    "brand": "By Kilian",
+    "family": "Oriental Vanilla",
+    "gender": "women and men. <b>Black Phantom Memento Mori Anniversary Edition</b> was launched in 2022. The nose behind this fragrance is Sidonie Lancesseur. The fragrance features Dark Chocolate, Rum, Caramel, Sugar, Almond, Vetiver, Sandalwood and Heliotrope",
+    "year": 2022,
+    "perfumer": "Sidonie Lancesseur",
+    "description": "KILIAN Paris celebrates its 15th anniversary with an exclusive limited edition holiday design inspired by the Eiffel Tower, a tribute to the brand's French heritage.The 15th Anniversary Edition features the Black Phantom \"Memento Mori\" in a decorated perfume bottle.</p> <p>The Martinique rum accord, a true \"pirates' liqueur\", embellishes the aromas of a strong coffee in the heart, balanced with an essence of vetiver. The deadly bite of the cyanide accord threatens with cane sugar and dark, creamy sandalwood.</p> <p>Available as a 50 ml EDP.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.77058.jpg",
+    "rating": 3.86,
+    "ratingVotes": 214,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 55
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 50
+      },
+      {
+        "nameEn": "chocolate",
+        "nameFa": "شکلاتی",
+        "percent": 49
+      },
+      {
+        "nameEn": "almond",
+        "nameFa": "بادامی",
+        "percent": 47
+      },
+      {
+        "nameEn": "caramel",
+        "nameFa": "کاراملی",
+        "percent": 44
+      },
+      {
+        "nameEn": "rum",
+        "nameFa": "rum",
+        "percent": 41
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 31
+      }
+    ],
+    "fragranticaId": 77058,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Black Phantom Memento Mori Anniversary Edition",
+    "brandFa": "بای کیلیان",
+    "nameFa": "Black Phantom Memento Mori Anniversary Edition",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "women and men. <b>Black Phantom Memento Mori Anniversary Edition</b> was launched in 2022. The nose behind this fragrance is Sidonie Lancesseur. The fragrance features Dark Chocolate, Rum, Caramel, Sugar, Almond, Vetiver, Sandalwood and Heliotrope",
+    "perfumerFa": "Sidonie Lancesseur",
+    "descriptionFa": "KILIAN Paris پانزدهمین سالگرد خود را با یک طراحی ویژه و محدود برای تعطیلات که از برج ایفل الهام گرفته شده است، جشن می‌گیرد؛ این طراحی ادای احترامی است به میراث فرانسوی این برند. نسخه پانزدهمین سالگرد شامل Black Phantom «Memento Mori» در یک بطری عطر تزئین‌شده است.</p> <p>ترکیب رایحه‌ای نوشیدنی مارتینیک رام، یک «شراب دزدان دریایی» واقعی، عطر قهوه قوی را در نت میانی برجسته‌تر می‌کند و با عصاره وتیور متعادل می‌شود. نیش مرگبار سیانید",
+    "seasons": [
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Le-Monde-Gourmand/Le-Beach-72656.html",
+    "extractedAt": "2026-11-30T21:46:55.157Z",
+    "name": "Le Beach",
+    "brand": "Le Monde Gourmand",
+    "family": "Floral",
+    "gender": "women",
+    "year": 2020,
+    "perfumer": null,
+    "topNotes": [
+      "Coconut Water",
+      "Green Notes",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Ylang-Ylang",
+      "Jasmine",
+      "Cyclamen"
+    ],
+    "baseNotes": [
+      "Vanilla Absolute",
+      "Musk",
+      "Amber"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.72656.jpg",
+    "rating": 3.83,
+    "ratingVotes": 156,
+    "accords": [
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 100
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 62
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 53
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 40
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 35
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 16
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 14
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 12
+      }
+    ],
+    "fragranticaId": 72656,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Le Beach",
+    "brandFa": "Le Monde Gourmand",
+    "nameFa": "Le Beach",
+    "familyFa": "گلی",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "Coconut Water",
+      "نت‌های سبز",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "ایلنگ‌ایلنگ",
+      "یاسمن",
+      "Cyclamen"
+    ],
+    "baseNotesFa": [
+      "Vanilla Absolute",
+      "موش",
+      "کهربا"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Givenchy/Gentleman-Eau-de-Parfum-Boisee-59009.html",
+    "extractedAt": "2026-11-30T21:46:59.065Z",
+    "name": "Gentleman Eau de Parfum Boisée",
+    "brand": "Givenchy",
+    "family": "Woody Spicy",
+    "gender": "men",
+    "year": 2020,
+    "perfumer": "Olivier Cresp",
+    "topNotes": [
+      "Black Pepper",
+      "Geranium",
+      "Coriander"
+    ],
+    "middleNotes": [
+      "Iris",
+      "Cacao Pod",
+      "Cedar"
+    ],
+    "baseNotes": [
+      "Woodsy Notes",
+      "Sandalwood",
+      "Patchouli"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.59009.jpg",
+    "rating": 4.32,
+    "ratingVotes": 4183,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 47
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 42
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 40
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 34
+      },
+      {
+        "nameEn": "cacao",
+        "nameFa": "cacao",
+        "percent": 28
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 26
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 22
+      }
+    ],
+    "fragranticaId": 59009,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Eau de Parfum",
+    "baseName": "Gentleman Boisée",
+    "brandFa": "ژیوانشی",
+    "nameFa": "Gentleman Eau de Parfum Boisée",
+    "concentrationFa": "ادو پرفیوم",
+    "familyFa": "چوبی ادویه‌ای",
+    "genderFa": "مردانه",
+    "perfumerFa": "Olivier Cresp",
+    "topNotesFa": [
+      "فلفل سیاه",
+      "گل جعفری",
+      "گشنیز"
+    ],
+    "middleNotesFa": [
+      "زنبق",
+      "Cacao Pod",
+      "سرو"
+    ],
+    "baseNotesFa": [
+      "Woodsy Notes",
+      "چوب صندل",
+      "پچولی"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Kevin-Schepis/Black-Vanilla-92139.html",
+    "extractedAt": "2026-11-30T21:47:03.343Z",
+    "name": "Black Vanilla",
+    "brand": "Kevin Schepis",
+    "family": "Oriental Vanilla",
+    "gender": "women and men",
+    "year": 2023,
+    "perfumer": null,
+    "topNotes": [
+      "Raspberry"
+    ],
+    "middleNotes": [
+      "Caramel"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Musk"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.92139.jpg",
+    "rating": 3.63,
+    "ratingVotes": 62,
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 50
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 41
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 33
+      },
+      {
+        "nameEn": "caramel",
+        "nameFa": "کاراملی",
+        "percent": 28
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 18
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 10
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 6
+      }
+    ],
+    "fragranticaId": 92139,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Black Vanilla",
+    "brandFa": "Kevin Schepis",
+    "nameFa": "Black Vanilla",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "تمشک"
+    ],
+    "middleNotesFa": [
+      "کارامل"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "موش"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
     ],
     "timeOfDay": "night",
     "timeOfDayFa": "شب"
