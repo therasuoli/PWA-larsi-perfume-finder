@@ -228103,5 +228103,3844 @@
     ],
     "timeOfDay": "night",
     "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/hi-dear/Black-Tea-Loomi-149058.html",
+    "extractedAt": "2026-11-30T11:00:28.668Z",
+    "name": "Black Tea & Loomi",
+    "brand": "hi,dear",
+    "family": "Citrus Aromatic",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Lime",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Black Tea",
+      "Sage",
+      "Rosemary"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Musk",
+      "Ambroxan"
+    ],
+    "description": "Black Tea & Loomi by hi,dear is a citrus aromatic fragrance launched in 2026. It opens with loomi, lime and bergamot, develops with black tea, sage and rosemary, and settles on cedar, musk and ambroxan.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149058.jpg",
+    "accords": [
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 87
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 78
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 74
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 67
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 43
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 39
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 35
+      }
+    ],
+    "fragranticaId": 149058,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Black Tea & Loomi",
+    "brandFa": "hi,dear",
+    "nameFa": "Black Tea & Loomi",
+    "familyFa": "مرکباتی معطر",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "لیمو سبز",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "چای سیاه",
+      "مریم‌گلی",
+      "رزماری"
+    ],
+    "baseNotesFa": [
+      "سرو",
+      "موش",
+      "آمبروکسان"
+    ],
+    "descriptionFa": "Black Tea & Loomi از برند hi,dear یک عطر مرکباتی معطر است که در سال 2026 عرضه شد. این عطر با لیمو عمانی، لیمو و ترنج آغاز می‌شود، با چای سیاه، مریم‌گلی و رزماری ادامه می‌یابد و در نهایت با رایحه‌های سدر، مشک و آمبروکسان تثبیت می‌شود.",
+    "seasons": [
+      "spring",
+      "winter",
+      "summer",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "تابستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/hi-dear/Saffron-Tonka-Beans-149057.html",
+    "extractedAt": "2026-11-30T11:00:34.025Z",
+    "name": "Saffron & Tonka Beans",
+    "brand": "hi,dear",
+    "family": "Oriental Spicy",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Saffron",
+      "Lavender",
+      "Pink Pepper"
+    ],
+    "middleNotes": [
+      "Almond",
+      "Tobacco",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Tonka Bean",
+      "Vanilla"
+    ],
+    "description": "Saffron & Tonka Beans by hi,dear is a fragrance launched in 2026. It opens with saffron, pink pepper and lavender, followed by almond, tobacco and violet over a base of tonka bean, vanilla and amber.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149057.jpg",
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 84
+      },
+      {
+        "nameEn": "tobacco",
+        "nameFa": "تنباکویی",
+        "percent": 83
+      },
+      {
+        "nameEn": "almond",
+        "nameFa": "بادامی",
+        "percent": 75
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 60
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 54
+      },
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 50
+      },
+      {
+        "nameEn": "nutty",
+        "nameFa": "آجیلی",
+        "percent": 45
+      }
+    ],
+    "fragranticaId": 149057,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Saffron & Tonka Beans",
+    "brandFa": "hi,dear",
+    "nameFa": "Saffron & Tonka Beans",
+    "familyFa": "شرقی ادویه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "زعفران",
+      "اسطوخودوس",
+      "فلفل صورتی"
+    ],
+    "middleNotesFa": [
+      "بادام",
+      "تنباکو",
+      "بنفشه"
+    ],
+    "baseNotesFa": [
+      "کهربا",
+      "لوبیا تونکا",
+      "وانیل"
+    ],
+    "descriptionFa": "Saffron & Tonka Beans از برند hi,dear عطری است که در سال 2026 عرضه شد. این عطر با رایحه‌های زعفران، فلفل صورتی و اسطوخودوس آغاز می‌شود، سپس رایحه‌های بادام، تنباکو و بنفشه بر روی پایه‌ای از دانه‌های تونکا، وانیل و عنبر قرار می‌گیرند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/hi-dear/Pomegranate-Guaiac-Wood-149056.html",
+    "extractedAt": "2026-11-30T11:00:39.751Z",
+    "name": "Pomegranate & Guaiac Wood",
+    "brand": "hi,dear",
+    "family": "Aromatic",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Pomegranate",
+      "Lemon"
+    ],
+    "middleNotes": [
+      "Jasmine",
+      "Rose",
+      "Raspberry"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Guaiac Wood",
+      "Musk"
+    ],
+    "description": "Pomegranate & Guaiac Wood by hi,dear is a floral fruity fragrance launched in 2026. Pomegranate and lemon open the composition, followed by a heart of raspberry, jasmine and rose over a base of guaiac wood, patchouli and musk.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149056.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 67
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 60
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 40
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 33
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 33
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 27
+      }
+    ],
+    "fragranticaId": 149056,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Pomegranate & Guaiac Wood",
+    "brandFa": "hi,dear",
+    "nameFa": "Pomegranate & Guaiac Wood",
+    "familyFa": "معطر",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "Pomegranate",
+      "لیمو"
+    ],
+    "middleNotesFa": [
+      "یاسمن",
+      "گل رز",
+      "تمشک"
+    ],
+    "baseNotesFa": [
+      "پچولی",
+      "چوب گوئیک",
+      "موش"
+    ],
+    "descriptionFa": "Pomegranate & Guaiac Wood از برند hi,dear یک عطر میوه‌ای-گل‌دار است که در سال 2026 عرضه شد. انار و لیمو رایحه را آغاز می‌کنند، سپس رایحه میانی شامل تمشک، یاس و گل رز بر روی رایحه پایه‌ای از چوب گوایاک، نعناع هندی و مشک قرار می‌گیرد.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/hi-dear/Ylang-Ylang-Patchouli-149055.html",
+    "extractedAt": "2026-11-30T11:00:44.575Z",
+    "name": "Ylang-Ylang & Patchouli",
+    "brand": "hi,dear",
+    "family": "Oriental Floral",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Ylang-Ylang",
+      "Bergamot",
+      "Pink Pepper"
+    ],
+    "middleNotes": [
+      "Jasmine",
+      "Honey",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Patchouli",
+      "Musk"
+    ],
+    "description": "Ylang-Ylang & Patchouli by hi,dear is a floral woody musk fragrance launched in 2026. It opens with ylang-ylang, bergamot and pink pepper, followed by jasmine, honey and orange blossom over a base of patchouli, sandalwood and musk.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149055.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 95
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 79
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 71
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 62
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 55
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 48
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 48
+      }
+    ],
+    "fragranticaId": 149055,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Ylang-Ylang & Patchouli",
+    "brandFa": "hi,dear",
+    "nameFa": "Ylang-Ylang & Patchouli",
+    "familyFa": "Oriental Floral",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "ایلنگ‌ایلنگ",
+      "برگاموت",
+      "فلفل صورتی"
+    ],
+    "middleNotesFa": [
+      "یاسمن",
+      "عسل",
+      "گل پرتقال"
+    ],
+    "baseNotesFa": [
+      "چوب صندل",
+      "پچولی",
+      "موش"
+    ],
+    "descriptionFa": "Ylang-Ylang & Patchouli از برند hi,dear یک عطر مشک‌دار گل‌فام و چوبی است که در سال ۲۰۲۶ عرضه شد. این عطر با رایحه ایلنگ-ایلنگ، ترنج و فلفل صورتی آغاز می‌شود، سپس رایحه یاس، عسل و شکوفه پرتقال بر پایه رایحه نعناع هندی، چوب صندل و مشک ظاهر می‌شود.",
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "زمستان",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/hi-dear/Basil-Vetiver-149054.html",
+    "extractedAt": "2026-11-30T11:00:50.358Z",
+    "name": "Basil & Vetiver",
+    "brand": "hi,dear",
+    "family": "Aromatic Green",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Basil",
+      "Fig",
+      "Lemon",
+      "Dragon fruit"
+    ],
+    "middleNotes": [
+      "Herbal Notes",
+      "Green Notes",
+      "Violet",
+      "Peony"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Musk",
+      "Vetiver"
+    ],
+    "description": "Basil&Vetiver by hi,dear is an aromatic green fragrance launched in 2026. It opens with basil, lemon, fig and dragon fruit, followed by herbal and green notes, violet and peony, over a base of vetiver, patchouli and musk.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149054.jpg",
+    "accords": [
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 97
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 94
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 89
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 83
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 83
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 67
+      },
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 56
+      }
+    ],
+    "fragranticaId": 149054,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Basil & Vetiver",
+    "brandFa": "hi,dear",
+    "nameFa": "Basil & Vetiver",
+    "familyFa": "Aromatic Green",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "ریحان",
+      "انجیر",
+      "لیمو",
+      "Dragon fruit"
+    ],
+    "middleNotesFa": [
+      "Herbal Notes",
+      "نت‌های سبز",
+      "بنفشه",
+      "گل داوودی"
+    ],
+    "baseNotesFa": [
+      "پچولی",
+      "موش",
+      "وتیور"
+    ],
+    "descriptionFa": "Basil&Vetiver از برند hi,dear یک عطر سبز معطر است که در سال 2026 عرضه شد. این عطر با رایحه‌های ریحان، لیمو، انجیر و میوه اژدها آغاز می‌شود و سپس رایحه‌های گیاهی و سبز، بنفشه و گل صدتومانی، بر پایه وتیور، نعناع هندی و مشک ادامه می‌یابد.",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Kintsugi-Perfumes/Arcanum-149053.html",
+    "extractedAt": "2026-11-30T11:00:56.525Z",
+    "name": "Arcanum",
+    "brand": "Kintsugi Perfumes",
+    "family": null,
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Martin Švach",
+    "topNotes": [
+      "Juniper",
+      "Fig",
+      "Cardamom",
+      "Galbanum",
+      "Lavender",
+      "Cocoa"
+    ],
+    "middleNotes": [
+      "Petitgrain",
+      "Neroli",
+      "Jasmine Sambac"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Mate",
+      "Hay",
+      "Cedar",
+      "Vetiver"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149053.jpg",
+    "accords": [
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 62
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 61
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 52
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 39
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 37
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 27
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 23
+      }
+    ],
+    "fragranticaId": 149053,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Arcanum",
+    "brandFa": "Kintsugi Perfumes",
+    "nameFa": "Arcanum",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Martin Švach",
+    "topNotesFa": [
+      "عرعر",
+      "انجیر",
+      "هل",
+      "گلبانوم",
+      "اسطوخودوس",
+      "کاکائو"
+    ],
+    "middleNotesFa": [
+      "پتیت‌گرین",
+      "نرولی",
+      "Jasmine Sambac"
+    ],
+    "baseNotesFa": [
+      "لوبیا تونکا",
+      "گل ماته",
+      "یونجه",
+      "سرو",
+      "وتیور"
+    ],
+    "seasons": [
+      "spring",
+      "winter",
+      "summer",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "تابستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/LOWVIBE/KHAKI-149052.html",
+    "extractedAt": "2026-11-30T11:01:00.669Z",
+    "name": "KHAKI",
+    "brand": "LOWVIBE",
+    "family": "Woody Aromatic",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": "Hyun Seon Jeon",
+    "topNotes": [
+      "Basil"
+    ],
+    "middleNotes": [
+      "Vetiver",
+      "Thyme",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Cedarwood"
+    ],
+    "description": "KHAKI by LOWVIBE is a woody aromatic fragrance launched in 2025. Basil opens the composition, followed by a heart of vetiver, thyme and rose, over a base of amber and cedarwood.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149052.jpg",
+    "accords": [
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 68
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 60
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 40
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 40
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 32
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 28
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 24
+      }
+    ],
+    "fragranticaId": 149052,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "KHAKI",
+    "brandFa": "LOWVIBE",
+    "nameFa": "KHAKI",
+    "familyFa": "چوبی معطر",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Hyun Seon Jeon",
+    "topNotesFa": [
+      "ریحان"
+    ],
+    "middleNotesFa": [
+      "وتیور",
+      "پونه‌سان",
+      "گل رز"
+    ],
+    "baseNotesFa": [
+      "کهربا",
+      "چوب سرو"
+    ],
+    "descriptionFa": "KHAKI از برند LOWVIBE یک عطر چوبی معطر است که در سال ۲۰۲۵ عرضه شد. رایحه اولیه این عطر با ریحان آغاز می‌شود، سپس رایحه میانی آن شامل خس‌خس، آویشن و گل رز است و در نهایت رایحه پایه آن از کهربا و چوب سدر تشکیل شده است.",
+    "seasons": [
+      "spring",
+      "winter",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/LOWVIBE/Pale-149051.html",
+    "extractedAt": "2026-11-30T11:01:06.698Z",
+    "name": "Pale",
+    "brand": "LOWVIBE",
+    "family": "Citrus Aromatic",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": "Hyun Seon Jeon",
+    "topNotes": [
+      "Bergamot",
+      "Grapefruit",
+      "Petitgrain"
+    ],
+    "middleNotes": [
+      "Neroli",
+      "Sage"
+    ],
+    "baseNotes": [
+      "Clove"
+    ],
+    "description": "Pale by LOWVIBE is a citrus aromatic fragrance launched in 2025. Bergamot, grapefruit and petitgrain open the composition, followed by neroli and sage over a base of clove.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149051.jpg",
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 62
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 40
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 33
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 32
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 23
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 23
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 17
+      }
+    ],
+    "fragranticaId": 149051,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Pale",
+    "brandFa": "LOWVIBE",
+    "nameFa": "Pale",
+    "familyFa": "مرکباتی معطر",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Hyun Seon Jeon",
+    "topNotesFa": [
+      "برگاموت",
+      "گریپ‌فروت",
+      "پتیت‌گرین"
+    ],
+    "middleNotesFa": [
+      "نرولی",
+      "مریم‌گلی"
+    ],
+    "baseNotesFa": [
+      "میخک"
+    ],
+    "descriptionFa": "Pale از برند LOWVIBE یک عطر مرکباتی معطر است که در سال 2025 عرضه شد. ترکیب رایحه با نت‌های اولیه ترنج، گریپ‌فروت و پتی‌گرن آغاز می‌شود، سپس نت‌های میانی نرولی و مریم‌گلی و در نهایت نت پایه میخک ظاهر می‌شوند.",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/LOWVIBE/Nuak-149050.html",
+    "extractedAt": "2026-11-30T11:01:11.859Z",
+    "name": "Nuak",
+    "brand": "LOWVIBE",
+    "family": "Floral Woody Musk",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": "Hyun Seon Jeon",
+    "topNotes": [
+      "Mimosa"
+    ],
+    "middleNotes": [
+      "Nutmeg",
+      "Cardamom",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Guaiac Wood"
+    ],
+    "description": "Nuak by LOWVIBE is a floral woody musk fragrance created by Hyun Seon Jeon. It opens with mimosa, develops through nutmeg, cardamom and iris, and settles on musk and guaiac wood.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149050.jpg",
+    "accords": [
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 63
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 53
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 53
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 53
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 53
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 47
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 37
+      }
+    ],
+    "fragranticaId": 149050,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Nuak",
+    "brandFa": "LOWVIBE",
+    "nameFa": "Nuak",
+    "familyFa": "Floral Woody Musk",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Hyun Seon Jeon",
+    "topNotesFa": [
+      "میموزا"
+    ],
+    "middleNotesFa": [
+      "جوز هندی",
+      "هل",
+      "زنبق"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "چوب گوئیک"
+    ],
+    "descriptionFa": "Nuak از برند LOWVIBE یک عطر مشک‌دار گل‌دار و چوبی است که توسط هیون سون جون خلق شده است. این عطر با رایحه میموزا آغاز می‌شود، سپس رایحه‌های جوز هندی، هل و زنبق را در خود دارد و در نهایت با رایحه‌های مشک و چوب گوایاک تثبیت می‌شود.",
+    "seasons": [
+      "autumn",
+      "spring",
+      "winter",
+      "summer"
+    ],
+    "primarySeason": "autumn",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "پاییز",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "پاییز",
+      "بهار",
+      "زمستان",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/LOWVIBE/028-149049.html",
+    "extractedAt": "2026-11-30T11:01:18.072Z",
+    "name": "028",
+    "brand": "LOWVIBE",
+    "family": "Oriental Spicy",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": "Hyun Seon Jeon",
+    "topNotes": [
+      "Fig",
+      "Clove"
+    ],
+    "middleNotes": [
+      "Jasmine",
+      "Amber",
+      "Vetiver"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Patchouli"
+    ],
+    "description": "028 by LOWVIBE is a fragrance that opens with fig and clove, develops with jasmine, amber and vetiver, and settles on a base of musk and patchouli.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149049.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 94
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 63
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 63
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 63
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 63
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 63
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 50
+      }
+    ],
+    "fragranticaId": 149049,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "028",
+    "brandFa": "LOWVIBE",
+    "nameFa": "028",
+    "familyFa": "شرقی ادویه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Hyun Seon Jeon",
+    "topNotesFa": [
+      "انجیر",
+      "میخک"
+    ],
+    "middleNotesFa": [
+      "یاسمن",
+      "کهربا",
+      "وتیور"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "پچولی"
+    ],
+    "descriptionFa": "028 از برند LOWVIBE عطری است که با رایحه انجیر و میخک آغاز می‌شود، با رایحه یاس، عنبر و وتیور ادامه می‌یابد و در نهایت به رایحه پایه مشک و نعناع هندی می‌رسد.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/LOWVIBE/Beige-Pillow-149048.html",
+    "extractedAt": "2026-11-30T11:01:24.895Z",
+    "name": "Beige Pillow",
+    "brand": "LOWVIBE",
+    "family": "Floral Aldehyde",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Hyun Seon Jeon",
+    "topNotes": [
+      "Aldehydes",
+      "Freesia"
+    ],
+    "middleNotes": [
+      "Honey"
+    ],
+    "baseNotes": [
+      "Musk"
+    ],
+    "description": "Beige Pillow by LOWVIBE is a floral aldehyde fragrance created by Hyun Seon Jeon and launched in 2026. It opens with aldehydes and freesia, followed by a honey heart and a musk base.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149048.jpg",
+    "accords": [
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 77
+      },
+      {
+        "nameEn": "honey",
+        "nameFa": "عسلی",
+        "percent": 77
+      },
+      {
+        "nameEn": "aldehydic",
+        "nameFa": "آلدهیدی",
+        "percent": 77
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 46
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 46
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 42
+      },
+      {
+        "nameEn": "soapy",
+        "nameFa": "صابونی",
+        "percent": 23
+      }
+    ],
+    "fragranticaId": 149048,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Beige Pillow",
+    "brandFa": "LOWVIBE",
+    "nameFa": "Beige Pillow",
+    "familyFa": "Floral Aldehyde",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Hyun Seon Jeon",
+    "topNotesFa": [
+      "آلدهیدها",
+      "فریزیا"
+    ],
+    "middleNotesFa": [
+      "عسل"
+    ],
+    "baseNotesFa": [
+      "موش"
+    ],
+    "descriptionFa": "Beige Pillow از برند LOWVIBE یک عطر فلورال آلدئیدی است که توسط هیون سون جون خلق شده و در سال ۲۰۲۶ عرضه شده است. این عطر با رایحه‌های آلدئید و فریزا آغاز می‌شود، سپس رایحه میانی عسل و رایحه پایه مشک را ارائه می‌دهد.",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/LOWVIBE/Milky-Bath-149047.html",
+    "extractedAt": "2026-11-30T11:01:29.722Z",
+    "name": "Milky Bath",
+    "brand": "LOWVIBE",
+    "family": "Floral Aldehyde",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Hyun Seon Jeon",
+    "topNotes": [
+      "Milk",
+      "Aldehydes"
+    ],
+    "middleNotes": [
+      "White Musk"
+    ],
+    "baseNotes": [
+      "Vanilla"
+    ],
+    "description": "Milky Bath by LOWVIBE is a fragrance created by Hyun Seon Jeon and launched in 2026. It opens with milk and aldehydes, followed by white musk over a vanilla base.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149047.jpg",
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aldehydic",
+        "nameFa": "آلدهیدی",
+        "percent": 100
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 90
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 80
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 60
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 40
+      },
+      {
+        "nameEn": "soapy",
+        "nameFa": "صابونی",
+        "percent": 30
+      }
+    ],
+    "fragranticaId": 149047,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Milky Bath",
+    "brandFa": "LOWVIBE",
+    "nameFa": "Milky Bath",
+    "familyFa": "Floral Aldehyde",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Hyun Seon Jeon",
+    "topNotesFa": [
+      "شیر",
+      "آلدهیدها"
+    ],
+    "middleNotesFa": [
+      "موش سفید"
+    ],
+    "baseNotesFa": [
+      "وانیل"
+    ],
+    "descriptionFa": "Milky Bath از برند LOWVIBE عطری است که توسط هیون سون جون خلق شده و در سال 2026 عرضه شده است. این عطر با رایحه شیر و آلدئیدها آغاز می‌شود و سپس رایحه مشک سفید بر روی پایه‌ای از وانیل ظاهر می‌شود.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/LOWVIBE/Green-Parasol-149046.html",
+    "extractedAt": "2026-11-30T11:01:35.133Z",
+    "name": "Green Parasol",
+    "brand": "LOWVIBE",
+    "family": "Floral Green",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Hyun Seon Jeon",
+    "topNotes": [
+      "Green Tea",
+      "juniper berry"
+    ],
+    "middleNotes": [
+      "Heliotrope"
+    ],
+    "baseNotes": [
+      "Tonka Bean"
+    ],
+    "description": "Green Parasol by LOWVIBE is an aromatic fragrance that opens with green tea and juniper berry, develops a heliotrope heart, and settles on tonka bean.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149046.jpg",
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 93
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 57
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 57
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 50
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 36
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 36
+      },
+      {
+        "nameEn": "almond",
+        "nameFa": "بادامی",
+        "percent": 36
+      }
+    ],
+    "fragranticaId": 149046,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Green Parasol",
+    "brandFa": "LOWVIBE",
+    "nameFa": "Green Parasol",
+    "familyFa": "گلی سبز",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Hyun Seon Jeon",
+    "topNotesFa": [
+      "چای سبز",
+      "juniper berry"
+    ],
+    "middleNotesFa": [
+      "گل هلیوتروپ"
+    ],
+    "baseNotesFa": [
+      "لوبیا تونکا"
+    ],
+    "descriptionFa": "Green Parasol از برند LOWVIBE یک عطر آروماتیک است که با رایحه چای سبز و توت عرعر آغاز می‌شود، به رایحه قلب هلئیوتروپ می‌رسد و در نهایت به رایحه دانه‌های تونکا ختم می‌شود.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/LOWVIBE/Our-Rose-149045.html",
+    "extractedAt": "2026-11-30T11:01:40.745Z",
+    "name": "Our Rose",
+    "brand": "LOWVIBE",
+    "family": "Floral",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Hyun Seon Jeon",
+    "topNotes": [
+      "Rose",
+      "Pink Pepper"
+    ],
+    "middleNotes": [
+      "Peony"
+    ],
+    "baseNotes": [
+      "White Musk"
+    ],
+    "description": "Our Rose by LOWVIBE is a floral fragrance that opens with rose and pink pepper, features peony at its heart, and rests on a base of white musk.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149045.jpg",
+    "accords": [
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 100
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 81
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 81
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 50
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 44
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 31
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 22
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 9
+      }
+    ],
+    "fragranticaId": 149045,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Our Rose",
+    "brandFa": "LOWVIBE",
+    "nameFa": "Our Rose",
+    "familyFa": "گلی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Hyun Seon Jeon",
+    "topNotesFa": [
+      "گل رز",
+      "فلفل صورتی"
+    ],
+    "middleNotesFa": [
+      "گل داوودی"
+    ],
+    "baseNotesFa": [
+      "موش سفید"
+    ],
+    "descriptionFa": "Our Rose از برند LOWVIBE یک عطر گل‌دار است که با رایحه گل رز و فلفل صورتی آغاز می‌شود، در نت میانی خود رایحه گل صدتومانی را دارد و بر پایه رایحه مشک سفید استوار است.",
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/LOWVIBE/Soft-Coconut-149044.html",
+    "extractedAt": "2026-11-30T11:01:45.645Z",
+    "name": "Soft Coconut",
+    "brand": "LOWVIBE",
+    "family": "Floral Fruity",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Hyun Seon Jeon",
+    "topNotes": [
+      "Coconut",
+      "White Peach"
+    ],
+    "middleNotes": [
+      "White Tea"
+    ],
+    "baseNotes": [
+      "Water",
+      "Pear Juice"
+    ],
+    "description": "Soft Coconut by LOWVIBE is a fragrance by perfumer Hyun Seon Jeon, opening with coconut and white peach, followed by white tea over a base of pear water.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149044.jpg",
+    "accords": [
+      {
+        "nameEn": "coconut",
+        "nameFa": "نارگیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aquatic",
+        "nameFa": "آبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 80
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 70
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 70
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 60
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 45
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 30
+      }
+    ],
+    "fragranticaId": 149044,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Soft Coconut",
+    "brandFa": "LOWVIBE",
+    "nameFa": "Soft Coconut",
+    "familyFa": "گلی میوه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Hyun Seon Jeon",
+    "topNotesFa": [
+      "نارگیل",
+      "White Peach"
+    ],
+    "middleNotesFa": [
+      "White Tea"
+    ],
+    "baseNotesFa": [
+      "آب",
+      "Pear Juice"
+    ],
+    "descriptionFa": "Soft Coconut از برند LOWVIBE عطری از عطرساز Hyun Seon Jeon است که با رایحه نارگیل و هلو سفید آغاز می‌شود و سپس رایحه چای سفید بر پایه آب گلابی نمایان می‌شود.",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/LOWVIBE/Naked-Petal-149043.html",
+    "extractedAt": "2026-11-30T11:01:50.533Z",
+    "name": "Naked Petal",
+    "brand": "LOWVIBE",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Hyun Seon Jeon",
+    "topNotes": [
+      "Saffron"
+    ],
+    "middleNotes": [
+      "White Musk",
+      "Ambergris"
+    ],
+    "baseNotes": [
+      "Oakmoss"
+    ],
+    "description": "Naked Petal by LOWVIBE is a fragrance created by Hyun Seon Jeon. It opens with saffron, has a heart of white musk and ambergris, and settles on an oakmoss base.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149043.jpg",
+    "accords": [
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 100
+      },
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 85
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 80
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 75
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 50
+      },
+      {
+        "nameEn": "metallic",
+        "nameFa": "فلزی",
+        "percent": 50
+      }
+    ],
+    "fragranticaId": 149043,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Naked Petal",
+    "brandFa": "LOWVIBE",
+    "nameFa": "Naked Petal",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Hyun Seon Jeon",
+    "topNotesFa": [
+      "زعفران"
+    ],
+    "middleNotesFa": [
+      "موش سفید",
+      "کهربا خاکستری"
+    ],
+    "baseNotesFa": [
+      "خزه بلوط"
+    ],
+    "descriptionFa": "Naked Petal از برند LOWVIBE عطری است که توسط هیون سون جون خلق شده است. این عطر با رایحه زعفران آغاز می‌شود، نت میانی آن از مشک سفید و عنبر تشکیل شده و در نهایت بر پایه رایحه خزه بلوط قرار می‌گیرد.",
+    "seasons": [
+      "autumn",
+      "winter",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "autumn",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "پاییز",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "پاییز",
+      "زمستان",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/LOWVIBE/Nerolica-149042.html",
+    "extractedAt": "2026-11-30T11:01:56.261Z",
+    "name": "Nerolica",
+    "brand": "LOWVIBE",
+    "family": "Citrus Aromatic",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Hyun Seon Jeon",
+    "topNotes": [
+      "Bergamot",
+      "Lime"
+    ],
+    "middleNotes": [
+      "Neroli"
+    ],
+    "baseNotes": [
+      "Patchouli"
+    ],
+    "description": "Nerolica by LOWVIBE is a citrus aromatic fragrance created by Hyun Seon Jeon and launched in 2026. It opens with bergamot and lime, develops around neroli, and settles on patchouli.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149042.jpg",
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 40
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 34
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 33
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 22
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 20
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 20
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 20
+      }
+    ],
+    "fragranticaId": 149042,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Nerolica",
+    "brandFa": "LOWVIBE",
+    "nameFa": "Nerolica",
+    "familyFa": "مرکباتی معطر",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Hyun Seon Jeon",
+    "topNotesFa": [
+      "برگاموت",
+      "لیمو سبز"
+    ],
+    "middleNotesFa": [
+      "نرولی"
+    ],
+    "baseNotesFa": [
+      "پچولی"
+    ],
+    "descriptionFa": "Nerolica از برند LOWVIBE یک عطر مرکباتی معطر است که توسط هیون سون جون خلق شده و در سال 2026 عرضه شده است. این عطر با رایحه ترنج و لیمو آغاز می‌شود، در ادامه رایحه نرولی را در خود دارد و در نهایت با رایحه نعناع هندی تثبیت می‌شود.",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Faizal-Privee/Azure-Nebula-149041.html",
+    "extractedAt": "2026-11-30T11:02:02.315Z",
+    "name": "Azure Nebula",
+    "brand": "Faizal Privee",
+    "family": "Oriental Floral",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": "Faizal Patel",
+    "topNotes": [
+      "Tansy",
+      "Blue Lotus",
+      "Chamomile"
+    ],
+    "middleNotes": [
+      "Narcissus",
+      "Rose",
+      "White Lotus",
+      "Champaca",
+      "Black Currant"
+    ],
+    "baseNotes": [
+      "Oud",
+      "Dragon Blood Resin",
+      "Ambergris",
+      "Vanilla",
+      "Natural Musk"
+    ],
+    "description": "Azure Nebula by Faizal Privee is a fragrance created by Faizal Patel and launched in 2025. It opens with tansy, blue lotus and chamomile, develops through narcissus, rose, white lotus, champaca and black currant, and settles on Thai oud, dragon blood resin, ambergris, vanilla and natural musk.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149041.jpg",
+    "accords": [
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 60
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 49
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 42
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 42
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 35
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 35
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 35
+      }
+    ],
+    "fragranticaId": 149041,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Azure Nebula",
+    "brandFa": "Faizal Privee",
+    "nameFa": "Azure Nebula",
+    "familyFa": "Oriental Floral",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Faizal Patel",
+    "topNotesFa": [
+      "Tansy",
+      "نیلوفر آبی",
+      "بابونه"
+    ],
+    "middleNotesFa": [
+      "نرگس",
+      "گل رز",
+      "White Lotus",
+      "Champaca",
+      "توت سیاه"
+    ],
+    "baseNotesFa": [
+      "عود",
+      "Dragon Blood Resin",
+      "کهربا خاکستری",
+      "وانیل",
+      "Natural Musk"
+    ],
+    "descriptionFa": "Azure Nebula از برند Faizal Privee عطری است که توسط فایزال پاتل ساخته شده و در سال 2025 عرضه شده است. این عطر با رایحه تانزی، نیلوفر آبی و بابونه آغاز می‌شود، سپس به رایحه‌های نرگس، گل رز، نیلوفر سفید، چامپاکا و انگور فرنگی سیاه می‌رسد و در نهایت با رایحه‌های عود تایلندی، صمغ خون اژدها، عنبر، وانیل و مشک طبیعی تثبیت می‌شود.",
+    "seasons": [
+      "spring",
+      "winter",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Nicole-P-Cosmetics/Pussy-Power-Vanille-Soleil-149040.html",
+    "extractedAt": "2026-11-30T11:02:09.207Z",
+    "name": "Pussy Power - Vanille Soleil",
+    "brand": "Nicole P Cosmetics",
+    "family": "Oriental Vanilla",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Fruity Notes",
+      "Citruses",
+      "Caramel"
+    ],
+    "middleNotes": [
+      "Vanilla",
+      "Damask Rose"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Patchouli",
+      "White Musk"
+    ],
+    "description": "Pussy Power - Vanille Soleil by Nicole P Cosmetics is an eau de parfum that opens with fruity notes, citruses and caramel, followed by vanilla and Damask rose over a base of amber, patchouli and white musk.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149040.jpg",
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 67
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 67
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 67
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 40
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 38
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 37
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 33
+      }
+    ],
+    "fragranticaId": 149040,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Pussy Power - Vanille Soleil",
+    "brandFa": "Nicole P Cosmetics",
+    "nameFa": "Pussy Power - Vanille Soleil",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "Fruity Notes",
+      "مرکبات",
+      "کارامل"
+    ],
+    "middleNotesFa": [
+      "وانیل",
+      "گل رز دمشقی"
+    ],
+    "baseNotesFa": [
+      "کهربا",
+      "پچولی",
+      "موش سفید"
+    ],
+    "descriptionFa": "Pussy Power - Vanille Soleil از برند Nicole P Cosmetics یک ادو پرفیوم است که با رایحه‌های میوه‌ای، مرکبات و کارامل آغاز می‌شود و سپس رایحه‌های وانیل و گل رز دمشقی بر پایه رایحه‌های کهربا، نعناع هندی و مشک سفید ظاهر می‌شوند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Miraj/Cleopatra-149039.html",
+    "extractedAt": "2026-11-30T11:02:16.139Z",
+    "name": "Cleopatra",
+    "brand": "Miraj",
+    "family": "Oriental Vanilla",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Incense",
+      "Coconut Milk"
+    ],
+    "middleNotes": [
+      "Gardenia",
+      "Salted Caramel"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Vanilla",
+      "Tonka Bean"
+    ],
+    "description": "Cleopatra by Miraj is an oriental vanilla fragrance opening with incense and coconut milk, followed by gardenia and salted caramel over a base of patchouli, vanilla and tonka bean.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149039.jpg",
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 70
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 55
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 52
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 50
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 50
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 50
+      },
+      {
+        "nameEn": "coconut",
+        "nameFa": "نارگیلی",
+        "percent": 50
+      }
+    ],
+    "fragranticaId": 149039,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Cleopatra",
+    "brandFa": "Miraj",
+    "nameFa": "Cleopatra",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "عود بخور",
+      "شیر نارگیل"
+    ],
+    "middleNotesFa": [
+      "گاردنیا",
+      "Salted Caramel"
+    ],
+    "baseNotesFa": [
+      "پچولی",
+      "وانیل",
+      "لوبیا تونکا"
+    ],
+    "descriptionFa": "Cleopatra از برند Miraj یک عطر وانیلی شرقی است که با رایحه کندر و شیر نارگیل آغاز می‌شود و سپس رایحه گاردنیا و کارامل نمکی بر پایه رایحه نعناع هندی، وانیل و دانه‌های تونکا ظاهر می‌شود.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Wally/Divino-149038.html",
+    "extractedAt": "2026-11-30T11:02:21.120Z",
+    "name": "Divino",
+    "brand": "Wally",
+    "family": null,
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Fruity Notes",
+      "Grapes"
+    ],
+    "middleNotes": [
+      "Fruity Notes",
+      "Solar Notes"
+    ],
+    "baseNotes": [
+      "Creamy notes",
+      "Musk",
+      "Floral Notes",
+      "Citruses"
+    ],
+    "description": "Divino by Wally 1925 is a unisex fragrance in the Collezione Privata, drawing on the landscapes and traditions of the Tuscan countryside. Its fresh, fruity opening evokes ripe red grapes and strawberry grapes; the heart develops around solar, pulpy fruits, while the dry-down combines creamy and musky accents with floral and citrus nuances.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149038.jpg",
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 72
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 56
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 56
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 56
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 28
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 28
+      },
+      {
+        "nameEn": "aldehydic",
+        "nameFa": "آلدهیدی",
+        "percent": 28
+      }
+    ],
+    "fragranticaId": 149038,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Divino",
+    "brandFa": "Wally",
+    "nameFa": "Divino",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "Fruity Notes",
+      "Grapes"
+    ],
+    "middleNotesFa": [
+      "Fruity Notes",
+      "Solar Notes"
+    ],
+    "baseNotesFa": [
+      "Creamy notes",
+      "موش",
+      "Floral Notes",
+      "مرکبات"
+    ],
+    "descriptionFa": "Divino از Wally 1925 یک عطر یونیسکس در Collezione Privata است که از مناظر و سنت‌های حومه توسکانی الهام گرفته است. نت ابتدایی تازه و میوه‌ای آن یادآور انگور قرمز رسیده و انگور توت‌فرنگی است؛ نت میانی حول میوه‌های آفتابی و گوشتی شکل می‌گیرد، در حالی که نت پایانی ترکیبی از رایحه‌های خامه ای و مشکی با ظرافت‌های گل‌دار و مرکباتی است.",
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Mirath-Absolu/Laos-Vintage-149037.html",
+    "extractedAt": "2026-11-30T11:02:26.809Z",
+    "name": "Laos Vintage",
+    "brand": "Mirath Absolu",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Jasmine",
+      "Red Fruits"
+    ],
+    "middleNotes": [
+      "Black Pepper",
+      "Amber"
+    ],
+    "baseNotes": [
+      "Oud",
+      "Civet",
+      "Incense",
+      "Musk",
+      "Patchouli",
+      "Sandalwood",
+      "Amber",
+      "Ambergris"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149037.jpg",
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 61
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 58
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 55
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 55
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 50
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 42
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 39
+      }
+    ],
+    "fragranticaId": 149037,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Laos Vintage",
+    "brandFa": "Mirath Absolu",
+    "nameFa": "Laos Vintage",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "یاسمن",
+      "Red Fruits"
+    ],
+    "middleNotesFa": [
+      "فلفل سیاه",
+      "کهربا"
+    ],
+    "baseNotesFa": [
+      "عود",
+      "گربه سروتی",
+      "عود بخور",
+      "موش",
+      "پچولی",
+      "چوب صندل",
+      "کهربا",
+      "کهربا خاکستری"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/CHEIZZOS/Tia-do-Doce-149036.html",
+    "extractedAt": "2026-11-30T11:02:29.994Z",
+    "name": "Tia do Doce",
+    "brand": "CHEIZZOS",
+    "family": null,
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": "Samuel Paschoa",
+    "topNotes": [
+      "Strawberry",
+      "Chocolate"
+    ],
+    "middleNotes": [
+      "Chocolate",
+      "Cream"
+    ],
+    "baseNotes": [
+      "Ice cream",
+      "Strawberry",
+      "Meringue"
+    ],
+    "description": "Tia do Doce by Cheizzos is a gourmand extrait de parfum for women and men, launched in 2025. It opens with strawberry and chocolate, continues with chocolate cream, and settles into Neapolitan ice cream and strawberry meringue.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149036.jpg",
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 31
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 29
+      },
+      {
+        "nameEn": "chocolate",
+        "nameFa": "شکلاتی",
+        "percent": 23
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 14
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 14
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 11
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 9
+      }
+    ],
+    "fragranticaId": 149036,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Tia do Doce",
+    "brandFa": "CHEIZZOS",
+    "nameFa": "Tia do Doce",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Samuel Paschoa",
+    "topNotesFa": [
+      "توت‌فرنگی",
+      "شکلات"
+    ],
+    "middleNotesFa": [
+      "شکلات",
+      "خامه"
+    ],
+    "baseNotesFa": [
+      "Ice cream",
+      "توت‌فرنگی",
+      "Meringue"
+    ],
+    "descriptionFa": "Tia do Doce از برند Cheizzos یک عطر گورماند اکستریت برای زنان و مردان است که در سال 2025 عرضه شد. با رایحه توت‌فرنگی و شکلات آغاز می‌شود، با کرم شکلات ادامه می‌یابد و در نهایت به رایحه بستنی ناپلی و مرنگ توت‌فرنگی می‌رسد.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/CHEIZZOS/Lay-Dinapanda-J-149035.html",
+    "extractedAt": "2026-11-30T11:02:36.262Z",
+    "name": "Lay Dinapanda +J",
+    "brand": "CHEIZZOS",
+    "family": "Oriental Floral",
+    "gender": "women",
+    "year": 2020,
+    "perfumer": "Samuel Paschoa",
+    "topNotes": [
+      "Honey",
+      "Bitter Orange",
+      "Raspberry",
+      "Sicilian Lemon",
+      "Pink Pepper",
+      "Citrus",
+      "Tangerine",
+      "Champagne Rosé"
+    ],
+    "middleNotes": [
+      "Tuberose",
+      "Rose",
+      "Cherry",
+      "Jasmine",
+      "Peach Blossom",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Caramel",
+      "Milk",
+      "Vanilla",
+      "Tonka Bean",
+      "Sandalwood",
+      "Woody Notes",
+      "Amber",
+      "White Musk"
+    ],
+    "description": "Lay Dinapanda +J by CHEIZZOS is an Oriental Floral extrait de parfum for women, created by Samuel Paschoa and launched in 2020. It opens with honey, bitter orange, raspberry, Sicilian lemon, pink pepper, citruses, tangerine and Champagne Rosé, followed by a floral and fruity heart of tuberose, rose, cherry, jasmine, peach blossom and orange blossom. The base combines caramel, milk, vanilla, tonka bean, sandalwood, woody notes, amber and white musk.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149035.jpg",
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 82
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 64
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 48
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 45
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 40
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 37
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 33
+      }
+    ],
+    "fragranticaId": 149035,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Lay Dinapanda +J",
+    "brandFa": "CHEIZZOS",
+    "nameFa": "Lay Dinapanda +J",
+    "familyFa": "Oriental Floral",
+    "genderFa": "زنانه",
+    "perfumerFa": "Samuel Paschoa",
+    "topNotesFa": [
+      "عسل",
+      "پرتقال تلخ",
+      "تمشک",
+      "Sicilian Lemon",
+      "فلفل صورتی",
+      "مرکبات",
+      "تانجرین",
+      "Champagne Rosé"
+    ],
+    "middleNotesFa": [
+      "گل شیپور",
+      "گل رز",
+      "گیلاس",
+      "یاسمن",
+      "Peach Blossom",
+      "گل پرتقال"
+    ],
+    "baseNotesFa": [
+      "کارامل",
+      "شیر",
+      "وانیل",
+      "لوبیا تونکا",
+      "چوب صندل",
+      "Woody Notes",
+      "کهربا",
+      "موش سفید"
+    ],
+    "descriptionFa": "Lay Dinapanda +J از برند CHEIZZOS یک عطر شرقی-گلی با غلظت عصاره عطر برای بانوان است که توسط ساموئل پاسکوا ساخته شده و در سال 2020 عرضه شده است. این عطر با رایحه‌های عسل، پرتقال تلخ، تمشک، لیموی سیسیل، فلفل صورتی، مرکبات، نارنگی و شامپاین رز شروع می‌شود و سپس رایحه‌های میانی گل‌دار و میوه‌ای شامل مریم، گل رز، گیلاس، یاسمن، شکوفه هلو و شکوفه پرتقال را در بر می‌گیرد. رایحه پایه ترکیبی از کارامل، شیر، وانیل، دانۀ تونکا، چوب صندل، نت‌های چوبی، عنبر و مشک سفید است.",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/ether/Mystic-Solar-132517.html",
+    "extractedAt": "2026-11-30T11:02:43.736Z",
+    "name": "Mystic Solar",
+    "brand": "éther",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Maria Bubnova",
+    "topNotes": [
+      "Pineapple",
+      "Black Pepper",
+      "Cardamom"
+    ],
+    "middleNotes": [
+      "Palo Santo",
+      "Saffron"
+    ],
+    "baseNotes": [
+      "Frankincense",
+      "Sandalwood"
+    ],
+    "description": "Mystic Solar by éther is a unisex fragrance released in 2026. It opens with pineapple, cardamom, and black pepper, leading to a heart of palo santo and saffron, and settles into a base of frankincense and sandalwood. The composition is presented around the idea of an \"inner sun,\" with a profile that combines fruity brightness, spice, woods, and resinous nuances.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.132517.jpg",
+    "rating": 4.83,
+    "ratingVotes": 6,
+    "accords": [
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 70
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 60
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 56
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 40
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 32
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 29
+      },
+      {
+        "nameEn": "tropical",
+        "nameFa": "استوایی",
+        "percent": 18
+      }
+    ],
+    "fragranticaId": 132517,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Mystic Solar",
+    "brandFa": "éther",
+    "nameFa": "Mystic Solar",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Maria Bubnova",
+    "topNotesFa": [
+      "آناناس",
+      "فلفل سیاه",
+      "هل"
+    ],
+    "middleNotesFa": [
+      "Palo Santo",
+      "زعفران"
+    ],
+    "baseNotesFa": [
+      "کندر",
+      "چوب صندل"
+    ],
+    "descriptionFa": "Mystic Solar از برند éther یک عطر یونیسکس است که در سال 2026 عرضه شد. این عطر با رایحه‌های آناناس، هل و فلفل سیاه آغاز می‌شود، سپس به رایحه‌های میانی پالو سانتو و زعفران می‌رسد و در نهایت در رایحه‌های پایانی کندر و چوب صندل تثبیت می‌شود. این ترکیب بر اساس ایده «خورشید درونی» ارائه شده است و رایحه‌ای دارد که در آن طراوت میوه‌ای، ادویه، چوب و ظرافت‌های رزینی با هم ترکیب شده‌اند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Nusuk/Raheeq-111854.html",
+    "extractedAt": "2026-11-30T11:02:49.123Z",
+    "name": "Raheeq",
+    "brand": "Nusuk",
+    "family": "Oriental Vanilla",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Honey",
+      "Blood Orange",
+      "Apricot",
+      "Lemon"
+    ],
+    "middleNotes": [
+      "Caramel",
+      "Coconut",
+      "Magnolia"
+    ],
+    "baseNotes": [
+      "Vanilla Absolute",
+      "Sandalwood",
+      "Musk"
+    ],
+    "description": "Raheeq by Nusuk is a unisex fragrance designed to evoke wanderlust and sensory exploration. It opens with bright blood orange, honey, and apricot, balanced by gourmand and citrus elements. The heart blend of coconut, magnolia, and caramel introduces a creamy floral warmth, while the base of vanilla absolute, musk, and sandalwood provides a sensual, earthy foundation. This Extrait de Parfum is noted for its longevity and layered complexity.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.111854.jpg",
+    "rating": 4.46,
+    "ratingVotes": 552,
+    "accords": [
+      {
+        "nameEn": "honey",
+        "nameFa": "عسلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 99
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 61
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 56
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 56
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 53
+      },
+      {
+        "nameEn": "caramel",
+        "nameFa": "کاراملی",
+        "percent": 42
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 34
+      }
+    ],
+    "fragranticaId": 111854,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Raheeq",
+    "brandFa": "Nusuk",
+    "nameFa": "Raheeq",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "عسل",
+      "پرتقال خونی",
+      "زردآلو",
+      "لیمو"
+    ],
+    "middleNotesFa": [
+      "کارامل",
+      "نارگیل",
+      "ماگنولیا"
+    ],
+    "baseNotesFa": [
+      "Vanilla Absolute",
+      "چوب صندل",
+      "موش"
+    ],
+    "descriptionFa": "Raheeq از برند Nusuk یک عطر یونیسکس است که برای برانگیختن اشتیاق به سفر و کاوش حسی طراحی شده است. این عطر با رایحه پرتقال خونی، عسل و زردآلو آغاز می‌شود که با عناصر خوراکی و مرکباتی متعادل شده است. ترکیب نت‌های میانی نارگیل، ماگنولیا و کارامل، گرمای ملایم و گل‌فام ایجاد می‌کند، در حالی که نت‌های پایه وانیل خالص، مشک و چوب صندل، پایه‌ای حسی و خاکی به عطر می‌بخشد. این عصاره عطر به دلیل ماندگاری و پیچیدگی لایه‌ای‌اش شناخته می‌شود.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Montblanc/Explorer-Infinite-137098.html",
+    "extractedAt": "2026-11-30T11:02:55.509Z",
+    "name": "Explorer Infinite",
+    "brand": "Montblanc",
+    "family": "Woody Aromatic",
+    "gender": "men",
+    "year": 2026,
+    "perfumer": "Jordi Fernández and Antoine Maisondieu",
+    "topNotes": [
+      "Bergamot",
+      "Black Currant",
+      "Lemon Peel"
+    ],
+    "middleNotes": [
+      "Patchouli",
+      "Sage",
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Vetiver",
+      "Pine",
+      "Cedar",
+      "Vanilla"
+    ],
+    "description": "Explorer Infinite by Montblanc is a men's Eau de Parfum released in 2026.</p> <p>A compelling new interpretation of the iconic Montblanc Explorer Eau de Parfum, Explorer Infinite unfolds through a composition of vivid contrasts. Perfumers Jordi Fernandez and Antoine Maisondieu enrich the signature with exceptional ingredients: luminous lemon essence and juicy blackcurrant berries create a fresh, vibrant opening, before giving way to the commanding depth of patchouli and the sensual warmth of musky notes.</p> <p>Intense, sophisticated and magnetic, Montblanc Explorer Infinite is conceived for the modern man, accompanying him wherever his instinct for discovery may lead.</p> <p>The bottle is wrapped in Montblanc’s signature Saffiano-patterned sheath and crowned with a six-faceted black cap inspired by the majestic peaks of Mont Blanc. Deep blue lacquered glass heightens its refined character while reflecting the fragrance’s striking intensity.</p> <p>Poised between light and shadow, the Explorer man ventures across vast desert landscapes in search of unknown territories. At sunset, as the horizon is illuminated by the golden hour, he pauses before the immensity of the world ahead. In that moment, the promise of new adventures emerges and the possibilities for exploration become infinite.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.137098.jpg",
+    "rating": 4.04,
+    "ratingVotes": 250,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 93
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 78
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 59
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 50
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 48
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 33
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 29
+      }
+    ],
+    "fragranticaId": 137098,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Explorer Infinite",
+    "brandFa": "مونت‌بلان",
+    "nameFa": "Explorer Infinite",
+    "familyFa": "چوبی معطر",
+    "genderFa": "مردانه",
+    "perfumerFa": "Jordi Fernández and Antoine Maisondieu",
+    "topNotesFa": [
+      "برگاموت",
+      "توت سیاه",
+      "Lemon Peel"
+    ],
+    "middleNotesFa": [
+      "پچولی",
+      "مریم‌گلی",
+      "اسطوخودوس"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "وتیور",
+      "کاج",
+      "سرو",
+      "وانیل"
+    ],
+    "descriptionFa": "Explorer Infinite از برند Montblanc یک ادو پرفیوم مردانه است که در سال 2026 عرضه شده است.</p> <p>Explorer Infinite، تفسیر جدید و جذابی از ادو پرفیوم نمادین Montblanc Explorer است که از طریق ترکیبی از تضادهای چشمگیر آشکار می‌شود. عطر‌سازان جوردی فرناندز و آنتوان میسوندیو این عطر خاص را با مواد اولیه‌ای استثنایی غنی کرده‌اند: عصاره لیمو درخشان و دانه‌های انگورفرنگی سیاه آبدار، رایحه‌ای تازه و پرنشاط را در نت اولیه ایجاد می‌کنند و سپس جای خود را به رایحه‌ای قوی‌تر می‌دهند.",
+    "seasons": [
+      "winter",
+      "summer",
+      "spring",
+      "autumn"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "زمستان",
+      "تابستان",
+      "بهار",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Carolina-Herrera/Bad-Boy-Cobalt-Parfum-Electrique-71888.html",
+    "extractedAt": "2026-11-30T11:03:01.004Z",
+    "name": "Bad Boy Cobalt Parfum Electrique",
+    "brand": "Carolina Herrera",
+    "family": "Woody Aromatic",
+    "gender": "men",
+    "year": 2022,
+    "perfumer": "Domitille Michalon Bertier",
+    "topNotes": [
+      "Lavender",
+      "Pink Pepper"
+    ],
+    "middleNotes": [
+      "Plum",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Vetiver",
+      "Truffle",
+      "Oak"
+    ],
+    "description": "Following the global success of Bad Boy and Bad Boy Le Parfum, Carolina Herrera puts an electrifying twist on the dual nature of the modern man with Bad Boy Cobalt. This new men’s fragrance cracks open convention while exploring the diverse bonds of brotherhood, embodied in nature by the unapologetic strength found in cobalt and its powerfully pigmented blue. Working closely with Carolina A. Herrera, Creative Director of fragrances at Carolina Herrera, Perfumer Domitille Michalon Bertier delved into the depths of her imagination to develop this technically accomplished perfume. Together, they fused mineral sexiness and wild freshness for an energizing and contrasted new release, which is contained in a fresh cobalt blue conceptualization of the already iconic Bad Boy lightning bolt perfume bottle. Every fragrance has dominant notes that allow its message to be transmitted, giving it its soul and unique signature.</p> <p>For Bad Boy Cobalt, the team chose to work with the incredible contrasts of the new “Magic Spark ELIXIR”, an ingredient that elegantly expresses the complementary contradictions of brotherhood, the nuance, and strength of a friendship between men. Just as cobalt dyes glass that particular shade of blue, this ELIXIR colors the fragrance from top to bottom with lively citrus accents, simultaneously producing intriguingly earthy undertones.</p> <p>The Magic Spark ELIXIR blends pink pepper and geranium to create the fresher part of Bad Boy Cobalt. Pink pepper offers a distinctively fresh tone with aromatic and slightly floral suggestions, while geranium is a floral yet masculine note that was a prominent part of Carolina Herrera for Men, the first masculine fragrance from the house of Herrera, first launched in 1991. The mineral accents of a truffle accord are invigorated with the literal and metaphorical strength of oakwood, and infused with the masculinity of vetiver, together with the sexiness of cedarwood to create the hooking base of the fragrance.</p> <p>“But it wasn’t just the symbolism of the lighting bolt that allowed my imagination to run wild,” says Domitille Michalon-Bertier. “Cobalt is found in the earth’s crust, and I found myself reflecting on lightning cracking Bad Boy Cobalt the ground open, revealing this chemical element together with the dense smells of the soil.” Oakwood, with its touch of smokiness, is a historical symbol of endurance, “beautifully representing the enduring strength within a band of brothers” to the creator of Bad Boy Cobalt.</p> <p>Meanwhile, vetiver is a perennial plant, drawing its subtle fragrance from volcanic soil saturated with mineral salts, and is a classic ingredient of men’s perfumery. The essential oils of cedarwood has been extracted since ancient Egyptian times, here supplying a powerful dry and vibrating edge with additional clean and green facets.</p> <p>At Carolina Herrera, vetiver has historically been a reference to exotic travel, to the Caribbean vistas of locations such as Haiti. Today, the House of Herrera creates this new fragrance using a vetiver sourced from Haiti, and is at the root of a program called Sourcing for Shared Value, which finds greener ways to grow and harvest this important ingredient while protecting the people who work the land by supporting with local education and infrastructure.</p> <p>It’s a lengthy process to make sure that the vetiver used is the most beautiful, ethical, and greenest product for both the population and for the planet. In their distinctive ways, each fragrance in the Bad Boy family plays on the dual nature of the contemporary man, a concept that is reinforced and developed with Bad Boy Cobalt and its exploration of the bonds of brotherhood. Modern men are aware that there’s no strength without sensitivity, or power without compassion, so the short circuit of freshness in the top notes and the deep base notes of Bad Boy Cobalt are enhanced by a floral heart to the perfume.</p> <p>Composed of clean aromatic lavender and juicy black plum, it evokes the emotional tenderness that’s at the center of the most durable of male friendships. The powerful contrasting nature of this masculine duality is enigmatically represented by the bottle, with its blue to transparent gradient. An exquisite reimagining of the emblematic lightning bolt from the Bad Boy universe, it shows us Bad Boy at his most elegant, inspired to be himself, and confident that anything is possible alongside his trusted and beloved friends.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.71888.jpg",
+    "rating": 4.31,
+    "ratingVotes": 5830,
+    "accords": [
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 97
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 86
+      },
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 69
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 66
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 60
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 60
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 36
+      }
+    ],
+    "fragranticaId": 71888,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Parfum",
+    "baseName": "Bad Boy Cobalt Electrique",
+    "brandFa": "کارولینا هررا",
+    "nameFa": "Bad Boy Cobalt Parfum Electrique",
+    "concentrationFa": "پرفیوم",
+    "familyFa": "چوبی معطر",
+    "genderFa": "مردانه",
+    "perfumerFa": "Domitille Michalon Bertier",
+    "topNotesFa": [
+      "اسطوخودوس",
+      "فلفل صورتی"
+    ],
+    "middleNotesFa": [
+      "آلو",
+      "گل جعفری"
+    ],
+    "baseNotesFa": [
+      "سرو",
+      "وتیور",
+      "ترافل",
+      "Oak"
+    ],
+    "descriptionFa": "کارولینا هررا پس از موفقیت جهانی Bad Boy و Bad Boy Le Parfum، با معرفی Bad Boy Cobalt، جلوه‌ای هیجان‌انگیز به ماهیت دوگانۀ مرد مدرن می‌بخشد. این عطر جدید مردانه در حالی که پیوندهای متنوع برادری را که در طبیعت با قدرت بی‌چون‌و‌چرای موجود در کبالت و رنگ آبی پررنگ آن تجسم می‌یابد، بررسی می‌کند، سنت‌ها را می‌شکند. با همکاری نزدیک با کارولینا آ. هررا، مدیر خلاقیت عطرها در کارولینا هررا",
+    "seasons": [
+      "spring",
+      "winter",
+      "summer",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "تابستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Yodeyma/Dinara-94187.html",
+    "extractedAt": "2026-11-30T11:03:06.883Z",
+    "name": "Dinara",
+    "brand": "Yodeyma",
+    "family": null,
+    "gender": "women",
+    "year": 2024,
+    "perfumer": null,
+    "topNotes": [
+      "Rose"
+    ],
+    "middleNotes": [
+      "Ginger"
+    ],
+    "baseNotes": [
+      "Musk"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.94187.jpg",
+    "rating": 4.02,
+    "ratingVotes": 51,
+    "accords": [
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 100
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 60
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 50
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 29
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 18
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 18
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 15
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 10
+      }
+    ],
+    "fragranticaId": 94187,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Dinara",
+    "brandFa": "Yodeyma",
+    "nameFa": "Dinara",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "گل رز"
+    ],
+    "middleNotesFa": [
+      "زنجبیل"
+    ],
+    "baseNotesFa": [
+      "موش"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "زمستان",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Ana-Abiyedh-Passion-131706.html",
+    "extractedAt": "2026-11-30T11:03:11.885Z",
+    "name": "Ana Abiyedh Passion",
+    "brand": "Lattafa Perfumes",
+    "family": "Oriental Vanilla",
+    "gender": "women",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Passionfruit",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Cashmeran",
+      "Rosyfolia",
+      "Mahonial"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Musk",
+      "Tonka Bean",
+      "Ambrofix™"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.131706.jpg",
+    "rating": 4.27,
+    "ratingVotes": 471,
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 77
+      },
+      {
+        "nameEn": "tropical",
+        "nameFa": "استوایی",
+        "percent": 64
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 62
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 61
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 61
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 39
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 21
+      }
+    ],
+    "fragranticaId": 131706,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Ana Abiyedh Passion",
+    "brandFa": "Lattafa Perfumes",
+    "nameFa": "Ana Abiyedh Passion",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "Passionfruit",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "کشماران",
+      "Rosyfolia",
+      "Mahonial"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "موش",
+      "لوبیا تونکا",
+      "Ambrofix™"
+    ],
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Frapin/1270-5325.html",
+    "extractedAt": "2026-11-30T11:03:16.491Z",
+    "name": "1270",
+    "brand": "Frapin",
+    "family": "Oriental Spicy",
+    "gender": "women and men",
+    "year": 2010,
+    "perfumer": "Sidonie Lancesseur",
+    "topNotes": [
+      "Pineapple",
+      "Resin",
+      "Dried Plum",
+      "Cacao",
+      "Tonka Bean",
+      "Orange",
+      "Coffee"
+    ],
+    "middleNotes": [
+      "Dried Fruits",
+      "Spices",
+      "Hazelnut",
+      "Lime (Linden) Blossom",
+      "Flowers"
+    ],
+    "baseNotes": [
+      "White Honey",
+      "Vanilla",
+      "Woodsy Notes",
+      "Guaiac Wood"
+    ],
+    "description": "1270 is the year when the Frapin family founded their brand (as said nowadays, they became famous for wine and grapes for wine, later they started their distillery) in the Cognac region in France and production of cognac continued till today. Great-granddaughter to Pierre Frapin, Beatrice Cointreau, created a precious fragrance which touches aromas of cognac basements and the whole environment, nature.</p> <p>The perfume is created of dried orange, hazelnut, resins, dried plums, cocoa, tonka and coffee in top notes. A heart encompasses vine blossom, linden tree, pepper and spices, while a base brings us precious wood, guaiac wood, white honey and vanilla. The perfume is available as 100ml edp.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.5325.jpg",
+    "rating": 4.2,
+    "ratingVotes": 3304,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 89
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 56
+      },
+      {
+        "nameEn": "honey",
+        "nameFa": "عسلی",
+        "percent": 34
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 34
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 33
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 32
+      },
+      {
+        "nameEn": "tropical",
+        "nameFa": "استوایی",
+        "percent": 19
+      }
+    ],
+    "fragranticaId": 5325,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "1270",
+    "brandFa": "Frapin",
+    "nameFa": "1270",
+    "familyFa": "شرقی ادویه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Sidonie Lancesseur",
+    "topNotesFa": [
+      "آناناس",
+      "Resin",
+      "Dried Plum",
+      "کاکائو",
+      "لوبیا تونکا",
+      "پرتقال",
+      "قهوه"
+    ],
+    "middleNotesFa": [
+      "Dried Fruits",
+      "Spices",
+      "فندق",
+      "Lime (Linden) Blossom",
+      "Flowers"
+    ],
+    "baseNotesFa": [
+      "White Honey",
+      "وانیل",
+      "Woodsy Notes",
+      "چوب گوئیک"
+    ],
+    "descriptionFa": "سال 1270 سالی است که خانواده فراپن برند خود را در منطقه کنیاک فرانسه تأسیس کردند (همانطور که امروزه گفته می‌شود، آنها به دلیل شراب و انگور شراب معروف شدند و بعداً کارخانه تقطیر خود را راه‌اندازی کردند) و تولید کنیاک تا امروز ادامه یافته است. بئاتریس کوانتورو، نتیجه‌ی پیر فراپن، عطر ارزشمندی را خلق کرد که یادآور رایحه‌های انبارهای کنیاک و کل محیط و طبیعت است.</p> <p>این عطر از پرتقال خشک ساخته شده است.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Superz/Siren-80314.html",
+    "extractedAt": "2026-11-30T11:03:22.755Z",
+    "name": "Siren",
+    "brand": "Superz.",
+    "family": "Oriental Floral",
+    "gender": "women. <b>Siren</b> was launched in 2021. The nose behind this fragrance is Hüseyin Erdoğmuş. The fragrance features Orange Blossom, Mango, Black Currant, Jasmine, Bergamot, Lily of the Valley, Amber, Sandalwood, Vanilla and Frankincense",
+    "year": 2021,
+    "perfumer": "Hüseyin Erdoğmuş",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.80314.jpg",
+    "rating": 3.58,
+    "ratingVotes": 67,
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 56
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 49
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 45
+      },
+      {
+        "nameEn": "tropical",
+        "nameFa": "استوایی",
+        "percent": 42
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 28
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 26
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 19
+      }
+    ],
+    "fragranticaId": 80314,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Siren",
+    "brandFa": "Superz.",
+    "nameFa": "Siren",
+    "familyFa": "Oriental Floral",
+    "genderFa": "women. <b>Siren</b> was launched in 2021. The nose behind this fragrance is Hüseyin Erdoğmuş. The fragrance features Orange Blossom, Mango, Black Currant, Jasmine, Bergamot, Lily of the Valley, Amber, Sandalwood, Vanilla and Frankincense",
+    "perfumerFa": "Hüseyin Erdoğmuş",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Creed/Tabarome-Millesime-118283.html",
+    "extractedAt": "2026-11-30T11:03:26.291Z",
+    "name": "Tabarome Millésime",
+    "brand": "Creed",
+    "family": "Woody Spicy",
+    "gender": "men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Ginger",
+      "Grapefruit",
+      "Berries"
+    ],
+    "middleNotes": [
+      "Tea",
+      "Blackcurrant",
+      "Rum",
+      "Coffee"
+    ],
+    "baseNotes": [
+      "Tobacco",
+      "Sandalwood"
+    ],
+    "description": "Woody Rich, Crisp & Ambery</p> <p>Seductive and assertive with the essence of success in every drop, Tabarome Millésime is a warm woody fragrance for men.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.118283.jpg",
+    "rating": 4.04,
+    "ratingVotes": 160,
+    "accords": [
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 100
+      },
+      {
+        "nameEn": "tobacco",
+        "nameFa": "تنباکویی",
+        "percent": 86
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 84
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 78
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 66
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 63
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 62
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 41
+      }
+    ],
+    "fragranticaId": 118283,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Tabarome Millésime",
+    "brandFa": "کريد",
+    "nameFa": "Tabarome Millésime",
+    "familyFa": "چوبی ادویه‌ای",
+    "genderFa": "مردانه",
+    "topNotesFa": [
+      "زنجبیل",
+      "گریپ‌فروت",
+      "Berries"
+    ],
+    "middleNotesFa": [
+      "چای",
+      "Blackcurrant",
+      "رام",
+      "قهوه"
+    ],
+    "baseNotesFa": [
+      "تنباکو",
+      "چوب صندل"
+    ],
+    "descriptionFa": "چوبی، غنی، طراوت‌آور و کهربایی</p> <p>Tabarome Millésime عطری چوبی و گرم برای آقایان است که اغواکننده و قاطع بوده و در هر قطره آن عصاره موفقیت نهفته است.",
+    "seasons": [
+      "summer",
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Dolce-Gabbana/K-by-Dolce-Gabbana-Eau-de-Parfum-Intense-89373.html",
+    "extractedAt": "2026-11-30T11:03:31.774Z",
+    "name": "K by Dolce & Gabbana Eau de Parfum Intense",
+    "brand": "Dolce&Gabbana",
+    "family": null,
+    "gender": "men",
+    "year": 2024,
+    "perfumer": "Daphné Bugey",
+    "topNotes": [
+      "Blood Orange",
+      "Sicilian Lemon"
+    ],
+    "middleNotes": [
+      "Fig",
+      "Saffron"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Woody Notes"
+    ],
+    "description": "«K Eau de Parfum Intense preserves the energy and effervescence of Sicilian lemon and red oranges, featured in the original top notes. The heart of the new fragrance is characterized by creamy notes of fig, already the protagonist of K Eau de Parfum, embellished by the addition of warm and spicy facets of saffron and enhanced by the unforgettably elegant woody base, built on deep and sensual tones of a leathery accord – says Daphne Bugey –. The combination of these elements lays the foundation for an even more powerful olfactive journey».</p> <p>The iconic glass bottle is tinged in an elegant midnight blue hue and adorned with a crown cap covered in burnished silver topped by a lapis lazuli blue dome.</p> <p>K by Dolce&Gabbana Eau de Parfum Intense is available in 50ml, 100ml.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.89373.jpg",
+    "rating": 4,
+    "ratingVotes": 961,
+    "accords": [
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 90
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 85
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 76
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 55
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 42
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 35
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 25
+      }
+    ],
+    "fragranticaId": 89373,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Eau de Parfum Intense",
+    "baseName": "K by Dolce & Gabbana",
+    "brandFa": "Dolce&Gabbana",
+    "nameFa": "K by Dolce & Gabbana Eau de Parfum Intense",
+    "concentrationFa": "ادو پرفیوم انتنس",
+    "genderFa": "مردانه",
+    "perfumerFa": "Daphné Bugey",
+    "topNotesFa": [
+      "پرتقال خونی",
+      "Sicilian Lemon"
+    ],
+    "middleNotesFa": [
+      "انجیر",
+      "زعفران"
+    ],
+    "baseNotesFa": [
+      "چرم",
+      "Woody Notes"
+    ],
+    "descriptionFa": "«K Eau de Parfum Intense انرژی و طراوت لیمو سیسیل و پرتقال قرمز را که در نت‌های بالای عطر اصلی وجود داشت، حفظ می‌کند. دافنه بوگه می‌گوید: «قلب این عطر جدید با رایحه‌های خامه مانند انجیر مشخص می‌شود که قبلاً نقش اصلی در K Eau de Parfum را داشت. این رایحه با افزودن جنبه‌های گرم و تند زعفران زیباتر شده و با رایحه پایه چوبی فراموش‌نشدنی و شیک که بر پایه تون‌های عمیق و شهوانی یک ترکیب چرمی ساخته شده، تقویت شده است.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Arabiyat-Prestige/Portrait-Oud-103374.html",
+    "extractedAt": "2026-11-30T11:03:38.011Z",
+    "name": "Portrait Oud",
+    "brand": "Arabiyat Prestige",
+    "family": null,
+    "gender": "women and men",
+    "year": 2023,
+    "perfumer": "House of My Perfumes",
+    "topNotes": [
+      "Lavender",
+      "Cumin",
+      "Bergamot",
+      "Sage",
+      "Artemisia"
+    ],
+    "middleNotes": [
+      "Rose",
+      "Cinnamon",
+      "Saffron",
+      "Wallflower",
+      "Cyclamen",
+      "Cardamom"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Sandalwood",
+      "Cedarwood",
+      "Cypriol",
+      "Civet"
+    ],
+    "description": "Portrait Oud is a fresh woody fragrance with a rich and complex scent profile. It opens with a bouquet of fresh, spicy, and earthy notes. The heart features romantic floral highlights with rose essence, while saffron adds a soft leathery facet and spices provide a warm and exotic touch. The dry down is a deep, intense, and seductive woody cascade.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.103374.jpg",
+    "rating": 4.45,
+    "ratingVotes": 11,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 65
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 55
+      },
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 54
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 45
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 43
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 41
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 39
+      }
+    ],
+    "fragranticaId": 103374,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Portrait Oud",
+    "brandFa": "Arabiyat Prestige",
+    "nameFa": "Portrait Oud",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "House of My Perfumes",
+    "topNotesFa": [
+      "اسطوخودوس",
+      "زیره",
+      "برگاموت",
+      "مریم‌گلی",
+      "افسنتین"
+    ],
+    "middleNotesFa": [
+      "گل رز",
+      "دارچین",
+      "زعفران",
+      "Wallflower",
+      "Cyclamen",
+      "هل"
+    ],
+    "baseNotesFa": [
+      "کهربا",
+      "چوب صندل",
+      "چوب سرو",
+      "سایپریول",
+      "گربه سروتی"
+    ],
+    "descriptionFa": "Portrait Oud یک عطر چوبیِ تازه با رایحه‌ای غنی و پیچیده است. با مجموعه‌ای از رایحه‌های تازه، تند و خاکی آغاز می‌شود. نت میانی شامل رایحه‌های گل‌دار رمانتیک با عصاره گل رز است، در حالی که زعفران جنبه‌ای چرمی و ملایم به آن می‌افزايد و ادویه‌ها حالتی گرم و شرقی به آن می‌بخشند. رایحه پایانی آن یک آبشار چوبی عمیق، شدید و اغواکننده است.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
   }
 ]
