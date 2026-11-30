@@ -236192,5 +236192,1005 @@
     ],
     "timeOfDay": "night",
     "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Christian-Siriano/Ooh-La-Rouge-61001.html",
+    "extractedAt": "2026-11-30T15:53:51.929Z",
+    "name": "Ooh La Rouge",
+    "brand": "Christian Siriano",
+    "family": "Oriental Floral",
+    "gender": "women",
+    "year": 2020,
+    "perfumer": null,
+    "topNotes": [
+      "Praline",
+      "Saffron",
+      "Blood Grapefruit"
+    ],
+    "middleNotes": [
+      "Star Jasmine",
+      "Gardenia",
+      "Tuberose"
+    ],
+    "baseNotes": [
+      "Amberwood",
+      "Musk"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.61001.jpg",
+    "rating": 3.76,
+    "ratingVotes": 285,
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 87
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 74
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 73
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 53
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 38
+      },
+      {
+        "nameEn": "metallic",
+        "nameFa": "فلزی",
+        "percent": 35
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 33
+      }
+    ],
+    "fragranticaId": 61001,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Ooh La Rouge",
+    "brandFa": "Christian Siriano",
+    "nameFa": "Ooh La Rouge",
+    "familyFa": "Oriental Floral",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "پرالین",
+      "زعفران",
+      "Blood Grapefruit"
+    ],
+    "middleNotesFa": [
+      "Star Jasmine",
+      "گاردنیا",
+      "گل شیپور"
+    ],
+    "baseNotesFa": [
+      "چوب کهربایی",
+      "موش"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Penhaligon-s/Babylon-57835.html",
+    "extractedAt": "2026-11-30T15:53:55.769Z",
+    "name": "Babylon",
+    "brand": "Penhaligon's",
+    "family": "Oriental Spicy",
+    "gender": "women and men",
+    "year": 2019,
+    "perfumer": null,
+    "topNotes": [
+      "Nutmeg",
+      "Saffron",
+      "Coriander"
+    ],
+    "middleNotes": [
+      "Cypriol Oil or Nagarmotha"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Sandalwood",
+      "Cedar"
+    ],
+    "description": "Top notes: Saffron essence, Nutmeg essence, Coriander essence<br /> Middle notes: Cypriol<br /> Base notes: Sandalwood, Sri Lanka essence, Cedarwood, Atlas essence, Vanilla absolute",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.57835.jpg",
+    "rating": 4.24,
+    "ratingVotes": 1449,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 66
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 49
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 49
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 42
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 30
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 20
+      },
+      {
+        "nameEn": "metallic",
+        "nameFa": "فلزی",
+        "percent": 20
+      }
+    ],
+    "fragranticaId": 57835,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Babylon",
+    "brandFa": "پنهالیگونز",
+    "nameFa": "Babylon",
+    "familyFa": "شرقی ادویه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "جوز هندی",
+      "زعفران",
+      "گشنیز"
+    ],
+    "middleNotesFa": [
+      "Cypriol Oil or Nagarmotha"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "چوب صندل",
+      "سرو"
+    ],
+    "descriptionFa": "نت‌های اولیه: عصاره زعفران، عصاره جوز هندی، عصاره گشنیز<br /> نت‌های میانی: سیپریول<br /> نت‌های پایه: چوب صندل، اسانس سریلانکا، چوب سدر، اسانس اطلس، عصاره وانیل",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/La-Fede/Brown-Choco-103336.html",
+    "extractedAt": "2026-11-30T15:54:00.739Z",
+    "name": "Brown Choco",
+    "brand": "La Fede",
+    "family": null,
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Cocoa"
+    ],
+    "middleNotes": [
+      "Chocolate",
+      "Pistachio",
+      "Milk"
+    ],
+    "baseNotes": [
+      "Chocolate",
+      "Vanilla",
+      "Caramel"
+    ],
+    "description": "Brown Choco by Khadlaj Perfumes presents a decadent gourmand experience within the Oriental fragrance family. The scent opens with a nutty trio of walnuts, cocoa, and hazelnuts, transitioning to a creamy heart of pistachio blended with rich chocolate and milk accords. The base lingers with indulgent caramel and vanilla layered over deep chocolate notes. This unisex Eau de Parfum offers a sophisticated interpretation of confectionery aromas, crafted for those seeking a bold yet balanced sweetness with warm oriental undertones.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.103336.jpg",
+    "rating": 3.68,
+    "ratingVotes": 187,
+    "accords": [
+      {
+        "nameEn": "cacao",
+        "nameFa": "cacao",
+        "percent": 100
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 86
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 74
+      },
+      {
+        "nameEn": "chocolate",
+        "nameFa": "شکلاتی",
+        "percent": 64
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 45
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 39
+      },
+      {
+        "nameEn": "caramel",
+        "nameFa": "کاراملی",
+        "percent": 35
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 25
+      }
+    ],
+    "fragranticaId": 103336,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Brown Choco",
+    "brandFa": "La Fede",
+    "nameFa": "Brown Choco",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "کاکائو"
+    ],
+    "middleNotesFa": [
+      "شکلات",
+      "پسته",
+      "شیر"
+    ],
+    "baseNotesFa": [
+      "شکلات",
+      "وانیل",
+      "کارامل"
+    ],
+    "descriptionFa": "Brown Choco از برند Khadlaj Perfumes یک تجربه گورماند لذت‌بخش در خانواده عطر‌های شرقی ارائه می‌دهد. این عطر با ترکیبی از رایحه‌های گردو، کاکائو و فندق آغاز می‌شود و سپس به رایحه اصلی خامه مانند پسته می‌رسد که با نت‌های غنی شکلات و شیر ترکیب شده است. رایحه پایه با کارامل و وانیل دلپذیر که بر روی نت‌های عمیق شکلات قرار گرفته‌اند، باقی می‌ماند. این ادو پرفیوم یونیسکس تفسیری پیچیده از رایحه‌های شیرینی‌جات ارائه می‌دهد، ترکیبی هنرمندانه",
+    "seasons": [
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Valentino/Valentino-Uomo-Born-in-Roma-Green-Stravaganza-88989.html",
+    "extractedAt": "2026-11-30T15:54:06.633Z",
+    "name": "Valentino Uomo Born in Roma Green Stravaganza",
+    "brand": "Valentino",
+    "family": "Oriental Fougere",
+    "gender": "men",
+    "year": 2024,
+    "perfumer": "Nathalie Lorson and Olivier Cresp",
+    "topNotes": [
+      "Calabrian bergamot"
+    ],
+    "middleNotes": [
+      "Coffee"
+    ],
+    "baseNotes": [
+      "Vetiver"
+    ],
+    "description": "Born In Roma Uomo Green Stravaganza Eau De Toilette is an audacious and captivating fragrance that embodies the spirit of Rome. This fougère ambery scent unveils its allure through the zestful Calabrian bergamot and the invigorating coffee accord. As dawn breaks over Rome, it transports you to the city's serene gardens, celebrating freedom and self-expression. This fragrance encapsulates the dynamic energy of Rome, a place where individuality sparkles and possibilities are boundless.</p> <p>The fragrance is a part of the Fougère, Orientaly family. It begins with the dynamic note of Calabrian Bergamot Heart, which gradually unfolds its intensity. The fragrance's heart is marked by a robust Coffee Accord, reminiscent of a rich espresso shot, adding to its irresistible charm. The base is graced with Haiti's earthy and refined Vetiver Heart Essence, lending the fragrance a natural elegance and sophistication. Each ingredient is sustainably sourced, reflecting Valentino Beauty's dedication to responsible luxury.</p> <p>Fragrance family: Fougère, Orientaly<br /> Top notes: Calabrian Bergamot<br /> Heart Heart Notes: Coffee Accord<br /> Base Notes: Vetiver Heart Essence</p> <p>Born In Roma Uomo Green Stravaganza Eau De Toilette is encased in an eye-catching bottle that pays homage to the iconic Valentino Rockstud. Inspired by the timeless architecture of Rome, the bottle's pyramid shape is a hallmark of Maison Valentino. Adorned in bold black leather and vivid green, the bottle radiates the passion, audacity, and lavishness synonymous with Valentino. It visually represents the fragrance's lively character and unique style.</p> <p>Launched in 2024, it is available as a 50ml and 100ml Eau de Toilette.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88989.jpg",
+    "rating": 4.06,
+    "ratingVotes": 3948,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "coffee",
+        "nameFa": "قهوه‌ای",
+        "percent": 71
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 67
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 50
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 47
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 42
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 32
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 21
+      }
+    ],
+    "fragranticaId": 88989,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Valentino Uomo Born in Roma Green Stravaganza",
+    "brandFa": "Valentino",
+    "nameFa": "Valentino Uomo Born in Roma Green Stravaganza",
+    "familyFa": "شرقی فرگر",
+    "genderFa": "مردانه",
+    "perfumerFa": "Nathalie Lorson and Olivier Cresp",
+    "topNotesFa": [
+      "Calabrian bergamot"
+    ],
+    "middleNotesFa": [
+      "قهوه"
+    ],
+    "baseNotesFa": [
+      "وتیور"
+    ],
+    "descriptionFa": "Born In Roma Uomo Green Stravaganza Eau De Toilette عطری جسورانه و فریبنده است که روح رم را تجسم می‌بخشد. این عطر فوژر کهربایی جذابیت خود را از طریق رایحه ترنج کالابریایی پرنشاط و نت قهوه نشاط‌آور آشکار می‌کند. همزمان با طلوع آفتاب در رم، شما را به باغ‌های آرام شهر می‌برد و آزادی و ابراز وجود را جشن می‌گیرد. این عطر تجسم انرژی پویا و پر جنب‌وجوش رم است، شهری که در آن فردیت شکوفا می‌شود.",
+    "seasons": [
+      "winter",
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "زمستان",
+      "بهار",
+      "تابستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Issey-Miyake/Le-Sel-d-Issey-Parfum-135635.html",
+    "extractedAt": "2026-11-30T15:54:11.928Z",
+    "name": "Le Sel d'Issey Parfum",
+    "brand": "Issey Miyake",
+    "family": "Woody Aquatic",
+    "gender": "men",
+    "year": 2026,
+    "perfumer": "Quentin Bisch",
+    "topNotes": [
+      "Salt",
+      "Saffron"
+    ],
+    "middleNotes": [
+      "Seaweed",
+      "Woody Notes"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Oakmoss"
+    ],
+    "description": "Le Sel d'Issey Parfum by Issey Miyake is a men's fragrance released in 2026 as a more intense interpretation of the Le Sel d'Issey line. Created by Quentin Bisch, it centers on a contrast between salty marine freshness and darker earthy warmth, combining saffron, seaweed, dark woods, amber, and oakmoss with woody, maritime, and leathery nuances.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.135635.jpg",
+    "rating": 4.01,
+    "ratingVotes": 261,
+    "accords": [
+      {
+        "nameEn": "marine",
+        "nameFa": "دریایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 78
+      },
+      {
+        "nameEn": "salty",
+        "nameFa": "شور",
+        "percent": 60
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 60
+      },
+      {
+        "nameEn": "aquatic",
+        "nameFa": "آبی",
+        "percent": 49
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 48
+      },
+      {
+        "nameEn": "metallic",
+        "nameFa": "فلزی",
+        "percent": 35
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 28
+      }
+    ],
+    "fragranticaId": 135635,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Parfum",
+    "baseName": "Le Sel d'Issey",
+    "brandFa": "Issey Miyake",
+    "nameFa": "Le Sel d'Issey Parfum",
+    "concentrationFa": "پرفیوم",
+    "familyFa": "Woody Aquatic",
+    "genderFa": "مردانه",
+    "perfumerFa": "Quentin Bisch",
+    "topNotesFa": [
+      "نمک",
+      "زعفران"
+    ],
+    "middleNotesFa": [
+      "جلبک دریایی",
+      "Woody Notes"
+    ],
+    "baseNotesFa": [
+      "کهربا",
+      "خزه بلوط"
+    ],
+    "descriptionFa": "Le Sel d'Issey Parfum از برند Issey Miyake یک عطر مردانه است که در سال 2026 به عنوان نسخه‌ای قوی‌تر از خط عطر Le Sel d'Issey عرضه شد. این عطر که توسط کوئنتین بیش ساخته شده است، بر تضاد بین طراوت دریایی شور و گرمای خاکی تیره‌تر متمرکز است و زعفران، جلبک دریایی، چوب‌های تیره، عنبر و خزه بلوط را با ظرافت‌های چوبی، دریایی و چرمی ترکیب می‌کند.",
+    "seasons": [
+      "winter",
+      "summer",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "زمستان",
+      "تابستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Montale/Sensual-Instinct-53675.html",
+    "extractedAt": "2026-11-30T15:54:17.956Z",
+    "name": "Sensual Instinct",
+    "brand": "Montale",
+    "family": "Oriental Vanilla",
+    "gender": "women and men",
+    "year": 2019,
+    "perfumer": null,
+    "topNotes": [
+      "Roasted Coffee Beans"
+    ],
+    "middleNotes": [
+      "Praline",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Amber",
+      "Cedar"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.53675.jpg",
+    "rating": 3.79,
+    "ratingVotes": 2202,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 81
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 79
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 76
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 65
+      },
+      {
+        "nameEn": "coffee",
+        "nameFa": "قهوه‌ای",
+        "percent": 59
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 57
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 40
+      }
+    ],
+    "fragranticaId": 53675,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Sensual Instinct",
+    "brandFa": "مونتال",
+    "nameFa": "Sensual Instinct",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "Roasted Coffee Beans"
+    ],
+    "middleNotesFa": [
+      "پرالین",
+      "گل رز"
+    ],
+    "baseNotesFa": [
+      "خزه بلوط",
+      "کهربا",
+      "سرو"
+    ],
+    "seasons": [
+      "autumn",
+      "winter",
+      "spring"
+    ],
+    "primarySeason": "autumn",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "پاییز",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "پاییز",
+      "زمستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Maison-Marinelie/Besos-de-Vanilla-109293.html",
+    "extractedAt": "2026-11-30T15:54:22.595Z",
+    "name": "Besos de Vanilla",
+    "brand": "Maison Marinelie",
+    "family": "Oriental Vanilla",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Vanilla",
+      "Whipped Cream",
+      "Pear",
+      "Rose"
+    ],
+    "middleNotes": [
+      "Bourbon Vanilla",
+      "Whipped Cream",
+      "Almond Cream"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Musk",
+      "Cashmere Wood"
+    ],
+    "description": "Besos de Vanilla by Maison Marinelie is a gourmand-sweet fragrance released in 2025, designed for both women and men. The scent opens with notes of pear compote, rose, and vanilla cream, evolving into a heart of almond cream, bourbon vanilla, and cream. The base is composed of amber, cashmere wood, and musk, creating a creamy and warm finish.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.109293.jpg",
+    "rating": 5,
+    "ratingVotes": 1,
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 94
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 59
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 57
+      },
+      {
+        "nameEn": "almond",
+        "nameFa": "بادامی",
+        "percent": 56
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 50
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 49
+      },
+      {
+        "nameEn": "nutty",
+        "nameFa": "آجیلی",
+        "percent": 33
+      }
+    ],
+    "fragranticaId": 109293,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Besos de Vanilla",
+    "brandFa": "Maison Marinelie",
+    "nameFa": "Besos de Vanilla",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "وانیل",
+      "خامه زده",
+      "گلابی",
+      "گل رز"
+    ],
+    "middleNotesFa": [
+      "وانیل بوربن",
+      "خامه زده",
+      "Almond Cream"
+    ],
+    "baseNotesFa": [
+      "کهربا",
+      "موش",
+      "Cashmere Wood"
+    ],
+    "descriptionFa": "Besos de Vanilla از برند Maison Marinelie یک عطر شیرین گورماند است که در سال 2025 عرضه شده و برای زنان و مردان طراحی شده است. این عطر با نت‌های کمپوت گلابی، گل رز و کرم وانیلی آغاز می‌شود و به نت‌های میانی کرم بادام، وانیل بوربون و کرم تبدیل می‌شود. رایحه پایه از کهربا، چوب کشمیر و مشک تشکیل شده است که پایانی کرمی و گرم ایجاد می‌کند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Elixir-Prive/Encre-Galuchat-107665.html",
+    "extractedAt": "2026-11-30T15:54:28.126Z",
+    "name": "Encre Galuchat",
+    "brand": "Élixir Privé",
+    "family": "Leather",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": "Céline Perdriel",
+    "topNotes": [
+      "Cardamom",
+      "Saffron",
+      "Brazilian Orange",
+      "Nigerian Ginger",
+      "Coriander",
+      "Lime",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Violet",
+      "Violet Leaf",
+      "Cypriol",
+      "Bulgarian Rose",
+      "Ylang Ylang",
+      "Jasmine Sambac",
+      "Musk"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Guaiac Wood",
+      "Castoreum",
+      "Labdanum",
+      "Cocoa",
+      "Oud",
+      "Patchouli",
+      "Musk",
+      "Cashmere Wood",
+      "Ambergris",
+      "Amyris"
+    ],
+    "description": "Encre Galuchat Extrait de Parfum is characterized by a blend of bitter freshness and leathery, aquatic nuances. The fragrance explores the combination of Chinese ink and aquatic leather, resulting in a composition that is both creative and powerful. The scent is described as velvety, musky, and powdery, with a tactile quality reminiscent of galuchat, a textured sharkskin.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.107665.jpg",
+    "rating": 4.06,
+    "ratingVotes": 17,
+    "accords": [
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 100
+      },
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 79
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 52
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 45
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 41
+      },
+      {
+        "nameEn": "ozonic",
+        "nameFa": "اوزونی",
+        "percent": 41
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 36
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 32
+      }
+    ],
+    "fragranticaId": 107665,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Encre Galuchat",
+    "brandFa": "Élixir Privé",
+    "nameFa": "Encre Galuchat",
+    "familyFa": "چرمی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Céline Perdriel",
+    "topNotesFa": [
+      "هل",
+      "زعفران",
+      "Brazilian Orange",
+      "Nigerian Ginger",
+      "گشنیز",
+      "لیمو سبز",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "بنفشه",
+      "برگ بنفشه",
+      "سایپریول",
+      "گل رز بلغاری",
+      "Ylang Ylang",
+      "Jasmine Sambac",
+      "موش"
+    ],
+    "baseNotesFa": [
+      "چرم",
+      "چوب گوئیک",
+      "کاستوریوم",
+      "لابدانوم",
+      "کاکائو",
+      "عود",
+      "پچولی",
+      "موش",
+      "Cashmere Wood",
+      "کهربا خاکستری",
+      "امیریس"
+    ],
+    "descriptionFa": "Encre Galuchat Extrait de Parfum با ترکیبی از طراوت تلخ و رایحه‌های چرمی و دریایی مشخص می‌شود. این عطر ترکیبی از مرکب چینی و چرم دریایی را بررسی می‌کند و در نتیجه ترکیبی ایجاد می‌کند که هم خلاقانه و هم قدرتمند است. این عطر به عنوان عطری مخملی، مشکی و پودری توصیف می‌شود که کیفیت لمسی آن یادآور گالوشات، نوعی پوست کوسه‌ماهی با بافت خاص، است.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Giorgio-Armani/Noir-Kogane-88628.html",
+    "extractedAt": "2026-11-30T15:54:33.744Z",
+    "name": "Noir Kogane",
+    "brand": "Giorgio Armani",
+    "family": "Leather",
+    "gender": "women and men",
+    "year": 2024,
+    "perfumer": null,
+    "topNotes": [
+      "Tobacco",
+      "Haitian Vetiver"
+    ],
+    "middleNotes": [
+      "elemi",
+      "Saffron"
+    ],
+    "baseNotes": [
+      "Leather"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88628.jpg",
+    "rating": 4.24,
+    "ratingVotes": 408,
+    "accords": [
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 86
+      },
+      {
+        "nameEn": "tobacco",
+        "nameFa": "تنباکویی",
+        "percent": 76
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 41
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 40
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 39
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 39
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 31
+      }
+    ],
+    "fragranticaId": 88628,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Noir Kogane",
+    "brandFa": "Giorgio Armani",
+    "nameFa": "Noir Kogane",
+    "familyFa": "چرمی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "تنباکو",
+      "Haitian Vetiver"
+    ],
+    "middleNotesFa": [
+      "elemi",
+      "زعفران"
+    ],
+    "baseNotesFa": [
+      "چرم"
+    ],
+    "seasons": [
+      "autumn",
+      "winter",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "autumn",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "پاییز",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "پاییز",
+      "زمستان",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
   }
 ]
