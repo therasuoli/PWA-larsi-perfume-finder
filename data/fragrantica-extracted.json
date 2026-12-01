@@ -24986,7 +24986,7 @@
   },
   {
     "fragranticaUrl": "https://www.fragrantica.com/perfume/PARIS-CORNER/Khair-Pistachio-92766.html",
-    "extractedAt": "2026-11-24T03:51:26.997Z",
+    "extractedAt": "2026-12-01T21:00:05.967Z",
     "name": "Khair Pistachio",
     "brand": "PARIS CORNER",
     "family": "Floral Fruity Gourmand",
@@ -25019,7 +25019,7 @@
     "description": "\"Khair Pistachio by Paris Corner is a luxurious and captivating fragrance that combines carefully curated ingredients to create a scent that not only lingers but also leaves a distinctive mark. This fragrance opens with top notes of Italian bergamot, pistachio ice cream, hazelnut, sweet rum, and cardamom, offering a delightful freshness and warmth. The heart features a lush and floral layer with notes of geranium, white peony, muguet, jasmine, raspberry, white peach, and pear, adding a vibrant and refined dimension. The base notes of whipped cream, marshmallow, cotton candy, Turkish delight accord, cocoa, cedarwood, sandalwood, and tonka bean bring a deeper and sensual complexity, making the scent irresistibly attractive.' -Brand info.",
     "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.92766.jpg",
     "rating": 3.94,
-    "ratingVotes": 2538,
+    "ratingVotes": 2544,
     "accords": [
       {
         "nameEn": "sweet",
@@ -25029,7 +25029,7 @@
       {
         "nameEn": "woody",
         "nameFa": "چوبی",
-        "percent": 46
+        "percent": 47
       },
       {
         "nameEn": "vanilla",
@@ -25093,7 +25093,7 @@
       "لوبیا تونکا",
       "چوب سرو"
     ],
-    "descriptionFa": "«Khair Pistachio از برند Paris Corner یک عطر لوکس و فریبنده است که ترکیبی از مواد اولیه به‌دقت انتخاب‌شده را در خود دارد تا رایحه‌ای ایجاد کند که نه تنها ماندگار است، بلکه اثری متمایز نیز از خود به‌جای می‌گذارد. این عطر با نت‌های اولیه برگاموت ایتالیایی، بستنی پسته، فندق، رام شیرین و هل آغاز می‌شود و طراوت و گرمای دلپذیری را ارائه می‌دهد. نت‌های میانی شامل یک لایه سرسبز و گل‌دار با رایحه‌های شمعدانی، صدتومانی سفید، گل میخک، یاسمن و... است.",
+    "descriptionFa": "«Khair Pistachio از برند Paris Corner یک عطر لوکس و فریبنده است که ترکیبی از مواد اولیۀ به‌دقت انتخاب‌شده برای ایجاد رایحه‌ای است که نه تنها ماندگار است، بلکه اثری متمایز نیز از خود به‌جای می‌گذارد. این عطر با نت‌های اولیه برگاموت ایتالیایی، بستنی پسته، فندق، رام شیرین و هل آغاز می‌شود و طراوت و گرمای دلنشینی را ارائه می‌دهد. نت‌های میانی شامل لایه‌ای سرسبز و گل‌دار با رایحه‌های شمعدانی، صدتومانی سفید، گل برف، یاسمن، ra است.",
     "seasons": [
       "winter",
       "autumn",
@@ -259706,5 +259706,1379 @@
     ],
     "timeOfDay": "night",
     "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Kenneth-Cole/White-for-Her-39357.html",
+    "extractedAt": "2026-12-01T21:00:02.408Z",
+    "name": "White for Her",
+    "brand": "Kenneth Cole",
+    "family": "Floral Fruity",
+    "gender": "women",
+    "year": 2013,
+    "perfumer": null,
+    "topNotes": [
+      "Freesia",
+      "Plum",
+      "Mandarin"
+    ],
+    "middleNotes": [
+      "Iris",
+      "Orchid",
+      "Lily of the Valley"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Musk",
+      "Amber"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.39357.jpg",
+    "rating": 4.03,
+    "ratingVotes": 403,
+    "accords": [
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 100
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 89
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 63
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 59
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 57
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 56
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 51
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 44
+      }
+    ],
+    "fragranticaId": 39357,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "White for Her",
+    "brandFa": "Kenneth Cole",
+    "nameFa": "White for Her",
+    "familyFa": "گلی میوه‌ای",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "فریزیا",
+      "آلو",
+      "Mandarin"
+    ],
+    "middleNotesFa": [
+      "زنبق",
+      "Orchid",
+      "لاله سفید"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "موش",
+      "کهربا"
+    ],
+    "seasons": [
+      "spring",
+      "winter",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Zoologist-Perfumes/Northern-Cardinal-74111.html",
+    "extractedAt": "2026-12-01T21:00:12.512Z",
+    "name": "Northern Cardinal",
+    "brand": "Zoologist Perfumes",
+    "family": "Chypre",
+    "gender": "women and men",
+    "year": 2022,
+    "perfumer": "Rosendo Mateu",
+    "topNotes": [
+      "Green Leaves",
+      "Bergamot",
+      "Lemon",
+      "Mandarin Orange"
+    ],
+    "middleNotes": [
+      "Clary Sage",
+      "Leather",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Patchouli",
+      "Musk",
+      "Vanilla"
+    ],
+    "description": "Branches lay bare against a grey sky. The gaiety of summer has given way to doldrums of fall, and as winter settles in, flocks take flight, like guests from a dwindling party. But one pair of revellers lingers on, he in crimson finery, she in demure tones. Among tattered streamers of copper leaves, they warble a merry duet. Around the cardinals' nest, tinsel icicles may have replaced vibrant blooms of roses, but as they feast on scarlet berries that dot the snowy landscape, this feathered brood's festive spirit refuses to be chilled. Zoologist Cardinal combines the invigorating scents of bergamot, rose and rich hints of leather. Tart green notes entwine with handsome undertones to encircle you in a subtle wreath of fragrance. Cloak yourself in this warm, cheerful perfume, a spark of joy on a bleak winter day. - Zoologist",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.74111.jpg",
+    "rating": 3.74,
+    "ratingVotes": 631,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 78
+      },
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 71
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 70
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 66
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 51
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 48
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 42
+      }
+    ],
+    "fragranticaId": 74111,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Northern Cardinal",
+    "brandFa": "Zoologist Perfumes",
+    "nameFa": "Northern Cardinal",
+    "familyFa": "شیپر",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Rosendo Mateu",
+    "topNotesFa": [
+      "برگ‌های سبز",
+      "برگاموت",
+      "لیمو",
+      "نارنگی"
+    ],
+    "middleNotesFa": [
+      "مریم‌گلی",
+      "چرم",
+      "گل رز"
+    ],
+    "baseNotesFa": [
+      "خزه بلوط",
+      "پچولی",
+      "موش",
+      "وانیل"
+    ],
+    "descriptionFa": "شاخه‌ها در برابر آسمان خاکستری عریان هستند. شادی تابستان جای خود را به کسالت پاییز داده است و با فرا رسیدن زمستان، دسته‌های پرندگان مانند مهمانانی که از یک مهمانی رو به پایان خارج می‌شوند، پرواز می‌کنند. اما یک جفت از مهمانان هنوز باقی مانده‌اند، نر با لباس‌های قرمز و ماده با رنگ‌های ملایم. در میان نوارهای پاره‌شده برگ‌های مسی، آنها یک دوئت شاد را زمزمه می‌کنند. در اطراف لانۀ کاردینال‌ها، ممکن است قندیل‌های یخی جای گل‌های رز پررنگ را گرفته باشند، اما وقتی از توت‌های سرخ رنگ لذت می‌برند،",
+    "seasons": [
+      "spring",
+      "autumn",
+      "summer",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "تابستان",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/PARIS-CORNER/Qissa-Pink-98578.html",
+    "extractedAt": "2026-12-01T21:00:17.900Z",
+    "name": "Qissa Pink",
+    "brand": "PARIS CORNER",
+    "family": "Floral Fruity",
+    "gender": "women",
+    "year": 2024,
+    "perfumer": null,
+    "topNotes": [
+      "Coconut",
+      "Apple"
+    ],
+    "middleNotes": [
+      "Jasmine",
+      "Rose",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Sugar",
+      "Sandalwood",
+      "Cedarwood",
+      "Patchouli"
+    ],
+    "description": "Qissa Pink by Paris Corner is a fragrance that weaves a tale of grace, elegance, and the beauty of life's enchanting moments. This scent captures the essence of a captivating story told through notes that celebrate femininity, romance, and timeless charm. It opens with a crisp and fresh blend of apple and coconut, followed by a harmonious bouquet of violet, jasmine, and rose. The base notes provide a lasting and comforting foundation with cedarwood and sandalwood, adding a sense of sophistication.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.98578.jpg",
+    "rating": 4.02,
+    "ratingVotes": 519,
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 84
+      },
+      {
+        "nameEn": "coconut",
+        "nameFa": "نارگیلی",
+        "percent": 49
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 45
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 34
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 31
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 27
+      },
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 27
+      }
+    ],
+    "fragranticaId": 98578,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Qissa Pink",
+    "brandFa": "PARIS CORNER",
+    "nameFa": "Qissa Pink",
+    "familyFa": "گلی میوه‌ای",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "نارگیل",
+      "سیب"
+    ],
+    "middleNotesFa": [
+      "یاسمن",
+      "گل رز",
+      "بنفشه"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "شکر",
+      "چوب صندل",
+      "چوب سرو",
+      "پچولی"
+    ],
+    "descriptionFa": "Qissa Pink از برند Paris Corner عطری است که داستانی از وقار، ظرافت و زیبایی لحظات دل‌انگیز زندگی را روایت می‌کند. این عطر جوهره یک داستان جذاب را که از طریق رایحه‌هایی بیان می‌شود که زنانگی، عاشقانه و جذابیت جاودانه را تجلیل می‌کنند، به تصویر می‌کشد. این عطر با ترکیبی طراوت‌بخش و تازه از سیب و نارگیل آغاز می‌شود و سپس یک دسته گل هماهنگ از بنفشه، یاس و رز را ارائه می‌دهد. نت‌های پایه با رایحه چوب سدر، پایه‌ای ماندگار و آرامش‌بخش ایجاد می‌کنند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Profumum-Roma/Vanitas-11220.html",
+    "extractedAt": "2026-12-01T21:00:23.146Z",
+    "name": "Vanitas",
+    "brand": "Profumum Roma",
+    "family": "Oriental Vanilla",
+    "gender": "women. <b>Vanitas</b> was launched in 2008. The fragrance features Vanille, Myrhh, African Orange Flower and Sandalwood",
+    "year": 2008,
+    "description": "Vanitas is the scent of a woman who is constantly in the center of attention, a woman whose appearance is irresistible as well as her smell combined with burning sunset. Vanitas contains notes of vanilla, myrrh, orange blossom and sandalwood. Available as 100 ml EDP.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.11220.jpg",
+    "rating": 4.15,
+    "ratingVotes": 1138,
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 49
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 48
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 46
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 44
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 38
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 32
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 32
+      }
+    ],
+    "fragranticaId": 11220,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Vanitas",
+    "brandFa": "Profumum Roma",
+    "nameFa": "Vanitas",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "women. <b>Vanitas</b> was launched in 2008. The fragrance features Vanille, Myrhh, African Orange Flower and Sandalwood",
+    "descriptionFa": "Vanitas رایحه زنی است که همیشه در مرکز توجه قرار دارد، زنی که ظاهرش به همان اندازه که رایحه‌اش با غروب آفتاب سوزان ترکیب شده است، غیرقابل مقاومت است. Vanitas حاوی رایحه‌های وانیل، مر، شکوفه پرتقال و چوب صندل است. به صورت EDP در حجم 100 میلی‌لیتر عرضه می‌شود.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Lancome/Oud-Ambroisie-39740.html",
+    "extractedAt": "2026-12-01T21:00:28.789Z",
+    "name": "Oud Ambroisie",
+    "brand": "Lancôme",
+    "family": "Oriental Floral",
+    "gender": "women and men. <b>Oud Ambroisie</b> was launched in 2016. The nose behind this fragrance is Ilias Ermenidis. The fragrance features Honey, Agarwood (Oud), Damask Rose, Patchouli and Cedar",
+    "year": 2016,
+    "perfumer": "Ilias Ermenidis",
+    "description": "\"Today, Lancôme has appointed some of the greatest contemporary perfumers to pay homage to Lancôme’s founder, Armand Petitjean. The result is Maison Lancôme's new collection of fragrances that so exquisitely touch upon and carry on Petitjean’s dream, and the essence of the House itself.<br /><br />This new High Perfumery experience takes a creative stance: the very French art of blending. Each fragrance is crafted in the same manner that one composes a wine of the most superior grade (Grand cru), with a combination of varieties, origins, and extractions that are all specially selected according to precise criteria.\" - a note from the brand.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.39740.jpg",
+    "rating": 4.09,
+    "ratingVotes": 351,
+    "accords": [
+      {
+        "nameEn": "honey",
+        "nameFa": "عسلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 95
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 67
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 63
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 50
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 49
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 44
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 22
+      }
+    ],
+    "fragranticaId": 39740,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Oud Ambroisie",
+    "brandFa": "لانکوم",
+    "nameFa": "Oud Ambroisie",
+    "familyFa": "Oriental Floral",
+    "genderFa": "women and men. <b>Oud Ambroisie</b> was launched in 2016. The nose behind this fragrance is Ilias Ermenidis. The fragrance features Honey, Agarwood (Oud), Damask Rose, Patchouli and Cedar",
+    "perfumerFa": "Ilias Ermenidis",
+    "descriptionFa": "«امروز، لانکوم برخی از بزرگترین عطرسازان معاصر را منصوب کرده است تا به بنیانگذار لانکوم، آرماند پتیژان، ادای احترام کنند. نتیجه این همکاری، مجموعه جدید عطر‌های Maison Lancôme است که به زیبایی رویای پتیژان و جوهره خود این برند را تداعی کرده و ادامه می‌دهد.<br /><br />این تجربه جدید در زمینه عطر‌سازی سطح بالا، رویکردی خلاقانه را اتخاذ می‌کند: هنر کاملاً فرانسوی ترکیب مواد. هر عطر به همان روشی ساخته می‌شود که یک نفر",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Jean-Paul-Gaultier/Ultra-Male-30947.html",
+    "extractedAt": "2026-12-01T21:00:34.104Z",
+    "name": "Ultra Male",
+    "brand": "Jean Paul Gaultier",
+    "family": "Oriental Fougere",
+    "gender": "men",
+    "year": 2015,
+    "perfumer": "Francis Kurkdjian",
+    "topNotes": [
+      "Pear",
+      "Lavender",
+      "Mint",
+      "Bergamot",
+      "Lemon"
+    ],
+    "middleNotes": [
+      "Cinnamon",
+      "Clary Sage",
+      "Caraway"
+    ],
+    "baseNotes": [
+      "Black Vanilla Husk",
+      "Amber",
+      "Patchouli",
+      "Cedar"
+    ],
+    "description": "Jean Paul Gaultier launches its new fragrance Ultra Male in summer 2015. The fragrance is a reinterpretation or enhanced version of the popular original Le Male from 1995. Ultra Male, announced as masculine, intense, seductive and at the same time delicate, is supposedly built on contrasts notes and is a spicier version of the original. </p> <p> It opens with citrus notes of bergamot, along with juicy pear, black lavender and mint. The heart includes spices of cumin and cinnamon, with aromatic clary sage. The base consists of black vanilla, amber and woods. It is signed by Francis Kurkdjian. </p> <p> The face of the advertising campaign is model Jarrod Scott. The fragrance arrives in a characteristic torso bottle, this time colored in dark blue with black stripes. It is available as 40, 75 and 125 ml Eau de Toilette Intense.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.30947.jpg",
+    "rating": 4.44,
+    "ratingVotes": 18035,
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 72
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 72
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 70
+      },
+      {
+        "nameEn": "cinnamon",
+        "nameFa": "دارچینی",
+        "percent": 58
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 56
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 48
+      },
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 48
+      }
+    ],
+    "fragranticaId": 30947,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Ultra Male",
+    "brandFa": "ژان پل گوتیه",
+    "nameFa": "Ultra Male",
+    "familyFa": "شرقی فرگر",
+    "genderFa": "مردانه",
+    "perfumerFa": "Francis Kurkdjian",
+    "topNotesFa": [
+      "گلابی",
+      "اسطوخودوس",
+      "نعناع",
+      "برگاموت",
+      "لیمو"
+    ],
+    "middleNotesFa": [
+      "دارچین",
+      "مریم‌گلی",
+      "زیره کوهی"
+    ],
+    "baseNotesFa": [
+      "Black Vanilla Husk",
+      "کهربا",
+      "پچولی",
+      "سرو"
+    ],
+    "descriptionFa": "ژان پل گوتیه عطر جدید خود، Ultra Male، را در تابستان ۲۰۱۵ عرضه می‌کند. این عطر تفسیر مجدد یا نسخه بهبودیافته عطر محبوب اصلی Le Male محصول سال 1995 است. Ultra Male که به عنوان عطری مردانه، قوی، اغواکننده و در عین حال ظریف معرفی شده است، ظاهراً بر پایه نت‌های متضاد ساخته شده و نسخه‌ای تندتر از عطر اصلی است. </p> <p> این عطر با رایحه‌های مرکباتی برگاموت، همراه با گلابی آبدار، اسطوخودوس سیاه و نعناع آغاز می‌شود. رایحه میانی شامل",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Khadlaj-Perfumes/Panache-Eleganza-143927.html",
+    "extractedAt": "2026-12-01T21:00:40.466Z",
+    "name": "Panache Eleganza",
+    "brand": "Khadlaj Perfumes",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Black Currant",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Jasmine",
+      "Dulce de leche"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Toffee",
+      "Sandalwood",
+      "Vanilla"
+    ],
+    "description": "Panache Eleganza by Khadlaj Perfumes is a floral fruity gourmand fragrance launched in 2026. It opens with black currant and bergamot, followed by jasmine and dulce de leche, over a base of toffee, vanilla, sandalwood and tonka bean.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.143927.jpg",
+    "rating": 4.92,
+    "ratingVotes": 13,
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 82
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 69
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 54
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 50
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 36
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 34
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 31
+      }
+    ],
+    "fragranticaId": 143927,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Panache Eleganza",
+    "brandFa": "Khadlaj Perfumes",
+    "nameFa": "Panache Eleganza",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "توت سیاه",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "یاسمن",
+      "Dulce de leche"
+    ],
+    "baseNotesFa": [
+      "لوبیا تونکا",
+      "تافی",
+      "چوب صندل",
+      "وانیل"
+    ],
+    "descriptionFa": "Panache Eleganza از برند Khadlaj Perfumes یک عطر گلی میوه‌ای گورماند است که در سال 2026 عرضه شد. این عطر با رایحه انگور فرنگی سیاه و ترنج آغاز می‌شود، سپس رایحه یاس و دulse de leche (نوعی شیرینی کاراملی) به مشام می‌رسد و در نهایت رایحه پایه آن شامل تافی، وانیل، چوب صندل و دانه‌های تونکا است.",
+    "seasons": [
+      "spring",
+      "winter",
+      "summer",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "تابستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Perfumology/The-Pursuit-of-Happiness-136926.html",
+    "extractedAt": "2026-12-01T21:00:47.789Z",
+    "name": "The Pursuit of Happiness",
+    "brand": "Perfumology",
+    "family": null,
+    "gender": "women and men. This is a new fragrance. <b>The Pursuit of Happiness</b> was launched in 2026. The fragrance features Gin, Grapefruit, Water, juniper berry, Sandalwood, Cedarwood and Musk",
+    "year": 2026,
+    "description": "The Pursuit of Happiness by Perfumology is a fragrance that combines bright ruby red grapefruit with juniper berry and a dry gin nuance. Atmospheric accords of fireworks and pool water are paired with cedarwood absolute, beach towel musk, and sandalwood, creating a fresh composition with citrus, aquatic, aromatic, and soft woody facets.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.136926.jpg",
+    "rating": 4.2,
+    "ratingVotes": 10,
+    "accords": [
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 87
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 71
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 34
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 31
+      },
+      {
+        "nameEn": "aquatic",
+        "nameFa": "آبی",
+        "percent": 29
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 17
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 14
+      }
+    ],
+    "fragranticaId": 136926,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "The Pursuit of Happiness",
+    "brandFa": "Perfumology",
+    "nameFa": "The Pursuit of Happiness",
+    "genderFa": "women and men. This is a new fragrance. <b>The Pursuit of Happiness</b> was launched in 2026. The fragrance features Gin, Grapefruit, Water, juniper berry, Sandalwood, Cedarwood and Musk",
+    "descriptionFa": "The Pursuit of Happiness از برند Perfumology عطری است که گریپ‌فروت قرمز یاقوتی روشن را با توت عرعر و رایحه‌ای از جین خشک ترکیب می‌کند. ترکیبات اتمسفریک آتش‌بازی و آب استخر با عصاره خالص چوب سدر، مشک حوله ساحلی و چوب صندل ترکیب شده و ترکیبی تازه با جلوه‌های مرکباتی، دریایی، معطر و چوبی ملایم ایجاد می‌کند.",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Ajwad-75099.html",
+    "extractedAt": "2026-12-01T21:00:54.229Z",
+    "name": "Ajwad",
+    "brand": "Lattafa Perfumes",
+    "family": "Woody Aromatic",
+    "gender": "women and men",
+    "year": 2021,
+    "perfumer": null,
+    "topNotes": [
+      "Fruity Notes"
+    ],
+    "middleNotes": [
+      "Rose",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Musk",
+      "Amber",
+      "Cedar"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.75099.jpg",
+    "rating": 3.75,
+    "ratingVotes": 1722,
+    "accords": [
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 82
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 67
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 66
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 65
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 61
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 53
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 44
+      }
+    ],
+    "fragranticaId": 75099,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Ajwad",
+    "brandFa": "Lattafa Perfumes",
+    "nameFa": "Ajwad",
+    "familyFa": "چوبی معطر",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "Fruity Notes"
+    ],
+    "middleNotesFa": [
+      "گل رز",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "موش",
+      "کهربا",
+      "سرو"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "زمستان",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Issey-Miyake/L-Eau-d-Issey-Pour-Homme-Sport-14185.html",
+    "extractedAt": "2026-12-01T21:00:57.960Z",
+    "name": "L’Eau d’Issey Pour Homme Sport",
+    "brand": "Issey Miyake",
+    "family": "Woody Aromatic",
+    "gender": "men",
+    "year": 2012,
+    "perfumer": "Jacques Cavallier Belletrud",
+    "topNotes": [
+      "Grapefruit",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Nutmeg",
+      "Leather"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Virginia Cedar",
+      "Ambergris"
+    ],
+    "description": "Issey Miyake launches a new fragrance for men in March 2012. That will be a new version of the popular men's edition L'Eau d'Issey Pour Homme from 1994. Name of the new fragrance is L'Eau d'Issey Pour Homme Sport and is created as an energetic, unconventional edition ideal for everyday use. </p> <p>L'Eau d'Issey Pour Homme Sport offers a luminous opening full of sparkling citruses and energy. Bergamot and grapefruit provide a strong and dynamic beginning in the opening notes. A heart of the composition offers spicy shades of nutmeg combined with leather, while a base features elegant woody accords of cedar and vetiver. </p> <p>The fragrance hits the shelves in March 2012 in 50 and 100ml EDT flacons accompanied with perfumed body care products – hair and body shampoo and deodorant stick. </p> <p>Flacon of the new edition is shaped like its antecedent; it is transparent and colored in light blue, with a sliver-gray stopper, while a penetrating blue line under the stopper suggest a modern, sporty edition.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.14185.jpg",
+    "rating": 4.03,
+    "ratingVotes": 2198,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 64
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 55
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 51
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 25
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 23
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 20
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 18
+      }
+    ],
+    "fragranticaId": 14185,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "L’Eau d’Issey Pour Homme Sport",
+    "brandFa": "Issey Miyake",
+    "nameFa": "L’Eau d’Issey Pour Homme Sport",
+    "familyFa": "چوبی معطر",
+    "genderFa": "مردانه",
+    "perfumerFa": "Jacques Cavallier Belletrud",
+    "topNotesFa": [
+      "گریپ‌فروت",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "جوز هندی",
+      "چرم"
+    ],
+    "baseNotesFa": [
+      "وتیور",
+      "Virginia Cedar",
+      "کهربا خاکستری"
+    ],
+    "descriptionFa": "ایسِی میاکِه در مارس 2012 عطر جدیدی برای آقایان عرضه می‌کند. این عطر نسخه جدیدی از عطر محبوب مردانه L'Eau d'Issey Pour Homme محصول سال 1994 خواهد بود. نام این عطر جدید L'Eau d'Issey Pour Homme Sport است و به عنوان یک نسخه پرانرژی و غیرمتعارف، ایده‌آل برای استفاده روزمره طراحی شده است. </p> <p>L'Eau d'Issey Pour Homme Sport با رایحه‌ای درخشان و سرشار از مرکبات درخشان و انرژی آغاز می‌شود. ترنج و گریپ‌فروت رایحه‌ای قوی و پویا ایجاد می‌کنند.",
+    "seasons": [
+      "summer",
+      "winter",
+      "spring",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "تابستان",
+      "زمستان",
+      "بهار",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/PARIS-CORNER/Wayward-Charlie-113934.html",
+    "extractedAt": "2026-12-01T21:01:04.160Z",
+    "name": "Wayward Charlie",
+    "brand": "PARIS CORNER",
+    "family": "Oriental Floral",
+    "gender": "women and men",
+    "year": 2022,
+    "perfumer": null,
+    "topNotes": [
+      "Tobacco",
+      "Bitter Orange",
+      "Caramel",
+      "Red Berries"
+    ],
+    "middleNotes": [
+      "Tuberose",
+      "Lily",
+      "Orchid"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Monoi Oil",
+      "Vanilla"
+    ],
+    "description": "Wayward Charlie by Paris Corner is a unisex fragrance introduced in 2022. It features a blend of sweet, smoky, and floral elements, opening with caramel, tobacco, red berries, and bitter orange. The heart reveals tuberose, lily, and orchid, while the base is composed of monoi oil, vanilla, and patchouli.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.113934.jpg",
+    "rating": 4.48,
+    "ratingVotes": 63,
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "tuberose",
+        "nameFa": "گل شیپوری",
+        "percent": 46
+      },
+      {
+        "nameEn": "tobacco",
+        "nameFa": "تنباکویی",
+        "percent": 38
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 34
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 31
+      },
+      {
+        "nameEn": "tropical",
+        "nameFa": "استوایی",
+        "percent": 23
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 23
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 20
+      }
+    ],
+    "fragranticaId": 113934,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Wayward Charlie",
+    "brandFa": "PARIS CORNER",
+    "nameFa": "Wayward Charlie",
+    "familyFa": "Oriental Floral",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "تنباکو",
+      "پرتقال تلخ",
+      "کارامل",
+      "Red Berries"
+    ],
+    "middleNotesFa": [
+      "گل شیپور",
+      "لاله",
+      "Orchid"
+    ],
+    "baseNotesFa": [
+      "پچولی",
+      "Monoi Oil",
+      "وانیل"
+    ],
+    "descriptionFa": "Wayward Charlie از برند Paris Corner یک عطر یونیسکس است که در سال 2022 عرضه شد. این عطر ترکیبی از عناصر شیرین، دودی و گلی است که با رایحه‌های کارامل، تنباکو، توت‌های قرمز و پرتقال تلخ آغاز می‌شود. نت میانی شامل رایحه‌های مریم، نیلوفر و ارکیده است، در حالی که نت پایه از روغن مونوئی، وانیل و نعناع هندی تشکیل شده است.",
+    "seasons": [
+      "summer",
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Fragonard/Belle-d-Arles-67751.html",
+    "extractedAt": "2026-12-01T21:01:08.898Z",
+    "name": "Belle d'Arles",
+    "brand": "Fragonard",
+    "family": "Citrus Aromatic",
+    "gender": "women",
+    "year": 2021,
+    "perfumer": "Daniela Andrier",
+    "topNotes": [
+      "Neroli",
+      "Bergamot",
+      "Peach"
+    ],
+    "middleNotes": [
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Amber"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.67751.jpg",
+    "rating": 3.93,
+    "ratingVotes": 215,
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 93
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 57
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 29
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 26
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 26
+      },
+      {
+        "nameEn": "soapy",
+        "nameFa": "صابونی",
+        "percent": 24
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 18
+      }
+    ],
+    "fragranticaId": 67751,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Belle d'Arles",
+    "brandFa": "Fragonard",
+    "nameFa": "Belle d'Arles",
+    "familyFa": "مرکباتی معطر",
+    "genderFa": "زنانه",
+    "perfumerFa": "Daniela Andrier",
+    "topNotesFa": [
+      "نرولی",
+      "برگاموت",
+      "هلو"
+    ],
+    "middleNotesFa": [
+      "گل پرتقال"
+    ],
+    "baseNotesFa": [
+      "کهربا"
+    ],
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Regalien/Turkuaz-69425.html",
+    "extractedAt": "2026-12-01T21:01:13.980Z",
+    "name": "Turkuaz",
+    "brand": "Regalien",
+    "family": "Woody Aquatic",
+    "gender": "women and men",
+    "year": 2021,
+    "perfumer": "MG Gulcicek and dsm-firmenich",
+    "topNotes": [
+      "Sea water",
+      "Ozonic notes",
+      "Saffron",
+      "Artemisia"
+    ],
+    "middleNotes": [
+      "Seaweed",
+      "Cassis",
+      "Turkish Rose"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Ambroxan",
+      "Amber"
+    ],
+    "description": "We traced the warm breeze of the turquoise color, which was named from the Turkish word and the Mediterranean coast, also highlighted itself in the magnificent architecture of Ottoman palaces. We created such a color that can be felt with every sense in this fragrance of adventure, where we blended the most beautiful tone of blue with the brand-new notes of green.</p> <p>Turquoise that makes you feel free like the sea from where named represents the fascinating combination of blue and green with its renewed energy.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.69425.jpg",
+    "rating": 4.32,
+    "ratingVotes": 359,
+    "accords": [
+      {
+        "nameEn": "marine",
+        "nameFa": "دریایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 75
+      },
+      {
+        "nameEn": "aquatic",
+        "nameFa": "آبی",
+        "percent": 47
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 40
+      },
+      {
+        "nameEn": "ozonic",
+        "nameFa": "اوزونی",
+        "percent": 34
+      },
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 33
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 30
+      },
+      {
+        "nameEn": "salty",
+        "nameFa": "شور",
+        "percent": 23
+      }
+    ],
+    "fragranticaId": 69425,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Turkuaz",
+    "brandFa": "Regalien",
+    "nameFa": "Turkuaz",
+    "familyFa": "Woody Aquatic",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "MG Gulcicek and dsm-firmenich",
+    "topNotesFa": [
+      "Sea water",
+      "Ozonic notes",
+      "زعفران",
+      "افسنتین"
+    ],
+    "middleNotesFa": [
+      "جلبک دریایی",
+      "توت سیاه فرانسوی",
+      "گل رز ترکی"
+    ],
+    "baseNotesFa": [
+      "خزه بلوط",
+      "آمبروکسان",
+      "کهربا"
+    ],
+    "descriptionFa": "ما رد نسیم گرم رنگ فیروزه‌ای را دنبال کردیم که نامش از واژه‌ای ترکی گرفته شده و در سواحل مدیترانه نیز دیده می‌شود و در معماری باشکوه کاخ‌های عثمانی نیز خودنمایی می‌کند. ما در این عطر ماجراجویانه، رنگی خلق کرده‌ایم که می‌توان آن را با تمام حواس احساس کرد؛ جایی که زیباترین طیف آبی را با رایحه‌های کاملاً جدید سبز ترکیب کرده‌ایم.</p> <p>فیروزه‌ای که باعث می‌شود مانند دریایی که از آن نام گرفته است، احساس آزادی کنید",
+    "seasons": [
+      "summer",
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
   }
 ]
