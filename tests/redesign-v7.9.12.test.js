@@ -48,12 +48,13 @@ describe('v7.9.12 — onboarding wardrobe removal (settings.js)', () => {
 });
 
 describe('v7.9.12 — header brand typography (index.html + app.css)', () => {
-  it('header renders "Larsi Perfume Finder" with brandmark + uppercase subtitle', () => {
+  it('header renders "Larsi Perfume Finder" with brandmark + Persian subtitle', () => {
     // Main header brand
     expect(INDEX).toContain('class="brand"');
     expect(INDEX).toContain('class="brandmark"');
     expect(INDEX).toContain('Larsi <i>Perfume</i> Finder');
-    expect(INDEX).toContain('FRAGRANCE SUPER APP');
+    // v8.3: the English "FRAGRANCE SUPER APP" subtitle was Persianised per the UX audit.
+    expect(INDEX).toContain('اپلیکیشن جامع عطر');
   });
 
   it('side-menu head also uses the new brand markup', () => {

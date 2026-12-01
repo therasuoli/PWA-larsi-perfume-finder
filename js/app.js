@@ -591,21 +591,71 @@
     if (others) others.hidden = true;
     if (similar) similar.hidden = true;
   }
-  async function handleIdentifyFile(file) {
-    if (!file || idState.busy) return;
-    idState.busy = true;
+  // Show the chosen image as a preview WITHOUT auto-running the AI. The user confirms the
+  // photo first, then taps «شناسایی». Separating pick from run avoids wasted AI calls on a
+  // photo the user picked by mistake, and gives a clear place for the «حذف / انتخاب دوباره» button.
+  function showIdentifyPreview(file) {
+    if (!file) return;
     const drop = $('#idDrop'), result = $('#idResult');
-    if (!drop || !result) { idState.busy = false; return; }
-    // Show preview immediately (user feedback)
+    if (!drop || !result) return;
+    idState.file = file;
+    idState.lastResult = null;
     const preview = $('#idPreview');
-    if (preview) preview.src = URL.createObjectURL(file);
+    if (preview) {
+      try { if (preview.src && String(preview.src).startsWith('blob:')) URL.revokeObjectURL(preview.src); } catch {}
+      preview.src = URL.createObjectURL(file);
+    }
     result.hidden = false;
     drop.hidden = true;
-    // Show "analysing..." in the analysis panel — with AI badge
+    const analysis = $('#idAnalysis');
+    if (analysis) analysis.innerHTML = `<p class="hint" style="margin:6px 0">عکس آماده است؛ برای شروع شناسایی «شناسایی» را بزن.</p>`;
+    const best = $('#idBest'), others = $('#idOthers'), similar = $('#idSimilar');
+    if (best) best.hidden = true;
+    if (others) others.hidden = true;
+    if (similar) similar.hidden = true;
+  }
+  // Persian error panel for every failure mode (offline, too-large, invalid format, blurry,
+  // non-perfume, out-of-bank, load-failed). Always offers «تلاش دوباره» + «جستجوی دستی».
+  function identifyErrorHTML(error, message) {
+    const titles = {
+      'offline': 'اتصال اینترنت قطع است', 'too-large': 'فایل بیش از حد بزرگ است',
+      'unsupported-format': 'فرمت پشتیبانی نمی‌شود', 'not-image': 'فایل تصویر نیست',
+      'too-small': 'فایل خراب است', 'load-failed': 'بارگذاری تصویر ناموفق بود',
+      'no-colour': 'تشخیص رنگ ناموفق بود', 'no-match': 'تشخیص داده نشد', 'error': 'خطا در تحلیل'
+    };
+    const hints = {
+      'offline': 'شناسایی هوشمند نیاز به اینترنت دارد. بعد از اتصال دوباره تلاش کن یا از جستجوی دستی استفاده کن.',
+      'too-large': 'عکس کوچک‌تر یا فشرده‌شده (زیر ۸ مگابایت) انتخاب کن.',
+      'unsupported-format': 'فقط فرمت‌های JPG، PNG یا WEBP مجاز هستند.',
+      'not-image': 'فایل باید تصویر باشد.',
+      'too-small': 'فایل خیلی کوچک یا خراب است؛ عکس دیگری امتحان کن.',
+      'load-failed': 'عکس دیگری با نور بهتر امتحان کن.',
+      'no-colour': 'عکس با نور طبیعی و از روبرو امتحان کن.',
+      'no-match': 'ممکن است عکس تار باشد، بطری از زاویهٔ غیر روبرو باشد، یا عطر در بانک ما نباشد. عکس با نور طبیعی و از روبرو امتحان کن.',
+      'error': 'عکس دیگری امتحان کن یا از جستجوی دستی استفاده کن.'
+    };
+    const hint = hints[error] || (message || 'عکس دیگری امتحان کن یا از جستجوی دستی استفاده کن.');
+    const title = titles[error] || 'خطا در تحلیل';
+    return `<h3>${esc(title)}</h3>
+      ${message && !hints[error] ? `<p class="muted">${esc(message)}</p>` : ''}
+      <p class="hint">${esc(hint)}</p>
+      <div class="acts id-error-actions">
+        <button class="btn pri" type="button" id="idRetry"><svg class="ic"><use href="#i-refresh"/></svg><span>تلاش دوباره</span></button>
+        <button class="btn ghost" type="button" id="idManual"><svg class="ic"><use href="#i-find"/></svg><span>جستجوی دستی</span></button>
+      </div>`;
+  }
+  async function runIdentify() {
+    const file = idState.file;
+    if (!file || idState.busy) return;
+    idState.busy = true;
     const analysis = $('#idAnalysis');
     if (analysis) analysis.innerHTML = `<h3>در حال تحلیل هوشمند تصویر…</h3>
       <p class="hint">تصویر برای شناسایی به هوش مصنوعی ارسال می‌شود ولی ذخیره نمی‌گردد.</p>
       <div class="dots"><i></i><i></i><i></i></div>`;
+    const best = $('#idBest'), others = $('#idOthers'), similar = $('#idSimilar');
+    if (best) best.hidden = true;
+    if (others) others.hidden = true;
+    if (similar) similar.hidden = true;
     try {
       // Build catalogue hints for the AI (brand + name pairs)
       LPF._catalogueHints = live.slice(0, 500).map(p => ({ brand: p.brand, name: p.name }));
@@ -613,7 +663,9 @@
       idState.lastResult = res;
       renderIdentifyResult(res);
     } catch (e) {
-      if (analysis) analysis.innerHTML = `<h3>خطا در تحلیل</h3><p class="muted">${esc(String(e.message || e))}</p><p class="hint">عکس دیگری امتحان کن یا از جستجوی دستی استفاده کن.</p>`;
+      if (analysis) analysis.innerHTML = identifyErrorHTML('error', String(e.message || e));
+      const retry = $('#idRetry'); if (retry) retry.onclick = () => runIdentify();
+      const manual = $('#idManual'); if (manual) manual.onclick = () => go('find');
     } finally {
       idState.busy = false;
     }
@@ -625,28 +677,28 @@
     const similar = $('#idSimilar');
     if (!analysis || !best || !bestCard || !others || !othersGrid) return;
     if (!res.ok) {
-      // If AI identified something but it's not in our catalogue, show the AI result anyway
+      // Out-of-bank: AI identified something but it is not in the catalogue. Show the AI result
+      // anyway, with manual-search + retry buttons.
       if (res.aiResult && (res.aiResult.brand || res.aiResult.name)) {
         analysis.innerHTML = `<h3>نتیجهٔ هوش مصنوعی</h3>
-          <p>هوش مصنوعی این عطر را شناسایی کرد:</p>
+          <p>هوش مصنوعی این عطر را شناسایی کرد ولی در بانک لارسی نیست:</p>
           <div class="swatch" style="margin:8px 0">
             <b style="font-size:1.1rem;color:var(--acc)">${esc(res.aiResult.brand || '')} ${esc(res.aiResult.name || '')}</b>
           </div>
           ${res.aiResult.description ? `<p class="muted" style="font-size:.8125rem">${esc(res.aiResult.description)}</p>` : ''}
           ${Array.isArray(res.aiResult.notes) && res.aiResult.notes.length ? `<div class="chips" style="margin:8px 0">${res.aiResult.notes.map(n => `<span class="chip" style="pointer-events:none">${esc(n)}</span>`).join('')}</div>` : ''}
-          <p class="hint">این عطر در بانک لارسی نیست. می‌توانی با جستجوی دستی عطرهای مشابه را پیدا کنی.</p>`;
-        best.hidden = true; others.hidden = true; similar.hidden = true;
-      } else if (!res.ok) {
-        analysis.innerHTML = `<h3>تشخیص داده نشد</h3>
-          <p class="muted">نتوانستیم عطر را با اطمینان شناسایی کنیم. این ممکن است به این دلیل باشد:</p>
-          <ul style="margin:6px 0;padding-inline-start:18px;color:var(--mut);font-size:.875rem">
-            <li>عکس تاریک یا تار است</li>
-            <li>بطری در زاویه‌ای غیر از روبرو قرار دارد</li>
-            <li>عطر در بانک ما نیست</li>
-          </ul>
-          <p class="hint">سعی کن عکس با نور طبیعی و از روبرو باشد.</p>`;
-        best.hidden = true; others.hidden = true; similar.hidden = true;
+          <p class="hint">می‌توانی با جستجوی دستی عطرهای مشابه را پیدا کنی.</p>
+          <div class="acts id-error-actions">
+            <button class="btn pri" type="button" id="idRetry"><svg class="ic"><use href="#i-refresh"/></svg><span>تلاش دوباره</span></button>
+            <button class="btn ghost" type="button" id="idManual"><svg class="ic"><use href="#i-find"/></svg><span>جستجوی دستی</span></button>
+          </div>`;
+      } else {
+        // offline / too-large / invalid / blurry / non-perfume / no-match → Persian error panel
+        analysis.innerHTML = identifyErrorHTML(res.error || 'no-match', res.message || '');
       }
+      best.hidden = true; others.hidden = true; similar.hidden = true;
+      const retry = $('#idRetry'); if (retry) retry.onclick = () => runIdentify();
+      const manual = $('#idManual'); if (manual) manual.onclick = () => go('find');
       return;
     }
     // ─── Analysis panel: show method + detected info ──────────────────────
@@ -721,28 +773,31 @@
     similar.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     (window.requestIdleCallback || (f => setTimeout(f, 30)))(() => {
       const m = similarLocal(p);
-      grid.innerHTML = m.length ? m.map(({ p: x, score, shared }) => `
+      grid.innerHTML = m.length ? m.map(({ p: x, score, shared, partial }) => `
         <article class="card" data-id="${esc(x.id)}" style="--liq:${famLiq(x.family)}">
           <button class="open" type="button" data-open="${esc(x.id)}" aria-label="${esc(x.brand + ' ' + x.name)}">
             ${mediaHTML(x, 99, x.name)}
             <span class="brand-n">${esc(x.brand)}</span>
             <span class="name" style="font-size:.8125rem">${esc(x.name)}</span>
-            <span class="pill-match">${fa(score)}٪ شباهت</span>
-            ${shared.length ? `<span class="mini">${esc(shared.slice(0, 3).map(n => FA.note(n) || n).join('، '))}</span>` : ''}
+            <span class="pill-match${partial ? ' partial' : ''}">${fa(score)}٪ ${partial ? 'شباهت جزئی' : 'شباهت'}<span class="sim-info" role="img" aria-label="درصد شباهت بر اساس هم‌پوشانی وزنی نت‌های بویایی و تطبیق خانواده" title="درصد شباهت بر اساس هم‌پوشانی وزنی نت‌های بویایی و تطبیق خانواده"><svg class="ic"><use href="#i-info"/></svg></span></span>
+            ${shared.length ? `<span class="mini" dir="rtl">${shared.slice(0, 3).map(n => `<bdi>${esc(FA.note(n) || n)}</bdi>`).join('<span aria-hidden="true">، </span>')}</span>` : ''}
           </button>
         </article>`).join('') : '<p class="muted">برای این عطر پیشنهاد مشابهی در بانک پیدا نشد.</p>';
       markReadyImages(grid);
     }, { timeout: 400 });
   }
   function resetIdentifyView() {
+    idState.file = null; idState.lastResult = null; idState.busy = false;
     const drop = $('#idDrop');
     if (drop) drop.hidden = false;
     const result = $('#idResult'); if (result) result.hidden = true;
     const best = $('#idBest'); if (best) best.hidden = true;
     const others = $('#idOthers'); if (others) others.hidden = true;
     const similar = $('#idSimilar'); if (similar) similar.hidden = true;
-    const preview = $('#idPreview'); if (preview) preview.removeAttribute('src');
+    const preview = $('#idPreview');
+    if (preview) { try { if (preview.src && String(preview.src).startsWith('blob:')) URL.revokeObjectURL(preview.src); } catch {} preview.removeAttribute('src'); }
     const fileInput = $('#idFile'); if (fileInput) fileInput.value = '';
+    const fileInputCam = $('#idFileCam'); if (fileInputCam) fileInputCam.value = '';
   }
 
   /* --- weather (v7.7: location-aware, hemisphere-aware) ---
@@ -982,7 +1037,10 @@
       ['امتیاز من', my ? `${my} از ۵` : 'ثبت نشده'],
     ].filter(s => s[1]);
     dom.dbody.innerHTML = `
-      <div class="grab" data-grab aria-hidden="true"></div>
+      <div class="sheet-head">
+        <div class="grab" data-grab aria-hidden="true"></div>
+        <button class="sheet-close" id="dClose" type="button" aria-label="بستن جزئیات">${icon('close')}</button>
+      </div>
       <div class="modal-top">
         <div class="modal-photo" id="dPhoto">${bottleHTML(p)}${mainImg ? `<img class="lpf-img" src="${esc(mainImg)}" sizes="${IMG_SIZES}" alt="${esc(p.name)}" width="320" height="400" decoding="async">` : ''}</div>
         <div class="modal-info">
@@ -1021,6 +1079,7 @@
     renderGallery(p);
     $('#simStrip').innerHTML = '<p class="muted">در حال تحلیل نت‌های مشترک از بانک…</p>';
     (window.requestIdleCallback || (f => setTimeout(f, 30)))(() => { if (current && current.id === p.id) renderSimilarLocal(p); }, { timeout: 400 });
+    const dClose = $('#dClose'); if (dClose) dClose.onclick = () => dom.dlg.close();
     markReadyImages(dom.dbody);
     if (!dom.dlg.open) {
       dom.dlg.showModal();
@@ -1039,11 +1098,12 @@
   function renderSimilarLocal(p) {
     const el = $('#simStrip'); if (!el) return;
     const m = similarLocal(p);
-    el.innerHTML = m.length ? m.map(({ p: x, score, shared }) => {
+    el.innerHTML = m.length ? m.map(({ p: x, score, shared, partial }) => {
       const economic = LPF.algo.isEconomicAlternative(p.brand, x.brand);
+      const sharedHtml = shared.length ? `<span class="mini" dir="rtl">${shared.slice(0, 3).map(n => `<bdi>${esc(FA.note(n) || n)}</bdi>`).join('<span aria-hidden="true">، </span>')}</span>` : '';
       return `<article class="card" data-id="${esc(x.id)}" style="--liq:${famLiq(x.family)}">
-        <button class="open" type="button" data-open="${esc(x.id)}" aria-label="${esc(x.brand + ' ' + x.name)}">${mediaHTML(x, 99)}<span class="brand-n">${esc(x.brand)}</span><span class="name" style="font-size:.8125rem">${esc(x.name)}</span><span class="pill-match${economic ? ' economic' : ''}">${fa(score)}٪ شباهت${economic ? ' · جایگزین اقتصادی' : ''}</span>${shared.length ? `<span class="mini">${esc(shared.slice(0, 3).map(n => FA.note(n) || n).join('، '))}</span>` : ''}</button>
-        <button class="fav" type="button" data-dislike="${esc(x.id)}" aria-label="این پیشنهاد را نمی‌خواهم" title="این پیشنهاد را نمی‌خواهم">${icon('close')}</button></article>`;
+        <button class="open" type="button" data-open="${esc(x.id)}" aria-label="${esc(x.brand + ' ' + x.name)}">${mediaHTML(x, 99)}<span class="brand-n">${esc(x.brand)}</span><span class="name" style="font-size:.8125rem">${esc(x.name)}</span><span class="pill-match${economic ? ' economic' : ''}${partial ? ' partial' : ''}">${fa(score)}٪ ${partial ? 'شباهت جزئی' : 'شباهت'}${economic ? ' · جایگزین اقتصادی' : ''}<span class="sim-info" role="img" aria-label="درصد شباهت بر اساس هم‌پوشانی وزنی نت‌های بویایی و تطبیق خانواده" title="درصد شباهت بر اساس هم‌پوشانی وزنی نت‌های بویایی و تطبیق خانواده"><svg class="ic"><use href="#i-info"/></svg></span></span>${sharedHtml}</button>
+        <button class="card-rm" type="button" data-dislike="${esc(x.id)}" aria-label="پنهان کردن این پیشنهاد" title="پنهان کردن این پیشنهاد">${icon('close')}</button></article>`;
     }).join('') : '<p class="muted">برای این عطر پیشنهاد مشابهی در بانک پیدا نشد.</p>';
     markReadyImages(el);
   }
@@ -1434,20 +1494,23 @@
     // theme toggle lives in settings.js (cycles auto → dark → light)
     $('#agentChips').addEventListener('click', e => { const b = e.target.closest('[data-q]'); if (b) agentView(b.dataset.q); });
 
-    // ============ IDENTIFY view bindings (v7.6) ============
-    const idDrop = $('#idDrop'), idFile = $('#idFile'), idRetake = $('#idRetake');
-    if (idDrop && idFile) {
-      // Click → opens file picker
-      idDrop.addEventListener('click', () => idFile.click());
-      // Keyboard activation (Enter / Space) for accessibility
-      idDrop.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); idFile.click(); } });
-      // Drag-and-drop
+    // ============ IDENTIFY view bindings (v8.3: two buttons + preview/run split) ============
+    const idDrop = $('#idDrop'), idFile = $('#idFile'), idFileCam = $('#idFileCam'),
+      idRetake = $('#idRetake'), idGalleryBtn = $('#idGalleryBtn'), idCameraBtn = $('#idCameraBtn'), idRun = $('#idRun');
+    if (idDrop) {
+      // Click the drop zone (but not its inner buttons) → gallery picker; keyboard too.
+      idDrop.addEventListener('click', e => { if (e.target.closest('button')) return; if (idFile) idFile.click(); });
+      idDrop.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); if (idFile) idFile.click(); } });
       ['dragenter', 'dragover'].forEach(ev => idDrop.addEventListener(ev, e => { e.preventDefault(); idDrop.classList.add('dragover'); }));
       ['dragleave', 'drop'].forEach(ev => idDrop.addEventListener(ev, e => { e.preventDefault(); idDrop.classList.remove('dragover'); }));
-      idDrop.addEventListener('drop', e => { const f = e.dataTransfer.files[0]; if (f) handleIdentifyFile(f); });
-      // File input change
-      idFile.addEventListener('change', e => { if (e.target.files[0]) handleIdentifyFile(e.target.files[0]); e.target.value = ''; });
+      idDrop.addEventListener('drop', e => { const f = e.dataTransfer.files[0]; if (f) showIdentifyPreview(f); });
     }
+    if (idGalleryBtn && idFile) idGalleryBtn.addEventListener('click', () => idFile.click());
+    if (idCameraBtn && idFileCam) idCameraBtn.addEventListener('click', () => idFileCam.click());
+    // Both inputs reset their own value after picking so the SAME file can be re-selected later.
+    if (idFile) idFile.addEventListener('change', e => { if (e.target.files[0]) showIdentifyPreview(e.target.files[0]); e.target.value = ''; });
+    if (idFileCam) idFileCam.addEventListener('change', e => { if (e.target.files[0]) showIdentifyPreview(e.target.files[0]); e.target.value = ''; });
+    if (idRun) idRun.addEventListener('click', () => runIdentify());
     if (idRetake) idRetake.addEventListener('click', resetIdentifyView);
 
     // global click delegation

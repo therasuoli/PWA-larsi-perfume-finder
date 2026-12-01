@@ -94,7 +94,9 @@
   };
 
   // ─── File validation ──────────────────────────────────────────────────────
-  const ACCEPTED_TYPES = ['image/jpeg', 'image/jpg', 'image/png', 'image/webp', 'image/gif', 'image/bmp'];
+  // Only JPG/PNG/WEBP are accepted (matches the UI hint). GIF/BMP are rejected so the
+  // user gets a clear Persian error instead of a silently-downscaled animation frame.
+  const ACCEPTED_TYPES = ['image/jpeg', 'image/jpg', 'image/png', 'image/webp'];
   const MAX_FILE_SIZE = 8 * 1024 * 1024;
 
   function validateFile(file) {
@@ -103,15 +105,43 @@
       return { ok: false, error: 'not-image', message: 'فایل باید تصویر باشد.' };
     }
     if (!ACCEPTED_TYPES.includes(file.type) && file.type !== 'image/jpeg') {
-      return { ok: false, error: 'unsupported-format', message: 'فرمت‌های مجاز: JPG، PNG، WEBP.' };
+      return { ok: false, error: 'unsupported-format', message: 'فرمت مجاز فقط JPG، PNG یا WEBP است.' };
     }
     if (file.size > MAX_FILE_SIZE) {
-      return { ok: false, error: 'too-large', message: 'حجم فایل باید کمتر از ۸ مگابایت باشد.' };
+      return { ok: false, error: 'too-large', message: 'حجم فایل بیشتر از ۸ مگابایت است. عکس کوچک‌تر یا فشرده‌شده انتخاب کن.' };
     }
     if (file.size < 100) {
       return { ok: false, error: 'too-small', message: 'فایل خیلی کوچک یا خراب است.' };
     }
     return { ok: true };
+  }
+
+  // ─── On-device resize ─────────────────────────────────────────────────────
+  /** Downscale an uploaded image so its longest side is ≤ maxDim (default 1024px) before
+   *  it is sent to the AI vision model or sampled for colour. Keeps mobile identify fast
+   *  (a 4000×3000 phone photo becomes ~1024×768) and avoids memory spikes on low-end
+   *  devices. Returns the original file unchanged if it is already small enough, if
+   *  canvas/image decoding is unavailable, or on any error (never blocks the pipeline). */
+  async function resizeImage(file, maxDim) {
+    const cap = maxDim || 1024;
+    try {
+      const loaded = await loadImage(file);
+      const img = loaded.img;
+      URL.revokeObjectURL(loaded.url);
+      const longest = Math.max(img.naturalWidth || 0, img.naturalHeight || 0);
+      if (!longest || longest <= cap) return file;
+      const scale = cap / longest;
+      const w = Math.max(1, Math.round(img.naturalWidth * scale));
+      const h = Math.max(1, Math.round(img.naturalHeight * scale));
+      const canvas = document.createElement('canvas');
+      canvas.width = w; canvas.height = h;
+      const ctx = canvas.getContext('2d');
+      ctx.drawImage(img, 0, 0, w, h);
+      const blob = await new Promise(r => { try { canvas.toBlob(r, 'image/jpeg', 0.85); } catch { r(null); } });
+      if (!blob) return file;
+      const name = (file.name || 'photo').replace(/\.(png|webp|gif|bmp|jpe?g)$/i, '') + '.jpg';
+      return new File([blob], name, { type: 'image/jpeg' });
+    } catch { return file; }
   }
 
   // ─── Image loading ───────────────────────────────────────────────────────
@@ -426,9 +456,21 @@ Respond ONLY with valid JSON.`;
     const maxResults = (opts && opts.maxResults) || 8;
     const useAI = opts && opts.useAI !== false; // default: try AI
 
+    // Offline guard: the AI vision path needs the network. When offline we surface a clear
+    // Persian error so the UI can offer «تلاش دوباره» + manual search, instead of hanging
+    // on a Puter.js request that will never resolve.
+    if (useAI && typeof navigator !== 'undefined' && navigator.onLine === false) {
+      return { ok: false, error: 'offline', message: 'اتصال اینترنت قطع است. شناسایی هوشمند نیاز به اینترنت دارد؛ بعد از اتصال دوباره تلاش کن یا از جستجوی دستی استفاده کن.', results: [], method: 'none' };
+    }
+
+    // Step 1b: downscale large phone photos on-device (max 1024px longest side) so the AI
+    // request stays small and colour sampling stays fast on low-end mobiles.
+    let workFile = file;
+    try { workFile = await resizeImage(file, 1024); } catch { workFile = file; }
+
     // Step 2: try AI vision (preferred path)
     if (useAI) {
-      const aiResult = await identifyByAI(file);
+      const aiResult = await identifyByAI(workFile);
       if (aiResult && aiResult.ok) {
         // Match the AI result against the catalogue to find the best candidate
         const matched = matchAIResultToCatalogue(aiResult, items, maxResults);
@@ -448,7 +490,7 @@ Respond ONLY with valid JSON.`;
     let img;
     let imgObjUrl = null;
     try {
-      const loaded = await loadImage(file);
+      const loaded = await loadImage(workFile);
       img = loaded.img;
       imgObjUrl = loaded.url;
     } catch (e) {
@@ -540,6 +582,6 @@ Respond ONLY with valid JSON.`;
     hexToRgb, rgbToHex, rgbToHsl, colourDistance, nearestFamily,
     validateFile, loadImage, sampleDominantColour, detectCapRatio,
     buildColourCache, matchCatalogue, identifyByAI, matchAIResultToCatalogue,
-    fileToBase64, identify
+    fileToBase64, resizeImage, identify
   };
 })();

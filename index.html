@@ -67,7 +67,7 @@
     <span class="brandmark" aria-hidden="true">✧</span>
     <span class="brand-text">
       <b>لارسی</b>
-      <small>FRAGRANCE SUPER APP</small>
+      <small>اپلیکیشن جامع عطر</small>
     </span>
   </a>
   <div class="top-actions">
@@ -84,7 +84,7 @@
       <span class="brandmark" aria-hidden="true">✧</span>
       <span class="brand-text">
         <b>Larsi <i>Perfume</i> Finder</b>
-        <small>FRAGRANCE SUPER APP</small>
+        <small>اپلیکیشن جامع عطر</small>
       </span>
     </a>
     <button class="round" id="menuClose" type="button" aria-label="بستن منو"><svg class="ic"><use href="#i-close"/></svg></button>
@@ -101,7 +101,7 @@
     <button type="button" id="contactBtn"><svg class="ic"><use href="#i-info"/></svg><span>ارتباط با ما</span></button>
   </nav>
   <div class="side-foot">
-    <p>Dev : Hadi Rasuoli | larsi copyright ©</p>
+    <p>© لارسی پرفیوم فایندر — توسعه: هادی رسولی</p>
   </div>
 </aside>
 
@@ -138,14 +138,14 @@
         <div class="orbit two"></div>
         <div class="larsi-bottle" aria-hidden="true"><span class="bottle-label">LARSI</span></div>
         <div class="float-chip one">✦ <b>رایحه پیشنهادی</b></div>
-        <div class="float-chip two">AI · <b>همراه کشف تو</b></div>
+        <div class="float-chip two">هوش مصنوعی · <b>همراه کشف تو</b></div>
       </div>
     </div>
   </section>
 
   <!-- Mood selector -->
   <section class="section-block" aria-label="حال و دل">
-    <div class="section-head"><div><span class="kicker">MOOD DISCOVERY</span><h2>امروز چه حال‌وهوایی داری؟</h2></div><p class="sub">حست را انتخاب کن تا عطرهایی با همان حال‌وهوا پیدا کنیم.</p></div>
+    <div class="section-head"><div><span class="kicker">کشف بر اساس حال</span><h2>امروز چه حال‌وهوایی داری؟</h2></div><p class="sub">حست را انتخاب کن تا عطرهایی با همان حال‌وهوا پیدا کنیم.</p></div>
     <div class="moods" id="moods" role="group" aria-label="حال و دل امروز"></div>
   </section>
 
@@ -216,7 +216,7 @@
         <input id="q" type="search" inputmode="search" enterkeyhint="search" placeholder="بگو چه عطری می‌خوای… مثلاً: عطر گرم گلی برای زمستان" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="qSug" aria-autocomplete="list" aria-label="جستجوی هوشمند عطر">
         <button class="clear" id="qClear" type="button" aria-label="پاک کردن جستجو" hidden><svg class="ic"><use href="#i-close"/></svg></button>
       </label>
-      <button class="btn pri ai-inline-btn" type="button" id="aiFindBtn" aria-label="پیشنهاد هوشمند">پیشنهاد AI</button>
+      <button class="btn pri ai-inline-btn" type="button" id="aiFindBtn" aria-label="پیشنهاد هوشمند">پیشنهاد هوش مصنوعی</button>
       <div class="suggest" id="qSug" hidden role="listbox" aria-label="پیشنهادهای جستجو"></div>
     </div>
     <div class="ai-find-results" id="aiFindResults" hidden></div>
@@ -254,21 +254,29 @@
   <h2 style="margin-top:20px">شناسایی هوشمند عطر</h2>
   <p class="sub">عکس عطرت را بارگذاری کن؛ ما آن را در بانک پیدا می‌کنیم و عطرهای مشابه را نشان می‌دهیم.</p>
 
-  <!-- Upload zone -->
-  <div class="identify-upload" id="idDrop" role="button" tabindex="0" aria-label="بارگذاری عکس عطر">
-    <input type="file" id="idFile" accept="image/*" capture="environment" hidden>
+  <!-- Upload zone: two explicit touch-friendly buttons (gallery + camera) + drag & drop stays -->
+  <div class="identify-upload" id="idDrop" role="button" tabindex="0" aria-label="بارگذاری عکس عطر — کلیک کن یا عکس را اینجا بکش">
+    <input type="file" id="idFile" accept="image/jpeg,image/png,image/webp" hidden>
+    <input type="file" id="idFileCam" accept="image/jpeg,image/png,image/webp" capture="environment" hidden>
     <div class="identify-upload-inner" id="idDropInner">
       <svg class="ic ic-big"><use href="#i-camera"/></svg>
-      <b>عکس عطر را اینجا بکش یا کلیک کن</b>
+      <b>عکس عطر را اینجا بکش یا یکی از دکمه‌ها را بزن</b>
       <span class="hint">JPG، PNG یا WEBP · حداکثر ۸ مگابایت</span>
+      <div class="id-upload-btns">
+        <button class="btn pri" type="button" id="idGalleryBtn"><svg class="ic"><use href="#i-bag"/></svg><span>انتخاب از گالری</span></button>
+        <button class="btn" type="button" id="idCameraBtn"><svg class="ic"><use href="#i-camera"/></svg><span>گرفتن عکس با دوربین</span></button>
+      </div>
     </div>
   </div>
 
   <!-- Preview + analysis -->
   <div class="identify-result" id="idResult" hidden>
     <div class="identify-preview">
-      <img id="idPreview" alt="عکس بارگذاری‌شده">
-      <button class="round" id="idRetake" type="button" aria-label="عکس جدید"><svg class="ic"><use href="#i-close"/></svg></button>
+      <img id="idPreview" alt="عکس بارگذاری‌شدهٔ عطر">
+    </div>
+    <div class="id-preview-actions">
+      <button class="btn pri" type="button" id="idRun"><svg class="ic"><use href="#i-scan"/></svg><span>شناسایی</span></button>
+      <button class="btn ghost" type="button" id="idRetake"><svg class="ic"><use href="#i-close"/></svg><span>حذف / انتخاب دوباره</span></button>
     </div>
     <div class="identify-analysis" id="idAnalysis"></div>
   </div>
@@ -385,7 +393,7 @@
 
 </main>
 
-<footer class="site larsi-footer"><p class="footer-copyright">all copyright larsi ® | @ the.rasuoli</p></footer>
+<footer class="site larsi-footer"><p class="footer-copyright">© لارسی پرفیوم فایندر — توسعه: هادی رسولی</p></footer>
 
 <nav class="bnav" aria-label="ناوبری اصلی">
   <button type="button" data-go="home" aria-current="page"><svg class="ic"><use href="#i-home"/></svg><span>خانه</span></button>
@@ -425,7 +433,7 @@
 <div class="onboard" id="onboard" hidden role="dialog" aria-modal="true" aria-labelledby="onboardTitle">
   <div class="onboard-panel">
     <button class="onboard-close" id="onboardClose" type="button" aria-label="بستن معرفی"><svg class="ic"><use href="#i-close"/></svg></button>
-    <div class="onboard-kicker" id="onboardKicker">WELCOME TO LARSI</div>
+    <div class="onboard-kicker" id="onboardKicker">خوش آمدی به لارسی</div>
     <div class="onboard-orb"><svg class="bottle" style="--liq:#C8648A;--lv:12px" aria-hidden="true"><use href="#b"/></svg></div>
     <h2 id="onboardTitle" style="margin:0">دنیای رایحه‌ها را کشف کن</h2>
     <p class="sub" id="onboardText" style="margin:0"></p>

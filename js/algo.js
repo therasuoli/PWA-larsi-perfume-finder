@@ -33,7 +33,19 @@
     return p;
   }
 
-  /* ================= similarity ================= */
+  /* ================= similarity =================
+     Formula (transparent, weighted Jaccard on note overlap):
+       1. Note overlap is IDF-weighted: rare shared notes count more than common ones.
+            wShared = Σ IDF(n) for notes shared with the candidate
+            wOnly   = Σ IDF(n) for notes the candidate has but the source lacks
+            overlapScore = (wShared / (wShared + wOnly)) × 70   ← weighted Jaccard (0–70)
+       2. Family bonus:  +18 if same family,  +8 if it is each other's secondary family.
+       3. Character overlap:  +(shared/union) × 12   ← shared scent characteristics (0–12)
+       Total is clamped to 0–99. A match is included from score ≥ 14.
+       Scores below PARTIAL_THRESHOLD (40) are flagged `partial: true` so the UI can label
+       them «شباهت جزئی» instead of presenting a weak overlap as a strong twin. */
+  const PARTIAL_THRESHOLD = 40;
+
   /** Builds the reusable similarity context for a catalogue: document frequencies + memoised IDF. */
   function similarContext(items) {
     const df = new Map(); const idfMemo = new Map();
@@ -60,7 +72,7 @@
       if (p.family && x.family === p.family) score += 18; else if (p.family && (x.family2 === p.family || x.family === p.family2)) score += 8;
       const cs = (x.character || []).filter(c => chars.has(c)).length; const cu = new Set([...chars, ...(x.character || [])]).size || 1;
       score += (cs / cu) * 12;
-      if (score >= 14) out.push({ p: x, score: Math.min(99, Math.round(score)), shared: (x.allNotes || []).filter(n => base.has(n.toLowerCase())) });
+      if (score >= 14) { const s = Math.min(99, Math.round(score)); out.push({ p: x, score: s, partial: s < PARTIAL_THRESHOLD, shared: (x.allNotes || []).filter(n => base.has(n.toLowerCase())) }); }
     }
     return out.sort((a, b) => b.score - a.score).slice(0, 14);
   }
@@ -152,5 +164,5 @@
   /** Small deterministic hash (djb2, base-36) so Persian-only names still get unique stable slugs. */
   const hash6 = s => { let h = 5381; for (let i = 0; i < String(s).length; i++) h = ((h * 33) ^ String(s).charCodeAt(i)) >>> 0; return h.toString(36).slice(0, 6).padStart(6, '0'); };
 
-  LPF.algo = { prepare, similarContext, similarLocal, CLONE_BRANDS, isEconomicAlternative, bankParseCSV, bankList, bankNormalize, bankNormalizeAll, slugify, hash6 };
+  LPF.algo = { prepare, similarContext, similarLocal, PARTIAL_THRESHOLD, CLONE_BRANDS, isEconomicAlternative, bankParseCSV, bankList, bankNormalize, bankNormalizeAll, slugify, hash6 };
 })(typeof window !== 'undefined' ? window : typeof self !== 'undefined' ? self : globalThis);
