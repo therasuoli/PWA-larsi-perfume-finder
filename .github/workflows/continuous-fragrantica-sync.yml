@@ -9,13 +9,13 @@
 #       Runtime: ~10-15 minutes
 #       Purpose: catch newly released perfumes + refresh stale ratings
 #
-#   - DAILY (03:00 UTC = 06:30 Asia/Tehran):
+#   - DAILY (03:30 UTC = 07:00 Asia/Tehran):
 #       Source: --brands (8 luxury brands, ~1000 perfumes)
 #       Mode:   --resume --refresh-older-than 72h (re-fetch records older than 3 days)
 #       Runtime: ~2 hours
 #       Purpose: catch new perfumes added to known brands
 #
-#   - WEEKLY (Sunday 02:00 UTC):
+#   - WEEKLY (Sunday 02:30 UTC):
 #       Source: --designers-index (ALL ~120 brands, ~5000 perfumes)
 #       Mode:   --resume --refresh-older-than 168h (re-fetch records older than 7 days)
 #       Runtime: ~6 hours
@@ -58,10 +58,13 @@ on:
   schedule:
     # Hourly: every hour at minute 0 (24/7)
     - cron: '0 * * * *'
-    # Daily: 03:00 UTC (06:30 Asia/Tehran)
-    - cron: '0 3 * * *'
-    # Weekly: Sunday 02:00 UTC
-    - cron: '0 2 * * 0'
+    # Daily: 03:30 UTC (07:00 Asia/Tehran) — offset to minute 30 so it never races the hourly cron
+    # (the single concurrency group with cancel-in-progress would otherwise let the 10-minute
+    # hourly run cancel the ~2h daily refresh).
+    - cron: '30 3 * * *'
+    # Weekly: Sunday 02:30 UTC — offset to minute 30 so the full ~6h refresh isn't cancelled by
+    # the hourly whats-new run that fires at the same hour.
+    - cron: '30 2 * * 0'
   workflow_dispatch:
     inputs:
       source:

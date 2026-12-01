@@ -124,9 +124,22 @@ const frag = JSON.parse(await readFile(EXTRACTED, 'utf8'));
 if (!Array.isArray(frag)) { console.error('fragrantica-extracted.json is not an array'); process.exit(1); }
 console.log(`Fragrantica records: ${frag.length}`);
 
-// ── Index existing by id and by brand|name ──
-const byBN = new Map();
-catalog.forEach((p, i) => { if (p) byBN.set(brandNameKey(p), i); });
+// ── Index existing by brand|name AND by fragranticaId ──
+// The fragranticaId index is what makes the merge IDEMPOTENT: re-running on an
+// already-merged catalogue (exactly what continuous-fragrantica-sync does every hour) must
+// enrich the existing record in place, not re-add it. Matching by brand|name alone is not
+// enough — source brand/name spelling can drift from the stored value, which re-adds the
+// same perfume on every run and silently inflates the catalogue (observed: 3659 → 3886 on
+// a second run before this fix).
+const byBN = new Map(), byFid = new Map();
+catalog.forEach((p, i) => {
+  if (!p || p.deleted === true) return;   // never match against soft-deleted stubs: a Fragrantica
+    // record whose brand|name only matches a deleted stub must be ADDED as a new active record,
+    // not enrich a stub that the clean phase then drops. Matching deleted stubs silently lost
+    // ~227 legitimate perfumes on a fresh merge from origin/main (which ships 3030 deleted stubs).
+  byBN.set(brandNameKey(p), i);
+  if (p.fragranticaId) byFid.set(String(p.fragranticaId), i);
+});
 
 // ── Merge: enrich matching stubs (keep their id), add new records otherwise ──
 let enriched = 0, added = 0, skipped = 0;
@@ -134,7 +147,10 @@ const FILL_FIELDS = ['nameFa','brandFa','conc','concFa','family','familyFa','gen
 for (const f of frag) {
   const nf = normalize(f);
   if (!nf) { skipped++; continue; }
-  const idx = byBN.get(brandNameKey(nf));
+  const fid = nf.fragranticaId ? String(nf.fragranticaId) : '';
+  // Idempotency: prefer the fragranticaId match (same physical perfume) over brand|name, so a
+  // re-run never re-adds a perfume already present under a slightly different spelling.
+  const idx = (fid && byFid.has(fid)) ? byFid.get(fid) : byBN.get(brandNameKey(nf));
   if (idx != null) {
     const ex = catalog[idx];
     for (const k of FILL_FIELDS) {
@@ -150,7 +166,9 @@ for (const f of frag) {
     enriched++;
   } else {
     catalog.push(nf);
-    byBN.set(brandNameKey(nf), catalog.length - 1);
+    const ni = catalog.length - 1;
+    byBN.set(brandNameKey(nf), ni);
+    if (fid) byFid.set(fid, ni);
     added++;
   }
 }
@@ -185,6 +203,33 @@ for (const p of deduped) {
 }
 deduped = [...byBNFinal.values()];
 console.log(`Dedupe: ${cleaned.length} → ${deduped.length} records`);
+
+// ── Slug uniqueness: flankers that share a base name (e.g. "Acqua di Gio" EDT vs Profumo)
+//    collapse to the same slug because baseName strips the concentration variant, which
+//    silently overwrites one perfume's SEO page (build-seo.mjs writes p/<slug>.html) and
+//    makes the second record unreachable via a slug deep-link. Disambiguate ONLY the
+//    colliding slugs (append concentration / year / numeric suffix) so non-colliding
+//    slugs stay byte-stable for SEO continuity. ids are already unique (byIdFinal dedupe),
+//    so only the slug changes — in-app routing (which is id-first) is unaffected. ──
+const slugCounts = new Map();
+for (const p of deduped) { const s = p.slug || p.id; slugCounts.set(s, (slugCounts.get(s) || 0) + 1); }
+const seenSlug = new Set();
+let slugFixed = 0;
+for (const p of deduped) {
+  let s = p.slug || p.id;
+  if ((slugCounts.get(s) || 0) > 1) {
+    const parts = [];
+    if (p.conc) parts.push(p.conc);
+    if (p.year) parts.push(String(p.year));
+    const base = parts.length ? s + '-' + parts.join('-') : s;
+    let cand = base, n = 2;
+    while (seenSlug.has(cand)) { cand = base + '-' + n; n++; }
+    s = cand; slugFixed++;
+  }
+  seenSlug.add(s);
+  p.slug = s;
+}
+console.log(`Slug uniqueness: disambiguated ${slugFixed} colliding slugs`);
 
 // ── Rank by popularity and sort so the PWA's default 'popular' view shows the best,
 //    most-voted, image-rich perfumes first — chunk 1 carries the most useful 500, so the

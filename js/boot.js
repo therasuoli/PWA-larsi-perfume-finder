@@ -14,7 +14,11 @@
     var PREFIX = 'lpf:v6:';
     var OLD_PREFIX = 'lpf:v5:';
     var DATA_VERSION_KEY = 'lpf:dataVersion';
-    var EXPECTED_DATA_VERSION = 'dior-chanel-60';
+    // Single source of truth: read the expected data version from config.js (loaded
+    // synchronously in <head> just before this script). Bumping config.dataVersion now
+    // actually triggers the cache clear below — previously this was a hardcoded string
+    // that drifted out of sync, leaving returning users on a stale IndexedDB catalogue.
+    var EXPECTED_DATA_VERSION = (window.LPF && LPF.config && LPF.config.dataVersion) || '';
 
     /* ---- AUTO CACHE CLEAR ----
      * Check if the data version has changed. If so, clear ALL caches. */
