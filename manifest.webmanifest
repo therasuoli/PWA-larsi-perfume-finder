@@ -9,8 +9,8 @@
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#0E1F1B",
-  "theme_color": "#0E1F1B",
+  "background_color": "#f7f3ec",
+  "theme_color": "#f7f3ec",
   "categories": [
     "lifestyle",
     "utilities"
@@ -38,7 +38,7 @@
   "shortcuts": [
     {
       "name": "کمد عطر من",
-      "url": "./#wardrobe",
+      "url": "./#ward",
       "icons": [
         {
           "src": "icons/icon-192.png",
@@ -47,5 +47,5 @@
       ]
     }
   ],
-  "version": "8.2.0"
+  "version": "8.2.1"
 }

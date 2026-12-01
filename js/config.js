@@ -7,8 +7,8 @@
   LPF.config = {
     name: 'Larsi Perfume Finder',
     nameFa: 'لارسی پرفیوم فایندر',
-    version: '8.2.0',
-    versionFa: '۸٫۲٫۰',
+    version: '8.2.1',
+    versionFa: '۸٫۲٫۱',
     releaseFa: 'آذر ۱۴۰۵ · نسخه ۸٫۲: استخراج مستقیم Fragrantica به دیتابیس محلی، مرتب‌سازی بر اساس محبوبیت، حذف کش و معرفی از تنظیمات',
     releaseISO: '2026-12-01',
     author: 'هادی رسولی',

@@ -15,7 +15,8 @@
  *   - Precise GPS coordinates are NEVER stored in localStorage
  *   - Only the city name + lat/lon (rounded to 2 decimal places) is cached
  *   - User can clear location at any time from Settings
- *   - IP geolocation uses ipapi.co (free, returns city-level accuracy)
+ *   - IP geolocation fallback is disabled (see detectByIP) — the previous ipapi.co
+ *     provider was not CORS-enabled and always failed from a browser.
  */
 (function () {
   'use strict';
@@ -65,28 +66,16 @@
 
   /**
    * IP-based geolocation fallback (no permission needed).
-   * Uses ipapi.co free tier (1000 req/day).
+   * v8.2.1 audit: ipapi.co was the previous provider, but it does NOT send
+   * Access-Control-Allow-Origin (and rate-limits with HTTP 429), so a browser fetch
+   * always failed — producing CSP/CORS console errors on every load with zero benefit.
+   * The IP-geo fallback is therefore disabled. detectLocation() falls through to the
+   * default city (Shiraz) when GPS is denied — which is the existing final fallback, so
+   * there is no behaviour change, only cleaner output. Restore this only with a
+   * CORS-enabled geo-IP provider.
    */
   async function detectByIP() {
-    try {
-      const res = await fetch('https://ipapi.co/json/', { signal: AbortSignal.timeout(5000) });
-      if (!res.ok) throw new Error('ip-http-' + res.status);
-      const j = await res.json();
-      if (j.latitude && j.longitude) {
-        return {
-          lat: j.latitude,
-          lon: j.longitude,
-          name: j.city || j.region || 'نامشخص',
-          nameEn: j.city || j.region || 'Unknown',
-          country: j.country_name || '',
-          tz: j.timezone || 'Asia/Tehran',
-          source: 'ip'
-        };
-      }
-      throw new Error('ip-no-data');
-    } catch (e) {
-      throw new Error('ip-failed');
-    }
+    throw new Error('ip-failed');
   }
 
   /**

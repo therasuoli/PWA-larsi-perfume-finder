@@ -92,7 +92,9 @@ describe('v7.9.12 — atelier theme registration', () => {
   it('CSS declares :root[data-theme="atelier"] with the template palette', () => {
     expect(CSS).toMatch(/:root\[data-theme="atelier"\]/);
     expect(CSS).toMatch(/--bg:\s*#f7f3ec/);
-    expect(CSS).toMatch(/--acc:\s*#b18a50/);
+    // v8.2.1 audit: --acc deepened #b18a50→#8f6a2e to clear the WCAG 3:1 UI minimum
+    // (links, focus ring, stars) while keeping the warm-gold hue.
+    expect(CSS).toMatch(/--acc:\s*#8f6a2e/);
   });
 
   it('settings panel exposes an atelier theme chip', () => {

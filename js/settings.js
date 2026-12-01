@@ -166,6 +166,29 @@
     if (mqLight && mqLight.addEventListener) mqLight.addEventListener('change', () => { if (S.theme === 'auto') applyTheme('auto'); });
     $('#themeBtn').addEventListener('click', () => { const order = ['auto', 'dark', 'light', 'noir', 'atelier']; applyTheme(order[(order.indexOf(S.theme) + 1) % order.length], true); });
     $$('#fontSeg [data-font-family]').forEach(b => b.addEventListener('click', () => applyFontFamily(b.dataset.fontFamily, true)));
+    // v8.2.1 audit (item 34): radiogroup keyboard navigation — role="radiogroup" with
+    // role="radio" children must support arrow-key movement between options (WAI-ARIA
+    // APG). Without this the theme/font choices were mouse-only. Arrows move + apply;
+    // Home/End jump to first/last.
+    const wireRadioKeys = (container, apply) => {
+      if (!container) return;
+      container.addEventListener('keydown', e => {
+        const list = Array.from(container.querySelectorAll('[role="radio"]'));
+        if (!list.length) return;
+        const i = list.indexOf(document.activeElement);
+        let n = i;
+        if (e.key === 'ArrowRight' || e.key === 'ArrowDown') n = (i + 1) % list.length;
+        else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') n = (i - 1 + list.length) % list.length;
+        else if (e.key === 'Home') n = 0;
+        else if (e.key === 'End') n = list.length - 1;
+        else return;
+        e.preventDefault();
+        list[n].focus();
+        apply(list[n]);
+      });
+    };
+    wireRadioKeys($('#themeSeg'), b => applyTheme(b.dataset.themeChoice, true));
+    wireRadioKeys($('#fontSeg'), b => applyFontFamily(b.dataset.fontFamily, true));
     const range = $('#fontRange');
     range.addEventListener('input', e => applyFont(+e.target.value, false));
     range.addEventListener('change', e => applyFont(+e.target.value, true));
