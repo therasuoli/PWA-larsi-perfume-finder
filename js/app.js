@@ -1255,15 +1255,19 @@
   }
 
   /* ================= URL state (deep links) ================= */
-  function syncURL() {
+  function syncURL(detailId) {
     const u = new URL(location.href); const sp = u.searchParams;
     const p = sp.get('p');
     [...sp.keys()].forEach(k => sp.delete(k));
     if (F.q.trim()) sp.set('q', F.q.trim());
-    if (p) sp.set('p', p);
+    // I4 fix: when opening a perfume, set ?p to THAT perfume's id. The old code re-set the
+    // stale ?p value, so the URL bar (and a page refresh) showed the PREVIOUS perfume, not
+    // the one currently open in the detail sheet.
+    const pid = detailId || p;
+    if (pid) sp.set('p', pid);
     try { history.replaceState(history.state, '', u); } catch { }
   }
-  const openDetail = id => { const p = getP(id); if (!p || p.deleted) return; renderDetail(p); syncURL(); LPF.analytics.track('detail', { id }); };
+  const openDetail = id => { const p = getP(id); if (!p || p.deleted) return; renderDetail(p); syncURL(id); LPF.analytics.track('detail', { id }); };
   function routeDeepLink() {
     const sp = new URL(location.href).searchParams;
     const k = sp.get('p');

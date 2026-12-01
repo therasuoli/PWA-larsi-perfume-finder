@@ -22,6 +22,7 @@
 <link rel="stylesheet" href="css/app.css">
 <link rel="stylesheet" href="css/responsive-tablet.css" media="(min-width: 768px)">
 <link rel="stylesheet" href="css/responsive-desktop.css" media="(min-width: 1024px)">
+<script src="js/config.js"></script>
 <script src="js/boot.js"></script>
 </head>
 <body>
@@ -365,17 +366,6 @@
     <p class="hint" id="iosHint" hidden>در Safari: دکمهٔ اشتراک‌گذاری ← «Add to Home Screen».</p>
   </div>
 
-  <!-- اخطار (بخش جدا و متمایز) -->
-  <div class="set-group set-group--warn" role="group" aria-label="حافظه و کش">
-    <h3 class="set-title warn-title"><span aria-hidden="true">⚠</span> حافظه و کش</h3>
-    <p class="warn-desc">عملیات‌های این بخش کش برنامه را پاک می‌کنند. اطلاعات شخصی تو (علاقه‌مندی‌ها، کمد و امتیازها) در localStorage ذخیره است و حفظ می‌شود.</p>
-    <button class="btn set-action" type="button" id="clearCacheBtn"><svg class="ic"><use href="#i-trash"/></svg> حذف کش</button>
-    <p class="hint">کش‌های مرورگر را پاک می‌کند و برنامه را از شبکه تازه بارگذاری می‌کند (سرویس‌ورکر حفظ می‌شود).</p>
-    <button class="btn danger set-action" type="button" id="nukeBtn"><svg class="ic"><use href="#i-trash"/></svg> حذف کامل و بارگیری مجدد</button>
-    <p class="hint danger-hint">کش + سرویس‌ورکر را کاملاً پاک می‌کند و برنامه را از نو بارگذاری می‌کند. فقط در صورت بروز مشکل استفاده کن.</p>
-    <button class="btn ghost set-action" type="button" id="replayIntroBtn">دیدن دوبارهٔ معرفی</button>
-  </div>
-
   <!-- نمی‌خواهم ببینم -->
   <div class="set-group" id="dislikeBox" hidden>
     <h3 class="set-title">نمی‌خواهم ببینم</h3>
@@ -487,7 +477,6 @@
   </div>
 </dialog>
 
-<script src="js/config.js" defer></script>
 <script src="js/lang-fa.js" defer></script>
 <script src="js/algo.js" defer></script>
 <script src="js/identify.js" defer></script>

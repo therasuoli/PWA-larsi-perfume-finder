@@ -1,6 +1,8 @@
-/* Larsi Perfume Finder — settings view (v7.3): font family, text size, theme, update check,
-   full cache reset with the shutdown animation, about, disliked management and onboarding.
-   Personal data (favourites, wardrobe, ratings) is never touched by any of these tools. */
+/* Larsi Perfume Finder — settings view (v8.2): font family, text size, theme, update check,
+   about and disliked management. Personal data (favourites, wardrobe, ratings) is never touched
+   by any of these tools. (The cache-clear, full-reset and intro-replay controls were removed in
+   v8.2 — cache is now managed automatically via dataVersion + Service Worker version bumps, so
+   manual cache controls are no longer needed and only confused users.) */
 (function () {
   'use strict';
   const LPF = window.LPF, cfg = LPF.config, ST = LPF.store, S = ST.state, FA = LPF.fa;
@@ -94,105 +96,6 @@
     } catch { toastFn('بررسی به‌روزرسانی انجام نشد؛ اتصال اینترنت را بررسی کن'); btn.disabled = false; btn.textContent = 'بررسی به‌روزرسانی'; }
   }
 
-  /* ================= real cache clear (v7.9.15: wipes caches WITHOUT unregistering the SW) ================= */
-  async function clearCache() {
-    const btn = $('#clearCacheBtn');
-    if (btn) { btn.disabled = true; btn.textContent = 'در حال پاک‌سازی…'; }
-    let cleared = 0;
-    try {
-      if ('caches' in window) {
-        const names = await caches.keys();
-        await Promise.all(names.map(n => caches.delete(n).then(ok => { if (ok) cleared++; })));
-      }
-      try { await LPF.repo.catalog.clearCache(); } catch { /* catalog store may not expose clearCache */ }
-      toastFn('کش برنامه پاک شد (' + fa(cleared) + ' بافت). اطلاعات شخصی حفظ شد.');
-    } catch (e) {
-      toastFn('پاک‌سازی کش انجام نشد (' + (e && e.message ? e.message : 'خطا') + ')');
-    } finally {
-      if (btn) { btn.disabled = false; btn.textContent = 'حذف کش'; }
-      // Soft refresh so the freshly-empty cache is repopulated from network.
-      setTimeout(() => location.reload(), 600);
-    }
-  }
-
-  /* ================= full cache reset + shutdown animation ================= */
-  function confirmDialog(text, okLabel) {
-    return new Promise(resolve => {
-      let dlg = $('#confirmDlg');
-      if (!dlg) {
-        dlg = document.createElement('dialog');
-        dlg.id = 'confirmDlg'; dlg.className = 'wide';
-        dlg.style.maxWidth = '420px'; dlg.style.borderRadius = '22px';
-        dlg.innerHTML = `<div class="sheet" style="padding:22px">
-          <p id="confirmText" style="line-height:2"></p>
-          <div class="acts" style="margin:14px 0 0">
-            <button class="btn ghost" type="button" id="confirmNo">انصراف</button>
-            <button class="btn pri" type="button" id="confirmYes">تأیید</button>
-          </div></div>`;
-        document.body.append(dlg);
-      }
-      $('#confirmText').textContent = text;
-      const yes = $('#confirmYes'), no = $('#confirmNo');
-      yes.textContent = okLabel || 'تأیید';
-      dlg.showModal();
-      const done = v => { dlg.close(); yes.onclick = no.onclick = null; resolve(v); };
-      yes.onclick = () => done(true);
-      no.onclick = () => done(false);
-      dlg.onclose = () => { yes.onclick = no.onclick = null; resolve(false); };
-      yes.focus();
-    });
-  }
-
-  function buildShutdown() {
-    let el = $('#shutdown');
-    if (!el) {
-      el = document.createElement('div');
-      el.id = 'shutdown'; el.hidden = true; el.setAttribute('role', 'status'); el.setAttribute('aria-live', 'polite');
-      el.innerHTML = `<div class="sh-line"></div>
-        <div class="sh-inner">
-          <svg class="sh-bottle bottle" style="--liq:${'#E0A526'};--lv:12px" aria-hidden="true"><use href="#b"/></svg>
-          <p style="font-weight:700">در حال خاموش‌شدن…</p>
-          <p class="hint">کش برنامه پاک می‌شود؛ اطلاعات شخصی شما (علاقه‌مندی‌ها و کمد) حفظ می‌شود.</p>
-        </div>`;
-      document.body.append(el);
-    }
-    return el;
-  }
-
-  async function purgeEverything() {
-    const jobs = [];
-    if ('caches' in window) jobs.push(caches.keys().then(names => Promise.all(names.map(n => caches.delete(n)))));
-    jobs.push(LPF.repo.catalog.clearCache());
-    if ('serviceWorker' in navigator) jobs.push(navigator.serviceWorker.getRegistrations().then(rs => Promise.all(rs.map(r => r.unregister()))));
-    await Promise.all(jobs);
-  }
-
-  async function fullReset() {
-    const ok = await confirmDialog('کش برنامه پاک می‌شود. اطلاعات شخصی شما (علاقه‌مندی‌ها و کمد) حفظ می‌شود.', 'پاک‌سازی و بارگیری مجدد');
-    if (!ok) return;
-    const overlay = buildShutdown();
-    overlay.hidden = false; overlay.classList.remove('done');
-    document.body.classList.add('lock');
-    const wait = reduced() ? Promise.resolve() : new Promise(r => requestAnimationFrame(() => { overlay.classList.add('run'); r(); }));
-    await wait;
-    const minDelay = new Promise(r => setTimeout(r, reduced() ? 1100 : 2750));
-    let failure = null;
-    try { await purgeEverything(); }
-    catch (e) { failure = e; }
-    await minDelay;
-    if (failure) {
-      // Stop the animation, explain clearly and return to settings.
-      overlay.classList.remove('run'); overlay.hidden = true; overlay.classList.remove('done');
-      document.body.classList.remove('lock');
-      toastFn('پاک‌سازی کش انجام نشد (' + (failure && failure.message ? failure.message : 'خطای مرورگر') + '). راه‌حل: حالت ناشناس مرورگر را ببند، حافظه مرورگر را از تنظیمات خودش پاک کن و دوباره تلاش کن.');
-      return;
-    }
-    overlay.classList.add('done');
-    await new Promise(r => setTimeout(r, reduced() ? 200 : 420));
-    // Fresh network load (cache busted); the SW re-registers on boot. Personal keys stay in localStorage.
-    location.replace('./?fresh=' + Date.now());
-  }
-
   /* ================= disliked management ================= */
   function renderDisliked() {
     const box = $('#dislikeBox'), list = $('#dislikeList');
@@ -267,9 +170,8 @@
     range.addEventListener('input', e => applyFont(+e.target.value, false));
     range.addEventListener('change', e => applyFont(+e.target.value, true));
     $('#updateBtn').addEventListener('click', checkUpdate);
-    const clearCacheBtn = $('#clearCacheBtn'); if (clearCacheBtn) clearCacheBtn.addEventListener('click', clearCache);
-    $('#nukeBtn').addEventListener('click', fullReset);
-    $('#replayIntroBtn').addEventListener('click', () => showOnboarding(true));
+    // v8.2: the clearCache / fullReset / replayIntro buttons were removed from the UI, so their
+    // bindings are gone too. Cache invalidation is now automatic (dataVersion + SW version bump).
     $('#dislikeClear').addEventListener('click', () => { S.disliked.clear(); ST.saveDisliked(); renderDisliked(); toastFn('همه پیشنهادهای پنهان برگشتند'); });
     $('#dislikeList').addEventListener('click', e => {
       const b = e.target.closest('[data-undislike]'); if (!b) return;
