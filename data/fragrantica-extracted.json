@@ -30558,7 +30558,7 @@
   },
   {
     "fragranticaUrl": "https://www.fragrantica.com/perfume/Lancome/La-Vie-Est-Belle-Vanille-Nude-109311.html",
-    "extractedAt": "2026-11-24T05:54:48.870Z",
+    "extractedAt": "2026-12-01T21:24:54.476Z",
     "name": "La Vie Est Belle Vanille Nude",
     "brand": "Lancôme",
     "family": "Oriental Floral",
@@ -30579,7 +30579,7 @@
     "description": "La Vie Est Belle Vanille Nude by Lancome is a musky vanilla fragrance featuring notes of solar jasmine, glazed vanilla, and creamy white musk. The jasmine is sourced from Lancome’s own Domain de la Rose, contributing to the fragrance's distinctive character.",
     "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.109311.jpg",
     "rating": 4.12,
-    "ratingVotes": 2655,
+    "ratingVotes": 2685,
     "accords": [
       {
         "nameEn": "vanilla",
@@ -30642,7 +30642,7 @@
       "موش سفید",
       "چوب صندل"
     ],
-    "descriptionFa": "La Vie Est Belle Vanille Nude از برند لانکوم یک عطر وانیلی مشکی است که دارای رایحه‌های یاس خورشیدی، وانیل لعاب‌دار و مشک سفید کرمی است. یاس از مزرعه اختصاصی لانکوم به نام Domain de la Rose تهیه می‌شود و به ویژگی متمایز این عطر کمک می‌کند.",
+    "descriptionFa": "La Vie Est Belle Vanille Nude از برند لانکوم یک عطر وانیلی مشکی است که دارای رایحه‌های یاس خورشیدی، وانیل لعاب‌دار و مشک سفید کرمی است. یاس از مزرعه گل رز خود لانکوم تهیه می‌شود و به ویژگی متمایز این عطر کمک می‌کند.",
     "seasons": [
       "winter",
       "autumn",
@@ -261077,6 +261077,750 @@
       "بهار",
       "پاییز",
       "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Zoologist-Perfumes/Bat-34606.html",
+    "extractedAt": "2026-12-01T21:24:19.965Z",
+    "name": "Bat",
+    "brand": "Zoologist Perfumes",
+    "family": "Aromatic Fruity",
+    "gender": "women and men",
+    "year": 2015,
+    "perfumer": "Ellen Covey",
+    "topNotes": [
+      "Soil Tincture",
+      "Banana",
+      "Fruity Notes"
+    ],
+    "middleNotes": [
+      "Tropical Fruits",
+      "Fig",
+      "Green Notes",
+      "Resins",
+      "Myrrh"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Vetiver",
+      "Leather",
+      "Sandalwood",
+      "Tonka Bean"
+    ],
+    "description": "Bat by Zoologist Perfumes is a Aromatic Fruity fragrance for women and men. This is a new fragrance. Bat was launched in 2015. The nose behind this fragrance is Ellen Covey. Top notes are banana, fruity notes and soil tincture; middle notes are fig, tropical fruits, myrrh, resins and green notes; base notes are musk, leather, vetiver, sandalwood and tonka bean.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34606.jpg",
+    "rating": 3.7,
+    "ratingVotes": 1283,
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 79
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 62
+      },
+      {
+        "nameEn": "tropical",
+        "nameFa": "استوایی",
+        "percent": 50
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 33
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 31
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 29
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 21
+      }
+    ],
+    "fragranticaId": 34606,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Bat",
+    "brandFa": "Zoologist Perfumes",
+    "nameFa": "Bat",
+    "familyFa": "Aromatic Fruity",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Ellen Covey",
+    "topNotesFa": [
+      "Soil Tincture",
+      "موز",
+      "Fruity Notes"
+    ],
+    "middleNotesFa": [
+      "میوه‌های استوایی",
+      "انجیر",
+      "نت‌های سبز",
+      "رزین‌ها",
+      "مور"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "وتیور",
+      "چرم",
+      "چوب صندل",
+      "لوبیا تونکا"
+    ],
+    "descriptionFa": "Bat از برند Zoologist Perfumes یک عطر میوه‌ای معطر برای زنان و مردان است. این یک عطر جدید است. Bat در سال 2015 عرضه شد. طراح این عطر الن کووی است. نت‌های اولیه عبارتند از موز، نت‌های میوه‌ای و عصاره خاک؛ نت‌های میانی عبارتند از انجیر، میوه‌های استوایی، مر، صمغ‌ها و نت‌های سبز؛ نت‌های پایه عبارتند از مشک، چرم، خس‌خس، چوب صندل و دانه‌ی تونکا.",
+    "seasons": [
+      "summer",
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Unique-e-Luxury/Beverly-Hills-Exclusive-66081.html",
+    "extractedAt": "2026-12-01T21:24:25.886Z",
+    "name": "Beverly Hills Exclusive",
+    "brand": "Unique'e Luxury",
+    "family": null,
+    "gender": "women and men. <b>Beverly Hills Exclusive</b> was launched in 2021. The fragrance features Honey, Tobacco and Tonka Bean",
+    "year": 2021,
+    "description": "\"Beverly Hills Exclusive is our exclusive blend tailored in collaboration with the Beverly Hills Perfumery in Los Angeles, California. This fragrance is centered around Tonka Bean, Honey, and Tobacco. Due to the exclusive highest quality raw materials, this special release is a must-have for colognoisseurs and everyone who appreciate good quality fragrances. We are certain that you will love our unique blend making this limited release a centerpiece of your fragrance collection.\" - a note from the brand.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.66081.jpg",
+    "rating": 4.4,
+    "ratingVotes": 473,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "honey",
+        "nameFa": "عسلی",
+        "percent": 85
+      },
+      {
+        "nameEn": "tobacco",
+        "nameFa": "تنباکویی",
+        "percent": 68
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 41
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 29
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 26
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 17
+      },
+      {
+        "nameEn": "whiskey",
+        "nameFa": "whiskey",
+        "percent": 14
+      }
+    ],
+    "fragranticaId": 66081,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Beverly Hills Exclusive",
+    "brandFa": "Unique'e Luxury",
+    "nameFa": "Beverly Hills Exclusive",
+    "genderFa": "women and men. <b>Beverly Hills Exclusive</b> was launched in 2021. The fragrance features Honey, Tobacco and Tonka Bean",
+    "descriptionFa": "«Beverly Hills Exclusive ترکیب انحصاری ماست که با همکاری فروشگاه عطر Beverly Hills Perfumery در لس‌آنجلس، کالیفرنیا، تهیه شده است. این عطر بر پایه دانه‌های تونکا، عسل و تنباکو ساخته شده است. این محصول خاص به دلیل استفاده از مواد اولیه منحصربه‌فرد با بالاترین کیفیت، برای علاقه‌مندان به عطر و همه کسانی که قدردان عطرهای با کیفیت هستند، یک محصول ضروری است. مطمئن هستیم که عاشق ترکیب منحصر به فرد ما خواهید شد و این نسخه محدود را به یک محصول برجسته تبدیل خواهید کرد.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Chambre52/Tobacco-Memories-105974.html",
+    "extractedAt": "2026-12-01T21:24:31.839Z",
+    "name": "Tobacco Memories",
+    "brand": "Chambre52",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2024,
+    "perfumer": null,
+    "topNotes": [
+      "Saffron"
+    ],
+    "middleNotes": [
+      "Cherry",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Tobacco",
+      "Vanilla",
+      "Incense",
+      "Oakmoss"
+    ],
+    "description": "A powerful reminiscence blending powdery iris, rich saffron, and smoky tobacco leaves. Crafted with French artisanal savoir-faire, this unisex fragrance evokes warmth and depth, capturing intimate moments through its evolving scent profile. The composition balances elegance with a touch of sweet melancholy, reflecting Nicolas Dewitte's narrative-driven approach to perfumery.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.105974.jpg",
+    "rating": 4.29,
+    "ratingVotes": 479,
+    "accords": [
+      {
+        "nameEn": "tobacco",
+        "nameFa": "تنباکویی",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 96
+      },
+      {
+        "nameEn": "cherry",
+        "nameFa": "cherry",
+        "percent": 93
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 45
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 45
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 36
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 33
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 29
+      }
+    ],
+    "fragranticaId": 105974,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Tobacco Memories",
+    "brandFa": "Chambre52",
+    "nameFa": "Tobacco Memories",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "زعفران"
+    ],
+    "middleNotesFa": [
+      "گیلاس",
+      "زنبق"
+    ],
+    "baseNotesFa": [
+      "تنباکو",
+      "وانیل",
+      "عود بخور",
+      "خزه بلوط"
+    ],
+    "descriptionFa": "یک یادآوری قدرتمند که ترکیبی از زنبق پودری، زعفران غنی و برگ‌های تنباکوی دودی است. این عطر یونیسکس که با مهارت صنایع دستی فرانسوی ساخته شده است، گرما و عمق را تداعی می‌کند و لحظات صمیمی را از طریق رایحه در حال تکامل خود به تصویر می‌کشد. این ترکیب، تعادلی بین ظرافت و لطافت و اندکی غم‌انگیزی شیرین ایجاد می‌کند و نشان‌دهنده رویکرد روایی نیکلاس دِویت در عطر‌سازی است.",
+    "seasons": [
+      "autumn",
+      "winter",
+      "spring"
+    ],
+    "primarySeason": "autumn",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "پاییز",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "پاییز",
+      "زمستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Ligne-St-Barth/Vanille-West-Indies-12777.html",
+    "extractedAt": "2026-12-01T21:24:37.082Z",
+    "name": "Vanille West Indies",
+    "brand": "Ligne St. Barth",
+    "family": "Oriental Vanilla",
+    "gender": "women. <b>Vanille West Indies</b> was launched in 2007. The fragrance features Vanille, Caramel and Orchid",
+    "year": 2007,
+    "description": "Ligne St. Barth is a line of exotic fragrances from the island of Saint Barthelemy, located in the French Caribbean. Vanille West Indies is the smell of vanilla, creamy caramel and exotic orchid. The fragrance evokes the heat of the sunset in the Caribbean. </p> <p> It is available as 50 ml perfume.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.12777.jpg",
+    "rating": 4.45,
+    "ratingVotes": 591,
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "caramel",
+        "nameFa": "کاراملی",
+        "percent": 77
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 65
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 41
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 25
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 23
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 14
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 7
+      }
+    ],
+    "fragranticaId": 12777,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Vanille West Indies",
+    "brandFa": "Ligne St. Barth",
+    "nameFa": "Vanille West Indies",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "women. <b>Vanille West Indies</b> was launched in 2007. The fragrance features Vanille, Caramel and Orchid",
+    "descriptionFa": "Ligne St. Barth مجموعه‌ای از عطر‌های اگزوتیک از جزیره سنت بارتلمی است که در منطقه کارائیب فرانسه واقع شده است. Vanille West Indies رایحه‌ای از وانیل، کارامل خامه‌ای و ارکیده استوایی است. این عطر یادآور گرمای غروب خورشید در کارائیب است. </p> <p> این عطر به صورت بطری 50 میلی‌لیتری عرضه می‌شود.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Juliette-Has-A-Gun/Magnolia-Bliss-72991.html",
+    "extractedAt": "2026-12-01T21:24:42.869Z",
+    "name": "Magnolia Bliss",
+    "brand": "Juliette Has A Gun",
+    "family": "Floral Fruity",
+    "gender": "women and men",
+    "year": 2022,
+    "perfumer": null,
+    "topNotes": [
+      "Lemon",
+      "Bergamot",
+      "Petitgrain",
+      "Ginger"
+    ],
+    "middleNotes": [
+      "Nectarine",
+      "Magnolia",
+      "Freesia",
+      "Peony",
+      "Greengage"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Ambroxan",
+      "Vanilla",
+      "Tonka Bean"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.72991.jpg",
+    "rating": 3.45,
+    "ratingVotes": 1925,
+    "accords": [
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 75
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 51
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 49
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 47
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 38
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 36
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 30
+      }
+    ],
+    "fragranticaId": 72991,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Magnolia Bliss",
+    "brandFa": "Juliette Has A Gun",
+    "nameFa": "Magnolia Bliss",
+    "familyFa": "گلی میوه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "لیمو",
+      "برگاموت",
+      "پتیت‌گرین",
+      "زنجبیل"
+    ],
+    "middleNotesFa": [
+      "Nectarine",
+      "ماگنولیا",
+      "فریزیا",
+      "گل داوودی",
+      "Greengage"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "آمبروکسان",
+      "وانیل",
+      "لوبیا تونکا"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Armaf/Club-De-Nuit-Intense-Man-Extrait-102813.html",
+    "extractedAt": "2026-12-01T21:24:47.977Z",
+    "name": "Club De Nuit Intense Man Extrait",
+    "brand": "Armaf",
+    "family": null,
+    "gender": "men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Pineapple",
+      "Lemon",
+      "Bergamot",
+      "Black Currant",
+      "Apple"
+    ],
+    "middleNotes": [
+      "Birch",
+      "Rose",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Vanilla",
+      "Ambergris",
+      "Musk"
+    ],
+    "description": "Armaf Club de Nuit Intense Man Extrait 70ML is a bold and captivating fragrance with a dynamic blend of notes. The top notes open with a fresh and fruity combination of lemon, pineapple, bergamot, black currant, and apple, creating an invigorating first impression. The heart of the fragrance reveals an elegant floral and woody composition, featuring rose, jasmine, and birch, adding depth and sophistication. As it dries down, the base notes of patchouli, musk, vanilla, and ambergris provide a warm, sensual, and long-lasting finish, making it a truly memorable scent.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.102813.jpg",
+    "rating": 4.37,
+    "ratingVotes": 797,
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 96
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 87
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 74
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 70
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 59
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 59
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 49
+      }
+    ],
+    "fragranticaId": 102813,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Intense",
+    "baseName": "Club De Nuit Man Extrait",
+    "brandFa": "Armaf",
+    "nameFa": "Club De Nuit Intense Man Extrait",
+    "concentrationFa": "انتنس",
+    "genderFa": "مردانه",
+    "topNotesFa": [
+      "آناناس",
+      "لیمو",
+      "برگاموت",
+      "توت سیاه",
+      "سیب"
+    ],
+    "middleNotesFa": [
+      "توس",
+      "گل رز",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "پچولی",
+      "وانیل",
+      "کهربا خاکستری",
+      "موش"
+    ],
+    "descriptionFa": "Armaf Club de Nuit Intense Man Extrait 70 میلی‌لیتر یک عطر جسورانه و جذاب با ترکیبی پویا از رایحه‌ها است. نت‌های اولیه با ترکیبی تازه و میوه‌ای از لیمو، آناناس، ترنج، انگور فرنگی سیاه و سیب آغاز می‌شوند و اولین تأثیر طراوت‌بخش را ایجاد می‌کنند. قلب این عطر ترکیبی ظریف از رایحه‌های گل‌فام و چوبی را آشکار می‌کند که شامل گل رز، یاسمن و درخت توس است و عمق و ظرافت به عطر می‌بخشد. با خشک شدن عطر، رایحه‌های پایه‌ی",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Aroma-Concepts/Echelon-Soleil-139666.html",
+    "extractedAt": "2026-12-01T21:25:00.844Z",
+    "name": "Echelon Soleil",
+    "brand": "Aroma Concepts",
+    "family": "Woody",
+    "gender": "women and men. Top notes are Blackcurrant, Bergamot and Lemon; middle notes are Jasmine, Violet and White Flowers; base notes are Tonka Bean, Cedarwood, Vetiver and Oakmoss",
+    "year": 2012,
+    "topNotes": [
+      "Blackcurrant",
+      "Bergamot",
+      "Lemon"
+    ],
+    "middleNotes": [
+      "Jasmine",
+      "Violet",
+      "White Flowers"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Cedarwood",
+      "Vetiver",
+      "Oakmoss"
+    ],
+    "description": "Echelon Soleil by Aroma Concepts is a unisex fragrance with a bright citrus opening, a soft floral heart, and a dry woody base. Bergamot, lemon, and blackcurrant introduce a fresh start, followed by violet, jasmine, and white flowers, while oakmoss, vetiver, cedarwood, and tonka bean create a smooth, warm finish close to the skin.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.139666.jpg",
+    "rating": 4.65,
+    "ratingVotes": 126,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 83
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 79
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 63
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 32
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 31
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 26
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 26
+      }
+    ],
+    "fragranticaId": 139666,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Echelon Soleil",
+    "brandFa": "Aroma Concepts",
+    "nameFa": "Echelon Soleil",
+    "familyFa": "چوبی",
+    "genderFa": "women and men. Top notes are Blackcurrant, Bergamot and Lemon; middle notes are Jasmine, Violet and White Flowers; base notes are Tonka Bean, Cedarwood, Vetiver and Oakmoss",
+    "topNotesFa": [
+      "Blackcurrant",
+      "برگاموت",
+      "لیمو"
+    ],
+    "middleNotesFa": [
+      "یاسمن",
+      "بنفشه",
+      "گل‌های سفید"
+    ],
+    "baseNotesFa": [
+      "لوبیا تونکا",
+      "چوب سرو",
+      "وتیور",
+      "خزه بلوط"
+    ],
+    "descriptionFa": "Echelon Soleil از برند Aroma Concepts یک عطر یونیسکس با نت ابتدایی مرکبات درخشان، نت میانی ملایم گل‌دار و نت پایانی چوبی خشک است. ترنج، لیمو و انگورفرنگی سیاه شروعی تازه را رقم می‌زنند، سپس رایحه بنفشه، یاس و گلهای سفید احساس می‌شود، در حالی که خزه بلوط، وتیور، چوب سدر و دانه‌های تونکا پایانی ملایم و گرم را در نزدیکی پوست ایجاد می‌کنند.",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
     ],
     "timeOfDay": "day",
     "timeOfDayFa": "روز"
