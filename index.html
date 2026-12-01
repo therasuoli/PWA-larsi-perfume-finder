@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>لارسی | پیدا کردن عطر</title>
 <meta name="description" content="Larsi Perfume Finder؛ جستجو، مقایسه و کشف عطر بر اساس نت‌ها، خانواده بویایی و سلیقه شما — بدون ثبت‌نام.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://js.puter.com; style-src 'self' 'unsafe-inline'; img-src 'self' https: data:; font-src 'self'; connect-src 'self' https://eixzihvihoammvremxrl.supabase.co https://api.open-meteo.com https://api.puter.com https://puter.com https://api.js.puter.com; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
-<meta name="theme-color" content="#0B0B0D">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://js.puter.com; style-src 'self' 'unsafe-inline'; img-src 'self' https: data:; font-src 'self'; connect-src 'self' https://eixzihvihoammvremxrl.supabase.co https://api.open-meteo.com https://api.bigdatacloud.net https://api.puter.com https://puter.com https://api.js.puter.com; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="theme-color" content="#f7f3ec">
 <meta name="color-scheme" content="dark light">
 <meta name="application-name" content="Larsi Perfume Finder">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -116,7 +116,7 @@
       <span class="hero-eyebrow"><span class="spark">✦</span> دنیای عطر، هوشمندتر از همیشه</span>
       <h1 id="heroTitle">عطرِ خودت را <span class="hero-accent">پیدا کن.</span></h1>
       <p class="hero-sub" id="heroSub">برای انتخاب عطر، شناخت رایحه‌ها و پیدا کردن گزینه‌های تازه؛ همه‌چیز را یک‌جا در لارسی تجربه کن.</p>
-      <form class="hero-search search-wrap" id="heroSearchForm" onsubmit="return false">
+      <form class="hero-search search-wrap" id="heroSearchForm">
         <input id="hq" type="search" inputmode="search" enterkeyhint="search" value="" placeholder="اسم عطر، برند یا رایحه‌ای که دوست داری..." autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hqSug" aria-autocomplete="list" aria-label="جستجوی عطر">
         <button type="submit" class="hero-search-btn" aria-label="جستجو">جستجو ✦</button>
         <button class="clear" id="hqClear" type="button" aria-label="پاک کردن جستجو" hidden><svg class="ic"><use href="#i-close"/></svg></button>
@@ -408,12 +408,12 @@
 <!-- lightbox -->
 <dialog id="lb" class="lb" aria-label="گالری تصویر">
   <div class="lb-tools">
-    <button class="round" id="lbPrev" type="button" aria-label="تصویر قبلی"><svg class="ic" style="transform:scaleX(-1)"><use href="#i-back"/></svg></button>
+    <button class="round" id="lbPrev" type="button" aria-label="تصویر قبلی"><svg class="ic"><use href="#i-back"/></svg></button>
     <button class="round" id="lbClose" type="button" aria-label="بستن"><svg class="ic"><use href="#i-close"/></svg></button>
-    <button class="round" id="lbNext" type="button" aria-label="تصویر بعدی"><svg class="ic"><use href="#i-back"/></svg></button>
+    <button class="round" id="lbNext" type="button" aria-label="تصویر بعدی"><svg class="ic flip"><use href="#i-back"/></svg></button>
   </div>
-  <button class="lb-nav prev" id="lbNavPrev" type="button" aria-label="تصویر قبلی"><svg class="ic" style="transform:scaleX(-1)"><use href="#i-back"/></svg></button>
-  <button class="lb-nav next" id="lbNavNext" type="button" aria-label="تصویر بعدی"><svg class="ic"><use href="#i-back"/></svg></button>
+  <button class="lb-nav prev" id="lbNavPrev" type="button" aria-label="تصویر قبلی"><svg class="ic"><use href="#i-back"/></svg></button>
+  <button class="lb-nav next" id="lbNavNext" type="button" aria-label="تصویر بعدی"><svg class="ic flip"><use href="#i-back"/></svg></button>
   <img id="lbImg" alt="">
   <p class="lb-cap" id="lbCap"></p>
 </dialog>

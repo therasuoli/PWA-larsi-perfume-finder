@@ -291,6 +291,12 @@
       backdrop.classList.add('show');
       btn.setAttribute('aria-expanded', 'true');
       document.body.classList.add('lock');
+      // v8.2.1 audit (a11y, item 10): move focus INTO the drawer and remember the trigger
+      // so it can be restored on close. Previously focus stayed on the hamburger, Tab
+      // reached the page behind the drawer, and close never returned focus.
+      menu._lastFocused = document.activeElement;
+      const firstFocus = menu.querySelector('button, a[href]');
+      if (firstFocus) firstFocus.focus();
     } else {
       menu.setAttribute('data-open', 'false');
       menu.setAttribute('aria-hidden', 'true');
@@ -299,6 +305,11 @@
       document.body.classList.remove('lock');
       // Hide after the transition completes (280ms) to allow it to slide out
       setTimeout(() => { if (!menuOpen) { menu.hidden = true; backdrop.hidden = true; } }, 300);
+      // Restore focus to the trigger that opened the menu (hamburger or bottom-nav "بیشتر").
+      if (menu._lastFocused && typeof menu._lastFocused.focus === 'function') {
+        try { menu._lastFocused.focus(); } catch (e) {}
+        menu._lastFocused = null;
+      }
     }
   }
   function go(v) {
@@ -1023,7 +1034,7 @@
   function renderGallery(p) {
     const g = repo.images.gallery(p).filter(u => u !== repo.images.get(p));
     const el = $('#dGallery'); if (!el) return;
-    el.innerHTML = g.length ? g.slice(0, 8).map((u, i) => `<img src="${esc(u)}" alt="تصویر ${fa(i + 1)} از ${esc(p.name)}" loading="lazy" decoding="async" data-lightbox="${esc(u)}" width="64" height="64" role="listitem">`).join('') : '';
+    el.innerHTML = g.length ? g.slice(0, 8).map((u, i) => `<img src="${esc(u)}" alt="تصویر ${fa(i + 1)} از ${esc(p.name)}" loading="lazy" decoding="async" data-lightbox="${esc(u)}" width="64" height="64" tabindex="0" role="button" aria-label="باز کردن تصویر ${fa(i + 1)} از ${esc(p.name)}">`).join('') : '';
   }
   function renderSimilarLocal(p) {
     const el = $('#simStrip'); if (!el) return;
@@ -1119,7 +1130,9 @@
     dom.lb.addEventListener('pointerup', e => {
       if (!tracking) return; tracking = false;
       const dx = e.clientX - startX;
-      if (Math.abs(dx) > 44) lbGo(dx > 0 ? 1 : -1);
+      // v8.2.1 audit (RTL): swipe right (dx>0) → previous, swipe left → next — matches
+      // the RTL page-turn direction and the corrected prev/next buttons.
+      if (Math.abs(dx) > 44) lbGo(dx > 0 ? -1 : 1);
     });
   }
 
@@ -1331,6 +1344,29 @@
     if (menuBackdrop) menuBackdrop.addEventListener('click', () => setMenu(false));
     // Close on Escape when the menu is open
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && menuOpen) { e.preventDefault(); setMenu(false); } });
+    // v8.2.1 audit (a11y, item 10): trap Tab focus inside the drawer while it's open so
+    // the user cannot Tab to controls behind the backdrop. Wraps first⇄last focusable.
+    document.addEventListener('keydown', e => {
+      if (e.key !== 'Tab' || !menuOpen) return;
+      const menu = $('#sideMenu'); if (!menu) return;
+      const f = Array.from(menu.querySelectorAll('button, a[href]')).filter(el => !el.disabled && el.offsetParent !== null);
+      if (!f.length) return;
+      const first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    });
+
+    // v8.2.1 audit (item 21): deep-link via URL hash so the PWA manifest shortcut (#ward)
+    // and shareable links actually navigate to a view. Maps known view keys + the legacy
+    // #wardrobe alias; unknown hashes are ignored. Runs on load and on hashchange.
+    const HASH_VIEWS = { home: 'home', find: 'find', identify: 'identify', agent: 'agent', ward: 'ward', wardrobe: 'ward', set: 'set', settings: 'set', about: 'about' };
+    const routeFromHash = () => {
+      const h = (location.hash || '').replace(/^#/, '').toLowerCase();
+      const v = HASH_VIEWS[h];
+      if (v) go(v);
+    };
+    routeFromHash();
+    window.addEventListener('hashchange', routeFromHash);
 
     // Contact dialog
     const contactBtn = $('#contactBtn');
@@ -1480,18 +1516,40 @@
 
     // lightbox tools
     $('#lbClose').addEventListener('click', closeLightbox);
-    $('#lbPrev').addEventListener('click', () => lbGo(1));
-    $('#lbNext').addEventListener('click', () => lbGo(-1));
+    // v8.2.1 audit (RTL): prev/next actions now match their labels — قبلی→previous
+    // (lbGo(-1)), بعدی→next (lbGo(+1)). Previously both were swapped, so clicking
+    // "تصویر قبلی" showed the NEXT image. Arrow icons fixed in index.html (.ic.flip).
+    $('#lbPrev').addEventListener('click', () => lbGo(-1));
+    $('#lbNext').addEventListener('click', () => lbGo(1));
     // On-image prev/next buttons (Instagram-style) — same handlers, hidden on narrow screens via CSS
-    const lbNavPrev = $('#lbNavPrev'); if (lbNavPrev) lbNavPrev.addEventListener('click', () => lbGo(1));
-    const lbNavNext = $('#lbNavNext'); if (lbNavNext) lbNavNext.addEventListener('click', () => lbGo(-1));
+    const lbNavPrev = $('#lbNavPrev'); if (lbNavPrev) lbNavPrev.addEventListener('click', () => lbGo(-1));
+    const lbNavNext = $('#lbNavNext'); if (lbNavNext) lbNavNext.addEventListener('click', () => lbGo(1));
     // Close on backdrop click + Escape (extra cleanup of body.lock)
     dom.lb.addEventListener('click', e => { if (e.target === dom.lb) closeLightbox(); });
     dom.lb.addEventListener('cancel', closeLightbox);  // triggered by Escape on <dialog>
     bindLightboxSwipe();
 
+    // v8.2.1 audit (a11y, item 11): keyboard support for the lightbox and gallery.
+    // ArrowLeft/Right navigate images when the lightbox is open (RTL: ← = next, → = previous,
+    // matching the corrected buttons + swipe). Enter/Space on a focused gallery thumbnail
+    // opens the lightbox via the existing click handler (thumbs now have tabindex+role=button).
+    document.addEventListener('keydown', e => {
+      if (dom.lb.open) {
+        if (e.key === 'ArrowLeft') { e.preventDefault(); lbGo(1); }
+        else if (e.key === 'ArrowRight') { e.preventDefault(); lbGo(-1); }
+      } else if ((e.key === 'Enter' || e.key === ' ') && e.target.closest && e.target.closest('[data-lightbox]')) {
+        e.preventDefault(); e.target.click();
+      }
+    });
+
     // agent form
     $('#agentForm').addEventListener('submit', e => { e.preventDefault(); agentView($('#agentInput').value); $('#agentInput').value = ''; });
+    // v8.2.1 audit (item 5): hero search form submit — the "جستجو" button used to reload
+    // the page because the inline onsubmit="return false" was CSP-blocked (script-src has
+    // no 'unsafe-inline') and only the Enter-key path was wired. Enter is still handled by
+    // the combobox keydown; this covers the explicit submit button.
+    const heroSearchForm = $('#heroSearchForm');
+    if (heroSearchForm) heroSearchForm.addEventListener('submit', e => { e.preventDefault(); commitSearch($('#hq').value); });
 
     // v7.9.15: AI smart search now reads from the unified #q search bar
     // (was a separate #aiFindInput — the two-bar duplication is removed).

@@ -1,5 +1,5 @@
-/* Larsi Perfume Finder — Service Worker v8.2.0 */
-const VERSION = '8.2.0';
+/* Larsi Perfume Finder — Service Worker v8.2.1 */
+const VERSION = '8.2.1';
 const SHELL = `lpf-${VERSION}-shell`;
 const IMG = 'lpf-images-v2';
 const CORE = [
