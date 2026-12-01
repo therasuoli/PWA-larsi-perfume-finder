@@ -20397,7 +20397,7 @@
   },
   {
     "fragranticaUrl": "https://www.fragrantica.com/perfume/Yves-Saint-Laurent/Coeur-Fetish-Amber-132871.html",
-    "extractedAt": "2026-11-24T00:48:38.139Z",
+    "extractedAt": "2026-12-01T01:13:12.982Z",
     "name": "Coeur Fetish Amber",
     "brand": "Yves Saint Laurent",
     "family": "Oriental Floral",
@@ -20425,7 +20425,7 @@
     "description": "Coeur - Fetish Amber is a Le Vestiaire des Parfums fragrance by Yves Saint Laurent, created by Daniela Andrier and released in 2026.</p> <p>Inspired by the heart-shaped talisman associated with Yves Saint Laurent and worn by the house's muses, the composition centers on a contrast between bright aldehydes and a warm amber accord. Cardamom, lavender, orris and floral notes are supported by amber, almond, cedarwood, patchouli, myrrh, cistus and musk, giving the scent a spicy floral-amber character.",
     "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.132871.jpg",
     "rating": 4.06,
-    "ratingVotes": 204,
+    "ratingVotes": 220,
     "accords": [
       {
         "nameEn": "amber",
@@ -20435,17 +20435,27 @@
       {
         "nameEn": "aldehydic",
         "nameFa": "آلدهیدی",
-        "percent": 74
+        "percent": 72
       },
       {
         "nameEn": "warm spicy",
         "nameFa": "ادویه‌ای گرم",
-        "percent": 52
+        "percent": 55
       },
       {
         "nameEn": "fresh",
         "nameFa": "تازه",
-        "percent": 45
+        "percent": 43
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 41
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 41
       },
       {
         "nameEn": "floral",
@@ -20453,19 +20463,9 @@
         "percent": 41
       },
       {
-        "nameEn": "powdery",
-        "nameFa": "پودری",
-        "percent": 40
-      },
-      {
-        "nameEn": "iris",
-        "nameFa": "زنبق",
-        "percent": 40
-      },
-      {
         "nameEn": "almond",
         "nameFa": "بادامی",
-        "percent": 34
+        "percent": 36
       }
     ],
     "fragranticaId": 132871,
@@ -20495,7 +20495,7 @@
       "پچولی",
       "چوب سرو"
     ],
-    "descriptionFa": "Coeur - Fetish Amber یک عطر از مجموعه Le Vestiaire des Parfums برند Yves Saint Laurent است که توسط دانیلا آندریر ساخته شده و در سال 2026 عرضه شده است.</p> <p>این ترکیب که از طلسم قلب‌شکل مرتبط با ایو سن لوران و مورد استفاده الهه‌های این برند الهام گرفته شده است، بر تضاد بین آلدئیدهای درخشان و ترکیبی از کهربای گرم متمرکز است. هل، اسطوخودوس، زنبق و رایحه‌های گل توسط کهربا، بادام، چوب سدر، نعناع هندی، مر، گل‌سرخ و مشک تقویت می‌شوند.",
+    "descriptionFa": "Coeur - Fetish Amber یک عطر از مجموعه Le Vestiaire des Parfums برند Yves Saint Laurent است که توسط Daniela Andrier ساخته شده و در سال 2026 عرضه شده است.</p> <p>این ترکیب که از طلسم قلب‌شکل مرتبط با ایو سن لوران و مورد استفاده الهه‌های این برند الهام گرفته شده است، بر تضاد بین آلدئیدهای درخشان و ترکیبی از کهربای گرم متمرکز است. هل، اسطوخودوس، زنبق و رایحه‌های گل توسط کهربا، بادام، چوب سدر، نعناع هندی، مر، گل‌سرخ و مشک تقویت می‌شوند.",
     "seasons": [
       "winter",
       "autumn",
@@ -248944,5 +248944,1077 @@
     ],
     "timeOfDay": "day",
     "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Nilafar-du-Nil/Claro-149104.html",
+    "extractedAt": "2026-12-01T01:12:34.773Z",
+    "name": "Claro",
+    "brand": "Nilafar du Nil",
+    "family": "Oriental Floral",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Chris Maurice",
+    "topNotes": [
+      "Mandarin Orange",
+      "Grapefruit",
+      "Orange Blossom",
+      "Mint"
+    ],
+    "middleNotes": [
+      "Tuberose",
+      "Jasmine",
+      "Violet",
+      "Orris Root",
+      "Lily of the Valley"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Civet",
+      "Vanilla",
+      "Benzoin"
+    ],
+    "description": "Claro by Nilafar is a unisex Oriental Floral fragrance launched in 2026 and created by Chris Maurice. It opens with mandarin orange, grapefruit, orange blossom and mint, followed by tuberose, jasmine, violet, orris root and lily of the valley over a base of vetiver, civet, vanilla and benzoin.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149104.jpg",
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 67
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 53
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 50
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 42
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 36
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 36
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 32
+      }
+    ],
+    "fragranticaId": 149104,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Claro",
+    "brandFa": "Nilafar du Nil",
+    "nameFa": "Claro",
+    "familyFa": "Oriental Floral",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Chris Maurice",
+    "topNotesFa": [
+      "نارنگی",
+      "گریپ‌فروت",
+      "گل پرتقال",
+      "نعناع"
+    ],
+    "middleNotesFa": [
+      "گل شیپور",
+      "یاسمن",
+      "بنفشه",
+      "ریشه زنبق",
+      "لاله سفید"
+    ],
+    "baseNotesFa": [
+      "وتیور",
+      "گربه سروتی",
+      "وانیل",
+      "بنزوئین"
+    ],
+    "descriptionFa": "Claro از برند Nilafar یک عطر یونیسکس شرقی-گل‌فام است که در سال 2026 عرضه شد و توسط کریس موریس ساخته شده است. این عطر با نارنگی، گریپ‌فروت، شکوفه پرتقال و نعناع آغاز می‌شود و سپس رایحه‌های مریم، یاس، بنفشه، ریشه زنبق و گل معطر درختی بر روی پایه‌ای از خس‌خس، مشک گربه، وانیل و بنزوئین ادامه می‌یابد.",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Filippo-Sorcinelli/Brezza-Leggera-Extrait-de-Parfum-102829.html",
+    "extractedAt": "2026-12-01T01:12:40.892Z",
+    "name": "Brezza Leggera Extrait de Parfum",
+    "brand": "Filippo Sorcinelli",
+    "family": null,
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": "Filippo Sorcinelli",
+    "topNotes": [
+      "Pine",
+      "Sea Notes",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Artemisia",
+      "Immortelle"
+    ],
+    "baseNotes": [
+      "Myrrh",
+      "Musk",
+      "Labdanum"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.102829.jpg",
+    "rating": 3.67,
+    "ratingVotes": 79,
+    "accords": [
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 72
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 71
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 40
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 35
+      },
+      {
+        "nameEn": "conifer",
+        "nameFa": "conifer",
+        "percent": 33
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 29
+      },
+      {
+        "nameEn": "marine",
+        "nameFa": "دریایی",
+        "percent": 28
+      }
+    ],
+    "fragranticaId": 102829,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Extrait de Parfum",
+    "baseName": "Brezza Leggera",
+    "brandFa": "Filippo Sorcinelli",
+    "nameFa": "Brezza Leggera Extrait de Parfum",
+    "concentrationFa": "اکستره پرفیوم",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Filippo Sorcinelli",
+    "topNotesFa": [
+      "کاج",
+      "Sea Notes",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "افسنتین",
+      "Immortelle"
+    ],
+    "baseNotesFa": [
+      "مور",
+      "موش",
+      "لابدانوم"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Maison-Alhambra/Jean-Lowe-Verde-Aura-138033.html",
+    "extractedAt": "2026-12-01T01:12:44.923Z",
+    "name": "Jean Lowe Verde Aura",
+    "brand": "Maison Alhambra",
+    "family": "Citrus Aromatic",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Lemon",
+      "Citron",
+      "Mint",
+      "Orange",
+      "Blackcurrant",
+      "Coriander"
+    ],
+    "middleNotes": [
+      "Basil",
+      "Apricot",
+      "Carrot",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Ambrette",
+      "Fig",
+      "Dates"
+    ],
+    "description": "Jean Lowe Verde Aura by Maison Alhambra is a unisex eau de parfum with a fresh citrus, aromatic, and green profile. It opens with citron, orange, lemon, mint, blackcurrant, and coriander, develops through apricot, basil, carrot seed, and rose, and settles into a base of fig, dates, and ambrette for a soft fruity-musky finish.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.138033.jpg",
+    "rating": 4.22,
+    "ratingVotes": 146,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 30
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 23
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 21
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 16
+      },
+      {
+        "nameEn": "aldehydic",
+        "nameFa": "آلدهیدی",
+        "percent": 8
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 2
+      },
+      {
+        "nameEn": "terpenic",
+        "nameFa": "terpenic",
+        "percent": 1
+      }
+    ],
+    "fragranticaId": 138033,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Jean Lowe Verde Aura",
+    "brandFa": "Maison Alhambra",
+    "nameFa": "Jean Lowe Verde Aura",
+    "familyFa": "مرکباتی معطر",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "لیمو",
+      "Citron",
+      "نعناع",
+      "پرتقال",
+      "Blackcurrant",
+      "گشنیز"
+    ],
+    "middleNotesFa": [
+      "ریحان",
+      "زردآلو",
+      "هویج",
+      "گل رز"
+    ],
+    "baseNotesFa": [
+      "دانه ابرکفش",
+      "انجیر",
+      "Dates"
+    ],
+    "descriptionFa": "Jean Lowe Verde Aura از برند Maison Alhambra یک ادو پرفیوم یونیسکس با رایحه‌ای مرکباتی، معطر و سبز است. این عطر با رایحه ترنج، پرتقال، لیمو، نعناع، انگور فرنگی سیاه و گشنیز آغاز می‌شود، سپس به رایحه زردآلو، ریحان، دانه هویج و گل رز می‌رسد و در نهایت در رایحه پایه‌ای انجیر، خرما و مشک آبرتین قرار می‌گیرد تا رایحه‌ای ملایم، میوه‌ای و مشکی ایجاد کند.",
+    "seasons": [
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Tom-Ford/Rose-Exposed-98669.html",
+    "extractedAt": "2026-12-01T01:12:51.569Z",
+    "name": "Rose Exposed",
+    "brand": "Tom Ford",
+    "family": "Floral Woody Musk",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "White Pepper",
+      "Pink Pepper"
+    ],
+    "middleNotes": [
+      "Rose Water",
+      "Rose Oil",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Olibanum",
+      "Sandalwood",
+      "Musk",
+      "Cashmeran"
+    ],
+    "description": "Tom Ford Rose Exposed is a new fragrance for women and men set to be launched in 2025 under the Private Blend collection. This unisex fragrance features a rose-centered composition, combining rose essential oil and rose water extract. The scent unfolds with spicy white pepper, while musk and sandalwood provide a textured base.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.98669.jpg",
+    "rating": 3.35,
+    "ratingVotes": 589,
+    "accords": [
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 94
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 84
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 78
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 77
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 63
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 59
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 58
+      }
+    ],
+    "fragranticaId": 98669,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Rose Exposed",
+    "brandFa": "تام فورد",
+    "nameFa": "Rose Exposed",
+    "familyFa": "Floral Woody Musk",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "فلفل سفید",
+      "فلفل صورتی"
+    ],
+    "middleNotesFa": [
+      "Rose Water",
+      "Rose Oil",
+      "گل پرتقال"
+    ],
+    "baseNotesFa": [
+      "چرم",
+      "کندر",
+      "چوب صندل",
+      "موش",
+      "کشماران"
+    ],
+    "descriptionFa": "Tom Ford Rose Exposed یک عطر جدید برای زنان و مردان است که قرار است در سال 2025 تحت مجموعه Private Blend عرضه شود. این عطر یونیسکس دارای ترکیبی مبتنی بر گل رز است که روغن اساسی رز و عصاره گلاب را با هم ترکیب می‌کند. این رایحه با فلفل سفید تند آشکار می‌شود، در حالی که مشک و چوب صندل پایه‌ای بافت‌دار ایجاد می‌کنند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Golf-Le-Fleur/French-Waltz-71033.html",
+    "extractedAt": "2026-12-01T01:12:56.470Z",
+    "name": "French Waltz",
+    "brand": "Golf Le Fleur",
+    "family": "Floral Woody Musk",
+    "gender": "women and men",
+    "year": 2021,
+    "perfumer": "Alexandra Kosinski and Julie Pluchet",
+    "topNotes": [
+      "Magnolia",
+      "Litchi",
+      "Nashi Pear",
+      "Mandarin Orange"
+    ],
+    "middleNotes": [
+      "Rose",
+      "Jasmine",
+      "Mimosa",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Sandalwood"
+    ],
+    "description": "American rapper Tyler, The Creator launches under his fashion brand GOLF le FLEUR the first fragrance called French Waltz. The fragrance is developed with CPL Aromas and perfumers Alexandra Kosinski and Julie Pluchet.</p> <p>The Eau de Parfum complements the luxury fashion and lifestyle brand’s new collection of apparel, beauty, accessories and travel goods. Each item deep rooted with the brand’s DNA of luxury craftmanship, travel and colour.</p> <p>It is a rose-musk scent that exudes opulence and chromatic character. \"FRENCH WALTZ is dozing off in the garden, using the sun as a towel to dry off the leftover beads of lake water. The smell of damp jasmine petals sails in the air, while hints of mandarin and magnolia amplifies luminous sandalwood. Sweet yet floral, FRENCH WALTZ is a rose-musk made for everyone.\"</p> <p>Top note: mandarin, Nashi pear, lychee, magnolia<br /> Heart: mimosa, jasmine, rose, lilyof the valley<br /> Base: musk, sandalwood</p> <p>rench Waltz is avialble as a 10, 50 and 100 ml Eau de Parfum.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.71033.jpg",
+    "rating": 4.33,
+    "ratingVotes": 501,
+    "accords": [
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 77
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 77
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 72
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 63
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 60
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 47
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 44
+      }
+    ],
+    "fragranticaId": 71033,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "French Waltz",
+    "brandFa": "Golf Le Fleur",
+    "nameFa": "French Waltz",
+    "familyFa": "Floral Woody Musk",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Alexandra Kosinski and Julie Pluchet",
+    "topNotesFa": [
+      "ماگنولیا",
+      "Litchi",
+      "Nashi Pear",
+      "نارنگی"
+    ],
+    "middleNotesFa": [
+      "گل رز",
+      "یاسمن",
+      "میموزا",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "چوب صندل"
+    ],
+    "descriptionFa": "رپر آمریکایی Tyler, The Creator اولین عطر خود را با نام French Waltz تحت برند مد خود GOLF le FLEUR عرضه می‌کند. این عطر با همکاری CPL Aromas و عطرسازان الکساندرا کوزینسکی و جولی پلوشه ساخته شده است.</p> <p>این ادو پرفیوم مکمل مجموعه جدید پوشاک، محصولات زیبایی، اکسسوری‌ها و لوازم سفر این برند لوکس مد و سبک زندگی است. هر کدام از این اقلام عمیقاً ریشه در DNA برند، یعنی صنعتگری لوکس، سفر و رنگ دارد.</p>",
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Imaginary-Authors/Yesterday-Haze-Second-Edition-139153.html",
+    "extractedAt": "2026-12-01T01:13:02.439Z",
+    "name": "Yesterday Haze (Second Edition)",
+    "brand": "Imaginary Authors",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women and men. This is a new fragrance. <b>Yesterday Haze (Second Edition)</b> was launched in 2026. The nose behind this fragrance is Josh Meyer. The fragrance features Fig, Cream, Dust, Walnut, Bark, Tonka and Iris",
+    "year": 2026,
+    "perfumer": "Josh Meyer",
+    "description": "Yesterday Haze (Second Edition) by Imaginary Authors is a 2026 fragrance for women and men. It combines fig and iris with creamy tonka accents and dry woody, nutty, and earthy nuances, creating a soft, hazy orchard-like character. The brand associates the scent with a fictional story set in California's San Joaquin Valley, reflected in its dusty and sun-faded atmosphere.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.139153.jpg",
+    "rating": 4.33,
+    "ratingVotes": 33,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 96
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 66
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 62
+      },
+      {
+        "nameEn": "nutty",
+        "nameFa": "آجیلی",
+        "percent": 39
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 27
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 26
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 16
+      }
+    ],
+    "fragranticaId": 139153,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Yesterday Haze (Second Edition)",
+    "brandFa": "Imaginary Authors",
+    "nameFa": "Yesterday Haze (Second Edition)",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "women and men. This is a new fragrance. <b>Yesterday Haze (Second Edition)</b> was launched in 2026. The nose behind this fragrance is Josh Meyer. The fragrance features Fig, Cream, Dust, Walnut, Bark, Tonka and Iris",
+    "perfumerFa": "Josh Meyer",
+    "descriptionFa": "Yesterday Haze (نسخه دوم) از Imaginary Authors یک عطر زنانه و مردانه محصول سال 2026 است. این عطر ترکیبی از انجیر و زنبق با رایحه‌های غالب دانه‌ی تونکای خامه‌ای و ظرافت‌های چوبی خشک، مغزدار و خاکی است که شخصیتی ملایم و مبهم شبیه به باغ میوه ایجاد می‌کند. این برند رایحه را با یک داستان تخیلی در دره سن خواکین کالیفرنیا مرتبط می‌داند که در فضای غبارآلود و آفتاب‌سوخته آن منعکس شده است.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Casamorati-1888/Italica-2021-65383.html",
+    "extractedAt": "2026-12-01T01:13:08.393Z",
+    "name": "Italica (2021)",
+    "brand": "Casamorati 1888",
+    "family": "Oriental Vanilla",
+    "gender": "women and men",
+    "year": 2021,
+    "perfumer": null,
+    "topNotes": [
+      "Almond",
+      "Milk",
+      "Saffron"
+    ],
+    "middleNotes": [
+      "Toffee",
+      "Bourbon Vanilla"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "White Musk"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.65383.jpg",
+    "rating": 3.8,
+    "ratingVotes": 4981,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "almond",
+        "nameFa": "بادامی",
+        "percent": 71
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 65
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 51
+      },
+      {
+        "nameEn": "nutty",
+        "nameFa": "آجیلی",
+        "percent": 43
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 36
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 34
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 31
+      }
+    ],
+    "fragranticaId": 65383,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Italica (2021)",
+    "brandFa": "Casamorati 1888",
+    "nameFa": "Italica (2021)",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "بادام",
+      "شیر",
+      "زعفران"
+    ],
+    "middleNotesFa": [
+      "تافی",
+      "وانیل بوربن"
+    ],
+    "baseNotesFa": [
+      "چوب صندل",
+      "موش سفید"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Byredo/Havana-Tonka-143757.html",
+    "extractedAt": "2026-12-01T01:13:19.106Z",
+    "name": "Havana Tonka",
+    "brand": "Byredo",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Jérôme Epinette",
+    "topNotes": [
+      "Rum",
+      "Pink Pepper",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Tobacco",
+      "White Suede",
+      "Cashmere Wood",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Benzoin",
+      "Skin",
+      "Musk",
+      "Patchouli"
+    ],
+    "description": "Havana Tonka is a warm, tobacco- and tonka-centered fragrance in Byredo’s Night Veils collection. It opens with bergamot, rum, pink peppercorn and crème brûlée, followed by tobacco leaves, violet, cashmere woods and white suede. The base combines skin musks, roasted tonka bean, patchouli and benzoin resinoid.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.143757.jpg",
+    "rating": 4,
+    "ratingVotes": 179,
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 67
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 66
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 63
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 57
+      },
+      {
+        "nameEn": "rum",
+        "nameFa": "rum",
+        "percent": 45
+      },
+      {
+        "nameEn": "tobacco",
+        "nameFa": "تنباکویی",
+        "percent": 45
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 41
+      }
+    ],
+    "fragranticaId": 143757,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Havana Tonka",
+    "brandFa": "بایردو",
+    "nameFa": "Havana Tonka",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Jérôme Epinette",
+    "topNotesFa": [
+      "رام",
+      "فلفل صورتی",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "تنباکو",
+      "White Suede",
+      "Cashmere Wood",
+      "بنفشه"
+    ],
+    "baseNotesFa": [
+      "لوبیا تونکا",
+      "بنزوئین",
+      "Skin",
+      "موش",
+      "پچولی"
+    ],
+    "descriptionFa": "Havana Tonka یک عطر گرم با محوریت تنباکو و دانه‌های تونکا در مجموعه Night Veils برند Byredo است. این عطر با رایحه ترنج، رام، فلفل صورتی و کرم‌بروله آغاز می‌شود و سپس رایحه‌های برگ تنباکو، بنفشه، چوب کشمیر و جیر سفید به مشام می‌رسد. رایحه پایه ترکیبی از مشک پوست، دانه‌های تونکای برشته‌شده، نعناع هندی و رزینوئید بنزوئین است.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Imaginary-Authors/The-Abandoned-Mansion-116354.html",
+    "extractedAt": "2026-12-01T01:13:25.142Z",
+    "name": "The Abandoned Mansion",
+    "brand": "Imaginary Authors",
+    "family": "Woody Spicy",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Cedar",
+      "Petitgrain",
+      "Quince"
+    ],
+    "middleNotes": [
+      "Pimento"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Ambreine"
+    ],
+    "description": "The Abandoned Mansion by Imaginary Authors is a unisex fragrance introduced in 2025. According to the brand, it rests on a base of cedar wood with quince and a range of warming spices, evoking impressions of dusty wooden floors, extinguished candles, and timeworn books. The profile reads as primarily woody and spicy with a subtle fruity facet.</p> <p>The story goes like this: \"Aimless twenty-somethings Calvin and Millie didn’t mean to drop off the face of the earth but when they stumbled onto an abandoned mansion while hiking in the Adirondacks, that’s just what they did. Lounging in the autumn light and lost among the stacks of paperbacks they decided to weather the winter in their found fortress. Spring brought hordes of wildlife, both indoors and out, but no sign of other humans (other than the one growing in Millie’s belly). It would be another four years before the burgeoning family would be forced out of their assumed home but they don’t plan to leave without putting up a fight.\"",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.116354.jpg",
+    "rating": 3.75,
+    "ratingVotes": 343,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 72
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 50
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 37
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 25
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 22
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 18
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 16
+      }
+    ],
+    "fragranticaId": 116354,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "The Abandoned Mansion",
+    "brandFa": "Imaginary Authors",
+    "nameFa": "The Abandoned Mansion",
+    "familyFa": "چوبی ادویه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "سرو",
+      "پتیت‌گرین",
+      "Quince"
+    ],
+    "middleNotesFa": [
+      "فلفل هلندی"
+    ],
+    "baseNotesFa": [
+      "خزه بلوط",
+      "Ambreine"
+    ],
+    "descriptionFa": "The Abandoned Mansion از برند Imaginary Authors یک عطر یونیسکس است که در سال 2025 عرضه شد. به گفته این برند، این عطر بر پایه چوب درخت سرو با رایحه به و طیفی از ادویه‌های گرم بنا شده است که یادآور کف‌های چوبی گردآلود، شمع‌های خاموش و کتاب‌های کهنه است. این عطر عمدتاً رایحه‌ای چوبی و تند دارد که با یک جنبه میوه‌ای ظریف همراه است.</p> <p>داستان این‌گونه است: «کالوین و میلی، دو جوان بی هدف در دهه بیست سالگی، قصد نداشتند که...»",
+    "seasons": [
+      "autumn",
+      "winter",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "autumn",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "پاییز",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "پاییز",
+      "زمستان",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Celine/Reptile-57924.html",
+    "extractedAt": "2026-12-01T01:13:30.782Z",
+    "name": "Reptile",
+    "brand": "Celine",
+    "family": "Leather",
+    "gender": "women and men. <b>Reptile</b> was launched in 2019. The fragrance features Moss, Pepper, Leather, Musk and Cedar",
+    "year": 2019,
+    "description": "\"A beguiling and musical perfume for center-stage. The olfactory twin of the stage outfits and rock star portraits that Hedi Slimane made throughout his life as a couturier. Like a kaleidoscope of black around tree moss, featuring facets electrified by other notes… a top note with the elegance of cedar, then the toxic and mysterious charm of leather and pepper, trailing into an addictive musky and powdery patina.\" - note from the brand.</p> <p>Notes: cedar, pepper, tree moss, leather, musk.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.57924.jpg",
+    "rating": 4.17,
+    "ratingVotes": 630,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 96
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 86
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 79
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 74
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 67
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 51
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 51
+      }
+    ],
+    "fragranticaId": 57924,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Reptile",
+    "brandFa": "Celine",
+    "nameFa": "Reptile",
+    "familyFa": "چرمی",
+    "genderFa": "women and men. <b>Reptile</b> was launched in 2019. The fragrance features Moss, Pepper, Leather, Musk and Cedar",
+    "descriptionFa": "«یک عطر فریبنده و موزیکال برای مرکز صحنه. همتای بویایی لباس‌های صحنه و پرتره‌های ستاره‌های راک که هدی اسلیمین در طول زندگی خود به‌عنوان یک طراح مد خلق کرده است. مانند یک شیشه‌ی رنگارنگ سیاه در اطراف خزه درخت، با جلوه‌هایی که توسط نت‌های دیگر برقی شده‌اند… یک نت اولیه با ظرافت سدر، سپس جذابیت سمی و اسرارآمیز چرم و فلفل، که به یک لایه‌ی پودری و مشکی اعتیادآور ختم می‌شود.» - یادداشت برند.</p> <p>خیر",
+    "seasons": [
+      "autumn",
+      "winter",
+      "spring"
+    ],
+    "primarySeason": "autumn",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "پاییز",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "پاییز",
+      "زمستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
   }
 ]
