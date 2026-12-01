@@ -68,7 +68,6 @@ function normalize(f) {
   const slug = slugify(`${brand}-${f.baseName || name}`) || `frag-${hash6(brand + '|' + name)}`;
   const id = fid || slug;
   const top = list(f.topNotes), heart = list(f.middleNotes), base = list(f.baseNotes);
-  const notes = [...new Set([...top, ...heart, ...base])];
 
   const p = { id, slug, name, brand, deleted: false };
   if (f.nameFa) p.nameFa = f.nameFa;
@@ -84,7 +83,9 @@ function normalize(f) {
   if (top.length) p.top = top;
   if (heart.length) p.heart = heart;
   if (base.length) p.base = base;
-  if (notes.length) p.notes = notes;
+  // `notes` is deliberately omitted: algo.prepare() derives allNotes from top+heart+base,
+  // and the detail view's pyramid renders those three directly (falling back to allNotes).
+  // Dropping the redundant union slims each record ~100B with no behaviour change.
   if (Array.isArray(f.accords) && f.accords.length) p.accords = f.accords;
   if (Number.isFinite(f.rating) && f.rating > 0) p.rating = f.rating;
   if (Number.isFinite(f.ratingVotes) && f.ratingVotes > 0) p.ratingVotes = f.ratingVotes;
@@ -185,13 +186,21 @@ for (const p of deduped) {
 deduped = [...byBNFinal.values()];
 console.log(`Dedupe: ${cleaned.length} → ${deduped.length} records`);
 
-// ── Sort by brand then name ──
+// ── Rank by popularity and sort so the PWA's default 'popular' view shows the best,
+//    most-voted, image-rich perfumes first — chunk 1 carries the most useful 500, so the
+//    first paint and first scroll are immediately relevant. The 1-based `rank` also
+//    pre-bakes the client's rank-asc sort, so no re-sort is needed on load. ──
+const hasImg = p => ((p.images && p.images.length) || p.image) ? 1 : 0;
 deduped.sort((a, b) => {
+  const av = a.ratingVotes || 0, bv = b.ratingVotes || 0; if (av !== bv) return bv - av;
+  const ar = a.rating || 0, br = b.rating || 0;        if (ar !== br) return br - ar;
+  const ai = hasImg(a), bi = hasImg(b);                if (ai !== bi) return bi - ai;
   const ab = String(a.brand || '').toLowerCase(), bb = String(b.brand || '').toLowerCase();
   if (ab !== bb) return ab < bb ? -1 : 1;
   const an = String(a.name || '').toLowerCase(), bn = String(b.name || '').toLowerCase();
   return an < bn ? -1 : (an > bn ? 1 : 0);
 });
+for (let i = 0; i < deduped.length; i++) deduped[i].rank = i + 1;
 
 // ── Write perfumes.json (minified) ──
 await writeFile(PERFUMES, JSON.stringify(deduped));
@@ -230,7 +239,7 @@ const meta = {
   generatedAt: new Date().toISOString(), count: deduped.length,
   brands: brands.size, families: families.size, deletedCount: 0,
   withNotes, withImages, withAccords, withRating,
-  source: 'fragrantica-merge', appVersion: '8.1.0', watermark,
+  source: 'fragrantica-merge', appVersion: '8.2.0', watermark,
 };
 await writeFile(resolve(DATA, 'meta.json'), JSON.stringify(meta));
 

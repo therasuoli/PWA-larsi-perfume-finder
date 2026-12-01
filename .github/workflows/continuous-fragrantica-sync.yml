@@ -23,8 +23,10 @@
 #
 # PIPELINE:
 #   1. Extract data from Fragrantica → data/fragrantica-extracted.json
-#   2. Commit JSON to repo (always)
-#   3. Upload to Supabase (only if SUPABASE_SERVICE_ROLE_KEY is configured)
+#   2. Merge into the local catalogue DB → data/perfumes-NN.json + manifest + meta (v8.2:
+#      extraction writes DIRECTLY to the local DB — no Supabase round-trip needed)
+#   3. Commit ALL data/*.json to repo (always) — the live PWA reflects every extraction run
+#   4. Upload to Supabase (optional, only if SUPABASE_SERVICE_ROLE_KEY is configured)
 #
 # IMAGE EXTRACTION (strict, per spec):
 #   Pattern 1 (PRIMARY): construct URL from product ID
@@ -271,11 +273,20 @@ jobs:
             echo '```' >> $GITHUB_STEP_SUMMARY
           fi
 
+      - name: Merge Fragrantica into the local catalogue DB
+        # v8.2: extraction now writes DIRECTLY to the local database — no Supabase round-trip
+        # required. Normalises data/fragrantica-extracted.json to the PWA schema, enriches
+        # existing owner stubs by brand+name, adds new perfumes, drops soft-deleted/nameless
+        # records, assigns a popularity `rank`, and rebuilds perfumes.json + chunked files +
+        # manifest.json + meta.json in place. The commit below then ships the rebuilt catalogue
+        # so the live PWA reflects every extraction run.
+        run: node scripts/merge-fragrantica-into-catalog.mjs
+
       - name: Commit JSON to repo
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: 'chore(data): ${{ steps.tier.outputs.tier }} Fragrantica sync — ${{ github.run_id }}'
-          file_pattern: 'data/fragrantica-extracted.json data/fragrantica-progress.json'
+          file_pattern: 'data/*.json'
           commit_user_name: 'fragrantica-bot'
           commit_user_email: 'fragrantica-bot@users.noreply.github.com'
 

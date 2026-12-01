@@ -7,10 +7,10 @@
   LPF.config = {
     name: 'Larsi Perfume Finder',
     nameFa: 'لارسی پرفیوم فایندر',
-    version: '8.1.0',
-    versionFa: '۸٫۱٫۰',
-    releaseFa: 'آذر ۱۴۰۵ · ادغام کاتالوگ Fragrantica: تصویر واقعی، هرم نت، امتیاز و توضیحات برای هزاران عطر',
-    releaseISO: '2026-11-30',
+    version: '8.2.0',
+    versionFa: '۸٫۲٫۰',
+    releaseFa: 'آذر ۱۴۰۵ · نسخه ۸٫۲: استخراج مستقیم Fragrantica به دیتابیس محلی، مرتب‌سازی بر اساس محبوبیت، حذف کش و معرفی از تنظیمات',
+    releaseISO: '2026-12-01',
     author: 'هادی رسولی',
     /* Store link intentionally disabled. No code path may build a store link while enabled === false. */
     store: { enabled: false, url: '' },
@@ -23,7 +23,7 @@
     /* DATA_VERSION: When this changes, the app automatically clears IndexedDB cache
      * and Service Worker cache on next load. Bump this whenever the database is
      * rebuilt or significantly changed. */
-    dataVersion: 'fragrantica-merge-2026-11',
+    dataVersion: 'fragrantica-local-sync-2026-12',
     fonts: {
       default: 'vazir',
       keys: { vazir: 'وزیرمتن', naskh: 'نوتو نسخ', system: 'فونت سیستم' }
