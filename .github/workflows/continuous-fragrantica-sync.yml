@@ -121,11 +121,13 @@ on:
 permissions:
   contents: write   # needed for git-auto-commit-action
 
-# Single concurrency group: only one run at a time. New runs cancel the old one.
-# This prevents stuck pending runs from blocking future scheduled runs.
+# Single concurrency group: only one run at a time. v8.4: cancel-in-progress is FALSE so a
+# long daily (~2h) or weekly (~6h) refresh is NOT killed by the next hourly cron — runs queue
+# instead. This was a leading cause of data loss: the hourly run cancelled the daily/weekly
+# mid-extraction, and since commit was the last step, the whole run's work was discarded.
 concurrency:
   group: fragrantica-sync
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   extract:
@@ -154,28 +156,35 @@ jobs:
       - name: Detect schedule tier (hourly / daily / weekly)
         id: tier
         run: |
-          # GitHub doesn't expose which cron fired; we infer from current UTC time.
-          HOUR=$(date -u +"%H")
-          MIN=$(date -u +"%M")
-          DOW=$(date -u +"%u")  # 1=Mon ... 7=Sun
-          echo "Now (UTC): hour=$HOUR min=$MIN dow=$DOW"
+          # v8.4: read the tier from github.event.schedule (the exact cron that fired) instead of
+          # guessing from the current UTC hour. The old HOUR-based check mis-labelled the Sunday
+          # 02:30 weekly cron as hourly (minute 30, not 00) and the 03:30 daily as hourly too.
+          SCHEDULE="${{ github.event.schedule }}"
+          EVENT="${{ github.event_name }}"
+          if [ "$EVENT" = "workflow_dispatch" ] || [ "$EVENT" = "push" ]; then
+            TIER="manual"
+          elif [ "$SCHEDULE" = "30 2 * * 0" ]; then
+            TIER="weekly"
+          elif [ "$SCHEDULE" = "30 3 * * *" ]; then
+            TIER="daily"
+          elif [ "$SCHEDULE" = "0 * * *" ]; then
+            TIER="hourly"
+          else
+            TIER="hourly"
+          fi
+          # Per-tier extractor timeout (minutes) — bounds each run so a stuck Cloudflare block
+          # can't burn the full 8h job timeout. The job-level timeout stays at 480 as a backstop.
+          case "$TIER" in
+            weekly) TIMEOUT=420 ;;   # 7h
+            daily)  TIMEOUT=180 ;;   # 3h
+            manual) TIMEOUT=480 ;;   # 8h (manual = unknown scope)
+            *)      TIMEOUT=60  ;;   # hourly 1h (whats-new finishes in ~10min)
+          esac
+          echo "tier=$TIER" >> $GITHUB_OUTPUT
+          echo "timeout=$TIMEOUT" >> $GITHUB_OUTPUT
+          echo "Detected: $TIER (event=$EVENT schedule='$SCHEDULE') — extractor timeout ${TIMEOUT}m"
           echo "Runner IP info:"
           curl -s --max-time 5 https://api.ipify.org || echo "(IP lookup failed)"
-          echo ""
-
-          # Sunday 02:00 UTC → weekly (designers-index)
-          if [ "$DOW" = "7" ] && [ "$HOUR" = "2" ]; then
-            echo "tier=weekly" >> $GITHUB_OUTPUT
-            echo "Detected: WEEKLY run (Sunday 02:00 UTC)"
-          # Daily 03:00 UTC → brands
-          elif [ "$HOUR" = "3" ]; then
-            echo "tier=daily" >> $GITHUB_OUTPUT
-            echo "Detected: DAILY run (03:00 UTC)"
-          # All other hours → hourly whats-new
-          else
-            echo "tier=hourly" >> $GITHUB_OUTPUT
-            echo "Detected: HOURLY run ($HOUR:00 UTC)"
-          fi
 
       - name: Build extractor command
         id: cmd
@@ -231,6 +240,8 @@ jobs:
           echo "Will run: $CMD"
 
       - name: Run extractor
+        # v8.4: per-tier timeout bounds a stuck Cloudflare block so it can't burn the whole job.
+        timeout-minutes: ${{ steps.tier.outputs.timeout }}
         run: ${{ steps.cmd.outputs.command }}
 
       - name: Show extraction summary
@@ -277,6 +288,9 @@ jobs:
           fi
 
       - name: Merge Fragrantica into the local catalogue DB
+        # v8.4: if: always() so a partial extraction (extractor timed out or hit the circuit
+        # breaker) is still merged + committed below — the records fetched so far are not lost.
+        if: always()
         # v8.2: extraction now writes DIRECTLY to the local database — no Supabase round-trip
         # required. Normalises data/fragrantica-extracted.json to the PWA schema, enriches
         # existing owner stubs by brand+name, adds new perfumes, drops soft-deleted/nameless
@@ -285,13 +299,35 @@ jobs:
         # so the live PWA reflects every extraction run.
         run: node scripts/merge-fragrantica-into-catalog.mjs
 
-      - name: Commit JSON to repo
-        uses: stefanzweifel/git-auto-commit-action@v5
-        with:
-          commit_message: 'chore(data): ${{ steps.tier.outputs.tier }} Fragrantica sync — ${{ github.run_id }}'
-          file_pattern: 'data/*.json'
-          commit_user_name: 'fragrantica-bot'
-          commit_user_email: 'fragrantica-bot@users.noreply.github.com'
+      - name: Commit + rebase + push data JSON
+        # v8.4 FIX (the non-fast-forward push failure): the old git-auto-commit-action fetched
+        # origin but did NOT rebase, so when main moved between checkout and push (a concurrent
+        # push, a manual deploy, or another queued sync run) the data commit was behind and the
+        # push was rejected. We now commit on the runner, `git pull --rebase` onto the latest
+        # origin/main, then push — a clean fast-forward. if: always() so partial data still ships.
+        # ORDER MATTERS: commit FIRST (clean working tree), THEN rebase — `git pull --rebase`
+        # refuses if the index has staged uncommitted changes.
+        if: always()
+        run: |
+          git config user.name 'fragrantica-bot'
+          git config user.email 'fragrantica-bot@users.noreply.github.com'
+          # Stage only the data JSON the extraction/merge produced.
+          git add data/*.json
+          if git diff --cached --quiet; then
+            echo "No data changes — nothing to commit."
+            exit 0
+          fi
+          # actions/checkout leaves us detached; create/reset a local main at this HEAD.
+          git checkout -B main
+          # Commit on the runner's checkout SHA first (working tree is then clean for the rebase).
+          git commit -m "chore(data): ${{ steps.tier.outputs.tier }} Fragrantica sync — ${{ github.run_id }}" \
+            --author="therasuoli <351071888+therasuoli@users.noreply.github.com>"
+          # Rebase onto the latest origin/main BEFORE pushing. This is the core fix: it brings
+          # in any concurrent commits (manual deploys, other queued runs) so our push fast-forwards.
+          # Data JSON rarely conflicts with non-data commits, so rebase conflicts are unlikely;
+          # if one happens the run fails cleanly and the next queued run retries.
+          git pull --rebase origin main
+          git push origin main
 
       - name: Upload to Supabase (optional)
         if: ${{ github.event.inputs.skip_supabase != 'yes' }}
