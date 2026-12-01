@@ -255745,5 +255745,2551 @@
     ],
     "timeOfDay": "day",
     "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/NOTD/Divine-Lychee-149147.html",
+    "extractedAt": "2026-12-01T11:59:18.797Z",
+    "name": "Divine Lychee",
+    "brand": "NOTD",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Shadi Samra",
+    "topNotes": [
+      "Lychee",
+      "Caramel",
+      "Passion Fruit",
+      "Raspberry",
+      "Saffron"
+    ],
+    "middleNotes": [
+      "Patchouli",
+      "Tonka Bean",
+      "Honey"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Oud",
+      "Leather",
+      "Musk",
+      "Labdanum",
+      "Benzoin"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149147.jpg",
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 86
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 79
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 71
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 71
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 48
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 48
+      },
+      {
+        "nameEn": "tropical",
+        "nameFa": "استوایی",
+        "percent": 45
+      }
+    ],
+    "fragranticaId": 149147,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Divine Lychee",
+    "brandFa": "NOTD",
+    "nameFa": "Divine Lychee",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Shadi Samra",
+    "topNotesFa": [
+      "لیچی",
+      "کارامل",
+      "میله/passion fruit",
+      "تمشک",
+      "زعفران"
+    ],
+    "middleNotesFa": [
+      "پچولی",
+      "لوبیا تونکا",
+      "عسل"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "عود",
+      "چرم",
+      "موش",
+      "لابدانوم",
+      "بنزوئین"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/NOTD/Tangerine-Twist-149146.html",
+    "extractedAt": "2026-12-01T11:59:23.434Z",
+    "name": "Tangerine Twist",
+    "brand": "NOTD",
+    "family": "Oriental Floral",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Shadi Samra",
+    "topNotes": [
+      "Tangerine",
+      "Orange",
+      "Lemon",
+      "Bergamot",
+      "Saffron"
+    ],
+    "middleNotes": [
+      "Osmanthus",
+      "Violet",
+      "Orange Blossom",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Patchouli",
+      "Sandalwood",
+      "Cedarwood"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149146.jpg",
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 79
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 47
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 39
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 34
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 33
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 33
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 24
+      }
+    ],
+    "fragranticaId": 149146,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Tangerine Twist",
+    "brandFa": "NOTD",
+    "nameFa": "Tangerine Twist",
+    "familyFa": "Oriental Floral",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Shadi Samra",
+    "topNotesFa": [
+      "تانجرین",
+      "پرتقال",
+      "لیمو",
+      "برگاموت",
+      "زعفران"
+    ],
+    "middleNotesFa": [
+      "اسمانتوس",
+      "بنفشه",
+      "گل پرتقال",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "وتیور",
+      "پچولی",
+      "چوب صندل",
+      "چوب سرو"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/NOTD/White-Cherry-149145.html",
+    "extractedAt": "2026-12-01T11:59:28.379Z",
+    "name": "White Cherry",
+    "brand": "NOTD",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Shadi Samra",
+    "topNotes": [
+      "Pimento",
+      "Cherry",
+      "Almond",
+      "Pink Pepper",
+      "Petitgrain",
+      "Orange"
+    ],
+    "middleNotes": [
+      "Tuberose",
+      "Jasmine",
+      "Ylang-Ylang",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Vanilla",
+      "Amber",
+      "Benzoin"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149145.jpg",
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 95
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 95
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 86
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 74
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 74
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 67
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 57
+      }
+    ],
+    "fragranticaId": 149145,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "White Cherry",
+    "brandFa": "NOTD",
+    "nameFa": "White Cherry",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Shadi Samra",
+    "topNotesFa": [
+      "فلفل هلندی",
+      "گیلاس",
+      "بادام",
+      "فلفل صورتی",
+      "پتیت‌گرین",
+      "پرتقال"
+    ],
+    "middleNotesFa": [
+      "گل شیپور",
+      "یاسمن",
+      "ایلنگ‌ایلنگ",
+      "گل رز"
+    ],
+    "baseNotesFa": [
+      "چوب صندل",
+      "وانیل",
+      "کهربا",
+      "بنزوئین"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/NOTD/Ice-Neroli-149144.html",
+    "extractedAt": "2026-12-01T11:59:32.924Z",
+    "name": "Ice Neroli",
+    "brand": "NOTD",
+    "family": "Oriental Floral",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Shadi Samra",
+    "topNotes": [
+      "Orange Blossom",
+      "Lemon",
+      "Bergamot",
+      "Neroli"
+    ],
+    "middleNotes": [
+      "Jasmine",
+      "Lily",
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Cedarwood",
+      "Patchouli",
+      "Vanilla",
+      "Vetiver",
+      "Labdanum",
+      "Musk"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149144.jpg",
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 86
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 78
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 56
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 40
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 31
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 29
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 29
+      }
+    ],
+    "fragranticaId": 149144,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Ice Neroli",
+    "brandFa": "NOTD",
+    "nameFa": "Ice Neroli",
+    "familyFa": "Oriental Floral",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Shadi Samra",
+    "topNotesFa": [
+      "گل پرتقال",
+      "لیمو",
+      "برگاموت",
+      "نرولی"
+    ],
+    "middleNotesFa": [
+      "یاسمن",
+      "لاله",
+      "اسطوخودوس"
+    ],
+    "baseNotesFa": [
+      "چوب سرو",
+      "پچولی",
+      "وانیل",
+      "وتیور",
+      "لابدانوم",
+      "موش"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/NOTD/Tea-Hour-149143.html",
+    "extractedAt": "2026-12-01T11:59:37.228Z",
+    "name": "Tea Hour",
+    "brand": "NOTD",
+    "family": "Aromatic Green",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Shadi Samra",
+    "topNotes": [
+      "Cardamom",
+      "Pink Pepper",
+      "Bergamot",
+      "Mint",
+      "Lemon",
+      "Basil"
+    ],
+    "middleNotes": [
+      "Jasmine",
+      "Carnation",
+      "Green Tea"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Amber",
+      "Sandalwood",
+      "Oud",
+      "Musk"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149143.jpg",
+    "accords": [
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 100
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 79
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 79
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 72
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 69
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 48
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 45
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 43
+      }
+    ],
+    "fragranticaId": 149143,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Tea Hour",
+    "brandFa": "NOTD",
+    "nameFa": "Tea Hour",
+    "familyFa": "Aromatic Green",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Shadi Samra",
+    "topNotesFa": [
+      "هل",
+      "فلفل صورتی",
+      "برگاموت",
+      "نعناع",
+      "لیمو",
+      "ریحان"
+    ],
+    "middleNotesFa": [
+      "یاسمن",
+      "میخک",
+      "چای سبز"
+    ],
+    "baseNotesFa": [
+      "خزه بلوط",
+      "کهربا",
+      "چوب صندل",
+      "عود",
+      "موش"
+    ],
+    "seasons": [
+      "spring",
+      "winter",
+      "summer",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "تابستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/NOTD/Aromatic-Patchouli-149142.html",
+    "extractedAt": "2026-12-01T11:59:42.322Z",
+    "name": "Aromatic Patchouli",
+    "brand": "NOTD",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Shadi Samra",
+    "topNotes": [
+      "Bergamot",
+      "Lemon",
+      "Pink Pepper"
+    ],
+    "middleNotes": [
+      "Cedarwood",
+      "Black Currant",
+      "Patchouli",
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Cypriol Oil or Nagarmotha",
+      "Labdanum",
+      "Tonka Bean",
+      "Cedarwood",
+      "Sandalwood",
+      "Ambergris",
+      "Rock rose"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149142.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 52
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 50
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 43
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 35
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 23
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 23
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 23
+      }
+    ],
+    "fragranticaId": 149142,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Aromatic Patchouli",
+    "brandFa": "NOTD",
+    "nameFa": "Aromatic Patchouli",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Shadi Samra",
+    "topNotesFa": [
+      "برگاموت",
+      "لیمو",
+      "فلفل صورتی"
+    ],
+    "middleNotesFa": [
+      "چوب سرو",
+      "توت سیاه",
+      "پچولی",
+      "اسطوخودوس"
+    ],
+    "baseNotesFa": [
+      "وتیور",
+      "Cypriol Oil or Nagarmotha",
+      "لابدانوم",
+      "لوبیا تونکا",
+      "چوب سرو",
+      "چوب صندل",
+      "کهربا خاکستری",
+      "Rock rose"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/NOTD/Red-Ylang-149141.html",
+    "extractedAt": "2026-12-01T11:59:46.729Z",
+    "name": "Red Ylang",
+    "brand": "NOTD",
+    "family": "Oriental Floral",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Shadi Samra",
+    "topNotes": [
+      "Peach",
+      "Green Apple",
+      "Orange"
+    ],
+    "middleNotes": [
+      "Ylang-Ylang",
+      "Jasmine",
+      "Tuberose"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Patchouli",
+      "Vanilla",
+      "Benzoin"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149141.jpg",
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 83
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 78
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 78
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 56
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 56
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 56
+      },
+      {
+        "nameEn": "tuberose",
+        "nameFa": "گل شیپوری",
+        "percent": 56
+      }
+    ],
+    "fragranticaId": 149141,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Red Ylang",
+    "brandFa": "NOTD",
+    "nameFa": "Red Ylang",
+    "familyFa": "Oriental Floral",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Shadi Samra",
+    "topNotesFa": [
+      "هلو",
+      "سیب سبز",
+      "پرتقال"
+    ],
+    "middleNotesFa": [
+      "ایلنگ‌ایلنگ",
+      "یاسمن",
+      "گل شیپور"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "پچولی",
+      "وانیل",
+      "بنزوئین"
+    ],
+    "seasons": [
+      "winter",
+      "spring",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "زمستان",
+      "بهار",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Sir-Francis/Sigma-Elixir-149140.html",
+    "extractedAt": "2026-12-01T11:59:51.357Z",
+    "name": "Sigma Elixir",
+    "brand": "Sir Francis",
+    "family": "Woody Aromatic",
+    "gender": "men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Basil",
+      "Timur",
+      "Haitian Vetiver",
+      "Freesia"
+    ],
+    "middleNotes": [
+      "Akigalawood",
+      "Patchouli",
+      "Georgywood",
+      "Petalia"
+    ],
+    "baseNotes": [
+      "Indonesian Patchouli Leaf",
+      "Ambrofix™"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149140.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 90
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 86
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 67
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 48
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 48
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 43
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 43
+      }
+    ],
+    "fragranticaId": 149140,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Elixir",
+    "baseName": "Sigma",
+    "brandFa": "Sir Francis",
+    "nameFa": "Sigma Elixir",
+    "concentrationFa": "اکسیر",
+    "familyFa": "چوبی معطر",
+    "genderFa": "مردانه",
+    "topNotesFa": [
+      "ریحان",
+      "Timur",
+      "Haitian Vetiver",
+      "فریزیا"
+    ],
+    "middleNotesFa": [
+      "Akigalawood",
+      "پچولی",
+      "Georgywood",
+      "Petalia"
+    ],
+    "baseNotesFa": [
+      "Indonesian Patchouli Leaf",
+      "Ambrofix™"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Sir-Francis/Sigma-149139.html",
+    "extractedAt": "2026-12-01T11:59:55.615Z",
+    "name": "Sigma",
+    "brand": "Sir Francis",
+    "family": "Woody Aromatic",
+    "gender": "men",
+    "year": 2026,
+    "perfumer": "Gaël Montero",
+    "topNotes": [
+      "Basil",
+      "Haitian Vetiver",
+      "Freesia",
+      "Timur"
+    ],
+    "middleNotes": [
+      "Akigalawood",
+      "Patchouli",
+      "Georgywood",
+      "Petalia"
+    ],
+    "baseNotes": [
+      "Indonesian Patchouli Leaf",
+      "Ambrofix™"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149139.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 90
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 86
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 67
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 48
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 48
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 43
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 43
+      }
+    ],
+    "fragranticaId": 149139,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Sigma",
+    "brandFa": "Sir Francis",
+    "nameFa": "Sigma",
+    "familyFa": "چوبی معطر",
+    "genderFa": "مردانه",
+    "perfumerFa": "Gaël Montero",
+    "topNotesFa": [
+      "ریحان",
+      "Haitian Vetiver",
+      "فریزیا",
+      "Timur"
+    ],
+    "middleNotesFa": [
+      "Akigalawood",
+      "پچولی",
+      "Georgywood",
+      "Petalia"
+    ],
+    "baseNotesFa": [
+      "Indonesian Patchouli Leaf",
+      "Ambrofix™"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Sir-Francis/Lyon-149138.html",
+    "extractedAt": "2026-12-01T12:00:00.555Z",
+    "name": "Lyon",
+    "brand": "Sir Francis",
+    "family": "Leather",
+    "gender": "men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Herbal Notes",
+      "Nutmeg",
+      "Pimento"
+    ],
+    "middleNotes": [
+      "Orange Blossom",
+      "Iris",
+      "Vetiver"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Benzoin",
+      "Vanilla"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149138.jpg",
+    "accords": [
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 100
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 96
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 86
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 71
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 71
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 71
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 71
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 71
+      }
+    ],
+    "fragranticaId": 149138,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Lyon",
+    "brandFa": "Sir Francis",
+    "nameFa": "Lyon",
+    "familyFa": "چرمی",
+    "genderFa": "مردانه",
+    "topNotesFa": [
+      "Herbal Notes",
+      "جوز هندی",
+      "فلفل هلندی"
+    ],
+    "middleNotesFa": [
+      "گل پرتقال",
+      "زنبق",
+      "وتیور"
+    ],
+    "baseNotesFa": [
+      "چرم",
+      "بنزوئین",
+      "وانیل"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Sir-Francis/Marilyn-149137.html",
+    "extractedAt": "2026-12-01T12:00:05.016Z",
+    "name": "Marilyn",
+    "brand": "Sir Francis",
+    "family": "Oriental Floral",
+    "gender": "women",
+    "year": 2026,
+    "perfumer": "Christian Provenzano",
+    "topNotes": [
+      "Bergamot",
+      "Lemon",
+      "Orange"
+    ],
+    "middleNotes": [
+      "Myrrh",
+      "Lavender",
+      "Violet",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Vanilla",
+      "Tonka Bean",
+      "Patchouli",
+      "Leather"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149137.jpg",
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 57
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 52
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 49
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 46
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 44
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 36
+      },
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 33
+      }
+    ],
+    "fragranticaId": 149137,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Marilyn",
+    "brandFa": "Sir Francis",
+    "nameFa": "Marilyn",
+    "familyFa": "Oriental Floral",
+    "genderFa": "زنانه",
+    "perfumerFa": "Christian Provenzano",
+    "topNotesFa": [
+      "برگاموت",
+      "لیمو",
+      "پرتقال"
+    ],
+    "middleNotesFa": [
+      "مور",
+      "اسطوخودوس",
+      "بنفشه",
+      "گل رز"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "وانیل",
+      "لوبیا تونکا",
+      "پچولی",
+      "چرم"
+    ],
+    "seasons": [
+      "winter",
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "زمستان",
+      "بهار",
+      "تابستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Elixir-Attar/Kynam-Fougere-149136.html",
+    "extractedAt": "2026-12-01T12:00:09.067Z",
+    "name": "Kynam Fougère",
+    "brand": "Elixir Attar",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Ahmed Mostafa",
+    "topNotes": [
+      "Blue Cypress",
+      "Lemon",
+      "Bergamot",
+      "Lavender",
+      "Anise",
+      "Basil"
+    ],
+    "middleNotes": [
+      "Blue Lotus",
+      "Mimosa",
+      "Orange Blossom",
+      "Jasmine",
+      "Ylang-Ylang",
+      "Frangipani",
+      "Pandanus",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Mysore Sandalwood",
+      "Vetiver",
+      "Patchouli",
+      "Ambergris",
+      "Civet",
+      "Tonka Bean",
+      "Coumarin",
+      "Sandalwood",
+      "Agarwood (Oud)",
+      "Oakmoss"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149136.jpg",
+    "accords": [
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 80
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 69
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 57
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 56
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 54
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 52
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 35
+      }
+    ],
+    "fragranticaId": 149136,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Kynam Fougère",
+    "brandFa": "Elixir Attar",
+    "nameFa": "Kynam Fougère",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Ahmed Mostafa",
+    "topNotesFa": [
+      "Blue Cypress",
+      "لیمو",
+      "برگاموت",
+      "اسطوخودوس",
+      "انیسون",
+      "ریحان"
+    ],
+    "middleNotesFa": [
+      "نیلوفر آبی",
+      "میموزا",
+      "گل پرتقال",
+      "یاسمن",
+      "ایلنگ‌ایلنگ",
+      "Frangipani",
+      "Pandanus",
+      "گل جعفری"
+    ],
+    "baseNotesFa": [
+      "چوب صندل مایسور",
+      "وتیور",
+      "پچولی",
+      "کهربا خاکستری",
+      "گربه سروتی",
+      "لوبیا تونکا",
+      "Coumarin",
+      "چوب صندل",
+      "Agarwood (Oud)",
+      "خزه بلوط"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Elixir-Attar/Queen-s-Gambit-149135.html",
+    "extractedAt": "2026-12-01T12:00:13.669Z",
+    "name": "Queen’s Gambit",
+    "brand": "Elixir Attar",
+    "family": "Oriental Floral",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Gunel Yusifzada",
+    "topNotes": [
+      "Citruses"
+    ],
+    "middleNotes": [
+      "Mysore Sandalwood",
+      "Australian Sandalwood",
+      "Jasmine",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Mysore Sandalwood",
+      "Australian Sandalwood",
+      "Amber",
+      "Musk"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149135.jpg",
+    "accords": [
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 91
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 87
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 87
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 87
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 87
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 87
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 52
+      }
+    ],
+    "fragranticaId": 149135,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Queen’s Gambit",
+    "brandFa": "Elixir Attar",
+    "nameFa": "Queen’s Gambit",
+    "familyFa": "Oriental Floral",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Gunel Yusifzada",
+    "topNotesFa": [
+      "مرکبات"
+    ],
+    "middleNotesFa": [
+      "چوب صندل مایسور",
+      "Australian Sandalwood",
+      "یاسمن",
+      "گل رز"
+    ],
+    "baseNotesFa": [
+      "چوب صندل مایسور",
+      "Australian Sandalwood",
+      "کهربا",
+      "موش"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "زمستان",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Arabian-Oud/Elle-109230.html",
+    "extractedAt": "2026-12-01T12:00:18.487Z",
+    "name": "Elle",
+    "brand": "Arabian Oud",
+    "family": "Oriental Floral",
+    "gender": "women",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Saffron",
+      "Rhubarb"
+    ],
+    "middleNotes": [
+      "Rose",
+      "Jasmine",
+      "Sage"
+    ],
+    "baseNotes": [
+      "Ambergris",
+      "Cedar",
+      "Patchouli"
+    ],
+    "description": "Elle by Arabian Oud is a fragrance for women released in 2025. The composition opens with a blend of saffron and rhubarb, creating a contrast between opulent spice and refreshing tartness. The heart features jasmine, rose, and sage, combining floral elegance with herbal nuances. The base is characterized by ambergris, cedar, and patchouli, offering depth and longevity to the scent.</p> <p>\"ELLE by Arabian Oud is the result of a unique partnership between ELLE the global symbol of modern femininity, and Arabian Oud, renowned for its mastery of oriental fragrance. This exclusive creation is a tribute to women — bold yet graceful — capturing their spirit in an olfactory masterpiece that is as empowering as it is enchanting.</p> <p>In a world where elegance takes many forms, a rare and remarkable encounter unfolds — where the brilliance of fashion meets the artistry of fine perfumery. This collaboration redefines the boundaries of sophistication, seamlessly blending two creative worlds into one timeless expression of luxury.\"",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.109230.jpg",
+    "rating": 4.33,
+    "ratingVotes": 12,
+    "accords": [
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 100
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 97
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 70
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 65
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 50
+      },
+      {
+        "nameEn": "metallic",
+        "nameFa": "فلزی",
+        "percent": 50
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 50
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 40
+      }
+    ],
+    "fragranticaId": 109230,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Elle",
+    "brandFa": "Arabian Oud",
+    "nameFa": "Elle",
+    "familyFa": "Oriental Floral",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "زعفران",
+      "Rhubarb"
+    ],
+    "middleNotesFa": [
+      "گل رز",
+      "یاسمن",
+      "مریم‌گلی"
+    ],
+    "baseNotesFa": [
+      "کهربا خاکستری",
+      "سرو",
+      "پچولی"
+    ],
+    "descriptionFa": "Elle از برند Arabian Oud یک عطر زنانه است که در سال 2025 عرضه شده است. این ترکیب با ترکیبی از زعفران و ریواس آغاز می‌شود و تضادی بین ادویه باشکوه و ترشی طراوت‌بخش ایجاد می‌کند. نت میانی شامل یاس، گل رز و مریم‌گلی است که ظرافت گل‌ها را با ظرایف گیاهی ترکیب می‌کند. رایحه پایه با عنبر، سرو و نعناع هندی مشخص می‌شود که به عطر عمق و ماندگاری می‌بخشد.</p> <p>«ELLE از Arabian Oud نتیجه یک همکاری منحصر‌به‌فرد است",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Nasomatto/Narcotic-Venus-4292.html",
+    "extractedAt": "2026-12-01T12:00:25.575Z",
+    "name": "Narcotic Venus",
+    "brand": "Nasomatto",
+    "family": "Floral",
+    "gender": "women. <b>Narcotic Venus</b> was launched in 2008. The nose behind this fragrance is Alessandro Gualtieri. The fragrance features Tuberose, Jasmine, Lily and Spices",
+    "year": 2008,
+    "perfumer": "Alessandro Gualtieri",
+    "description": "The fragrance is the result of a quest for the overwhelming addictive intensity of female sexual power.</p> <p>Available in Extrait de Parfum, 30 ml.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.4292.jpg",
+    "rating": 4.1,
+    "ratingVotes": 4747,
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "tuberose",
+        "nameFa": "گل شیپوری",
+        "percent": 47
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 22
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 12
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 11
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 10
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 6
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 3
+      }
+    ],
+    "fragranticaId": 4292,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Narcotic Venus",
+    "brandFa": "Nasomatto",
+    "nameFa": "Narcotic Venus",
+    "familyFa": "گلی",
+    "genderFa": "women. <b>Narcotic Venus</b> was launched in 2008. The nose behind this fragrance is Alessandro Gualtieri. The fragrance features Tuberose, Jasmine, Lily and Spices",
+    "perfumerFa": "Alessandro Gualtieri",
+    "descriptionFa": "این عطر نتیجه جستجو برای دستیابی به شدت اعتیادآور و مسحورکننده قدرت جنسی زنان است.</p> <p>در قالب عصاره عطر، 30 میلی‌لیتر موجود است.",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Zimaya/Zukhruf-Peach-Please-117357.html",
+    "extractedAt": "2026-12-01T12:00:30.430Z",
+    "name": "Zukhruf Peach Please",
+    "brand": "Zimaya",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Peach",
+      "Vanilla",
+      "Guava"
+    ],
+    "middleNotes": [
+      "Caramel",
+      "Vanilla Orchid",
+      "Cinnamon"
+    ],
+    "baseNotes": [
+      "Cardamom",
+      "Amber",
+      "Musk"
+    ],
+    "description": "Zukhruf Peach Please by Zimaya is a unisex fragrance released in 2025. It opens with a blend of ripe peach, creamy vanilla, and tropical guava. The heart combines cinnamon, caramel, and vanilla orchid for a warm gourmand-floral impression, settling into a soft base of musk and amber accented by cardamom. The overall character balances sweet, spicy, and musky tones.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.117357.jpg",
+    "rating": 3.48,
+    "ratingVotes": 60,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 93
+      },
+      {
+        "nameEn": "caramel",
+        "nameFa": "کاراملی",
+        "percent": 92
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 76
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 73
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 65
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 40
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 37
+      }
+    ],
+    "fragranticaId": 117357,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Zukhruf Peach Please",
+    "brandFa": "Zimaya",
+    "nameFa": "Zukhruf Peach Please",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "هلو",
+      "وانیل",
+      "گواوا"
+    ],
+    "middleNotesFa": [
+      "کارامل",
+      "Vanilla Orchid",
+      "دارچین"
+    ],
+    "baseNotesFa": [
+      "هل",
+      "کهربا",
+      "موش"
+    ],
+    "descriptionFa": "Zukhruf Peach Please از برند Zimaya یک عطر یونیسکس است که در سال 2025 عرضه شده است. این عطر با ترکیبی از رایحه هلو رسیده، وانیل خامه ای و گواوای استوایی آغاز می‌شود. نت میانی ترکیبی از دارچین، کارامل و ارکیده وانیلی است که حسی گرم و شیرین-گل‌دار ایجاد می‌کند و در نهایت به نت پایه‌ای ملایم از مشک و عنبر می‌رسد که با رایحه هل برجسته می‌شود. ویژگی کلی این عطر ترکیبی متعادل از رایحه‌های شیرین، تند و مشکی است.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Ibraheem-AlQurashi/Black-Diamond-Incense-100548.html",
+    "extractedAt": "2026-12-01T12:00:35.389Z",
+    "name": "Black Diamond Incense",
+    "brand": "Ibraheem AlQurashi",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2023,
+    "perfumer": null,
+    "topNotes": [
+      "Black Currant",
+      "Aquatic notes",
+      "Birch"
+    ],
+    "middleNotes": [
+      "Incense",
+      "Vanilla",
+      "Sandalwood"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Oud",
+      "Smoke",
+      "Amber"
+    ],
+    "description": "We are all unique, but differences define us, just like aromatic notes, we play our roles and when we unite - together we create a beautiful scent that represents us all. An unparalleled aromatic experience with Black Diamond perfume, Oud shows all its strength and attractiveness in a precious scent of leather and woods that evokes all the luxury and mystery of the East. A fragrance that challenges your senses, as it masterfully weaves between soft and strong leather and refreshing aquatic notes. These unique ingredients converge with mysterious scents of incense, in a wonderful combination that combines East and West. We invite you to an enriching experience of the most beautiful luxurious scents of oud to touch your luxurious taste.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.100548.jpg",
+    "rating": 4.26,
+    "ratingVotes": 390,
+    "accords": [
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 56
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 43
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 40
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 40
+      },
+      {
+        "nameEn": "marine",
+        "nameFa": "دریایی",
+        "percent": 35
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 31
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 29
+      }
+    ],
+    "fragranticaId": 100548,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Black Diamond Incense",
+    "brandFa": "Ibraheem AlQurashi",
+    "nameFa": "Black Diamond Incense",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "توت سیاه",
+      "Aquatic notes",
+      "توس"
+    ],
+    "middleNotesFa": [
+      "عود بخور",
+      "وانیل",
+      "چوب صندل"
+    ],
+    "baseNotesFa": [
+      "چرم",
+      "عود",
+      "دود",
+      "کهربا"
+    ],
+    "descriptionFa": "همه ما منحصر به فرد هستیم، اما تفاوت‌ها ما را تعریف می‌کنند، درست مانند نت‌های معطر، ما نقش‌های خود را ایفا می‌کنیم و وقتی متحد می‌شویم - با هم عطری زیبا می‌سازیم که نماینده همه ماست. یک تجربه رایحه‌ای بی‌نظیر با عطر Black Diamond؛ عود تمام قدرت و جذابیت خود را در رایحه‌ای نفیس از چرم و چوب نشان می‌دهد که تمام تجمل و رمز و راز شرق را تداعی می‌کند. عطری که حواس شما را به چالش می‌کشد، زیرا به طرز ماهرانه‌ای بین اینها در هم می‌آمیزد",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Byredo/Black-Saffron-16220.html",
+    "extractedAt": "2026-12-01T12:00:41.379Z",
+    "name": "Black Saffron",
+    "brand": "Byredo",
+    "family": "Oriental Spicy",
+    "gender": "women and men",
+    "year": 2012,
+    "perfumer": null,
+    "topNotes": [
+      "Saffron",
+      "Juniper Berries",
+      "Chinese Grapefruit"
+    ],
+    "middleNotes": [
+      "Leather",
+      "Black Violet"
+    ],
+    "baseNotes": [
+      "Raspberry",
+      "Cashmeran",
+      "Vetiver"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.16220.jpg",
+    "rating": 3.91,
+    "ratingVotes": 4752,
+    "accords": [
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 70
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 59
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 54
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 53
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 49
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 38
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 37
+      }
+    ],
+    "fragranticaId": 16220,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Black Saffron",
+    "brandFa": "بایردو",
+    "nameFa": "Black Saffron",
+    "familyFa": "شرقی ادویه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "زعفران",
+      "زغالک عرعر",
+      "Chinese Grapefruit"
+    ],
+    "middleNotesFa": [
+      "چرم",
+      "Black Violet"
+    ],
+    "baseNotesFa": [
+      "تمشک",
+      "کشماران",
+      "وتیور"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Ted-Lapidus/Lapidus-Pour-Homme-5943.html",
+    "extractedAt": "2026-12-01T12:00:46.067Z",
+    "name": "Lapidus Pour Homme",
+    "brand": "Ted Lapidus",
+    "family": "Oriental",
+    "gender": "men",
+    "year": 1987,
+    "perfumer": "Martin Gras",
+    "topNotes": [
+      "Pineapple",
+      "Lavender",
+      "Artemisia",
+      "Juniper Berries",
+      "Basil",
+      "Lemon",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Honey",
+      "Incense",
+      "Pine Tree",
+      "Rose",
+      "Brazilian Rosewood",
+      "Jasmine",
+      "Caraway",
+      "Orris Root",
+      "Lily-of-the-Valley",
+      "Petitgrain"
+    ],
+    "baseNotes": [
+      "Tobacco",
+      "Patchouli",
+      "Oakmoss",
+      "Musk",
+      "Amber",
+      "Sandalwood",
+      "Tonka Bean",
+      "Cedar"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.5943.jpg",
+    "rating": 3.92,
+    "ratingVotes": 3298,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 87
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 74
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 63
+      },
+      {
+        "nameEn": "honey",
+        "nameFa": "عسلی",
+        "percent": 58
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 45
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 44
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 40
+      }
+    ],
+    "fragranticaId": 5943,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Lapidus Pour Homme",
+    "brandFa": "Ted Lapidus",
+    "nameFa": "Lapidus Pour Homme",
+    "familyFa": "شرقی",
+    "genderFa": "مردانه",
+    "perfumerFa": "Martin Gras",
+    "topNotesFa": [
+      "آناناس",
+      "اسطوخودوس",
+      "افسنتین",
+      "زغالک عرعر",
+      "ریحان",
+      "لیمو",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "عسل",
+      "عود بخور",
+      "Pine Tree",
+      "گل رز",
+      "Brazilian Rosewood",
+      "یاسمن",
+      "زیره کوهی",
+      "ریشه زنبق",
+      "Lily-of-the-Valley",
+      "پتیت‌گرین"
+    ],
+    "baseNotesFa": [
+      "تنباکو",
+      "پچولی",
+      "خزه بلوط",
+      "موش",
+      "کهربا",
+      "چوب صندل",
+      "لوبیا تونکا",
+      "سرو"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Memo-Paris/Ilha-do-Mel-30274.html",
+    "extractedAt": "2026-12-01T12:00:50.671Z",
+    "name": "Ilha do Mel",
+    "brand": "Memo Paris",
+    "family": "Floral",
+    "gender": "women and men",
+    "year": 2015,
+    "perfumer": "Alienor Massenet",
+    "topNotes": [
+      "Hyacinth",
+      "Mandarin Orange",
+      "Juniper"
+    ],
+    "middleNotes": [
+      "Honey",
+      "Jasmine",
+      "Orange Blossom",
+      "Broom",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Vanilla"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.30274.jpg",
+    "rating": 3.96,
+    "ratingVotes": 1303,
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 73
+      },
+      {
+        "nameEn": "honey",
+        "nameFa": "عسلی",
+        "percent": 70
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 62
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 43
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 40
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 37
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 26
+      }
+    ],
+    "fragranticaId": 30274,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Ilha do Mel",
+    "brandFa": "Memo Paris",
+    "nameFa": "Ilha do Mel",
+    "familyFa": "گلی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Alienor Massenet",
+    "topNotesFa": [
+      "هیاسینت",
+      "نارنگی",
+      "عرعر"
+    ],
+    "middleNotesFa": [
+      "عسل",
+      "یاسمن",
+      "گل پرتقال",
+      "گل ریسک",
+      "زنبق"
+    ],
+    "baseNotesFa": [
+      "وانیل"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Tom-Ford/Tobacco-Vanille-Parfum-143839.html",
+    "extractedAt": "2026-12-01T12:00:54.200Z",
+    "name": "Tobacco Vanille Parfum",
+    "brand": "Tom Ford",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Shyamala Maisondieu and Rodrigo Flores-Roux",
+    "topNotes": [
+      "Tobacco Leaf",
+      "Bitter Orange"
+    ],
+    "middleNotes": [
+      "Vanilla",
+      "Ginger"
+    ],
+    "baseNotes": [
+      "Whiskey",
+      "Oak",
+      "Ambrofix™"
+    ],
+    "description": "Tobacco Vanille Parfum deepens the iconic fragrance’s private-club atmosphere with intensified tobacco, amber and whisky barrel accords, bringing a richer, bolder expression to the enduring Tobacco Vanille legacy.</p> <p>Amber, spices and bitter orange take on renewed vibrancy through the addition of oakwood extract and the mellow depth of a whisky barrel accord. These new facets enhance the composition’s woody warmth while preserving its distinctive tobacco and vanilla signature.</p> <p>“Tobacco Vanille Parfum amplifies the intensity and refinement of the original Eau de Parfum. Advances in perfumery and ingredient innovation have allowed us to enrich this TOM FORD icon with a bolder, more contemporary character. The introduction of oakwood extract and a whisky barrel accord, alongside an increased dose of Ambrofix™, heightens its woody, spicy and ambery facets. This fragrance is unmistakably—and addictively—TOM FORD.”<br /> — <strong>Rodrigo Flores-Roux and Shyamala Maisondieu, perfumers</strong></p> <p><strong>Fragrance profile:</strong> Spicy, sweet, aromatic, ambery.</p> <p><strong>Fragrance pyramid</strong></p> <p><strong>Top:</strong> Tobacco</p> <p><strong>Heart:</strong> Vanilla</p> <p><strong>Base:</strong> Oak</p> <p><strong>Key notes</strong></p> <p>Tobacco leaf absolute</p> <p>Whisky barrel accord</p> <p>Oakwood extract</p> <p>Vanilla absolute</p> <p>Italian bitter orange</p> <p>Ginger essence</p> <p><strong>The bottle</strong></p> <p>The Tobacco Vanille Parfum bottle draws on the rich brown and gold tones of whisky, amber and tobacco, reflecting the depth and warmth of the composition within.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.143839.jpg",
+    "rating": 4.18,
+    "ratingVotes": 92,
+    "accords": [
+      {
+        "nameEn": "whiskey",
+        "nameFa": "whiskey",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 85
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 74
+      },
+      {
+        "nameEn": "tobacco",
+        "nameFa": "تنباکویی",
+        "percent": 60
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 45
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 35
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 26
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 22
+      }
+    ],
+    "fragranticaId": 143839,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Parfum",
+    "baseName": "Tobacco Vanille",
+    "brandFa": "تام فورد",
+    "nameFa": "Tobacco Vanille Parfum",
+    "concentrationFa": "پرفیوم",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Shyamala Maisondieu and Rodrigo Flores-Roux",
+    "topNotesFa": [
+      "برگ تنباکو",
+      "پرتقال تلخ"
+    ],
+    "middleNotesFa": [
+      "وانیل",
+      "زنجبیل"
+    ],
+    "baseNotesFa": [
+      "ویسکی",
+      "Oak",
+      "Ambrofix™"
+    ],
+    "descriptionFa": "عطر Tobacco Vanille با رایحه‌های قوی‌تر تنباکو، عنبر و بشکه ویسکی، فضای کلوپ خصوصی این عطر نمادین را عمیق‌تر می‌کند و جلوه‌ای غنی‌تر و جسورانه‌تر به میراث ماندگار Tobacco Vanille می‌بخشد.</p> <p>عنبر، ادویه‌جات و پرتقال تلخ با افزودن عصاره چوب بلوط و عمق ملایم رایحه بشکه ویسکی، طراوت تازه‌ای پیدا می‌کنند. این جنبه‌های جدید، گرما و رایحه چوبی ترکیب را تقویت می‌کنند و در عین حال ویژگی متمایز آن را حفظ می‌کنند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Memo-Paris/Kedu-24644.html",
+    "extractedAt": "2026-12-01T12:00:59.531Z",
+    "name": "Kedu",
+    "brand": "Memo Paris",
+    "family": "Floral Green",
+    "gender": "women and men",
+    "year": 2014,
+    "perfumer": "Alienor Massenet",
+    "topNotes": [
+      "Mandarin Orange",
+      "Tea",
+      "Bergamot",
+      "Grapefruit",
+      "Orange",
+      "Ginger"
+    ],
+    "middleNotes": [
+      "Sesame",
+      "Aromatic Notes"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Cedarwood",
+      "Moss"
+    ],
+    "description": "Sesame and grapefruit come together and merge like the landscape that inspired them, the high plain of Kedu. Nestled on the island of Java, at the heart of Indonesia, this land is fertile, luxuriant and volcanic in one. The generosity of nature and the eruptive proximity of the Merapi volcano resound in echo, just like the promise of sesame and the burst of grapefruit answer one another. The same vitality, the same vigorous energy flows from one to the other, giving the composition all of its depth and breadth.</p> <p>The Garden of Java, a plain bordered by a centuries-old volcano. Oil of grapefruit. Glossy green palm trees, one-horned rhinoceroses, giant flowers in changing colours, prehistoric buffalo, and bent-backed pilgrims, Maté absolute. The temple of Borobudur, shrouded in mist, rises up like a lotus blossom. White musk. Its flaming domes, the vital force of sesame seeds, a release from the yoke of passion. Rose-peony iris accord. Kedu, enchantment, dizziness, passion.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.24644.jpg",
+    "rating": 3.87,
+    "ratingVotes": 1164,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 40
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 17
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 17
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 14
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 12
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 11
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 10
+      }
+    ],
+    "fragranticaId": 24644,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Kedu",
+    "brandFa": "Memo Paris",
+    "nameFa": "Kedu",
+    "familyFa": "گلی سبز",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Alienor Massenet",
+    "topNotesFa": [
+      "نارنگی",
+      "چای",
+      "برگاموت",
+      "گریپ‌فروت",
+      "پرتقال",
+      "زنجبیل"
+    ],
+    "middleNotesFa": [
+      "Sesame",
+      "Aromatic Notes"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "چوب سرو",
+      "خزه"
+    ],
+    "descriptionFa": "کنجد و گریپ‌فروت مانند منظره‌ای که الهام‌بخش آنها بوده است، یعنی دشت مرتفع کدو، با هم ترکیب می‌شوند و در هم می‌آمیزند. این سرزمین که در جزیره جاوا، در قلب اندونزی واقع شده است، سرزمینی حاصلخیز، سرسبز و آتشفشانی است. بخشندگی طبیعت و نزدیکی آتشفشان مِراپی که در حال فوران است، مانند پژواک یکدیگر را تکرار می‌کنند، درست همانطور که رایحه کنجد و انفجار طعم گریپ‌فروت به یکدیگر پاسخ می‌دهند. همان سرزندگی، همان انرژی پرشور از یکی به دیگری جاری می‌شود",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
   }
 ]
