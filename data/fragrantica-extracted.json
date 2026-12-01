@@ -253666,5 +253666,2084 @@
     ],
     "timeOfDay": "day",
     "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Mirads-Parfums/Sweet-Symphony-149134.html",
+    "extractedAt": "2026-12-01T04:59:38.416Z",
+    "name": "Sweet Symphony",
+    "brand": "Mirads Parfums",
+    "family": null,
+    "gender": "women and men. This is a new fragrance. <b>Sweet Symphony</b> was launched in 2026. The nose behind this fragrance is Margaux Le Paih Guérin. The fragrance features Fruity Notes, Vanilla and Woody Notes",
+    "year": 2026,
+    "perfumer": "Margaux Le Paih Guérin",
+    "description": "Sweet Symphony by Mirads Parfums is a fruity gourmand extrait de parfum for women and men. It combines fruity notes and vanilla with soft woody notes, drawing on the joy of life's little pleasures.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149134.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 70
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 30
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 15
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 10
+      },
+      {
+        "nameEn": "sour",
+        "nameFa": "ترش",
+        "percent": 5
+      }
+    ],
+    "fragranticaId": 149134,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Sweet Symphony",
+    "brandFa": "Mirads Parfums",
+    "nameFa": "Sweet Symphony",
+    "genderFa": "women and men. This is a new fragrance. <b>Sweet Symphony</b> was launched in 2026. The nose behind this fragrance is Margaux Le Paih Guérin. The fragrance features Fruity Notes, Vanilla and Woody Notes",
+    "perfumerFa": "Margaux Le Paih Guérin",
+    "descriptionFa": "Sweet Symphony از برند Mirads Parfums یک عصاره عطر میوه‌ای و خوش‌بو برای خانم‌ها و آقایان است. این عطر ترکیبی از رایحه‌های میوه‌ای و وانیل با رایحه‌های ملایم چوبی است که از لذت‌های کوچک زندگی الهام گرفته است.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Mirads-Parfums/Romantica-149133.html",
+    "extractedAt": "2026-12-01T04:59:44.825Z",
+    "name": "Romantica",
+    "brand": "Mirads Parfums",
+    "family": "Floral Woody Musk",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Margaux Le Paih Guérin",
+    "topNotes": [
+      "Tangerine",
+      "Lemon"
+    ],
+    "middleNotes": [
+      "Jasmine",
+      "Ylang-Ylang",
+      "Honey"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Cedar",
+      "Vanilla",
+      "White Musk"
+    ],
+    "description": "Romantica by Mirads Parfums is a floral gourmand extrait de parfum for women and men. Inspired by lovers at sunset in a Mediterranean citrus grove, it combines tangerine and lemon with jasmine, ylang-ylang and honey before settling into sandalwood, cedarwood, vanilla and white musk.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149133.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 83
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 67
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 65
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 46
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 42
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 42
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 42
+      }
+    ],
+    "fragranticaId": 149133,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Romantica",
+    "brandFa": "Mirads Parfums",
+    "nameFa": "Romantica",
+    "familyFa": "Floral Woody Musk",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Margaux Le Paih Guérin",
+    "topNotesFa": [
+      "تانجرین",
+      "لیمو"
+    ],
+    "middleNotesFa": [
+      "یاسمن",
+      "ایلنگ‌ایلنگ",
+      "عسل"
+    ],
+    "baseNotesFa": [
+      "چوب صندل",
+      "سرو",
+      "وانیل",
+      "موش سفید"
+    ],
+    "descriptionFa": "Romantica از برند Mirads Parfums یک عصاره عطر گلی و گورماند برای خانم‌ها و آقایان است. این عطر که از عاشقان غروب آفتاب در یک باغ مرکبات مدیترانه‌ای الهام گرفته است، نارنگی و لیمو را با یاس، یلانگ‌یلانگ و عسل ترکیب می‌کند و سپس به رایحه‌های چوب صندل، چوب سدر، وانیل و مشک سفید می‌رسد.",
+    "seasons": [
+      "spring",
+      "winter",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Lehmann/Tannus-149132.html",
+    "extractedAt": "2026-12-01T04:59:50.461Z",
+    "name": "Tannus",
+    "brand": "Lehmann",
+    "family": "Leather",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Wine Lees",
+      "Pink Pepper",
+      "White Pepper"
+    ],
+    "middleNotes": [
+      "Patchouli",
+      "Cypriol",
+      "Oud",
+      "Tobacco",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Vanilla",
+      "Amber"
+    ],
+    "description": "TANNUS is an olfactory interpretation of leather and the transformation that gives it character.</p> <p>Inspired by the craft of tanning, it follows the journey of a raw material as it is shaped, treated and transformed into something enduring. Spiced and unexpected at first, with pink and white pepper, it develops through patchouli, cypriol, oud, tobacco and orange blossom before settling into a deep base of leather, cedar, vanilla and amber.</p> <p>A fragrance about matter, transformation and craftsmanship — and a natural extension of LEHMANN’s world of leather.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149132.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 52
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 50
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 46
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 42
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 42
+      },
+      {
+        "nameEn": "tobacco",
+        "nameFa": "تنباکویی",
+        "percent": 42
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 42
+      }
+    ],
+    "fragranticaId": 149132,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Tannus",
+    "brandFa": "Lehmann",
+    "nameFa": "Tannus",
+    "familyFa": "چرمی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "Wine Lees",
+      "فلفل صورتی",
+      "فلفل سفید"
+    ],
+    "middleNotesFa": [
+      "پچولی",
+      "سایپریول",
+      "عود",
+      "تنباکو",
+      "گل پرتقال"
+    ],
+    "baseNotesFa": [
+      "سرو",
+      "وانیل",
+      "کهربا"
+    ],
+    "descriptionFa": "TANNUS تفسیر بویایی از چرم و فرآیند دباغی است که به آن شخصیت می‌بخشد.</p> <p>این عطر که از هنر دباغی الهام گرفته است، مسیر طی‌شده توسط یک ماده خام را دنبال می‌کند، از زمانی که شکل می‌گیرد، فرآوری می‌شود و به چیزی ماندگار تبدیل می‌شود. در ابتدا تند و غیرمنتظره است، با فلفل صورتی و سفید، سپس رایحه نعناع هندی، سیپریول، عود، تنباکو و شکوفه پرتقال را بروز می‌دهد و در نهایت به رایحه‌ای عمیق از چرم، سرو، وانیل و عنبر می‌رسد.&lt;/p",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/LETOILE-LETUAL/Seriy-Volk-149131.html",
+    "extractedAt": "2026-12-01T04:59:55.891Z",
+    "name": "Seriy Volk",
+    "brand": "LETOILE (ЛЭТУАЛЬ)",
+    "family": "Woody Aromatic",
+    "gender": "men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Apple",
+      "Citruses",
+      "Black Currant"
+    ],
+    "middleNotes": [
+      "Lavender",
+      "Rose",
+      "Fruity Notes"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Oud",
+      "Amberwood"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149131.jpg",
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 61
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 38
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 38
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 36
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 36
+      },
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 36
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 36
+      }
+    ],
+    "fragranticaId": 149131,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Seriy Volk",
+    "brandFa": "LETOILE (ЛЭТУАЛЬ)",
+    "nameFa": "Seriy Volk",
+    "familyFa": "چوبی معطر",
+    "genderFa": "مردانه",
+    "topNotesFa": [
+      "سیب",
+      "مرکبات",
+      "توت سیاه"
+    ],
+    "middleNotesFa": [
+      "اسطوخودوس",
+      "گل رز",
+      "Fruity Notes"
+    ],
+    "baseNotesFa": [
+      "پچولی",
+      "عود",
+      "چوب کهربایی"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Lehmann/Tierrannuestra-149130.html",
+    "extractedAt": "2026-12-01T04:59:59.509Z",
+    "name": "Tierrannuestra",
+    "brand": "Lehmann",
+    "family": "Woody Aquatic",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Geosmin"
+    ],
+    "middleNotes": [
+      "Copaiba balm"
+    ],
+    "baseNotes": [
+      "Iso E Super"
+    ],
+    "description": "Tierrannuestra is a study in purity. A stripped-back, elemental fragrance built around the most primal scent of all: earth after the rain. The geosmin note — the molecule released when water touches soil — is presented here in its fullest expression, transporting the senses to that quiet moment when nature exhales after a storm.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149130.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 80
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 70
+      },
+      {
+        "nameEn": "aquatic",
+        "nameFa": "آبی",
+        "percent": 40
+      },
+      {
+        "nameEn": "ozonic",
+        "nameFa": "اوزونی",
+        "percent": 35
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 30
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 20
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 10
+      }
+    ],
+    "fragranticaId": 149130,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Tierrannuestra",
+    "brandFa": "Lehmann",
+    "nameFa": "Tierrannuestra",
+    "familyFa": "Woody Aquatic",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "Geosmin"
+    ],
+    "middleNotesFa": [
+      "Copaiba balm"
+    ],
+    "baseNotesFa": [
+      "Iso E Super"
+    ],
+    "descriptionFa": "Tierrannuestra پژوهشی در زمینه خلوص است. یک عطر ساده و اولیه که بر اساس بدوی‌ترین رایحه ساخته شده است: بوی خاک پس از باران. رایحه ژئوسمین — مولکولی که وقتی آب با خاک تماس پیدا می‌کند آزاد می‌شود — در اینجا در کامل‌ترین حالت خود ارائه شده است و حواس را به آن لحظه آرام می‌برد که طبیعت پس از طوفان نفس می‌کشد.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/LETOILE-LETUAL/BELYY-MEDVED-149129.html",
+    "extractedAt": "2026-12-01T05:00:04.912Z",
+    "name": "BELYY MEDVED",
+    "brand": "LETOILE (ЛЭТУАЛЬ)",
+    "family": "Woody Aromatic",
+    "gender": "men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Bergamot",
+      "Pink Pepper",
+      "Lemon",
+      "Eucalyptus"
+    ],
+    "middleNotes": [
+      "Lavender",
+      "Cashmere Wood",
+      "Magnolia",
+      "Iso E Super"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Patchouli",
+      "Ambroxan",
+      "Tonka",
+      "Vanilla",
+      "Musk"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149129.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 80
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 65
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 60
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 58
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 42
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 31
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 25
+      }
+    ],
+    "fragranticaId": 149129,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "BELYY MEDVED",
+    "brandFa": "LETOILE (ЛЭТУАЛЬ)",
+    "nameFa": "BELYY MEDVED",
+    "familyFa": "چوبی معطر",
+    "genderFa": "مردانه",
+    "topNotesFa": [
+      "برگاموت",
+      "فلفل صورتی",
+      "لیمو",
+      "اوکالیپتوس"
+    ],
+    "middleNotesFa": [
+      "اسطوخودوس",
+      "Cashmere Wood",
+      "ماگنولیا",
+      "Iso E Super"
+    ],
+    "baseNotesFa": [
+      "وتیور",
+      "پچولی",
+      "آمبروکسان",
+      "Tonka",
+      "وانیل",
+      "موش"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Lehmann/Nnaturaleza-149128.html",
+    "extractedAt": "2026-12-01T05:00:08.598Z",
+    "name": "Nnaturaleza",
+    "brand": "Lehmann",
+    "family": "Woody Aromatic",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Bergamot",
+      "Pink Pepper",
+      "Clary Sage",
+      "Cypress"
+    ],
+    "middleNotes": [
+      "Patchouli",
+      "Siberian Pine",
+      "Water Notes"
+    ],
+    "baseNotes": [
+      "Virginia Cedar",
+      "Oakmoss",
+      "Cashmere Wood",
+      "Sandalwood",
+      "Vetiver"
+    ],
+    "description": "Nnaturaleza was born from the desire to capture a precise sensation: stepping into a lush, damp, breathing forest, where air, leaves, roots and light form a living atmosphere. It is not a synthetic or “cleaning-product green.” It is the real humidity and density of a forest alive.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149128.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 55
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 27
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 20
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 16
+      },
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 16
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 16
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 16
+      }
+    ],
+    "fragranticaId": 149128,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Nnaturaleza",
+    "brandFa": "Lehmann",
+    "nameFa": "Nnaturaleza",
+    "familyFa": "چوبی معطر",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "برگاموت",
+      "فلفل صورتی",
+      "مریم‌گلی",
+      "سرو کوهی"
+    ],
+    "middleNotesFa": [
+      "پچولی",
+      "Siberian Pine",
+      "Water Notes"
+    ],
+    "baseNotesFa": [
+      "Virginia Cedar",
+      "خزه بلوط",
+      "Cashmere Wood",
+      "چوب صندل",
+      "وتیور"
+    ],
+    "descriptionFa": "Nnaturaleza از تمایل به ثبت یک حس دقیق متولد شد: پا گذاشتن به یک جنگل سرسبز، مرطوب و دارای حیات، جایی که هوا، برگ‌ها، ریشه‌ها و نور یک فضای زنده را تشکیل می‌دهند. این عطر، یک رایحه مصنوعی یا «سبز شبیه به محصولات شوینده» نیست. این همان رطوبت و تراکم واقعی یک جنگل زنده است.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/LETOILE-LETUAL/Lisa-Krasa-149127.html",
+    "extractedAt": "2026-12-01T05:00:14.734Z",
+    "name": "Lisa Krasa",
+    "brand": "LETOILE (ЛЭТУАЛЬ)",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Pear",
+      "Black Currant",
+      "Raspberry",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Vanilla",
+      "Rose",
+      "Woody Notes",
+      "Iso E Super",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Praline",
+      "Sandalwood",
+      "Patchouli"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149127.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 66
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 58
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 41
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 29
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 25
+      },
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 24
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 24
+      }
+    ],
+    "fragranticaId": 149127,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Lisa Krasa",
+    "brandFa": "LETOILE (ЛЭТУАЛЬ)",
+    "nameFa": "Lisa Krasa",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "گلابی",
+      "توت سیاه",
+      "تمشک",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "وانیل",
+      "گل رز",
+      "Woody Notes",
+      "Iso E Super",
+      "بنفشه"
+    ],
+    "baseNotesFa": [
+      "پرالین",
+      "چوب صندل",
+      "پچولی"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Ella-K-Parfums/Musc-K-84119.html",
+    "extractedAt": "2026-12-01T05:00:19.848Z",
+    "name": "Musc K",
+    "brand": "Ella K Parfums",
+    "family": "Woody Floral Musk",
+    "gender": "women and men",
+    "year": 2023,
+    "perfumer": "Sonia Constant",
+    "topNotes": [
+      "Sand Lily",
+      "Pink Pepper"
+    ],
+    "middleNotes": [
+      "Cedarwood",
+      "Orris"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Haitian Vetiver"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.84119.jpg",
+    "rating": 4.15,
+    "ratingVotes": 1888,
+    "accords": [
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 100
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 64
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 39
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 33
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 27
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 23
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 19
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 13
+      }
+    ],
+    "fragranticaId": 84119,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Musc K",
+    "brandFa": "Ella K Parfums",
+    "nameFa": "Musc K",
+    "familyFa": "Woody Floral Musk",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Sonia Constant",
+    "topNotesFa": [
+      "Sand Lily",
+      "فلفل صورتی"
+    ],
+    "middleNotesFa": [
+      "چوب سرو",
+      "ریشه زنبق"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "Haitian Vetiver"
+    ],
+    "seasons": [
+      "autumn",
+      "spring",
+      "winter",
+      "summer"
+    ],
+    "primarySeason": "autumn",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "پاییز",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "پاییز",
+      "بهار",
+      "زمستان",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Khadlaj-Perfumes/Karus-Oud-Fire-146180.html",
+    "extractedAt": "2026-12-01T05:00:23.502Z",
+    "name": "Karus Oud Fire",
+    "brand": "Khadlaj Perfumes",
+    "family": "Oriental Spicy",
+    "gender": "women and men",
+    "year": 2024,
+    "perfumer": null,
+    "topNotes": [
+      "Cardamom",
+      "Davana"
+    ],
+    "middleNotes": [
+      "Nutmeg",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Amberwood",
+      "Vanilla"
+    ],
+    "description": "Karus Oud Fire by Khadlaj Perfumes is a unisex eau de parfum conceived around the intensity and warmth of smoldering embers. It opens with cardamom and davana, develops into a heart of rose and nutmeg, and rests on amberwood, vanilla and patchouli.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.146180.jpg",
+    "rating": 4.25,
+    "ratingVotes": 8,
+    "accords": [
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 89
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 81
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 65
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 54
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 54
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 45
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 41
+      }
+    ],
+    "fragranticaId": 146180,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Karus Oud Fire",
+    "brandFa": "Khadlaj Perfumes",
+    "nameFa": "Karus Oud Fire",
+    "familyFa": "شرقی ادویه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "هل",
+      "Davana"
+    ],
+    "middleNotesFa": [
+      "جوز هندی",
+      "گل رز"
+    ],
+    "baseNotesFa": [
+      "پچولی",
+      "چوب کهربایی",
+      "وانیل"
+    ],
+    "descriptionFa": "Karus Oud Fire از برند Khadlaj Perfumes یک ادو پرفیوم یونیسکس است که بر اساس شدت و گرمای ذغال‌های نیم‌سوخته طراحی شده است. این عطر با رایحه هل و داوانا آغاز می‌شود، به رایحه اصلی گل رز و جوز هندی می‌رسد و بر پایه رایحه چوب کهربا، وانیل و نعناع هندی قرار می‌گیرد.",
+    "seasons": [
+      "spring",
+      "winter",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Zenogati/Vanille-Cedree-105797.html",
+    "extractedAt": "2026-12-01T05:00:28.522Z",
+    "name": "Vanille Cedrée",
+    "brand": "Zenogati",
+    "family": "Floral Woody Musk",
+    "gender": "women and men",
+    "year": 2024,
+    "perfumer": "Batiste Humeau",
+    "topNotes": [
+      "Violet",
+      "Iris",
+      "Flowers"
+    ],
+    "middleNotes": [
+      "Vanilla Absolute",
+      "Vanilla"
+    ],
+    "baseNotes": [
+      "Cedarwood"
+    ],
+    "description": "Vanille Cedrée by Zenogati is a refined fragrance that combines the comforting sweetness of vanilla with the noble depth of cedar wood. Designed by perfumer Batiste Humeau, this captivating fragrance reveals a subtle balance between floral delicacy and woody warmth, creating an elegant and timeless olfactory signature.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.105797.jpg",
+    "rating": 4.57,
+    "ratingVotes": 30,
+    "accords": [
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 100
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 90
+      },
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 86
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 49
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 33
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 25
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 18
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 15
+      }
+    ],
+    "fragranticaId": 105797,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Vanille Cedrée",
+    "brandFa": "Zenogati",
+    "nameFa": "Vanille Cedrée",
+    "familyFa": "Floral Woody Musk",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Batiste Humeau",
+    "topNotesFa": [
+      "بنفشه",
+      "زنبق",
+      "Flowers"
+    ],
+    "middleNotesFa": [
+      "Vanilla Absolute",
+      "وانیل"
+    ],
+    "baseNotesFa": [
+      "چوب سرو"
+    ],
+    "descriptionFa": "Vanille Cedrée از برند Zenogati یک عطر نفیس است که شیرینی آرامش‌بخش وانیل را با عمق باشکوه چوب سدر ترکیب می‌کند. این عطر فریبنده که توسط عطرساز باتیست هومئو طراحی شده است، تعادلی ظریف بین لطافت گل‌ها و گرمای چوب ایجاد می‌کند و امضای بویایی شیک و جاودانه‌ای را به وجود می‌آورد.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Amouage/Purpose-50-100897.html",
+    "extractedAt": "2026-12-01T05:00:33.290Z",
+    "name": "Purpose 50",
+    "brand": "Amouage",
+    "family": "Woody Spicy",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": "Quentin Bisch",
+    "topNotes": [
+      "Frankincense",
+      "Pimento",
+      "Pink Pepper",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Sandalwood",
+      "Vetiver",
+      "Papyrus",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Akigalawood",
+      "Suede",
+      "Vanilla",
+      "Saffron",
+      "Mystikal"
+    ],
+    "description": "Amouage Purpose 50 is a new fragrance for women and men set to be launched in 2025 under the Exceptional Extrait collection. This spicy aromatic flanker boasts a refreshing opening of bergamot, contrasted by the spicy essence of pimento berry and smoky frankincense. The blend reveals its delicate yet powerful side, showcasing rose, sand vetiver, creamy sandalwood, and papyrus. The whole blend draws its warmth and elegance from a fusion of spicy saffron, opulent suede, mystikal, akigalawood, and vanilla, granting the fiery blend a powerful, sophisticated scent trail.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.100897.jpg",
+    "rating": 4.35,
+    "ratingVotes": 2337,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 74
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 48
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 34
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 29
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 28
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 27
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 26
+      }
+    ],
+    "fragranticaId": 100897,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Purpose 50",
+    "brandFa": "آموژ",
+    "nameFa": "Purpose 50",
+    "familyFa": "چوبی ادویه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Quentin Bisch",
+    "topNotesFa": [
+      "کندر",
+      "فلفل هلندی",
+      "فلفل صورتی",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "چوب صندل",
+      "وتیور",
+      "پاپیروس",
+      "گل رز"
+    ],
+    "baseNotesFa": [
+      "Akigalawood",
+      "چرم جیر",
+      "وانیل",
+      "زعفران",
+      "Mystikal"
+    ],
+    "descriptionFa": "Amouage Purpose 50 یک عطر جدید برای خانم‌ها و آقایان است که قرار است در سال 2025 تحت مجموعه Exceptional Extrait عرضه شود. این عطر معطر تند با نت آغازین طراوت‌بخش برگاموت آغاز می‌شود که با عصاره تند فلفل دلمه‌ای و کندر دودی در تضاد است. این ترکیب جنبه ظریف اما قدرتمند خود را آشکار می‌کند و رایحه‌های گل رز، خس‌خس شنی، چوب صندل خامه‎‌مانند و پاپیروس را به نمایش می‌گذارد. کل ترکیب، گرما و ظرافت خود را از ترکیبی از رایحه‌های تند می‌گیرد.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Memo-Paris/Madurai-75181.html",
+    "extractedAt": "2026-12-01T05:00:39.296Z",
+    "name": "Madurai",
+    "brand": "Memo Paris",
+    "family": "Floral",
+    "gender": "women and men. <b>Madurai</b> was launched in 2022. The nose behind this fragrance is Gaël Montero. The fragrance features Jasmine Sambac, Indian Jasmine, Egyptian Jasmine, Peach, Indian Tuberose, Marigold, Turmeric, Clary Sage, Australian Sandalwood, Suede and Sicilian Bergamot",
+    "year": 2022,
+    "perfumer": "Gaël Montero",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.75181.jpg",
+    "rating": 4.06,
+    "ratingVotes": 2095,
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 49
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 41
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 36
+      },
+      {
+        "nameEn": "tuberose",
+        "nameFa": "گل شیپوری",
+        "percent": 35
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 31
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 31
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 26
+      }
+    ],
+    "fragranticaId": 75181,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Madurai",
+    "brandFa": "Memo Paris",
+    "nameFa": "Madurai",
+    "familyFa": "گلی",
+    "genderFa": "women and men. <b>Madurai</b> was launched in 2022. The nose behind this fragrance is Gaël Montero. The fragrance features Jasmine Sambac, Indian Jasmine, Egyptian Jasmine, Peach, Indian Tuberose, Marigold, Turmeric, Clary Sage, Australian Sandalwood, Suede and Sicilian Bergamot",
+    "perfumerFa": "Gaël Montero",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Chanel/N018-Eau-de-Parfum-41784.html",
+    "extractedAt": "2026-12-01T05:00:43.854Z",
+    "name": "N°18 Eau de Parfum",
+    "brand": "Chanel",
+    "family": "Floral Fruity",
+    "gender": "women. <b>N°18 Eau de Parfum</b> was launched in 2016. The nose behind this fragrance is Jacques Polge. The fragrance features Ambrette (Musk Mallow), Fruity Notes, Woody Notes, Iris and Floral Notes",
+    "year": 2016,
+    "perfumer": "Jacques Polge",
+    "description": "No. 18 Eau de Parfum, \"a perfume of fine jewelry,\" is designed as a scent of rare and sparkling gems; glittering, fruity, and woody, and decorated with oriental accents. It reveals lively and syrupy fruity notes covered in ambrette seeds.</p> <p>The fragrance is available as a 75 ml and a 200 ml Eau de Parfum.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.41784.jpg",
+    "rating": 3.93,
+    "ratingVotes": 404,
+    "accords": [
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 70
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 62
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 56
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 51
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 31
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 28
+      },
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 26
+      }
+    ],
+    "fragranticaId": 41784,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Eau de Parfum",
+    "baseName": "N°18",
+    "brandFa": "شنل",
+    "nameFa": "N°18 Eau de Parfum",
+    "concentrationFa": "ادو پرفیوم",
+    "familyFa": "گلی میوه‌ای",
+    "genderFa": "women. <b>N°18 Eau de Parfum</b> was launched in 2016. The nose behind this fragrance is Jacques Polge. The fragrance features Ambrette (Musk Mallow), Fruity Notes, Woody Notes, Iris and Floral Notes",
+    "perfumerFa": "Jacques Polge",
+    "descriptionFa": "ادو پرفیوم شماره 18، «عطری شبیه جواهرات نفیس»، به عنوان رایحه‌ای از سنگ‌های قیمتی کمیاب و درخشان طراحی شده است؛ درخشان، میوه‌ای و چوبی، و آراسته به رایحه‌های شرقی. این عطر رایحه‌های میوه‌ای پرنشاط و شیرین را آشکار می‌کند که با دانه‌های آمبرت پوشانده شده‌اند.</p> <p>این عطر به صورت ادو پرفیوم در حجم‌های 75 و 200 میلی‌لیتر عرضه می‌شود.",
+    "seasons": [
+      "spring",
+      "winter",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Shiro/Black-Forest-Blessing-123144.html",
+    "extractedAt": "2026-12-01T05:00:50.777Z",
+    "name": "Black Forest Blessing",
+    "brand": "Shiro",
+    "family": "Woody Spicy",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Bergamot",
+      "Cardamom",
+      "Nutmeg"
+    ],
+    "middleNotes": [
+      "Jasmine",
+      "Black Rose",
+      "Fir"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Tonka Bean",
+      "Cedarwood",
+      "Oud"
+    ],
+    "description": "Black Forest Blessing by Shiro is a woody-spicy composition built around contrasts of freshness, florals, and dense woods. It opens with bright bergamot lifted by aromatic nutmeg and cardamom, creating a spicy citrus introduction. The heart combines black rose and jasmine with fir balsam, adding a dark floral nuance and a coniferous, resin-tinged green facet. In the base, cedarwood, sandalwood, and oud form a deep woody foundation, while tonka bean introduces a soft, slightly sweet warmth.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.123144.jpg",
+    "rating": 4.5,
+    "ratingVotes": 8,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 53
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 49
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 49
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 41
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 39
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 29
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 21
+      }
+    ],
+    "fragranticaId": 123144,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Black Forest Blessing",
+    "brandFa": "Shiro",
+    "nameFa": "Black Forest Blessing",
+    "familyFa": "چوبی ادویه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "برگاموت",
+      "هل",
+      "جوز هندی"
+    ],
+    "middleNotesFa": [
+      "یاسمن",
+      "Black Rose",
+      "نراد"
+    ],
+    "baseNotesFa": [
+      "چوب صندل",
+      "لوبیا تونکا",
+      "چوب سرو",
+      "عود"
+    ],
+    "descriptionFa": "Black Forest Blessing از برند Shiro ترکیبی چوبی-تند است که بر اساس تضادهای طراوت، رایحه‌های گل و چوب‌های انبوه ساخته شده است. این عطر با رایحه درخشان ترنج که با جوز هندی معطر و هل تقویت شده است، آغاز می‌شود و مقدمه‌ای مرکباتی و تند ایجاد می‌کند. در نت میانی، گل رز سیاه و یاسمن با صمغ درخت صنوبر ترکیب شده‌اند که یک حس گل‌آگین تیره و یک جنبه سبز کاج‌مانند با رایحه صمغ را به عطر اضافه می‌کند. در رایحه پایه، چوب سدر، چوب صندل و عود یک پایه چوبی عمیق را تشکیل می‌دهند، در حالی که دانه‌ی تونکا...",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Fugazzi/Sencha-Matcha-Ambroxan-146370.html",
+    "extractedAt": "2026-12-01T05:00:55.990Z",
+    "name": "Sencha Matcha Ambroxan",
+    "brand": "Fugazzi",
+    "family": "Citrus Aromatic",
+    "gender": "women and men. This is a new fragrance. <b>Sencha Matcha Ambroxan</b> was launched in 2026. The fragrance features Yuzu, Tea, Ginger, Mandarin Orange, Matcha Tea, Ambroxan, Musk, Moss, Rice Flower and Cardamom",
+    "year": 2026,
+    "description": "Sencha Matcha Ambroxan by Fugazzi is a unisex fragrance announced in 2026 as part of Archives, a collection of six previously unreleased formulas issued in a one-time run. It is a fresh, creamy green-tea composition combining ginger, yuzu, mandarin orange, rice flower, tea, cardamom, matcha tea, ambroxan, moss and musk.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.146370.jpg",
+    "rating": 4.52,
+    "ratingVotes": 44,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 74
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 56
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 34
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 31
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 25
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 24
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 22
+      }
+    ],
+    "fragranticaId": 146370,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Sencha Matcha Ambroxan",
+    "brandFa": "Fugazzi",
+    "nameFa": "Sencha Matcha Ambroxan",
+    "familyFa": "مرکباتی معطر",
+    "genderFa": "women and men. This is a new fragrance. <b>Sencha Matcha Ambroxan</b> was launched in 2026. The fragrance features Yuzu, Tea, Ginger, Mandarin Orange, Matcha Tea, Ambroxan, Musk, Moss, Rice Flower and Cardamom",
+    "descriptionFa": "Sencha Matcha Ambroxan از برند Fugazzi یک عطر یونیسکس است که در سال 2026 به‌عنوان بخشی از مجموعه Archives معرفی شد. این مجموعه شامل شش فرمول قبلاً منتشرنشده است که در یک نوبت تولید شده‌اند. این عطر ترکیبی تازه و کرمی از چای سبز است که زنجبیل، یوزو، نارنگی، گل برنج، چای، هل، چای ماچا، آمبروکسان، خزه و مشک را در خود دارد.",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Parfums-de-Coeur/Body-Fantasies-Signature-Fresh-White-Musk-16268.html",
+    "extractedAt": "2026-12-01T05:01:01.818Z",
+    "name": "Body Fantasies Signature Fresh White Musk",
+    "brand": "Parfums de Coeur",
+    "family": "Floral Woody Musk",
+    "gender": "women. <b>Body Fantasies Signature Fresh White Musk</b> was launched during the 2000's. The fragrance features Musk and White Flowers",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.16268.jpg",
+    "rating": 3.94,
+    "ratingVotes": 562,
+    "accords": [
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 100
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 72
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 50
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 29
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 10
+      }
+    ],
+    "fragranticaId": 16268,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Body Fantasies Signature Fresh White Musk",
+    "brandFa": "Parfums de Coeur",
+    "nameFa": "Body Fantasies Signature Fresh White Musk",
+    "familyFa": "Floral Woody Musk",
+    "genderFa": "women. <b>Body Fantasies Signature Fresh White Musk</b> was launched during the 2000's. The fragrance features Musk and White Flowers",
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "زمستان",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Zimaya/Ghali-Imperial-135299.html",
+    "extractedAt": "2026-12-01T05:01:07.193Z",
+    "name": "Ghali Imperial",
+    "brand": "Zimaya",
+    "family": "Woody Spicy",
+    "gender": "men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Iris",
+      "Bergamot",
+      "Cardamom"
+    ],
+    "middleNotes": [
+      "Amber",
+      "Musk"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Vetiver",
+      "Musk"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.135299.jpg",
+    "rating": 4.36,
+    "ratingVotes": 28,
+    "accords": [
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 95
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 73
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 67
+      },
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 50
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 33
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 33
+      }
+    ],
+    "fragranticaId": 135299,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Ghali Imperial",
+    "brandFa": "Zimaya",
+    "nameFa": "Ghali Imperial",
+    "familyFa": "چوبی ادویه‌ای",
+    "genderFa": "مردانه",
+    "topNotesFa": [
+      "زنبق",
+      "برگاموت",
+      "هل"
+    ],
+    "middleNotesFa": [
+      "کهربا",
+      "موش"
+    ],
+    "baseNotesFa": [
+      "پچولی",
+      "وتیور",
+      "موش"
+    ],
+    "seasons": [
+      "autumn",
+      "winter",
+      "spring"
+    ],
+    "primarySeason": "autumn",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "پاییز",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "پاییز",
+      "زمستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/EIGHT-BOB/Cap-d-Antibes-108385.html",
+    "extractedAt": "2026-12-01T05:01:11.337Z",
+    "name": "Cap d'Antibes",
+    "brand": "EIGHT & BOB",
+    "family": "Woody Aromatic",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Violet Leaves",
+      "Birch",
+      "Mint"
+    ],
+    "middleNotes": [
+      "Moss",
+      "Aromatic Notes",
+      "Cardamom",
+      "Cinnamon"
+    ],
+    "baseNotes": [
+      "Incense",
+      "Cedar",
+      "Vanilla"
+    ],
+    "description": "Cap d'Antibes by Eight & Bob is a fragrance inspired by summer days on the French Riviera, reflecting the elegance and leisure of the 1930s. The scent opens with fresh notes of mint and birch, softened by violet leaves, and develops into a sweet, earthy ambiance with cinnamon and vanilla. Cedar and incense contribute to the woody character at the heart of this dynamic composition.</p> <p>\"For Albert Fouquet, Antibes was heaven. In this charming village on the French Riviera, Albert enjoyed long holidays during the 1930s in the company of the elite of European aristocracy – holidays that extended from spring until the last days of summer. At that time, only a few were privileged enough to enjoy the elegant and ‘discreet luxury’ of spending the summer months on the French Riviera.</p> <p>Unforgettable mornings were spent sailing in the Grande Bleue, golden sunsets were enjoyed from the gardens of the Eden Roc hotel, and balmy evenings were enlivened with exclusive celebrations and charming parties.\"",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.108385.jpg",
+    "rating": 3.95,
+    "ratingVotes": 42,
+    "accords": [
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 83
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 81
+      },
+      {
+        "nameEn": "ozonic",
+        "nameFa": "اوزونی",
+        "percent": 79
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 69
+      },
+      {
+        "nameEn": "aquatic",
+        "nameFa": "آبی",
+        "percent": 58
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 50
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 50
+      }
+    ],
+    "fragranticaId": 108385,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Cap d'Antibes",
+    "brandFa": "EIGHT & BOB",
+    "nameFa": "Cap d'Antibes",
+    "familyFa": "چوبی معطر",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "Violet Leaves",
+      "توس",
+      "نعناع"
+    ],
+    "middleNotesFa": [
+      "خزه",
+      "Aromatic Notes",
+      "هل",
+      "دارچین"
+    ],
+    "baseNotesFa": [
+      "عود بخور",
+      "سرو",
+      "وانیل"
+    ],
+    "descriptionFa": "Cap d'Antibes از برند Eight & Bob عطری است که از روزهای تابستانی در ریویرای فرانسه الهام گرفته شده و بیانگر ظرافت و اوقات فراغت دهه 1930 است. این عطر با نت‌های تازه نعناع و توس آغاز می‌شود که با برگ‌های بنفشه ملایم شده و سپس به فضایی شیرین و خاکی با رایحه‌های دارچین و وانیل تبدیل می‌شود. سدر و بخور به رایحه چوبی در قلب این ترکیب پویا کمک می‌کنند.</p> <p>«برای آلبرت فوکه، آنتیب بهشت بود. در این مکان جذاب",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Givenchy/Givenchy-Play-Eau-de-Toilette-3906.html",
+    "extractedAt": "2026-12-01T05:01:17.119Z",
+    "name": "Givenchy Play Eau de Toilette",
+    "brand": "Givenchy",
+    "family": "Citrus Aromatic",
+    "gender": "men",
+    "year": 2008,
+    "perfumer": "Emilie Coppermann and Lucas Sieuzac",
+    "topNotes": [
+      "Bitter Orange",
+      "Grapefruit",
+      "Bergamot",
+      "Mandarin Orange"
+    ],
+    "middleNotes": [
+      "Coffee",
+      "Pepper",
+      "Amyris",
+      "Tobacco Blossom"
+    ],
+    "baseNotes": [
+      "Vetyver",
+      "Patchouli"
+    ],
+    "description": "Givenchy launched their fragrance for men in September 2008 and it was advertised by pop star Justin Timberlake.</p> <p>This modern and contemporary perfume named Play was presented in two versions: Givenchy Play EDT and Givenchy Play Intense, in a bottle shaped like an MP3 player. It is made of milky glass, with cafalonium frame and rubber button to press.</p> <p>These fragrant creations Givenchy Play are a work of perfumers Emilie Coppermann and Lucas Sieuzac (Symrise), from direction of Françoise Donche, the perfume nose of the house of Givenchy.</p> <p>The perfume in EDT strength Givenchy Play EDT is created of notes of bergamot, mandarin orange, grapefruit, bitter orange, amyris wood, coffee flower, black pepper, vetiver and patchouli. </p> <p> Several commercials accompany this perfume. They were made in black and white, by Tom Munro.</p> <p>The perfume Givenchy Play EDT is available as 50 and 100 ml EDT.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.3906.jpg",
+    "rating": 3.93,
+    "ratingVotes": 1672,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 52
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 39
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 38
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 37
+      },
+      {
+        "nameEn": "coffee",
+        "nameFa": "قهوه‌ای",
+        "percent": 33
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 15
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 15
+      }
+    ],
+    "fragranticaId": 3906,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Eau de Toilette",
+    "baseName": "Givenchy Play",
+    "brandFa": "ژیوانشی",
+    "nameFa": "Givenchy Play Eau de Toilette",
+    "concentrationFa": "ادو توالت",
+    "familyFa": "مرکباتی معطر",
+    "genderFa": "مردانه",
+    "perfumerFa": "Emilie Coppermann and Lucas Sieuzac",
+    "topNotesFa": [
+      "پرتقال تلخ",
+      "گریپ‌فروت",
+      "برگاموت",
+      "نارنگی"
+    ],
+    "middleNotesFa": [
+      "قهوه",
+      "فلفل",
+      "امیریس",
+      "Tobacco Blossom"
+    ],
+    "baseNotesFa": [
+      "Vetyver",
+      "پچولی"
+    ],
+    "descriptionFa": "Givenchy عطر مردانه خود را در سپتامبر 2008 عرضه کرد و تبلیغات آن توسط ستاره پاپ، جاستین تیمبرلیک، انجام شد.</p> <p>این عطر مدرن و معاصر با نام Play در دو نسخه عرضه شد: Givenchy Play EDT و Givenchy Play Intense، در بطری‌هایی به شکل پخش‌کننده MP3. این بطری از شیشه شیری‌رنگ ساخته شده و دارای قاب کافالونیوم و دکمه لاستیکی برای فشار دادن است.</p> <p>این عطرها با نام Givenchy Play حاصل کار عطرسازان Emilie Coppermann و",
+    "seasons": [
+      "winter",
+      "summer",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "زمستان",
+      "تابستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
   }
 ]
