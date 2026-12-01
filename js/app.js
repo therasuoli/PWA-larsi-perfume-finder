@@ -167,7 +167,7 @@
       if (!rows.length) { input.removeAttribute('aria-activedescendant'); return; }
       panel.innerHTML = rows.map((r, i) => r.head
         ? `<div class="suggest-head">${esc(r.label)}</div>`
-        : `<button type="button" role="option" aria-selected="${state.active === i}" id="${rowId(i)}" data-cb="${i}" style="--liq:${r.liq || '#999'}">${r.icon || ''}<span><b>${esc(r.label)}</b>${r.sub ? `<small>${esc(r.sub)}</small>` : ''}</span>${r.tag ? `<small>${esc(r.tag)}</small>` : ''}</button>`).join('');
+        : `<button type="button" role="option" aria-selected="${state.active === i}" id="${rowId(i)}" data-cb="${i}" style="--liq:${r.liq || '#999'}">${r.img ? `<span class="thumb thumb-img"><img src="${esc(r.img)}" alt="" loading="lazy" width="40" height="50" decoding="async" onerror="this.style.display='none'"><svg class="bottle" style="--liq:${r.liq || '#999'};--lv:8px" aria-hidden="true"><use href="#b"/></svg></span>` : r.av ? `<span class="thumb" aria-hidden="true">${esc(r.av)}</span>` : r.icon ? `<span class="thumb" aria-hidden="true">${r.icon}</span>` : ''}<span><b>${esc(r.label)}</b>${r.sub ? `<small>${esc(r.sub)}</small>` : ''}</span>${r.tag ? `<small class="tag">${esc(r.tag)}</small>` : ''}</button>`).join('');
       if (state.active >= 0) input.setAttribute('aria-activedescendant', rowId(state.active));
       else input.removeAttribute('aria-activedescendant');
     }
@@ -251,7 +251,7 @@
       dom.loadMore.hidden = true; dom.grid.setAttribute('aria-busy', 'false');
     } else appendMore();
     dom.count.textContent = (activeFilterCount() || F.q) ? `${fa(view.length)} عطر پیدا شد (از ${fa(live.length)})` : `${fa(live.length)} عطر`;
-    renderActiveChips(); renderFamChips();
+    renderActiveChips(); renderFamChips(); updateFilterCounters();
   }
   const activeFilterCount = () => ['family', 'conc', 'season', 'time', 'brand', 'note', 'country'].filter(k => F[k]).length + (F.famSet ? 1 : 0) + F.chars.size + (F.fav ? 1 : 0);
   function renderFamChips() {
@@ -272,6 +272,82 @@
     if (F.note) add('note', 'نت: ' + F.note);
     F.chars.forEach(c => add('char:' + c, FA.char(c)));
     dom.activeChips.innerHTML = chips.join('');
+  }
+
+  /* ================= v8.4: filter + sort Bottom Sheets =================
+     Replaces the inline #filterPanel + #sortSel select with two <dialog> bottom sheets.
+     The chip groups (conc/season/brand) replace the old <select>s; family is duplicated
+     inside the sheet for completeness (the outside #famChips stays as the quick row).
+     State stays in the shared `F` object — matches()/computeView()/render() are unchanged. */
+  const SORT_OPTIONS = [
+    { v: 'popular', label: 'محبوب‌ترین' }, { v: 'name', label: 'نام عطر (A–Z)' },
+    { v: 'year', label: 'جدیدترین سال' }, { v: 'rating', label: 'امتیاز من' }
+  ];
+  let _brandAll = [], _brandShown = 24;
+  const setPressed = (root, attr, val) => { if (root) root.querySelectorAll('[' + attr + ']').forEach(b => b.setAttribute('aria-pressed', String(val === b.getAttribute(attr)))); };
+  function renderSheetFam() {
+    const el = $('#sheetFam'); if (!el) return;
+    const fams = [undefined, ...new Set(live.flatMap(p => [p.family, p.family2]).filter(Boolean))];
+    el.innerHTML = fams.map(f => f === undefined
+      ? `<button class="chip" type="button" data-sfam="" aria-pressed="${!F.family && !F.famSet}">همه</button>`
+      : `<button class="chip" type="button" data-sfam="${esc(f)}" aria-pressed="${F.family === f}">${esc(FA.family(f))}</button>`).join('');
+  }
+  function renderSheetConc() {
+    const el = $('#sheetConc'); if (!el) return;
+    const m = new Map(); live.forEach(p => { if (p.conc) m.set(p.conc, (m.get(p.conc) || 0) + 1); });
+    const list = [...m].sort((a, b) => b[1] - a[1]).map(([c]) => c);
+    el.innerHTML = `<button class="chip" type="button" data-sconc="" aria-pressed="${!F.conc}">همه</button>` + list.map(c => `<button class="chip" type="button" data-sconc="${esc(c)}" aria-pressed="${F.conc === c}">${esc(FA.concentration(c))}</button>`).join('');
+  }
+  function renderSheetSeason() {
+    const el = $('#sheetSeason'); if (!el) return;
+    el.innerHTML = `<button class="chip" type="button" data-sseason="" aria-pressed="${!F.season}">همه</button>` + SEASONS.map(s => `<button class="chip" type="button" data-sseason="${esc(s)}" aria-pressed="${F.season === s}">${esc(FA.season(s))}</button>`).join('');
+  }
+  function renderSheetBrand(filter) {
+    const el = $('#sheetBrand'); if (!el) return;
+    const q = FA.norm(filter || '');
+    const filtered = q ? _brandAll.filter(b => FA.norm(b).includes(q)) : _brandAll;
+    const shown = filtered.slice(0, _brandShown);
+    el.innerHTML = `<button class="chip" type="button" data-sbrand="" aria-pressed="${!F.brand}">همه</button>` + shown.map(b => `<button class="chip" type="button" data-sbrand="${esc(b)}" aria-pressed="${F.brand === b}">${esc(b)}</button>`).join('');
+    const more = $('#sheetBrandMore'); if (more) more.hidden = filtered.length <= shown.length;
+  }
+  function renderSortList() {
+    const el = $('#sortList'); if (!el) return;
+    el.innerHTML = SORT_OPTIONS.map(o => `<button type="button" role="radio" aria-checked="${F.sort === o.v}" data-sort="${o.v}"><svg class="ic"><use href="#i-check"/></svg><span>${esc(o.label)}</span></button>`).join('');
+    const sl = $('#sortLabel'); if (sl) sl.textContent = (SORT_OPTIONS.find(o => o.v === F.sort) || SORT_OPTIONS[0]).label;
+  }
+  // Live count badge on the filter button + the sticky-footer "نمایش N عطر" + per-section counts.
+  function updateFilterCounters() {
+    const n = activeFilterCount();
+    const badge = $('#filterBadge'); if (badge) { badge.hidden = !n; badge.textContent = fa(n); }
+    const applyN = $('#filterApplyN'); if (applyN) applyN.textContent = fa(view.length);
+    const set = (k, val) => { document.querySelectorAll('#filterAcc .acc-cnt').forEach(el => { if (el.dataset.cnt === k) el.textContent = val || ''; }); };
+    set('family', F.family ? '۱' : (F.famSet && F.famSet.size ? fa(F.famSet.size) : ''));
+    set('conc', F.conc ? '۱' : ''); set('season', F.season ? '۱' : '');
+    set('brand', F.brand ? '۱' : ''); set('note', F.note ? '۱' : '');
+    set('chars', F.chars.size ? fa(F.chars.size) : '');
+  }
+  function openFilterSheet() {
+    const dlg = $('#dlgFilter'); if (!dlg || dlg.open) return;
+    renderSheetFam(); renderSheetConc(); renderSheetSeason(); renderSheetBrand($('#sheetBrandSearch') && $('#sheetBrandSearch').value);
+    updateFilterCounters();
+    $('#filterBtn').setAttribute('aria-expanded', 'true');
+    dlg.showModal(); document.body.classList.add('lock');
+    setTimeout(() => { const c = $('#filterClose'); if (c) c.focus(); }, 60);
+  }
+  function closeFilterSheet() {
+    const dlg = $('#dlgFilter'); if (!dlg || !dlg.open) return;
+    dlg.close();
+  }
+  function openSortSheet() {
+    const dlg = $('#dlgSort'); if (!dlg || dlg.open) return;
+    renderSortList();
+    $('#sortBtn').setAttribute('aria-expanded', 'true');
+    dlg.showModal(); document.body.classList.add('lock');
+    setTimeout(() => { const f = dlg.querySelector('[role="radio"]'); if (f) f.focus(); }, 60);
+  }
+  function closeSortSheet() {
+    const dlg = $('#dlgSort'); if (!dlg || !dlg.open) return;
+    dlg.close();
   }
 
   /* ================= views & navigation ================= */
@@ -313,6 +389,8 @@
     }
   }
   function go(v) {
+    // v8.4: close any open filter/sort sheet when leaving the find view.
+    closeFilterSheet(); closeSortSheet();
     $$('.view').forEach(e => e.classList.toggle('on', e.id === 'v-' + v));
     $$('nav.bnav button').forEach(b => { if (b.dataset.go === v) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
     // Keep the side menu aria-current in sync too
@@ -339,30 +417,49 @@
     sectionEl.hidden = !hasContent;
   }
 
+  /* ================= v8.4: hero «perfume of the day» carousel =================
+   * Replaces the decorative CSS bottle with a real-image glass card that crossfades
+   * between 3 popular perfumes every 5s. Respects prefers-reduced-motion (no auto-rotate).
+   * Falls back to the CSS bottle when no images are available. */
+  let heroPotdTimer = null, heroPotdIdx = 0, heroPotdItems = [];
+  function heroPotdSlideHTML(p, i) {
+    const img = repo.images.get(p);
+    const fam = FA.family(p.family) || p.familyFa || 'عطر';
+    return `<article class="hero-slide" data-id="${esc(p.id)}" style="--liq:${famLiq(p.family)}" ${i === 0 ? 'data-on' : ''} role="button" tabindex="0" aria-hidden="${i === 0 ? 'false' : 'true'}" aria-label="${esc(p.brand + ' ' + p.name + ' — ' + fam)}">
+      <div class="hero-slide-img"><img class="lpf-img" src="${esc(img)}" alt="${esc(p.name)}" width="320" height="400" decoding="async" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'}></div>
+      <div class="hero-slide-info"><b class="name">${esc(p.name)}</b><span class="brand-n">${esc(p.brand)}</span><span class="meta">${esc(fam)}</span><span class="hero-slide-cta">دیدن عطر ←</span></div>
+    </article>`;
+  }
+  function showHeroPotdSlide(i) {
+    $$('#heroPotd .hero-slide').forEach((s, idx) => { s.toggleAttribute('data-on', idx === i); s.setAttribute('aria-hidden', idx === i ? 'false' : 'true'); });
+  }
+  function renderHeroPotd() {
+    const el = $('#heroPotd'); if (!el) return;
+    clearInterval(heroPotdTimer); heroPotdTimer = null;
+    const badges = `<span class="hero-badge one">✦ <b>رایحه پیشنهادی</b></span><span class="hero-badge two">هوش مصنوعی · <b>همراه کشف تو</b></span>`;
+    if (!live.length) { el.classList.add('fallback'); el.innerHTML = badges + '<div class="larsi-bottle" aria-hidden="true"><span class="bottle-label">LARSI</span></div>'; return; }
+    const dayIndex = Math.floor(Date.now() / 86400000);
+    const candidates = live.filter(p => !p.deleted && !S.disliked.has(p.id) && repo.images.get(p)).sort((a, b) => (a.rank || 1e9) - (b.rank || 1e9)).slice(0, 60);
+    const want = Math.min(3, candidates.length);
+    const start = want ? (dayIndex * 3) % candidates.length : 0;
+    heroPotdItems = [];
+    for (let i = 0; i < want; i++) heroPotdItems.push(candidates[(start + i) % candidates.length]);
+    el.classList.toggle('fallback', !heroPotdItems.length);
+    if (!heroPotdItems.length) { el.innerHTML = badges + '<div class="larsi-bottle" aria-hidden="true"><span class="bottle-label">LARSI</span></div>'; return; }
+    el.innerHTML = badges + heroPotdItems.map((p, i) => heroPotdSlideHTML(p, i)).join('');
+    heroPotdIdx = 0; showHeroPotdSlide(0);
+    markReadyImages(el);
+    el.onclick = e => { const s = e.target.closest('[data-id]'); if (s) openDetail(s.dataset.id); };
+    el.onkeydown = e => { const s = e.target.closest('[data-id]'); if (s && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); openDetail(s.dataset.id); } };
+    if (heroPotdItems.length > 1 && !reduced()) heroPotdTimer = setInterval(() => { heroPotdIdx = (heroPotdIdx + 1) % heroPotdItems.length; showHeroPotdSlide(heroPotdIdx); }, 5000);
+  }
+
   function renderHome() {
-    // v7.9.14: Hero headline & paragraph are STATIC (per mobile spec).
-    // The featured "perfume of the day" only powers the orb tap target;
-    // it is NEVER injected into #heroTitle / #heroSub.
-    const heroEl = $('#heroBottle'); if (heroEl) {
-      const dayIndex = Math.floor(Date.now() / 86400000);
-      const candidates = live.filter(p => repo.images.get(p)).sort((a, b) => (a.rank || 1e9) - (b.rank || 1e9));
-      const featured = candidates.length ? candidates[dayIndex % Math.min(candidates.length, 50)] : null;
-      // The CSS gold bottle lives inside #heroBottle (.larsi-bottle). Don't overwrite it.
-      if (featured) {
-        heroEl.dataset.featured = featured.id;
-        heroEl.setAttribute('role', 'button');
-        heroEl.setAttribute('aria-label', `عطر روز: ${featured.name} از ${featured.brand} — برای دیدن جزئیات بزن`);
-        heroEl.onclick = () => openDetail(featured.id);
-      } else {
-        delete heroEl.dataset.featured;
-        heroEl.removeAttribute('role');
-        heroEl.removeAttribute('aria-label');
-        heroEl.onclick = null;
-      }
-      // Make sure the hero search box starts empty on every home render.
-      const hq = $('#hq'); if (hq) hq.value = '';
-      const hqClear = $('#hqClear'); if (hqClear) hqClear.hidden = true;
-    }
+    // v8.4: hero shows a real «perfume of the day» carousel (was a decorative CSS bottle).
+    renderHeroPotd();
+    // Make sure the hero search box starts empty on every home render.
+    const hq = $('#hq'); if (hq) hq.value = '';
+    const hqClear = $('#hqClear'); if (hqClear) hqClear.hidden = true;
 
     $('#moods').innerHTML = MOODS.map(([label, fams], i) => `<button class="mood" type="button" data-mood="${i}" style="--liq:${famLiq(fams[0])}">${esc(label)}</button>`).join('') + `<button class="mood ghost2" type="button" id="giftBtn" style="background:transparent;color:var(--ink);border:1px solid var(--line)">${icon('spark')}هدیه می‌خواهم</button>`;
     const giftBtn = $('#giftBtn'); if (giftBtn) giftBtn.addEventListener('click', giftGuide);
@@ -955,6 +1052,48 @@
     });
     if (puterOn) puterStatusKnown = true;
   }
+  // v8.4: render a structured agent reply { text, picks } as a short sentence + a horizontal
+  // carousel of perfume cards (reusing cardHTML so fav/compare/open all work). Only perfumes
+  // that are still in the live catalogue are shown (perfume-only guard). esc() on every string.
+  function renderAgentReply(res) {
+    const text = esc(res && res.text || '');
+    const picks = (res && res.picks || []).filter(r => r && r.p && byId.has(r.p.id) && !r.p.deleted).slice(0, 5);
+    if (!picks.length) return `<p>${text}</p>`;
+    const cards = picks.map(({ p, reasons }) => {
+      const why = (reasons || []).slice(0, 2).map(r => `<span class="why-chip">${esc(r)}</span>`).join('');
+      return `<div class="rail-item agent-pick">${cardHTML(p, 99)}${why ? `<div class="why" aria-label="دلیل پیشنهاد">${why}</div>` : ''}</div>`;
+    }).join('');
+    return `<p>${text}</p><div class="agent-carousel" role="list" aria-label="عطرهای پیشنهادی لارسی">${cards}</div>`;
+  }
+  // Runs the async remote() call into a given bubble, rendering the structured reply or a
+  // Persian error with a «تلاش دوباره» button (re-runs without re-echoing the user message).
+  function runRemote(text, w) {
+    const startedAt = Date.now();
+    const minDelay = reduced() ? 60 : 400;
+    Promise.resolve()
+      .then(() => LPF.agent.remote(text))
+      .then(reply => {
+        const wait = Math.max(0, minDelay - (Date.now() - startedAt));
+        setTimeout(() => {
+          if (typeof reply === 'string') { w.classList.remove('with-picks'); w.innerHTML = esc(reply); }
+          else if (reply && typeof reply === 'object' && 'text' in reply) {
+            w.classList.toggle('with-picks', !!(reply.picks && reply.picks.filter(r => r && r.p && byId.has(r.p.id)).length));
+            w.innerHTML = renderAgentReply(reply);
+            markReadyImages(w);
+          } else { w.classList.remove('with-picks'); w.innerHTML = esc(String(reply)); }
+          w.scrollIntoView({ block: 'end', behavior: reduced() ? 'auto' : 'smooth' });
+        }, wait);
+      })
+      .catch(err => {
+        console.error('[LPF.agent] remote failed:', err);
+        w.classList.remove('with-picks');
+        w.innerHTML = `<p class="muted">یک لحظه مشکلی پیش آمد؛ دوباره امتحان کن.</p>`;
+        const rb = document.createElement('button'); rb.className = 'btn'; rb.type = 'button'; rb.textContent = 'تلاش دوباره';
+        rb.onclick = () => { w.classList.remove('with-picks'); w.innerHTML = '<span class="dots"><i></i><i></i><i></i></span>'; runRemote(text, w); };
+        w.appendChild(rb);
+        w.scrollIntoView({ block: 'end', behavior: reduced() ? 'auto' : 'smooth' });
+      });
+  }
   function agentView(text) {
     if (!agentGreeted) {
       agentGreeted = true;
@@ -968,24 +1107,7 @@
     say(esc(text), true);
     LPF.analytics.track('agent');
     const w = say('<span class="dots"><i></i><i></i><i></i></span>');
-    const startedAt = Date.now();
-    const minDelay = reduced() ? 60 : 400;
-    // v7.9.4: route through the async Puter.js path with a perfume-only guard
-    // and a graceful fallback to the local rule-based engine.
-    Promise.resolve()
-      .then(() => LPF.agent.remote(text))
-      .then(reply => {
-        const elapsed = Date.now() - startedAt;
-        const wait = Math.max(0, minDelay - elapsed);
-        setTimeout(() => {
-          w.innerHTML = esc(String(reply));
-          w.scrollIntoView({ block: 'end', behavior: reduced() ? 'auto' : 'smooth' });
-        }, wait);
-      })
-      .catch(err => {
-        console.error('[LPF.agent] remote failed:', err);
-        w.innerHTML = '<p class="muted">یک لحظه مشکلی پیش آمد؛ دوباره امتحان کن.</p>';
-      });
+    runRemote(text, w);
   }
   LPF.agentView = agentView;
 
@@ -1366,9 +1488,19 @@
     syncFilterUI(); syncSearchInputs(); render(); updateTray();
   }
   function syncFilterUI() {
-    dom.fConc.value = F.conc; dom.fSeason.value = F.season; dom.fBrand.value = F.brand; dom.sort.value = F.sort;
-    dom.fNote.value = F.note; dom.favOnly.setAttribute('aria-pressed', String(F.fav));
+    if (dom.fConc) dom.fConc.value = F.conc;
+    if (dom.fSeason) dom.fSeason.value = F.season;
+    if (dom.fBrand) dom.fBrand.value = F.brand;
+    if (dom.sort) dom.sort.value = F.sort;
+    if (dom.fNote) dom.fNote.value = F.note;
+    if (dom.favOnly) dom.favOnly.setAttribute('aria-pressed', String(F.fav));
     $$('#charChips [data-char]').forEach(b => b.setAttribute('aria-pressed', String(F.chars.has(b.dataset.char))));
+    // v8.4: sync the sheet chip groups + sort label + live counters (guards: elements may be absent before boot)
+    setPressed($('#sheetFam'), 'data-sfam', F.family);
+    setPressed($('#sheetConc'), 'data-sconc', F.conc);
+    setPressed($('#sheetSeason'), 'data-sseason', F.season);
+    setPressed($('#sheetBrand'), 'data-sbrand', F.brand);
+    renderSortList(); updateFilterCounters();
   }
   function syncSearchInputs() { $('#q').value = F.q; $('#qClear').hidden = !F.q; $('#hq').value = F.q; $('#hqClear').hidden = !F.q; }
   function commitSearch(q) {
@@ -1562,13 +1694,41 @@
     });
     $('#importFile').onchange = e => { if (e.target.files[0]) importData(e.target.files[0]); e.target.value = ''; };
 
-    // filters
-    $('#filterBtn').addEventListener('click', () => { const open = dom.filterPanel.hidden; dom.filterPanel.hidden = !open; $('#filterBtn').setAttribute('aria-expanded', String(open)); });
-    const sel = (el, key) => el.addEventListener('change', e => { F[key] = e.target.value; render(); });
-    sel(dom.fConc, 'conc'); sel(dom.fSeason, 'season'); sel(dom.fBrand, 'brand'); sel(dom.sort, 'sort');
-    $('#filterReset').addEventListener('click', resetFilters);
+    // filters — v8.4: filter button opens the Bottom Sheet; <select>s retired → chip groups.
+    $('#filterBtn').addEventListener('click', openFilterSheet);
+    const filterClose = $('#filterClose'); if (filterClose) filterClose.addEventListener('click', closeFilterSheet);
+    const filterApply = $('#filterApply'); if (filterApply) filterApply.addEventListener('click', closeFilterSheet);
+    const filterResetEl = $('#filterReset'); if (filterResetEl) filterResetEl.addEventListener('click', resetFilters);
+    $('#sortBtn').addEventListener('click', openSortSheet);
+    const sortClose = $('#sortClose'); if (sortClose) sortClose.addEventListener('click', closeSortSheet);
     dom.favOnly.addEventListener('click', () => { F.fav = !F.fav; dom.favOnly.setAttribute('aria-pressed', String(F.fav)); render(); });
     dom.charChips.addEventListener('click', e => { const b = e.target.closest('[data-char]'); if (!b) return; const c = b.dataset.char; if (F.chars.has(c)) F.chars.delete(c); else F.chars.add(c); b.setAttribute('aria-pressed', String(F.chars.has(c))); render(); });
+    // Sheet chip groups — single-select; tapping the active chip clears it. State → shared F → render().
+    const dlgFilter = $('#dlgFilter');
+    if (dlgFilter) {
+      dlgFilter.addEventListener('click', e => {
+        const b = e.target.closest('[data-sfam],[data-sconc],[data-sseason],[data-sbrand]');
+        if (!b) return;
+        if (b.hasAttribute('data-sfam'))        { F.family = (F.family === b.dataset.sfam) ? '' : b.dataset.sfam; F.famSet = null; setPressed($('#sheetFam'), 'data-sfam', F.family); }
+        else if (b.hasAttribute('data-sconc'))   { F.conc = (F.conc === b.dataset.sconc) ? '' : b.dataset.sconc; setPressed($('#sheetConc'), 'data-sconc', F.conc); }
+        else if (b.hasAttribute('data-sseason')) { F.season = (F.season === b.dataset.sseason) ? '' : b.dataset.sseason; setPressed($('#sheetSeason'), 'data-sseason', F.season); }
+        else if (b.hasAttribute('data-sbrand'))  { F.brand = (F.brand === b.dataset.sbrand) ? '' : b.dataset.sbrand; setPressed($('#sheetBrand'), 'data-sbrand', F.brand); }
+        render();
+      });
+    }
+    const brandSearch = $('#sheetBrandSearch');
+    if (brandSearch) brandSearch.addEventListener('input', () => renderSheetBrand(brandSearch.value));
+    const brandMore = $('#sheetBrandMore');
+    if (brandMore) brandMore.addEventListener('click', () => { _brandShown += 48; renderSheetBrand(brandSearch && brandSearch.value); });
+    // Sort sheet: radio list. Tapping an option sets F.sort + closes + renders.
+    const sortList = $('#sortList');
+    if (sortList) sortList.addEventListener('click', e => { const b = e.target.closest('[data-sort]'); if (!b) return; F.sort = b.dataset.sort; renderSortList(); closeSortSheet(); render(); });
+    // Dialog close cleanup — fires for backdrop / Esc / drag-close / explicit close.
+    // Restores body scroll, aria-expanded, and focus to the trigger button.
+    [['#dlgFilter', '#filterBtn'], ['#dlgSort', '#sortBtn']].forEach(([dSel, bSel]) => {
+      const d = $(dSel); if (!d) return;
+      d.addEventListener('close', () => { document.body.classList.remove('lock'); const btn = $(bSel); if (btn) { btn.setAttribute('aria-expanded', 'false'); btn.focus(); } });
+    });
     dom.loadMore.addEventListener('click', appendMore);
     sentinelIO = new IntersectionObserver(es => { if (es.some(x2 => x2.isIntersecting) && shown < view.length && shown > 0) appendMore(); }, { rootMargin: '600px 0px' });
     sentinelIO.observe($('#sentinel'));
@@ -1606,7 +1766,9 @@
     });
 
     // agent form
-    $('#agentForm').addEventListener('submit', e => { e.preventDefault(); agentView($('#agentInput').value); $('#agentInput').value = ''; });
+    const agentForm = $('#agentForm'), agentInput = $('#agentInput'), agentSend = agentForm && agentForm.querySelector('.icon-send');
+    if (agentForm) agentForm.addEventListener('submit', e => { e.preventDefault(); const v = agentInput.value.trim(); if (!v) return; agentView(v); agentInput.value = ''; if (agentSend) agentSend.disabled = true; agentInput.focus(); });
+    if (agentInput && agentSend) agentInput.addEventListener('input', () => { agentSend.disabled = !agentInput.value.trim(); });
     // v8.2.1 audit (item 5): hero search form submit — the "جستجو" button used to reload
     // the page because the inline onsubmit="return false" was CSP-blocked (script-src has
     // no 'unsafe-inline') and only the Enter-key path was wired. Enter is still handled by
@@ -1825,13 +1987,13 @@
 
   /* ================= boot ================= */
   function buildFilterOptions() {
-    const opt = (v, t) => `<option value="${esc(v)}">${esc(t)}</option>`;
     const count = key => { const m = new Map(); live.forEach(p => [].concat(p[key] || []).forEach(v => m.set(v, (m.get(v) || 0) + 1))); return m; };
-    dom.fConc.innerHTML = opt('', 'همه غلظت‌ها') + [...count('conc')].sort((a, b) => b[1] - a[1]).map(([c]) => opt(c, FA.concentration(c))).join('');
-    dom.fSeason.innerHTML = opt('', 'همه فصل‌ها') + SEASONS.map(s => opt(s, FA.season(s))).join('');
-    const brands = [...new Set(live.map(p => p.brand))].filter(b => b !== UNKNOWN_BRAND).sort((a, b) => a.localeCompare(b, 'en'));
-    if (live.some(p => p.brand === UNKNOWN_BRAND)) brands.push(UNKNOWN_BRAND);
-    dom.fBrand.innerHTML = opt('', 'همه برندها') + brands.map(b => opt(b, b)).join('');
+    // v8.4: the old <select>s (fConc/fSeason/fBrand) are retired; the filter-sheet chip groups
+    // are the source of truth now. Brand list is stored once + sliced with show-more.
+    _brandAll = [...new Set(live.map(p => p.brand))].filter(b => b !== UNKNOWN_BRAND).sort((a, b) => a.localeCompare(b, 'en'));
+    if (live.some(p => p.brand === UNKNOWN_BRAND)) _brandAll.push(UNKNOWN_BRAND);
+    _brandShown = 24;
+    renderSheetFam(); renderSheetConc(); renderSheetSeason(); renderSheetBrand('');
     dom.charChips.innerHTML = [...count('character')].sort((a, b) => b[1] - a[1]).slice(0, 14).map(([c]) => `<button class="chip" type="button" data-char="${esc(c)}" aria-pressed="false">${esc(FA.char(c))}</button>`).join('');
   }
 
@@ -1856,6 +2018,7 @@
     window.addEventListener('pagehide', () => {
       if (clockTimer) clearInterval(clockTimer);
       if (wxTimer) clearInterval(wxTimer);
+      if (heroPotdTimer) clearInterval(heroPotdTimer);
     });
   }
 
@@ -1869,6 +2032,7 @@
     dom.grid.innerHTML = skeletons(6);
     // Speed: bind in a microtask so the paint above happens first
     bindSheetSwipe(dom.dlg); bindSheetSwipe(dom.dlgCmp);
+    bindSheetSwipe($('#dlgFilter')); bindSheetSwipe($('#dlgSort'));
     LPF.settings.init(toast);
     bind();
 
@@ -1882,14 +2046,26 @@
     function buildSuggestRows(q, state) {
       const query = String(q || '').trim();
       if (query.length < 2) {
+        const rows = [];
         const recent = searchHistory.slice(0, 5);
-        return recent.length ? [{ label: 'جستجوهای اخیر', head: true }].concat(recent.map(v => ({ label: v, run: () => commitSearch(v), icon: icon('find') }))).concat([{ label: 'پاک کردن تاریخچه', run: () => { searchHistory = []; try { localStorage.removeItem(SEARCH_HISTORY_KEY); } catch { } state.refresh(); } }]) : [];
+        if (recent.length) {
+          rows.push({ label: 'جستجوهای اخیر', head: true });
+          recent.forEach(v => rows.push({ label: v, run: () => commitSearch(v), icon: icon('find') }));
+          rows.push({ label: 'پاک کردن تاریخچه', run: () => { searchHistory = []; try { localStorage.removeItem(SEARCH_HISTORY_KEY); } catch { } state.refresh(); } });
+        }
+        // Empty state (no query + no recent): 6 popular perfumes as image thumbnails.
+        if (!recent.length && live.length) {
+          rows.push({ label: 'عطرهای پرطرفدار', head: true });
+          live.filter(p => !p.deleted && repo.images.get(p)).sort((a, b) => (a.rank || 1e9) - (b.rank || 1e9)).slice(0, 6)
+            .forEach(p => rows.push({ label: p.name, sub: `${p.brand} · ${FA.family(p.family) || 'عطر'}`, tag: p.rating ? fa(p.rating) + ' ★' : '', liq: famLiq(p.family), img: repo.images.get(p), run: () => openDetail(p.id) }));
+        }
+        return rows;
       }
       const r = suggestionRows(query);
       const rows = [];
-      r.products.forEach(p => rows.push({ label: p.name, sub: `${p.brand} · ${FA.family(p.family) || 'عطر'}`, tag: 'عطر', liq: famLiq(p.family), run: () => openDetail(p.id) }));
-      r.brands.forEach(b => rows.push({ label: b, sub: 'برند', run: () => { F.brand = b; F.q = ''; syncSearchInputs(); syncFilterUI(); go('find'); render(); } }));
-      r.notes.forEach(n => rows.push({ label: FA.note(n) || n, sub: 'نت', run: () => commitSearch(n) }));
+      if (r.products.length) { rows.push({ label: 'عطرها', head: true }); r.products.forEach(p => rows.push({ label: p.name, sub: `${p.brand} · ${FA.family(p.family) || 'عطر'}`, tag: p.rating ? fa(p.rating) + ' ★' : '', liq: famLiq(p.family), img: repo.images.get(p), run: () => openDetail(p.id) })); }
+      if (r.brands.length) { rows.push({ label: 'برندها', head: true }); r.brands.forEach(b => rows.push({ label: b, sub: 'برند', av: initials(b), run: () => { F.brand = b; F.q = ''; syncSearchInputs(); syncFilterUI(); go('find'); render(); } })); }
+      if (r.notes.length) { rows.push({ label: 'نت‌ها', head: true }); r.notes.forEach(n => rows.push({ label: FA.note(n) || n, sub: 'نت', run: () => commitSearch(n) })); }
       rows.push({ label: `جستجوی همه نتایج برای «${query}»`, run: () => commitSearch(query) });
       return rows;
     }

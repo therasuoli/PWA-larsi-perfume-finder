@@ -384,19 +384,23 @@
     /* Puter.js availability flag, so the UI can show a status badge. */
     isPuterReady: puterReady,
     /* The Puter.js path — async, free-topic, with a rule-based fallback.
-     * SECURITY: callers MUST HTML-escape the returned string before injecting into the DOM.
-     * The current sole caller (app.js:agentView) does `w.innerHTML = esc(String(reply))`,
-     * so LLM output is treated as text, never as HTML. Never return a value here expecting
-     * it to be rendered as HTML — if you need structured picks, expose a separate method. */
+     * v8.4: returns a STRUCTURED { text, picks } so the UI can render a perfume card
+     * carousel (with reasons) alongside the reply. Backward-compat: a plain string is
+     * still valid (the caller renders it text-only).
+     * SECURITY: `text` is plain text — callers MUST HTML-escape it before injecting.
+     * `picks` are catalogue objects rendered through the existing esc()/cardHTML path. */
     async remote(text) {
-      // v7.9.6: no topic guard. The assistant helps with anything.
-      // 1) Try the live Puter.js LLM if it is loaded.
+      // 1) Try the live Puter.js LLM. Run the local engine on the same query to attach
+      //    explainable picks so the user always gets a visual carousel, not just prose.
       if (puterReady()) {
         try {
           const reply = await puterChat(text);
-          if (reply && String(reply).trim()) return String(reply).trim();
+          if (reply && String(reply).trim()) {
+            const intent = parseIntent(text);
+            const picks = scoreAndRank(intent, 4);
+            return { text: String(reply).trim(), picks };
+          }
         } catch (e) {
-          // Fall through to the local rule-based engine.
           console.warn('[LPF.agent] Puter.js failed, falling back to local engine:', e && e.message);
         }
       } else {
@@ -404,9 +408,9 @@
       }
       // 2) Fallback: local rule-based engine returns perfume picks with reasons.
       const intent = parseIntent(text);
-      const results = scoreAndRank(intent, 3);
+      const results = scoreAndRank(intent, 4);
       const res = generateResponse(intent, results, text);
-      return res.text + (results.length ? '\n' + results.map(({ p, reasons }) => `• ${p.name} (${p.brand})${reasons.length ? ' — ' + reasons.join('، ') : ''}`).join('\n') : '');
+      return { text: res.text, picks: results };
     },
     OFF_TOPIC_REPLY: null
   };

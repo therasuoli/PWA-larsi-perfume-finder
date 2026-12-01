@@ -1,5 +1,5 @@
-/* Larsi Perfume Finder — Service Worker v8.2.1 */
-const VERSION = '8.2.1';
+/* Larsi Perfume Finder — Service Worker v8.4 */
+const VERSION = '8.4';
 const SHELL = `lpf-${VERSION}-shell`;
 const IMG = 'lpf-images-v2';
 const CORE = [
@@ -39,7 +39,18 @@ self.addEventListener('activate', event => {
 async function trim(name, max) { const cache = await caches.open(name), keys = await cache.keys(); if (keys.length > max) await Promise.all(keys.slice(0, keys.length - max).map(k => cache.delete(k))); }
 function withTimeout(promise, ms) { return Promise.race([promise, new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), ms))]); }
 async function networkFirst(req, cacheName, ms, fallbackKey) { const cache = await caches.open(cacheName); try { const res = await withTimeout(fetch(req), ms); if (res && res.ok) cache.put(fallbackKey || req, res.clone()); return res; } catch { const hit = await cache.match(fallbackKey || req, { ignoreSearch: !!fallbackKey }); if (hit) return hit; throw new Error('offline'); } }
-async function cacheFirstImage(req) { const cache = await caches.open(IMG), hit = await cache.match(req); if (hit) return hit; try { const res = await fetch(req); if (res && (res.ok || res.type === 'opaque')) { cache.put(req, res.clone()); trim(IMG, 250); } return res; } catch { return Response.error(); } }
+// v8.4: stale-while-revalidate for images — serve cache instantly, refresh in the background
+// so a returning user sees photos immediately AND gets fresh ones on the next visit. Offline
+// falls back to the cached response; a fetch failure returns Response.error() (img onerror hides it).
+async function swrImage(event, req) {
+  const cache = await caches.open(IMG);
+  const hit = await cache.match(req);
+  if (hit) {
+    event.waitUntil(fetch(req).then(res => { if (res && (res.ok || res.type === 'opaque')) { cache.put(req, res.clone()); trim(IMG, 250); } }).catch(() => {}));
+    return hit;
+  }
+  try { const res = await fetch(req); if (res && (res.ok || res.type === 'opaque')) { cache.put(req, res.clone()); trim(IMG, 250); } return res; } catch { return Response.error(); }
+}
 self.addEventListener('fetch', event => {
   const req = event.request; if (req.method !== 'GET') return;
   const url = new URL(req.url);
@@ -50,5 +61,5 @@ self.addEventListener('fetch', event => {
     event.respondWith((async () => { const cache = await caches.open(SHELL), hit = await cache.match(req); if (hit) return hit; const res = await fetch(req); if (res.ok) cache.put(req, res.clone()); return res; })());
     return;
   }
-  if (req.destination === 'image') event.respondWith(cacheFirstImage(req));
+  if (req.destination === 'image') event.respondWith(swrImage(event, req));
 });

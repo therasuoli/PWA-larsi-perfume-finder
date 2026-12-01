@@ -132,13 +132,13 @@
         <button class="btn ghost" type="button" data-go="identify"><svg class="ic"><use href="#i-scan"/></svg><span>شناسایی با عکس</span></button>
       </div>
     </div>
-    <div class="hero-art" aria-hidden="true">
-      <div class="orb" id="heroBottle">
-        <div class="orbit"></div>
-        <div class="orbit two"></div>
-        <div class="larsi-bottle" aria-hidden="true"><span class="bottle-label">LARSI</span></div>
-        <div class="float-chip one">✦ <b>رایحه پیشنهادی</b></div>
-        <div class="float-chip two">هوش مصنوعی · <b>همراه کشف تو</b></div>
+    <div class="hero-art">
+      <!-- v8.4: real «perfume of the day» carousel (replaces the decorative CSS bottle).
+           JS injects crossfading slides with a real image + name + brand + family + «دیدن عطر».
+           Falls back to the CSS bottle when no image is available. Badges sit over the image. -->
+      <div class="hero-potd" id="heroPotd" role="region" aria-label="عطر روز">
+        <span class="hero-badge one">✦ <b>رایحه پیشنهادی</b></span>
+        <span class="hero-badge two">هوش مصنوعی · <b>همراه کشف تو</b></span>
       </div>
     </div>
   </section>
@@ -204,8 +204,10 @@
 
 <!-- ============ FIND ============ -->
 <section class="view" id="v-find" aria-label="کشف">
-  <h2 style="margin-top:20px">کشف عطرها</h2>
-  <p class="sub">جستجو در بانک عطر؛ با فیلتر خانواده، غلظت، فصل و برند.</p>
+  <header class="view-head compact">
+    <h2>کشف عطرها</h2>
+    <p class="sub">جستجو در بانک عطر با فیلتر خانواده، غلظت، فصل و برند.</p>
+  </header>
 
   <!-- v7.9.15: single unified search bar (was two: #aiSearchBar + #q toolbar).
        The AI suggestion feature is preserved as a button inside this one bar. -->
@@ -222,28 +224,22 @@
     <div class="ai-find-results" id="aiFindResults" hidden></div>
   </div>
 
+  <!-- Compact filter row: [فیلتر (N)] [مرتب‌سازی] [♥]. #aiFindBtn stays separate (an action, not a filter). -->
   <div class="find-controls">
-    <button id="filterBtn" class="btn" type="button" aria-expanded="false" aria-controls="filterPanel"><svg class="ic"><use href="#i-filter"/></svg> فیلترها</button>
-    <label class="sort-pill" for="sortSel"><span class="sr">مرتب‌سازی</span>
-      <select id="sortSel" aria-label="مرتب‌سازی">
-        <option value="popular">محبوب‌ترین</option>
-        <option value="name">نام عطر (A–Z)</option>
-        <option value="year">جدیدترین سال</option>
-        <option value="rating">امتیاز من</option>
-      </select>
-    </label>
+    <button id="filterBtn" class="btn" type="button" aria-expanded="false" aria-controls="dlgFilter" aria-haspopup="dialog">
+      <svg class="ic"><use href="#i-filter"/></svg> <span>فیلترها</span> <span class="n badge" id="filterBadge" hidden>0</span>
+    </button>
+    <button id="sortBtn" class="btn sort-btn" type="button" aria-expanded="false" aria-controls="dlgSort" aria-haspopup="dialog" aria-label="مرتب‌سازی">
+      <svg class="ic"><use href="#i-down"/></svg> <span id="sortLabel">محبوب‌ترین</span>
+    </button>
+    <button id="favOnly" class="icon-btn" type="button" aria-pressed="false" aria-label="فقط علاقه‌مندی‌ها" title="فقط علاقه‌مندی‌ها"><svg class="ic"><use href="#i-heart"/></svg></button>
   </div>
-  <div class="filters" id="filterPanel" hidden>
-    <label>غلظت<select id="fConc"></select></label>
-    <label>فصل<select id="fSeason"></select></label>
-    <label>برند<select id="fBrand"></select></label>
-    <label>نت بویایی<div class="search-wrap"><input id="fNote" type="search" autocomplete="off" placeholder="مثلاً عود، رز، وانیل" role="combobox" aria-expanded="false" aria-controls="fNoteSug" aria-autocomplete="list" aria-label="نت بویایی"><div class="suggest" id="fNoteSug" hidden role="listbox" aria-label="پیشنهاد نت‌ها"></div></div></label>
-    <fieldset class="chars"><legend>ویژگی رایحه</legend><div id="charChips" class="chips"></div></fieldset>
-    <div class="filters-foot"><button id="filterReset" class="btn ghost" type="button">پاک‌کردن همه فیلترها</button></div>
-  </div>
-  <div class="chips" id="famChips" role="group" aria-label="فیلتر خانواده بویایی"></div>
+
+  <!-- Family chips: single-row horizontal scroll (not multi-line) -->
+  <div class="chips fam-row" id="famChips" role="group" aria-label="فیلتر خانواده بویایی"></div>
+  <!-- Active chips: rendered only when a filter is active (CSS :empty hides the row) -->
   <div class="active-chips chips" id="activeChips"></div>
-  <div class="result-bar"><p id="resultCount" aria-live="polite">—</p><button id="favOnly" class="chip" type="button" aria-pressed="false">فقط علاقه‌مندی‌ها</button></div>
+  <div class="result-bar"><p id="resultCount" aria-live="polite">—</p></div>
   <div class="grid" id="grid" aria-busy="true"></div>
   <div id="sentinel" aria-hidden="true"></div>
   <div class="more-row"><button id="loadMore" class="btn" type="button" hidden>نمایش عطرهای بیشتر</button></div>
@@ -305,10 +301,10 @@
   <h2 style="margin-top:20px">دستیار هوشمند</h2>
   <p class="sub">دستیار هوشمند؛ با هوای شیراز و سلیقه‌ات پیشنهاد می‌دهد — با دلیل هر پیشنهاد.</p>
   <div class="chat" id="chat" aria-live="polite"></div>
-  <div class="chips" id="agentChips"></div>
-  <form class="search" id="agentForm">
-    <input id="agentInput" placeholder="مثلاً: عطر گرم برای مهمانی شب" aria-label="پیام به دستیار" autocomplete="off">
-    <button class="btn pri" type="submit" style="min-height:44px;padding:0 18px">بفرست</button>
+  <div class="chips agent-chips" id="agentChips"></div>
+  <form class="search agent-form" id="agentForm">
+    <input id="agentInput" placeholder="مثلاً: عطر گرم برای مهمانی شب" aria-label="پیام به دستیار" autocomplete="off" maxlength="500">
+    <button class="btn pri icon-send" type="submit" aria-label="ارسال پیام" disabled><svg class="ic"><use href="#i-share"/></svg></button>
   </form>
 </section>
 
@@ -411,6 +407,59 @@
 
 <!-- detail sheet -->
 <dialog id="dlg" aria-labelledby="dt"><div class="sheet" id="dbody"></div></dialog>
+<!-- filter sheet (Bottom Sheet with accordion + chip selects + sticky footer) -->
+<dialog id="dlgFilter" aria-labelledby="filterTitle">
+  <div class="sheet filter-sheet">
+    <div class="sheet-head">
+      <div class="grab" data-grab aria-hidden="true"></div>
+      <button class="sheet-close" id="filterClose" type="button" aria-label="بستن فیلترها"><svg class="ic"><use href="#i-close"/></svg></button>
+    </div>
+    <h3 id="filterTitle" class="sheet-title">فیلترها</h3>
+    <div class="acc" id="filterAcc">
+      <details class="acc-item" open>
+        <summary><span>خانواده بویایی</span><span class="acc-cnt" data-cnt="family"></span><svg class="ic chev" aria-hidden="true"><use href="#i-down"/></svg></summary>
+        <div class="chips wrap" id="sheetFam" role="group" aria-label="خانواده بویایی"></div>
+      </details>
+      <details class="acc-item">
+        <summary><span>غلظت</span><span class="acc-cnt" data-cnt="conc"></span><svg class="ic chev" aria-hidden="true"><use href="#i-down"/></svg></summary>
+        <div class="chips wrap" id="sheetConc" role="group" aria-label="غلظت"></div>
+      </details>
+      <details class="acc-item">
+        <summary><span>فصل</span><span class="acc-cnt" data-cnt="season"></span><svg class="ic chev" aria-hidden="true"><use href="#i-down"/></svg></summary>
+        <div class="chips wrap" id="sheetSeason" role="group" aria-label="فصل"></div>
+      </details>
+      <details class="acc-item">
+        <summary><span>برند</span><span class="acc-cnt" data-cnt="brand"></span><svg class="ic chev" aria-hidden="true"><use href="#i-down"/></svg></summary>
+        <div class="search-wrap sheet-brand-search"><input id="sheetBrandSearch" type="search" placeholder="جستجوی برند…" autocomplete="off" aria-label="جستجوی برند"></div>
+        <div class="chips wrap" id="sheetBrand" role="group" aria-label="برند"></div>
+        <button class="link" type="button" id="sheetBrandMore" hidden>نمایش بیشتر</button>
+      </details>
+      <details class="acc-item">
+        <summary><span>نت بویایی</span><span class="acc-cnt" data-cnt="note"></span><svg class="ic chev" aria-hidden="true"><use href="#i-down"/></svg></summary>
+        <div class="search-wrap"><input id="fNote" type="search" autocomplete="off" placeholder="مثلاً عود، رز، وانیل" role="combobox" aria-expanded="false" aria-controls="fNoteSug" aria-autocomplete="list" aria-label="نت بویایی"><div class="suggest" id="fNoteSug" hidden role="listbox" aria-label="پیشنهاد نت‌ها"></div></div>
+      </details>
+      <details class="acc-item">
+        <summary><span>ویژگی رایحه</span><span class="acc-cnt" data-cnt="chars"></span><svg class="ic chev" aria-hidden="true"><use href="#i-down"/></svg></summary>
+        <div class="chips wrap" id="charChips" role="group" aria-label="ویژگی رایحه"></div>
+      </details>
+    </div>
+    <div class="filter-foot">
+      <button class="btn ghost" type="button" id="filterReset">پاک‌کردن همه</button>
+      <button class="btn pri" type="button" id="filterApply">نمایش <span id="filterApplyN">۰</span> عطر</button>
+    </div>
+  </div>
+</dialog>
+<!-- sort sheet (small Bottom Sheet with radio list) -->
+<dialog id="dlgSort" aria-labelledby="sortTitle">
+  <div class="sheet sort-sheet">
+    <div class="sheet-head">
+      <div class="grab" data-grab aria-hidden="true"></div>
+      <button class="sheet-close" id="sortClose" type="button" aria-label="بستن مرتب‌سازی"><svg class="ic"><use href="#i-close"/></svg></button>
+    </div>
+    <h3 id="sortTitle" class="sheet-title">مرتب‌سازی</h3>
+    <div class="sort-list" id="sortList" role="radiogroup" aria-label="مرتب‌سازی نتایج"></div>
+  </div>
+</dialog>
 <!-- compare sheet -->
 <dialog id="dlgCmp" aria-labelledby="cmpTitle"><div class="sheet" id="cmpBody"></div></dialog>
 <!-- lightbox -->

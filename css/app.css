@@ -1191,3 +1191,181 @@ code { font-family: monospace; background: rgba(240,184,58,.12); color: var(--ac
 
 /* 9. Identify error action buttons (تلاش دوباره / جستجوی دستی). */
 .id-error-actions .btn { min-height: 44px; }
+
+/* ================= v8.4 — agent structured replies + composer ================= */
+
+/* A reply bubble that carries a perfume carousel spans full width (not the 88% chat max). */
+.msg.with-picks { max-width: 100% }
+.msg.with-picks > p { margin: 0 0 8px; line-height: 1.8 }
+
+/* Horizontal carousel of perfume cards inside a reply (reuses .card via cardHTML). */
+.agent-carousel { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x proximity; margin-inline: -22px; padding-inline: 22px; padding-bottom: 6px; scrollbar-width: none; -webkit-overflow-scrolling: touch }
+.agent-carousel::-webkit-scrollbar { display: none }
+.agent-pick { scroll-snap-align: start; flex: none; width: 150px }
+.agent-pick .card .name { font-size: .8125rem }
+/* "why" reasons chips under each pick — compact, family-tinted. */
+.agent-pick .why { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px }
+.why-chip { font-size: .6875rem; line-height: 1.3; padding: 3px 8px; border-radius: 8px; background: color-mix(in srgb, var(--liq, var(--acc)) 16%, var(--card)); color: var(--ink); border: 1px solid color-mix(in srgb, var(--liq, var(--acc)) 30%, var(--line)) }
+
+/* Quick-chips row: horizontal scroll (not a tall wrap), so it stays a single small row. */
+.agent-chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 8px 0; padding-bottom: 2px }
+.agent-chips::-webkit-scrollbar { display: none }
+.agent-chips .chip { flex: none; white-space: nowrap; scroll-snap-align: start }
+
+/* Composer: sticky above the bottom nav, full-width, icon send button (disabled when empty). */
+.agent-form { position: sticky; bottom: calc(69px + env(safe-area-inset-bottom)); display: flex; gap: 8px; align-items: center; background: var(--bg); padding: 10px 0; margin: 8px 0 0; z-index: 5; border-top: 1px solid var(--line) }
+.agent-form input { flex: 1; min-width: 0; min-height: 48px; padding: 0 16px; border: 1px solid var(--line); border-radius: 24px; background: var(--card); color: var(--ink); font: inherit; font-size: 1rem }
+.agent-form input:focus-visible { outline: 2px solid var(--acc); outline-offset: 2px }
+.agent-form .icon-send { flex: none; width: 48px; height: 48px; min-height: 48px; padding: 0; border-radius: 50%; display: grid; place-items: center; border: 0; background: var(--ink); color: var(--bg) }
+.agent-form .icon-send .ic { width: 22px; height: 22px }
+.agent-form .icon-send:disabled { opacity: .4; cursor: not-allowed }
+.agent-form .icon-send:not(:disabled):hover { background: var(--acc); color: var(--on) }
+/* keep agent content above the sticky composer + bnav */
+#v-agent { padding-bottom: calc(130px + env(safe-area-inset-bottom)) }
+
+/* ================= v8.4 — hero «perfume of the day» carousel =================
+   Replaces the decorative .orb/.larsi-bottle with a real-image glass card that crossfades
+   between 3 perfumes. Badges sit over the image. Falls back to the CSS bottle if no images. */
+.hero-potd { position: relative; width: min(320px, 100%); aspect-ratio: 3/4; border-radius: 24px; overflow: hidden; background: rgba(255,255,255,.06); border: 1px solid rgba(244,223,184,.28); box-shadow: 0 24px 50px rgba(19,13,11,.5); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px) }
+.hero-potd.fallback { display: grid; place-items: center; background: radial-gradient(circle at 40% 30%, #d9c5a0, #92775e 34%, #493a37 62%, #211a19 70%) }
+.hero-slide { position: absolute; inset: 0; opacity: 0; transition: opacity .8s ease; display: flex; flex-direction: column; pointer-events: none }
+.hero-slide[data-on] { opacity: 1; z-index: 2; pointer-events: auto }
+.hero-slide-img { position: absolute; inset: 0; overflow: hidden }
+.hero-slide-img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .4s }
+.hero-slide-img img.ready { opacity: 1 }
+.hero-slide-info { position: absolute; bottom: 0; inset-inline: 0; padding: 12px 14px 14px; background: linear-gradient(to top, rgba(8,6,5,.88), rgba(8,6,5,.2) 60%, transparent); color: #fff; display: grid; gap: 1px }
+.hero-slide-info .name { font-weight: 800; font-size: 1rem; direction: ltr; text-align: start; line-height: 1.2 }
+.hero-slide-info .brand-n { font-size: .75rem; color: #e4ddd5 }
+.hero-slide-info .meta { font-size: .7rem; color: #cbb89a }
+.hero-slide-cta { font-size: .72rem; color: #e3c99c; font-weight: 700; margin-top: 4px }
+.hero-badge { position: absolute; z-index: 5; background: #fffdf0; color: #5d4a36; padding: 7px 11px; border-radius: 12px; box-shadow: 0 6px 18px rgba(0,0,0,.3); font-size: .6875rem; line-height: 1; white-space: nowrap }
+.hero-badge.one { top: 12px; inset-inline-end: 10px }
+.hero-badge.two { top: 54px; inset-inline-start: 10px }
+.hero-badge b { color: #88643c }
+
+/* Mobile hero: single column, image on top, compact text, hide the three text foot badges. */
+@media (max-width: 767px) {
+  .hero.atelier-hero { grid-template-columns: 1fr; min-height: auto; padding: 14px 5% 18px; gap: 12px; align-items: start }
+  .hero-art { order: -1; min-height: auto; margin: 0; display: flex; justify-content: center }
+  .hero-potd { width: 100%; max-width: 300px; aspect-ratio: 4/5 }
+  .hero.atelier-hero h1 { font-size: clamp(1.5rem, 6vw, 2rem); margin: 6px 0 4px }
+  .hero.atelier-hero .hero-sub { font-size: .8125rem; line-height: 1.6; display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden }
+  .hero-foot { display: none }
+  .hero-badge.one { top: 10px; inset-inline-end: 8px }
+  .hero-badge.two { top: 48px; inset-inline-start: 8px }
+}
+/* prefers-reduced-motion: no crossfade auto-rotation (JS already skips the timer; CSS keeps slides instant). */
+@media (prefers-reduced-motion: reduce) { .hero-slide { transition: none } }
+
+/* ================= v8.4 — search-suggest product thumbnails + rating tag =================
+   Product rows show a real 40×50 image (with the CSS bottle as a load-failure fallback);
+   brand rows keep the letter circle; the rating shows as an accent-coloured tag. */
+.suggest .thumb.thumb-img { width: 40px; height: 50px; border-radius: 6px; overflow: hidden; position: relative; background: color-mix(in srgb, var(--liq, #999) 18%, var(--bg)); display: grid; place-items: center; flex: none }
+.suggest .thumb.thumb-img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2 }
+.suggest .thumb.thumb-img .bottle { width: 24px; height: 32px; z-index: 1; opacity: .65 }
+.suggest [role="option"] small.tag { color: var(--acc); font-weight: 700; font-size: .7rem }
+/* hero search suggest (light card) — same thumbnail rules inherit; keep its own bg. */
+.hero-search .suggest .thumb.thumb-img { background: color-mix(in srgb, var(--liq, #999) 14%, #f4f0e8) }
+
+/* ================= v8.4 — mood visual cards + bnav filled active + a11y ================= */
+
+/* Mood buttons become coloured cards tinted with the family liquor + a colour dot (was a plain pill). */
+.mood { min-height: 56px; padding: 10px 18px; border-radius: 16px; background: color-mix(in srgb, var(--liq, var(--card)) 22%, var(--card)); border: 1px solid color-mix(in srgb, var(--liq, var(--line)) 45%, var(--line)); color: var(--ink); display: inline-flex; align-items: center; gap: 8px; font-weight: 700 }
+.mood::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--liq, var(--acc)); flex: none; box-shadow: 0 0 0 2px color-mix(in srgb, var(--liq, var(--acc)) 30%, transparent) }
+.mood:hover, .mood[aria-pressed="true"] { background: var(--liq, #302725); color: #fff; border-color: var(--liq, #302725); transform: translateY(-2px) }
+.mood.ghost2 { background: transparent; color: var(--ink); border: 1px solid var(--line) }
+.mood.ghost2::before { display: none }
+
+/* Bottom-nav active item: filled icon (was outline-only) for a clearer "you are here". */
+nav.bnav button[aria-current="page"] .ic { fill: currentColor }
+
+/* Global visible focus ring for keyboard users (mouse clicks keep their default look). */
+:focus-visible { outline: 2px solid var(--acc); outline-offset: 2px; border-radius: 4px }
+button:focus-visible, .chip:focus-visible, [role="option"]:focus-visible { outline-offset: 2px }
+
+/* Respect prefers-reduced-motion globally: neutralise animations/transitions/smooth-scroll. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important }
+}
+
+
+
+
+
+/* ================= v8.4 — FIND filters Bottom Sheet + compact controls ================= */
+
+/* Compact view header (find/identify/agent/ward) — smaller h2, tighter sub on mobile. */
+.view-head.compact { margin: 14px 0 4px }
+.view-head.compact h2 { font-size: clamp(1.25rem, 4vw, 1.5rem); margin: 0 }
+.view-head.compact .sub { font-size: .8125rem; margin: 2px 0 0; line-height: 1.5 }
+
+/* Compact filter row: [فیلتر (N)] [مرتب‌سازی] [♥] — favOnly is now a heart icon button here. */
+.find-controls { display: flex; gap: 8px; align-items: stretch; margin: 0 0 8px }
+.find-controls #filterBtn,
+.find-controls #sortBtn { flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; padding: 0 12px; font-size: .8125rem; background: var(--card); border: 1px solid var(--line); border-radius: 12px }
+.find-controls #filterBtn .ic, .find-controls #sortBtn .ic { width: 18px; height: 18px; flex: none }
+.find-controls #filterBtn[aria-expanded="true"], .find-controls #sortBtn[aria-expanded="true"] { border-color: var(--acc); color: var(--acc) }
+.find-controls .icon-btn { flex: none; width: 44px; min-height: 44px; display: grid; place-items: center; border-radius: 12px; background: var(--card); border: 1px solid var(--line); color: var(--mut) }
+.find-controls .icon-btn[aria-pressed="true"] { color: var(--acc); border-color: var(--acc); background: color-mix(in srgb, var(--acc) 12%, var(--card)) }
+.find-controls .icon-btn[aria-pressed="true"] svg { fill: var(--acc) }
+#filterBadge { inset-inline-start: -2px; transform: translateY(-6px); min-width: 18px; height: 18px; line-height: 18px; font-size: .6875rem }
+
+/* Family chips: single-row horizontal scroll (no wrap, no scrollbar, scroll-snap). */
+.fam-row { flex-wrap: nowrap; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none; margin: 8px 0 6px; padding-bottom: 4px; -webkit-overflow-scrolling: touch }
+.fam-row::-webkit-scrollbar { display: none }
+.fam-row .chip { scroll-snap-align: start; flex: none; white-space: nowrap }
+
+/* Active chips row: hidden entirely when empty (no layout gap). */
+.active-chips:empty { display: none }
+
+/* Filter / sort Bottom Sheets. Reuse the shared <dialog> bottom-sheet base; these add
+   the accordion + sticky footer. Max 85dvh, body scroll locked via .lock (set on open). */
+.filter-sheet, .sort-sheet { max-height: 85dvh; overflow-y: auto; padding-bottom: calc(86px + env(safe-area-inset-bottom)) }
+.sheet-title { font-size: 1.15rem; font-weight: 800; margin: 4px 0 10px }
+
+/* Accordion — uses native <details>; first item open by default. */
+.acc { display: grid; gap: 0 }
+.acc-item { border: 1px solid var(--line); border-radius: 12px; overflow: hidden }
+.acc-item + .acc-item { margin-top: 8px }
+.acc-item > summary { display: flex; align-items: center; gap: 8px; padding: 12px 14px; font-size: .9375rem; font-weight: 700; cursor: pointer; list-style: none; user-select: none }
+.acc-item > summary::-webkit-details-marker { display: none }
+.acc-item > summary > span:first-child { flex: 1 }
+.acc-item .chev { width: 18px; height: 18px; color: var(--mut); transition: transform .2s ease }
+.acc-item[open] > summary .chev { transform: rotate(180deg) }
+.acc-cnt { min-width: 20px; height: 20px; padding: 0 6px; border-radius: 10px; background: color-mix(in srgb, var(--acc) 18%, transparent); color: var(--acc); font-size: .6875rem; font-weight: 700; display: inline-grid; place-items: center }
+.acc-cnt:empty { display: none }
+.acc-item > .chips.wrap, .acc-item > .search-wrap { padding: 4px 14px 14px }
+.chips.wrap { flex-wrap: wrap; margin: 0; gap: 8px }
+.chips.wrap .chip { min-height: 40px; padding: 0 14px; font-size: .8125rem }
+.chips.wrap .chip[aria-pressed="true"] { background: var(--acc); color: var(--on); border-color: var(--acc) }
+
+/* Brand search inside the brand accordion. */
+.sheet-brand-search { margin-bottom: 8px }
+.sheet-brand-search input { width: 100%; min-height: 40px; padding: 6px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--ink); font: inherit }
+
+/* Sticky footer: [پاک‌کردن همه] [نمایش N عطر] with safe-area. */
+.filter-foot { position: sticky; bottom: 0; inset-inline: 0; display: flex; gap: 10px; padding: 12px 0 calc(12px + env(safe-area-inset-bottom)); background: linear-gradient(to top, var(--bg) 70%, transparent); margin-top: 6px }
+.filter-foot .btn { flex: 1; min-height: 48px }
+.filter-foot .btn.pri { flex: 2 }
+
+/* Sort sheet: radio list. */
+.sort-list { display: grid; gap: 6px }
+.sort-list button { display: flex; align-items: center; gap: 10px; width: 100%; text-align: start; min-height: 48px; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font: inherit; font-size: .9375rem }
+.sort-list button[aria-checked="true"] { border-color: var(--acc); background: color-mix(in srgb, var(--acc) 10%, var(--card)); color: var(--acc); font-weight: 700 }
+.sort-list button .ic { width: 18px; height: 18px; flex: none; color: var(--acc); visibility: hidden }
+.sort-list button[aria-checked="true"] .ic { visibility: visible }
+
+/* Desktop (≥1024px): filter dialog opens as a right-aligned side panel (340px) instead of
+   a bottom sheet — closer to a sticky sidebar. The always-visible inline sidebar is a
+   future enhancement; this gives a proper desktop filter panel without restructuring. */
+@media (min-width: 1024px) {
+  dialog#dlgFilter { margin: 0; margin-inline-start: auto; width: 360px; max-width: 360px; max-height: 100dvh; height: 100dvh; border-radius: 24px 0 0 24px; inset-inline-end: 0 }
+  dialog#dlgSort { margin: auto; width: 360px; max-width: 360px; max-height: 60dvh; border-radius: 20px; inset-block-end: auto }
+}
+
+/* prefers-reduced-motion: no sheet slide, no chevron spin animation. */
+@media (prefers-reduced-motion: reduce) {
+  dialog#dlgFilter[open], dialog#dlgSort[open] { animation: none }
+  .acc-item .chev { transition: none }
+}
+
