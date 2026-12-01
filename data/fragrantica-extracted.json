@@ -250016,5 +250016,3655 @@
     ],
     "timeOfDay": "night",
     "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Lehmann/Edenn-149126.html",
+    "extractedAt": "2026-12-01T03:47:09.293Z",
+    "name": "Edenn",
+    "brand": "Lehmann",
+    "family": "Floral Fruity",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Bergamot",
+      "Lemon",
+      "Grapefruit",
+      "Sichuan Pepper",
+      "Apple",
+      "Pear"
+    ],
+    "middleNotes": [
+      "Tea",
+      "Mate",
+      "Geranium",
+      "Jasmine",
+      "Fig",
+      "Magnolia",
+      "Peach",
+      "Lily of the Valley"
+    ],
+    "baseNotes": [
+      "Virginia Cedar",
+      "White Musk",
+      "Amber"
+    ],
+    "description": "Edenn is a paradisiacal garden distilled into scent: exuberant, bright, and alive with color. From the first breath, it opens with a juicy and sparkling burst — grapefruit, crisp apple, pear and citrus notes that illuminate the air.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149126.jpg",
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 85
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 79
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 59
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 56
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 51
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 45
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 38
+      }
+    ],
+    "fragranticaId": 149126,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Edenn",
+    "brandFa": "Lehmann",
+    "nameFa": "Edenn",
+    "familyFa": "گلی میوه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "برگاموت",
+      "لیمو",
+      "گریپ‌فروت",
+      "فلفل سیچوان",
+      "سیب",
+      "گلابی"
+    ],
+    "middleNotesFa": [
+      "چای",
+      "گل ماته",
+      "گل جعفری",
+      "یاسمن",
+      "انجیر",
+      "ماگنولیا",
+      "هلو",
+      "لاله سفید"
+    ],
+    "baseNotesFa": [
+      "Virginia Cedar",
+      "موش سفید",
+      "کهربا"
+    ],
+    "descriptionFa": "Edenn باغی بهشتی است که به عطر تبدیل شده است: شاداب، درخشان و سرشار از رنگ. از همان اولین نفس، با انفجاری آبدار و درخشان آغاز می‌شود — رایحه‌های گریپ‌فروت، سیب ترد، گلابی و مرکبات که فضا را روشن می‌کنند.",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/LETOILE-LETUAL/Kozochka-149125.html",
+    "extractedAt": "2026-12-01T03:47:16.068Z",
+    "name": "Kozochka",
+    "brand": "LETOILE (ЛЭТУАЛЬ)",
+    "family": "Floral Fruity",
+    "gender": "women",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Black Currant",
+      "Peach",
+      "Lemon",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Rose",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Iso E Super",
+      "Vanilla",
+      "Amber",
+      "Musk"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149125.jpg",
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 88
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 83
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 83
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 68
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 66
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 49
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 49
+      }
+    ],
+    "fragranticaId": 149125,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Kozochka",
+    "brandFa": "LETOILE (ЛЭТУАЛЬ)",
+    "nameFa": "Kozochka",
+    "familyFa": "گلی میوه‌ای",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "توت سیاه",
+      "هلو",
+      "لیمو",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "گل رز",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "Iso E Super",
+      "وانیل",
+      "کهربا",
+      "موش"
+    ],
+    "seasons": [
+      "winter",
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "زمستان",
+      "بهار",
+      "تابستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Lilium-Parfum/09-07-149124.html",
+    "extractedAt": "2026-12-01T03:47:20.050Z",
+    "name": "09.07",
+    "brand": "Lilium Parfum",
+    "family": "Woody Aromatic",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Betel Leaf",
+      "Black Pepper",
+      "Nutmeg"
+    ],
+    "middleNotes": [
+      "Lavender",
+      "Orris Root",
+      "Guaiac Wood",
+      "Balsam Fir"
+    ],
+    "baseNotes": [
+      "Balsamic Notes",
+      "Indian Sandalwood",
+      "Cade oil",
+      "Vanilla"
+    ],
+    "description": "09.07 by Lilium Parfum is a balsamic woody eau de parfum with spicy green facets. Betel leaf, black pepper and nutmeg open the composition, followed by lavender, orris root, guaiac wood and balsam fir over a base of balsamic notes, Indian sandalwood, cade oil and vanilla.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149124.jpg",
+    "accords": [
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 71
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 55
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 29
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 26
+      },
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 26
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 26
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 18
+      }
+    ],
+    "fragranticaId": 149124,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "09.07",
+    "brandFa": "Lilium Parfum",
+    "nameFa": "09.07",
+    "familyFa": "چوبی معطر",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "Betel Leaf",
+      "فلفل سیاه",
+      "جوز هندی"
+    ],
+    "middleNotesFa": [
+      "اسطوخودوس",
+      "ریشه زنبق",
+      "چوب گوئیک",
+      "نراد بلسام"
+    ],
+    "baseNotesFa": [
+      "نت‌های بلسامی",
+      "Indian Sandalwood",
+      "Cade oil",
+      "وانیل"
+    ],
+    "descriptionFa": "09.07 از برند Lilium Parfum یک ادو پرفیوم چوبی بالزامیک با جلوه‌های سبز تند است. برگ بتل، فلفل سیاه و جوز هندی مقدمه این ترکیب هستند، سپس اسطوخودوس، ریشه زنبق، چوب گوایاک و صنوبر بالزامیک بر روی پایه‌ای از نت‌های بالزامیک، چوب صندل هندی، روغن کاد و وانیل قرار می‌گیرند.",
+    "seasons": [
+      "winter",
+      "spring",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "زمستان",
+      "بهار",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Lilium-Parfum/Au-C-149123.html",
+    "extractedAt": "2026-12-01T03:47:25.802Z",
+    "name": "Au + C",
+    "brand": "Lilium Parfum",
+    "family": "Woody Floral Musk",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Tropical Fruits",
+      "Pink Pepper"
+    ],
+    "middleNotes": [
+      "Orris",
+      "Grapefruit Peel",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Choya Loban",
+      "Amber",
+      "White Sandalwood",
+      "Patchouli",
+      "Burnt Sugar"
+    ],
+    "description": "Au + C by LILIUM PARFUM is a fruity, metallic eau de parfum with sweet, smoky facets. Tropical fruits and pink pepper open the composition, followed by orris, grapefruit peel and jasmine over choya loban, amber, white sandalwood, patchouli and burnt sugar.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149123.jpg",
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 90
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 63
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 50
+      },
+      {
+        "nameEn": "tropical",
+        "nameFa": "استوایی",
+        "percent": 50
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 50
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 50
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 50
+      }
+    ],
+    "fragranticaId": 149123,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Au + C",
+    "brandFa": "Lilium Parfum",
+    "nameFa": "Au + C",
+    "familyFa": "Woody Floral Musk",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "میوه‌های استوایی",
+      "فلفل صورتی"
+    ],
+    "middleNotesFa": [
+      "ریشه زنبق",
+      "Grapefruit Peel",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "Choya Loban",
+      "کهربا",
+      "White Sandalwood",
+      "پچولی",
+      "Burnt Sugar"
+    ],
+    "descriptionFa": "Au + C از LILIUM PARFUM یک ادو پرفیوم میوه‌ای و فلزی با جلوه‌های شیرین و دودی است. میوه‌های استوایی و فلفل صورتی مقدمه این ترکیب هستند، سپس زنبق، پوست گریپ‌فروت و یاس بر روی چوی لوبان، عنبر، چوب صندل سفید، نعناع هندی و شکر سوخته قرار می‌گیرند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Lilium-Parfum/Dream-of-Green-149122.html",
+    "extractedAt": "2026-12-01T03:47:31.843Z",
+    "name": "Dream of Green",
+    "brand": "Lilium Parfum",
+    "family": "Woody Spicy",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Almond Blossom",
+      "Mastic or Lentisque",
+      "Black Pepper",
+      "Pink Pepper"
+    ],
+    "middleNotes": [
+      "Ylang-Ylang",
+      "Tuberose",
+      "Orris Root"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Vanilla",
+      "Tolu Balsam",
+      "Sandalwood",
+      "Tonka Bean"
+    ],
+    "description": "Dream of Green by Lilium Parfum is a woody, balsamic eau de parfum with spicy green nuances. Almond blossom, mastic, black pepper and pink pepper open the composition, followed by ylang-ylang, tuberose and orris root over a base of cedarwood, vanilla, tolu balsam, sandalwood and tonka bean.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149122.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 79
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 74
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 59
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 52
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 52
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 52
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 41
+      }
+    ],
+    "fragranticaId": 149122,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Dream of Green",
+    "brandFa": "Lilium Parfum",
+    "nameFa": "Dream of Green",
+    "familyFa": "چوبی ادویه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "Almond Blossom",
+      "Mastic or Lentisque",
+      "فلفل سیاه",
+      "فلفل صورتی"
+    ],
+    "middleNotesFa": [
+      "ایلنگ‌ایلنگ",
+      "گل شیپور",
+      "ریشه زنبق"
+    ],
+    "baseNotesFa": [
+      "سرو",
+      "وانیل",
+      "بلسام تولو",
+      "چوب صندل",
+      "لوبیا تونکا"
+    ],
+    "descriptionFa": "Dream of Green از برند Lilium Parfum یک ادو پرفیوم چوبی و بالزامیک با رایحه‌های سبز تند است. ترکیب رایحه با شکوفه بادام، سقز، فلفل سیاه و فلفل صورتی آغاز می‌شود، سپس رایحه‌های یلانگ-یلانگ، مریم‌شب و ریشه زنبق بر پایه‌ای از چوب سدر، وانیل، صمغ تولو، چوب صندل و دانه‌ تونکا ادامه می‌یابد.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Auralia-Perfume/Relic-I-149121.html",
+    "extractedAt": "2026-12-01T03:47:37.325Z",
+    "name": "Relic I",
+    "brand": "Auralia Perfume",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Bergamot",
+      "Cardamom",
+      "Pink Pepper",
+      "Citruses"
+    ],
+    "middleNotes": [
+      "Frankincense",
+      "Rose",
+      "Incense",
+      "Woody Notes"
+    ],
+    "baseNotes": [
+      "Oud",
+      "Amber",
+      "Resins",
+      "Musk"
+    ],
+    "description": "Relic I by Auralia Perfume is an oriental woody fragrance launched in 2025. It opens with bergamot, cardamom, pink pepper and citruses, develops through frankincense, rose, incense and woody notes, and settles on a base of oud, amber, resins and musk.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149121.jpg",
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 54
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 45
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 42
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 37
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 34
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 29
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 28
+      }
+    ],
+    "fragranticaId": 149121,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Relic I",
+    "brandFa": "Auralia Perfume",
+    "nameFa": "Relic I",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "برگاموت",
+      "هل",
+      "فلفل صورتی",
+      "مرکبات"
+    ],
+    "middleNotesFa": [
+      "کندر",
+      "گل رز",
+      "عود بخور",
+      "Woody Notes"
+    ],
+    "baseNotesFa": [
+      "عود",
+      "کهربا",
+      "رزین‌ها",
+      "موش"
+    ],
+    "descriptionFa": "Relic I از برند Auralia Perfume یک عطر شرقی چوبی است که در سال 2025 عرضه شد. این عطر با رایحه‌های ترنج، هل، فلفل صورتی و مرکبات آغاز می‌شود، سپس به رایحه‌های کندر، گل رز، بخور و نت‌های چوبی می‌رسد و در نهایت بر پایه عود، عنبر، صمغ‌ها و مشک قرار می‌گیرد.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Auralia-Perfume/Corner-of-Feeling-149120.html",
+    "extractedAt": "2026-12-01T03:47:42.460Z",
+    "name": "Corner of Feeling",
+    "brand": "Auralia Perfume",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Whiskey",
+      "Rum",
+      "Cinnamon",
+      "Cardamom",
+      "Bergamot",
+      "Pepper",
+      "Honey"
+    ],
+    "middleNotes": [
+      "Tobacco",
+      "Lavender",
+      "Jasmine",
+      "Rose",
+      "Davana",
+      "Incense",
+      "Chestnut",
+      "Sugar"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Tonka Bean",
+      "Benzoin",
+      "Oud",
+      "Labdanum",
+      "Cedarwood",
+      "Sandalwood",
+      "Patchouli",
+      "Musk",
+      "Amber"
+    ],
+    "description": "Corner of Feeling by Auralia Perfume is an Oriental Spicy fragrance launched in 2025. It opens with whiskey, rum, cinnamon, cardamom, bergamot, pepper and honey, followed by a heart of tobacco, lavender, jasmine, rose, davana, incense, chestnut and caramelized sugar over a base of vanilla, tonka bean, benzoin, oud, labdanum, cedarwood, sandalwood, patchouli, musk and amber.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149120.jpg",
+    "accords": [
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 92
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 80
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 63
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 49
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 48
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 48
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 40
+      }
+    ],
+    "fragranticaId": 149120,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Corner of Feeling",
+    "brandFa": "Auralia Perfume",
+    "nameFa": "Corner of Feeling",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "ویسکی",
+      "رام",
+      "دارچین",
+      "هل",
+      "برگاموت",
+      "فلفل",
+      "عسل"
+    ],
+    "middleNotesFa": [
+      "تنباکو",
+      "اسطوخودوس",
+      "یاسمن",
+      "گل رز",
+      "Davana",
+      "عود بخور",
+      "Chestnut",
+      "شکر"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "لوبیا تونکا",
+      "بنزوئین",
+      "عود",
+      "لابدانوم",
+      "چوب سرو",
+      "چوب صندل",
+      "پچولی",
+      "موش",
+      "کهربا"
+    ],
+    "descriptionFa": "Corner of Feeling از برند Auralia Perfume یک عطر شرقی تند است که در سال ۲۰۲۵ عرضه شد. این عطر با رایحه‌های ویسکی، رام، دارچین، هل، ترنج، فلفل و عسل آغاز می‌شود و سپس رایحه‌های میانی تنباکو، اسطوخودوس، یاس، گل رز، داوانا، بخور، شاه‌بلوط و شکر کاراملی بر روی رایحه‌های پایه‌ای وانیل، دانه‌ی تونکا، بنزوئین، عود، لادن، چوب سدر، چوب صندل، نعناع هندی، مشک و عنبر قرار می‌گیرند.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Auralia-Perfume/Sun-Stone-149119.html",
+    "extractedAt": "2026-12-01T03:47:47.645Z",
+    "name": "Sun Stone",
+    "brand": "Auralia Perfume",
+    "family": "Floral",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Bergamot",
+      "Coconut",
+      "Mandarin Orange"
+    ],
+    "middleNotes": [
+      "Tuberose",
+      "Ylang-Ylang",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Tuberose",
+      "Ylang-Ylang",
+      "Orange Blossom"
+    ],
+    "description": "Sun Stone by Auralia Perfume is a floral citrus fragrance launched in 2025, presented as an evocation of dawn over the desert. Bergamot, coconut and mandarin open the composition, followed by tuberose, ylang-ylang and orange blossom, with the same floral notes forming the base.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149119.jpg",
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 72
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 52
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 40
+      },
+      {
+        "nameEn": "tuberose",
+        "nameFa": "گل شیپوری",
+        "percent": 40
+      },
+      {
+        "nameEn": "coconut",
+        "nameFa": "نارگیلی",
+        "percent": 40
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 20
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 20
+      }
+    ],
+    "fragranticaId": 149119,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Sun Stone",
+    "brandFa": "Auralia Perfume",
+    "nameFa": "Sun Stone",
+    "familyFa": "گلی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "برگاموت",
+      "نارگیل",
+      "نارنگی"
+    ],
+    "middleNotesFa": [
+      "گل شیپور",
+      "ایلنگ‌ایلنگ",
+      "گل پرتقال"
+    ],
+    "baseNotesFa": [
+      "گل شیپور",
+      "ایلنگ‌ایلنگ",
+      "گل پرتقال"
+    ],
+    "descriptionFa": "Sun Stone از برند Auralia Perfume یک عطر مرکباتی-گل‌فام است که در سال 2025 عرضه شد و به عنوان تداعی‌گر طلوع آفتاب بر فراز صحرا معرفی می‌شود. ترکیب رایحه با نت‌های اولیه ترنج، نارگیل و نارنگی آغاز می‌شود، سپس نت‌های میانی شامل گل مریم، یلانگ-یلانگ و شکوفه پرتقال ظاهر می‌شوند و در نهایت همان نت‌های گل‌دار، پایه رایحه را تشکیل می‌دهند.",
+    "seasons": [
+      "summer",
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Auralia-Perfume/Disappear-149118.html",
+    "extractedAt": "2026-12-01T03:47:54.060Z",
+    "name": "Disappear",
+    "brand": "Auralia Perfume",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Tobacco",
+      "Mandarin Orange",
+      "Fruity Notes",
+      "Boozy Notes",
+      "Cinnamon"
+    ],
+    "middleNotes": [
+      "Tobacco",
+      "Rum",
+      "Whiskey",
+      "Dried Fruits",
+      "Coffee",
+      "Resins"
+    ],
+    "baseNotes": [
+      "Oud",
+      "Smoke",
+      "Leather",
+      "Black Amber",
+      "Labdanum",
+      "Woody Notes",
+      "Musk"
+    ],
+    "description": "Disappear by Auralia Perfume is an oriental smoky fragrance launched in 2025. It opens with tobacco, mandarin orange, fruity notes, boozy notes and cinnamon, followed by a heart of tobacco, rum, whiskey, dried fruits, coffee and resins, over a base of oud, smoke, leather, black amber, labdanum, woody notes and musk.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149118.jpg",
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 72
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 66
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 62
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 48
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 47
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 43
+      }
+    ],
+    "fragranticaId": 149118,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Disappear",
+    "brandFa": "Auralia Perfume",
+    "nameFa": "Disappear",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "تنباکو",
+      "نارنگی",
+      "Fruity Notes",
+      "Boozy Notes",
+      "دارچین"
+    ],
+    "middleNotesFa": [
+      "تنباکو",
+      "رام",
+      "ویسکی",
+      "Dried Fruits",
+      "قهوه",
+      "رزین‌ها"
+    ],
+    "baseNotesFa": [
+      "عود",
+      "دود",
+      "چرم",
+      "کهربا سیاه",
+      "لابدانوم",
+      "Woody Notes",
+      "موش"
+    ],
+    "descriptionFa": "Disappear از برند Auralia Perfume یک عطر شرقی دودی است که در سال 2025 عرضه شد. این عطر با رایحه‌های تنباکو، نارنگی ماندارین، نت‌های میوه‌ای، نت‌های الکلی و دارچین آغاز می‌شود، سپس نت‌های میانی تنباکو، رام، ویسکی، میوه‌های خشک، قهوه و رزین‌ها را شامل می‌شود و در نهایت بر پایه رایحه‌های عود، دود، چرم، کهربای سیاه، لادن، نت‌های چوبی و مشک قرار می‌گیرد.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Auralia-Perfume/Soft-Smile-149117.html",
+    "extractedAt": "2026-12-01T03:47:59.346Z",
+    "name": "Soft Smile",
+    "brand": "Auralia Perfume",
+    "family": "Oriental Vanilla",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Coffee",
+      "Amaretto",
+      "Blood Orange",
+      "Bergamot",
+      "Lavender",
+      "Mandarin Orange"
+    ],
+    "middleNotes": [
+      "Ice cream",
+      "Biscuit",
+      "Cinnamon",
+      "Jasmine",
+      "Rose",
+      "Orange Blossom",
+      "Orchid"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Caramel",
+      "Brown sugar",
+      "Ambergris",
+      "Tonka Bean",
+      "Musk",
+      "Vetiver",
+      "Oak",
+      "Sandalwood",
+      "Candied Almond"
+    ],
+    "description": "Soft Smile by Auralia Perfume is a floral gourmand fragrance launched in 2025. Coffee, amaretto, citrus and lavender open the composition, followed by ice cream, biscuit, cinnamon and a floral heart of jasmine, rose, orange blossom and orchid. The base combines vanilla, caramel, brown sugar, ambergris, tonka bean, musk, vetiver, oak, sandalwood and candied almond.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149117.jpg",
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 81
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 64
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 50
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 45
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 45
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 45
+      },
+      {
+        "nameEn": "almond",
+        "nameFa": "بادامی",
+        "percent": 43
+      }
+    ],
+    "fragranticaId": 149117,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Soft Smile",
+    "brandFa": "Auralia Perfume",
+    "nameFa": "Soft Smile",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "قهوه",
+      "آمارتو",
+      "پرتقال خونی",
+      "برگاموت",
+      "اسطوخودوس",
+      "نارنگی"
+    ],
+    "middleNotesFa": [
+      "Ice cream",
+      "Biscuit",
+      "دارچین",
+      "یاسمن",
+      "گل رز",
+      "گل پرتقال",
+      "Orchid"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "کارامل",
+      "Brown sugar",
+      "کهربا خاکستری",
+      "لوبیا تونکا",
+      "موش",
+      "وتیور",
+      "Oak",
+      "چوب صندل",
+      "Candied Almond"
+    ],
+    "descriptionFa": "Soft Smile از برند Auralia Perfume یک عطر گلی گورماند است که در سال 2025 عرضه شد. قهوه، آمارِتو، مرکبات و اسطوخودوس رایحه را آغاز می‌کنند، سپس بستنی، بیسکویت، دارچین و رایحه میانی گل‌دار یاسمن، رز، شکوفه پرتقال و ارکیده حس می‌شوند. رایحه پایه ترکیبی از وانیل، کارامل، شکر قهوه‌ای، عنبر، دانه‌ی تونکا، مشک، وتیور، بلوط، چوب صندل و بادام شکری است.",
+    "seasons": [
+      "winter",
+      "summer",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "زمستان",
+      "تابستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Auralia-Perfume/Eternal-Amber-149116.html",
+    "extractedAt": "2026-12-01T03:48:06.561Z",
+    "name": "Eternal Amber",
+    "brand": "Auralia Perfume",
+    "family": "Oriental",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Bergamot",
+      "Lemon",
+      "Pink Pepper",
+      "Saffron",
+      "Rose"
+    ],
+    "middleNotes": [
+      "Amber",
+      "Frankincense",
+      "Jasmine",
+      "Patchouli",
+      "Resins",
+      "Spicy Notes"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Benzoin",
+      "Labdanum",
+      "Oud",
+      "Amberwood",
+      "Musk",
+      "Ambergris"
+    ],
+    "description": "Eternal Amber by Auralia Perfume is a warm amber fragrance launched in 2025. It opens with bergamot, lemon, pink pepper, saffron and rose, followed by a resinous floral heart of amber, frankincense, jasmine, patchouli, resins and spices, over a base of vanilla, benzoin, labdanum, oud, amberwood, musk and ambergris.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149116.jpg",
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 46
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 32
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 30
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 25
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 25
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 20
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 17
+      }
+    ],
+    "fragranticaId": 149116,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Eternal Amber",
+    "brandFa": "Auralia Perfume",
+    "nameFa": "Eternal Amber",
+    "familyFa": "شرقی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "برگاموت",
+      "لیمو",
+      "فلفل صورتی",
+      "زعفران",
+      "گل رز"
+    ],
+    "middleNotesFa": [
+      "کهربا",
+      "کندر",
+      "یاسمن",
+      "پچولی",
+      "رزین‌ها",
+      "Spicy Notes"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "بنزوئین",
+      "لابدانوم",
+      "عود",
+      "چوب کهربایی",
+      "موش",
+      "کهربا خاکستری"
+    ],
+    "descriptionFa": "Eternal Amber از برند Auralia Perfume یک عطر گرم کهربایی است که در سال 2025 عرضه شد. این عطر با رایحه‌های ترنج، لیمو، فلفل صورتی، زعفران و گل رز آغاز می‌شود، سپس رایحه‌های میانی شامل نت‌های رزینی و گل‌دار کهربا، کندر، یاسمن، نعناع هندی، رزین‌ها و ادویه‌ها حس می‌شود و در نهایت، رایحه‌های پایه شامل وانیل، بنزوئین، لادن، عود، چوب کهربا، مشک و عنبر است.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Auralia-Perfume/Ya-Sany-2-Platinum-II-149115.html",
+    "extractedAt": "2026-12-01T03:48:13.397Z",
+    "name": "Ya Sany 2 Platinum II",
+    "brand": "Auralia Perfume",
+    "family": "Floral Aldehyde",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Aldehydes",
+      "Citruses",
+      "Pink Pepper"
+    ],
+    "middleNotes": [
+      "Rose",
+      "Violet",
+      "Orris Root",
+      "Jasmine",
+      "White Flowers"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Woody Notes",
+      "Vanilla",
+      "White Amber",
+      "Powdery Notes"
+    ],
+    "description": "Ya Sany 2 Platinum II by Auralia Perfume is a powdery floral fragrance launched in 2025. Aldehydes, citruses and pink pepper open the composition, followed by rose, violet, orris root, jasmine and white flowers over a base of musk, woody notes, vanilla, white amber and powdery notes.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149115.jpg",
+    "accords": [
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 100
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 62
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 43
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 42
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 40
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 34
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 32
+      },
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 31
+      }
+    ],
+    "fragranticaId": 149115,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Ya Sany 2 Platinum II",
+    "brandFa": "Auralia Perfume",
+    "nameFa": "Ya Sany 2 Platinum II",
+    "familyFa": "Floral Aldehyde",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "آلدهیدها",
+      "مرکبات",
+      "فلفل صورتی"
+    ],
+    "middleNotesFa": [
+      "گل رز",
+      "بنفشه",
+      "ریشه زنبق",
+      "یاسمن",
+      "گل‌های سفید"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "Woody Notes",
+      "وانیل",
+      "کهربا سفید",
+      "نت‌های پودری"
+    ],
+    "descriptionFa": "Ya Sany 2 Platinum II از برند Auralia Perfume یک عطر گلی پودری است که در سال 2025 عرضه شد. آلدئیدها، مرکبات و فلفل صورتی رایحه را آغاز می‌کنند، سپس گل رز، بنفشه، ریشه زنبق، یاس و گلهای سفید بر روی پایه‌ای از مشک، نت‌های چوبی، وانیل، عنبر سفید و نت‌های پودری قرار می‌گیرند.",
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Auralia-Perfume/Night-of-Oud-Platinum-I-149114.html",
+    "extractedAt": "2026-12-01T03:48:18.725Z",
+    "name": "Night of Oud Platinum I",
+    "brand": "Auralia Perfume",
+    "family": "Floral Fruity",
+    "gender": "women and men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Black Currant",
+      "Pineapple",
+      "Guava",
+      "Fig"
+    ],
+    "middleNotes": [
+      "White Rose",
+      "Orris",
+      "Turkish Rose"
+    ],
+    "baseNotes": [
+      "Oud",
+      "Deer Musk",
+      "Musk",
+      "Dry Wood"
+    ],
+    "description": "Night of Oud Platinum I by Auralia Perfume is an oud-centered fragrance launched in 2025. Black currant, pineapple, guava and fig open the composition, followed by white rose, orris and Turkish rose over a base of oud, oud oil, deer musk, musk and dry wood.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149114.jpg",
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 53
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 41
+      },
+      {
+        "nameEn": "tropical",
+        "nameFa": "استوایی",
+        "percent": 32
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 32
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 29
+      },
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 29
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 29
+      }
+    ],
+    "fragranticaId": 149114,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Night of Oud Platinum I",
+    "brandFa": "Auralia Perfume",
+    "nameFa": "Night of Oud Platinum I",
+    "familyFa": "گلی میوه‌ای",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "توت سیاه",
+      "آناناس",
+      "گواوا",
+      "انجیر"
+    ],
+    "middleNotesFa": [
+      "White Rose",
+      "ریشه زنبق",
+      "گل رز ترکی"
+    ],
+    "baseNotesFa": [
+      "عود",
+      "Deer Musk",
+      "موش",
+      "چوب خشک"
+    ],
+    "descriptionFa": "Night of Oud Platinum I از برند Auralia Perfume یک عطر مبتنی بر عود است که در سال 2025 عرضه شد. ترکیب رایحه با انگور فرنگی سیاه، آناناس، گواوا و انجیر آغاز می‌شود، سپس نوبت به گل رز سفید، زنبق و گل رز ترکی می‌رسد که بر پایه‌ای از عود، روغن عود، مشک آهو، مشک و چوب خشک قرار دارند.",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Auralia-Perfume/Amber-Tobacco-149113.html",
+    "extractedAt": "2026-12-01T03:48:24.024Z",
+    "name": "Amber Tobacco",
+    "brand": "Auralia Perfume",
+    "family": "Oriental Woody",
+    "gender": "men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Rum",
+      "Cinnamon",
+      "Lavender",
+      "Apple",
+      "Honey",
+      "Citruses"
+    ],
+    "middleNotes": [
+      "Tobacco",
+      "Tobacco Blossom",
+      "Jasmine",
+      "Rose",
+      "Lily of the Valley"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Tonka Bean",
+      "Amber",
+      "Sandalwood",
+      "Oud",
+      "Woody Notes",
+      "Musk",
+      "Labdanum",
+      "Benzoin"
+    ],
+    "description": "Amber Tobacco by Auralia Perfume is a warm amber tobacco gourmand fragrance for men, launched in 2025. It opens with rum, cinnamon, lavender, apple, honey and citruses, followed by a heart of tobacco, tobacco blossom, jasmine, rose, rosewood and lily of the valley, over a base of vanilla, tonka bean, amber, sandalwood, oud, woody notes, musk, labdanum and benzoin.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149113.jpg",
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 80
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 74
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 60
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 59
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 56
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 49
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 43
+      }
+    ],
+    "fragranticaId": 149113,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Amber Tobacco",
+    "brandFa": "Auralia Perfume",
+    "nameFa": "Amber Tobacco",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه",
+    "topNotesFa": [
+      "رام",
+      "دارچین",
+      "اسطوخودوس",
+      "سیب",
+      "عسل",
+      "مرکبات"
+    ],
+    "middleNotesFa": [
+      "تنباکو",
+      "Tobacco Blossom",
+      "یاسمن",
+      "گل رز",
+      "لاله سفید"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "لوبیا تونکا",
+      "کهربا",
+      "چوب صندل",
+      "عود",
+      "Woody Notes",
+      "موش",
+      "لابدانوم",
+      "بنزوئین"
+    ],
+    "descriptionFa": "Amber Tobacco از برند Auralia Perfume یک عطر گرم با رایحه کهربا و تنباکو برای آقایان است که در سال ۲۰۲۵ عرضه شد. این عطر با رایحه‌های اولیه رام، دارچین، اسطوخودوس، سیب، عسل و مرکبات آغاز می‌شود، سپس رایحه‌های میانی تنباکو، گل تنباکو، یاس، رز، چوب رز و گل معطر دره را ارائه می‌دهد و در نهایت بر پایه رایحه‌های وانیل، دانه‌ی تونکا، عنبر، چوب صندل، عود، نت‌های چوبی، مشک، لادن و بنزوئین استوار می‌شود.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Auralia-Perfume/Dark-Reserve-149112.html",
+    "extractedAt": "2026-12-01T03:48:30.126Z",
+    "name": "Dark Reserve",
+    "brand": "Auralia Perfume",
+    "family": "Oriental Spicy",
+    "gender": "men",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Honey",
+      "Rum",
+      "Cinnamon",
+      "Lavender",
+      "Citruses",
+      "Pink Pepper"
+    ],
+    "middleNotes": [
+      "Tobacco",
+      "Tobacco Blossom",
+      "Wheat",
+      "Apple",
+      "Rose",
+      "Incense",
+      "Spicy Notes"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Tonka Bean",
+      "Amber",
+      "Sandalwood",
+      "Patchouli",
+      "Benzoin",
+      "Musk",
+      "Woody Notes",
+      "Ambroxan"
+    ],
+    "description": "Dark Reserve by Auralia Perfume is a fragrance for men, launched in 2025. It opens with honey, rum, cinnamon, lavender, citruses and pink pepper, followed by tobacco, tobacco blossom, wheat, apple, rose, incense and spicy notes over a base of vanilla, tonka bean, amber, sandalwood, patchouli, benzoin, musk, woody notes and Ambroxan.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149112.jpg",
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 84
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 68
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 48
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 47
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 43
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 34
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 33
+      }
+    ],
+    "fragranticaId": 149112,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Dark Reserve",
+    "brandFa": "Auralia Perfume",
+    "nameFa": "Dark Reserve",
+    "familyFa": "شرقی ادویه‌ای",
+    "genderFa": "مردانه",
+    "topNotesFa": [
+      "عسل",
+      "رام",
+      "دارچین",
+      "اسطوخودوس",
+      "مرکبات",
+      "فلفل صورتی"
+    ],
+    "middleNotesFa": [
+      "تنباکو",
+      "Tobacco Blossom",
+      "Wheat",
+      "سیب",
+      "گل رز",
+      "عود بخور",
+      "Spicy Notes"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "لوبیا تونکا",
+      "کهربا",
+      "چوب صندل",
+      "پچولی",
+      "بنزوئین",
+      "موش",
+      "Woody Notes",
+      "آمبروکسان"
+    ],
+    "descriptionFa": "Dark Reserve از برند Auralia Perfume یک عطر مردانه است که در سال 2025 عرضه شد. این عطر با رایحه‌های عسل، رام، دارچین، اسطوخودوس، مرکبات و فلفل صورتی آغاز می‌شود و سپس رایحه‌های تنباکو، شکوفه تنباکو، گندم، سیب، گل رز، بخور و نت‌های تند بر پایه رایحه‌های وانیل، دانه‌ی تونکا، عنبر، چوب صندل، نعناع هندی، بنزوئین، مشک، نت‌های چوبی و آمبروکسان ادامه می‌یابد.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Auralia-Perfume/No-Ja-Na-149111.html",
+    "extractedAt": "2026-12-01T03:48:36.715Z",
+    "name": "No Ja Na",
+    "brand": "Auralia Perfume",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Bergamot",
+      "Mandarin Orange",
+      "Almond",
+      "Black Currant",
+      "Pear",
+      "Cherry",
+      "Wild Berries"
+    ],
+    "middleNotes": [
+      "Orange Blossom",
+      "Rose",
+      "Jasmine",
+      "Vanilla",
+      "White Flowers"
+    ],
+    "baseNotes": [
+      "Woody Notes",
+      "Vanilla",
+      "Caramel",
+      "Powdery Notes",
+      "Musk",
+      "Amber"
+    ],
+    "description": "No Ja Na by Auralia Perfume is a floral fruity gourmand fragrance for women, launched in 2025. Citrus, almond, black currant, pear, cherry and wild berries open the composition, followed by orange blossom, rose, jasmine, vanilla and white flowers over a base of woody notes, vanilla, caramel, powdery notes, musk and amber.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149111.jpg",
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 87
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 74
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 71
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 59
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 55
+      },
+      {
+        "nameEn": "almond",
+        "nameFa": "بادامی",
+        "percent": 33
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 32
+      }
+    ],
+    "fragranticaId": 149111,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "No Ja Na",
+    "brandFa": "Auralia Perfume",
+    "nameFa": "No Ja Na",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "برگاموت",
+      "نارنگی",
+      "بادام",
+      "توت سیاه",
+      "گلابی",
+      "گیلاس",
+      "Wild Berries"
+    ],
+    "middleNotesFa": [
+      "گل پرتقال",
+      "گل رز",
+      "یاسمن",
+      "وانیل",
+      "گل‌های سفید"
+    ],
+    "baseNotesFa": [
+      "Woody Notes",
+      "وانیل",
+      "کارامل",
+      "نت‌های پودری",
+      "موش",
+      "کهربا"
+    ],
+    "descriptionFa": "No Ja Na از برند Auralia Perfume یک عطر گلی میوه‌ای گورماند برای خانم‌ها است که در سال ۲۰۲۵ عرضه شد. مرکبات، بادام، انگور فرنگی سیاه، گلابی، گیلاس و توت‌های وحشی مقدمه این ترکیب را تشکیل می‌دهند، سپس رایحه‌های شکوفه پرتقال، گل رز، یاس، وانیل و گل‌های سفید بر پایه نت‌های چوبی، وانیل، کارامل، نت‌های پودری، مشک و عنبر قرار می‌گیرند.",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Auralia-Perfume/Na-Doo-149110.html",
+    "extractedAt": "2026-12-01T03:48:43.228Z",
+    "name": "Na Doo",
+    "brand": "Auralia Perfume",
+    "family": "Oriental Floral",
+    "gender": "women",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Bergamot",
+      "Orange",
+      "Pink Pepper",
+      "Pear"
+    ],
+    "middleNotes": [
+      "Mimosa",
+      "Rose",
+      "Jasmine",
+      "White Flowers",
+      "Orris"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Patchouli",
+      "Vanilla",
+      "Cedar",
+      "Sandalwood",
+      "Amber"
+    ],
+    "description": "Na Doo by Auralia Perfume is a floral woody musk fragrance for women, launched in 2025. It opens with bergamot, orange, pink pepper and pear, followed by a heart of mimosa, rose, jasmine, white flowers and orris over a base of musk, patchouli, vanilla, cedar, sandalwood and amber.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149110.jpg",
+    "accords": [
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 98
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 69
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 68
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 56
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 44
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 39
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 37
+      }
+    ],
+    "fragranticaId": 149110,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Na Doo",
+    "brandFa": "Auralia Perfume",
+    "nameFa": "Na Doo",
+    "familyFa": "Oriental Floral",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "برگاموت",
+      "پرتقال",
+      "فلفل صورتی",
+      "گلابی"
+    ],
+    "middleNotesFa": [
+      "میموزا",
+      "گل رز",
+      "یاسمن",
+      "گل‌های سفید",
+      "ریشه زنبق"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "پچولی",
+      "وانیل",
+      "سرو",
+      "چوب صندل",
+      "کهربا"
+    ],
+    "descriptionFa": "Na Doo از برند Auralia Perfume یک عطر گل‌فام، چوبی و مشکی برای خانم‌ها است که در سال ۲۰۲۵ عرضه شد. این عطر با رایحه‌های ترنج، پرتقال، فلفل صورتی و گلابی آغاز می‌شود، سپس رایحه‌های میانی میموزا، گل رز، یاسمن، گلهای سفید و زنبق زرد بر روی رایحه‌های پایه‌ای مشک، نعناع هندی، وانیل، سرو، چوب صندل و عنبر قرار می‌گیرند.",
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Auralia-Perfume/Monaya-149109.html",
+    "extractedAt": "2026-12-01T03:48:48.894Z",
+    "name": "Monaya",
+    "brand": "Auralia Perfume",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Lychee",
+      "Rhubarb",
+      "Bergamot",
+      "Pear",
+      "Citruses"
+    ],
+    "middleNotes": [
+      "Turkish Rose",
+      "Rose",
+      "Mimosa",
+      "Freesia",
+      "Peony"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Caramel",
+      "Praline",
+      "Amber",
+      "Musk",
+      "Woody Notes",
+      "Whiskey"
+    ],
+    "description": "Monaya by Auralia Perfume is a sweet amber floral fragrance for women, launched in 2025. Lychee, rhubarb, bergamot, pear and citruses open the composition, followed by Turkish rose, rose, mimosa, freesia and peony, over a base of vanilla, caramel, praline, amber, musk, woody notes and whiskey.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149109.jpg",
+    "accords": [
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 98
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 72
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 72
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 70
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 60
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 58
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 53
+      }
+    ],
+    "fragranticaId": 149109,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Monaya",
+    "brandFa": "Auralia Perfume",
+    "nameFa": "Monaya",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "لیچی",
+      "Rhubarb",
+      "برگاموت",
+      "گلابی",
+      "مرکبات"
+    ],
+    "middleNotesFa": [
+      "گل رز ترکی",
+      "گل رز",
+      "میموزا",
+      "فریزیا",
+      "گل داوودی"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "کارامل",
+      "پرالین",
+      "کهربا",
+      "موش",
+      "Woody Notes",
+      "ویسکی"
+    ],
+    "descriptionFa": "Monaya از برند Auralia Perfume یک عطر شیرین کهربایی و گلی برای خانم‌ها است که در سال ۲۰۲۵ عرضه شد. ترکیبات اولیه این عطر شامل لیچی، ریواس، ترنج، گلابی و مرکبات است که به دنبال آن گل رز ترکی، گل رز، میموزا، فریزا و گل صدتومانی قرار دارند و در پایه آن وانیل، کارامل، پرالین، عنبر، مشک، رایحه‌های چوبی و ویسکی حس می‌شوند.",
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Auralia-Perfume/Nouralia-149108.html",
+    "extractedAt": "2026-12-01T03:48:54.358Z",
+    "name": "Nouralia",
+    "brand": "Auralia Perfume",
+    "family": "Oriental Floral",
+    "gender": "women",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Orange",
+      "Bergamot",
+      "Pink Pepper"
+    ],
+    "middleNotes": [
+      "Rose",
+      "Jasmine",
+      "Tiare Flower",
+      "Ylang-Ylang",
+      "Magnolia"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Vanilla",
+      "Tonka Bean",
+      "Musk",
+      "Vetiver",
+      "Amber"
+    ],
+    "description": "Nouralia by Auralia Perfume is an oriental floral fragrance for women, launched in 2025. It opens with orange, bergamot and pink pepper, followed by a floral heart of rose, jasmine, tiare flower, ylang-ylang and magnolia, over a base of patchouli, vanilla, tonka bean, musk, vetiver and amber.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149108.jpg",
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 82
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 82
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 73
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 71
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 71
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 61
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 53
+      }
+    ],
+    "fragranticaId": 149108,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Nouralia",
+    "brandFa": "Auralia Perfume",
+    "nameFa": "Nouralia",
+    "familyFa": "Oriental Floral",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "پرتقال",
+      "برگاموت",
+      "فلفل صورتی"
+    ],
+    "middleNotesFa": [
+      "گل رز",
+      "یاسمن",
+      "Tiare Flower",
+      "ایلنگ‌ایلنگ",
+      "ماگنولیا"
+    ],
+    "baseNotesFa": [
+      "پچولی",
+      "وانیل",
+      "لوبیا تونکا",
+      "موش",
+      "وتیور",
+      "کهربا"
+    ],
+    "descriptionFa": "Nouralia از برند Auralia Perfume یک عطر شرقی-گلی برای خانم‌ها است که در سال 2025 عرضه شد. این عطر با رایحه‌های پرتقال، ترنج و فلفل صورتی آغاز می‌شود، سپس رایحه‌های گل رز، یاسمن، گل تیا‌ره، یلانگ‌یلانگ و مگنولیا در نت میانی آن حس می‌شوند و در نهایت رایحه‌های نعناع هندی، وانیل، دانه‌ی تونکا، مشک، خس‌خس و عنبر در نت پایه آن قرار دارند.",
+    "seasons": [
+      "winter",
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "زمستان",
+      "بهار",
+      "تابستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Auralia-Perfume/Boba-Secret-149107.html",
+    "extractedAt": "2026-12-01T03:49:01.055Z",
+    "name": "Boba Secret",
+    "brand": "Auralia Perfume",
+    "family": "Oriental Floral",
+    "gender": "women",
+    "year": 2025,
+    "perfumer": null,
+    "topNotes": [
+      "Pink Pepper",
+      "Black Currant",
+      "Pear",
+      "Red Berries"
+    ],
+    "middleNotes": [
+      "Rose",
+      "Jasmine",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Coffee",
+      "Vanilla",
+      "Patchouli",
+      "Cedar",
+      "Amber",
+      "Musk"
+    ],
+    "description": "Boba Secret by Auralia Perfume is a sweet floral fragrance for women, launched in 2025. It opens with pink pepper, black currant, pear and red berries, followed by rose, jasmine and orange blossom over a base of coffee, vanilla, patchouli, cedar, amber and musk.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149107.jpg",
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 73
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 69
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 67
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 47
+      },
+      {
+        "nameEn": "soft spicy",
+        "nameFa": "ادویه‌ای نرم",
+        "percent": 45
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 42
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 40
+      }
+    ],
+    "fragranticaId": 149107,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Boba Secret",
+    "brandFa": "Auralia Perfume",
+    "nameFa": "Boba Secret",
+    "familyFa": "Oriental Floral",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "فلفل صورتی",
+      "توت سیاه",
+      "گلابی",
+      "Red Berries"
+    ],
+    "middleNotesFa": [
+      "گل رز",
+      "یاسمن",
+      "گل پرتقال"
+    ],
+    "baseNotesFa": [
+      "قهوه",
+      "وانیل",
+      "پچولی",
+      "سرو",
+      "کهربا",
+      "موش"
+    ],
+    "descriptionFa": "Boba Secret از برند Auralia Perfume یک عطر شیرین و گلی برای خانم‌ها است که در سال 2025 عرضه شد. این عطر با فلفل صورتی، انگور فرنگی سیاه، گلابی و توت‌های قرمز آغاز می‌شود و سپس رایحه‌های گل رز، یاسمن و شکوفه پرتقال بر روی پایه‌ای از قهوه، وانیل، نعناع هندی، سرو، عنبر و مشک قرار می‌گیرند.",
+    "seasons": [
+      "spring",
+      "winter",
+      "summer",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "تابستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Bold-Label/VANILLE-D-OR-149106.html",
+    "extractedAt": "2026-12-01T03:49:06.271Z",
+    "name": "VANILLE D'OR",
+    "brand": "Bold Label",
+    "family": "Oriental Vanilla",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Lemon Zest",
+      "Cocoa",
+      "Pineapple",
+      "Neroli"
+    ],
+    "middleNotes": [
+      "Frangipani",
+      "Palisander Rosewood",
+      "Lemon"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Musk",
+      "Pear",
+      "Cashmeran",
+      "Amber"
+    ],
+    "description": "Perfume 20%.</p> <p>\"Bright, intoxicating, and unapologetically luxurious. Introducing VANILLE D'OR Parfum, or \"Golden Vanilla\". The experience begins with an irresistible burst of sun-drenched lemon zest, softened by the quietest hint of pineapple and cocoa powder. Neroli blossom emerges as a bridge to the profound heart notes, consisting of an addictive frangipani and rosewood blend. Invigorating notes of lemon dominate throughout the composition and bleed into a most elegant base. VANILLE D'OR ultimately becomes a gorgeous symphony of cashmere-enveloped amber, elevated by a most pure vanilla absolute and ethereal sandalwood.\" -Bold Label.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149106.jpg",
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 75
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 64
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 63
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 61
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 58
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 55
+      },
+      {
+        "nameEn": "tropical",
+        "nameFa": "استوایی",
+        "percent": 46
+      }
+    ],
+    "fragranticaId": 149106,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "VANILLE D'OR",
+    "brandFa": "Bold Label",
+    "nameFa": "VANILLE D'OR",
+    "familyFa": "شرقی وانیلی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "Lemon Zest",
+      "کاکائو",
+      "آناناس",
+      "نرولی"
+    ],
+    "middleNotesFa": [
+      "Frangipani",
+      "Palisander Rosewood",
+      "لیمو"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "موش",
+      "گلابی",
+      "کشماران",
+      "کهربا"
+    ],
+    "descriptionFa": "عطر 20%.</p> <p>«درخشان، مست‌کننده و بی‌شک مجلل. معرفی عطر VANILLE D'OR یا «وانیل طلایی». این تجربه با انفجاری مقاومت‌ناپذیر از پوست لیموی آفتاب‌خورده آغاز می‌شود که با ملایم‌ترین رایحه آناناس و پودر کاکائو تعدیل می‌شود. رایحه گل نرولی به عنوان پلی به نت‌های عمیق میانی ظاهر می‌شود که شامل ترکیبی از رایحه اعتیادآور پلومریا و چوب رز است. نت‌های نشاط‌بخش لیمو در سراسر ترکیب غالب هستند.",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Nilafar-du-Nil/Maraj-149105.html",
+    "extractedAt": "2026-12-01T03:49:10.889Z",
+    "name": "Maraj",
+    "brand": "Nilafar du Nil",
+    "family": "Aromatic Spicy",
+    "gender": "men",
+    "year": 2026,
+    "perfumer": "Patrizia Cezza",
+    "topNotes": [
+      "Mint",
+      "Orange",
+      "Clove",
+      "Bergamot",
+      "Lemon"
+    ],
+    "middleNotes": [
+      "Apricot",
+      "Geranium",
+      "Rosemary",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Ambrette (Musk Mallow)",
+      "Ambergris"
+    ],
+    "description": "Maraj by Nilafar is an aromatic spicy fragrance for men, launched in 2026 and created by perfumer Patrizia Cezza. It opens with mint, orange, clove, bergamot and lemon, followed by apricot, geranium, rosemary and rose over a base of patchouli, ambrette and ambergris.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.149105.jpg",
+    "accords": [
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 92
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 91
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 53
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 45
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 36
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 33
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 32
+      }
+    ],
+    "fragranticaId": 149105,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Maraj",
+    "brandFa": "Nilafar du Nil",
+    "nameFa": "Maraj",
+    "familyFa": "Aromatic Spicy",
+    "genderFa": "مردانه",
+    "perfumerFa": "Patrizia Cezza",
+    "topNotesFa": [
+      "نعناع",
+      "پرتقال",
+      "میخک",
+      "برگاموت",
+      "لیمو"
+    ],
+    "middleNotesFa": [
+      "زردآلو",
+      "گل جعفری",
+      "رزماری",
+      "گل رز"
+    ],
+    "baseNotesFa": [
+      "پچولی",
+      "Ambrette (Musk Mallow)",
+      "کهربا خاکستری"
+    ],
+    "descriptionFa": "Maraj از برند Nilafar یک عطر معطر تند برای آقایان است که در سال 2026 عرضه شد و توسط عطرساز پاتریزیا چزا ساخته شده است. این عطر با رایحه‌های نعناع، پرتقال، میخک، ترنج و لیمو آغاز می‌شود، سپس رایحه‌های زردآلو، شمعدانی، رزماری و گل رز بر روی پایه‌ای از نعناع هندی، گل ادریسی و عنبر ساطع می‌شوند.",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Diptyque/Do-Son-Eau-de-Toilette-6501.html",
+    "extractedAt": "2026-12-01T03:49:16.381Z",
+    "name": "Do Son Eau de Toilette",
+    "brand": "Diptyque",
+    "family": "Floral",
+    "gender": "women",
+    "year": 2005,
+    "perfumer": "Fabrice Pellegrin",
+    "topNotes": [
+      "African Orange Flower",
+      "Iris",
+      "Rose"
+    ],
+    "middleNotes": [
+      "Tuberose",
+      "Pink Pepper"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Benzoin"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.6501.jpg",
+    "rating": 3.95,
+    "ratingVotes": 5157,
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "tuberose",
+        "nameFa": "گل شیپوری",
+        "percent": 77
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 34
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 22
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 20
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 18
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 16
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 16
+      }
+    ],
+    "fragranticaId": 6501,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Eau de Toilette",
+    "baseName": "Do Son",
+    "brandFa": "دیپتیک",
+    "nameFa": "Do Son Eau de Toilette",
+    "concentrationFa": "ادو توالت",
+    "familyFa": "گلی",
+    "genderFa": "زنانه",
+    "perfumerFa": "Fabrice Pellegrin",
+    "topNotesFa": [
+      "African Orange Flower",
+      "زنبق",
+      "گل رز"
+    ],
+    "middleNotesFa": [
+      "گل شیپور",
+      "فلفل صورتی"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "بنزوئین"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Atelier-des-Ors/Blue-Madeleine-92071.html",
+    "extractedAt": "2026-12-01T03:49:20.453Z",
+    "name": "Blue Madeleine",
+    "brand": "Atelier des Ors",
+    "family": null,
+    "gender": "women and men",
+    "year": 2024,
+    "perfumer": "Marie Salamagne",
+    "topNotes": [
+      "Pink Pepper",
+      "Bergamot",
+      "Cinnamon"
+    ],
+    "middleNotes": [
+      "Black Tea",
+      "Milk",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Peru Balsam",
+      "Sandalwood",
+      "Cade oil",
+      "Praline"
+    ],
+    "description": "\"My dear Madeleine, many times have I heard these stories, and never once have we tired of them. You forged and filled my imagination. Your tales of the tribulations and wild imaginings of the different members of our family are so close to my heart that they seem like a dream to me.</p> <p>I now have, thanks to you, my great theatre of memories, in which fantastic fables worthy of Jules Verne endlessly re-enact. You have surrounded me with all your attentions and are in all my happy memories. I owe my first olfactory memories to you : rhubarb tart, Auton pear jam, egg cream and all the other desserts I've patiently prepared alongside you.</p> <p>This Blue Madeleine fragrance is for you.»</p> <p>Intimately linked to emotions, olfactive memory has the ability to revive deeply buried memories with intense vividness. A simple inhalation of a familiar scent can transport you instantaneously to a precise moment in your past, evoking long-forgotten sensations, emotions and experiences. Perfume, like the most powerful of all memories, awakens the olfactory memory that makes us suddenly and intensely relive those moments.</p> <p><em>\"...I raised to my lips a spoonful of the tea in which I had soaked a morsel of the cake. No sooner had the warm liquid mixed with the crumbs touched my palate than a shudder ran through me and I stopped, intent upon the extraordinary thing that was happening to me. (…) A delicious pleasure had invaded me, isolated me, without my being able to grasp its cause. (…) And suddenly the memory revealed itself.\"</em> »</p> <p>Extrait « Du côté de chez Swann » – Marcel Proust.</p> <p>Top: Bergamot, Pink Pepper, Cinnamon<br /> Heart: Rose Centifolia «infusion pays», Black Tea, Milky Note<br /> Base: Cade, Peruvian Balsam, Praline, Sandalwood",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.92071.jpg",
+    "rating": 3.79,
+    "ratingVotes": 1323,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 72
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 64
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 51
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 51
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 50
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 50
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 43
+      }
+    ],
+    "fragranticaId": 92071,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Blue Madeleine",
+    "brandFa": "Atelier des Ors",
+    "nameFa": "Blue Madeleine",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Marie Salamagne",
+    "topNotesFa": [
+      "فلفل صورتی",
+      "برگاموت",
+      "دارچین"
+    ],
+    "middleNotesFa": [
+      "چای سیاه",
+      "شیر",
+      "گل رز"
+    ],
+    "baseNotesFa": [
+      "بلسام پرو",
+      "چوب صندل",
+      "Cade oil",
+      "پرالین"
+    ],
+    "descriptionFa": "«مادلین عزیزم، بارها این داستان‌ها را شنیده‌ام و هیچ‌وقت از آنها خسته نشده‌ایم. تو تخیل من را شکل دادی و پر کردی. داستان‌های شما دربارهٔ مشکلات و تخیلات عجیب و غریب اعضای مختلف خانواده‌مان آنقدر به دلم نزدیک است که برایم مثل یک رویا به نظر می‌رسد.</p> <p>اکنون، به لطف تو، تئاتر بزرگ خاطراتم را دارم که در آن افسانه‌های شگفت‌انگیزی که شایسته ژول ورن هستند، بی‌وقفه بازآفرینی می‌شوند. شما مرا با همۀ",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Narciso-Rodriguez/For-Him-Vetiver-Musc-88935.html",
+    "extractedAt": "2026-12-01T03:49:26.715Z",
+    "name": "For Him Vetiver Musc",
+    "brand": "Narciso Rodriguez",
+    "family": null,
+    "gender": "men",
+    "year": 2024,
+    "perfumer": "Mathilde Bijaoui",
+    "topNotes": [
+      "Cypress",
+      "Cardamon",
+      "Nutmeg"
+    ],
+    "middleNotes": [
+      "Musk",
+      "Bourbon Geranium",
+      "Red Algae",
+      "Lavender",
+      "Frankincense"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Cedar",
+      "Patchouli"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88935.jpg",
+    "rating": 3.84,
+    "ratingVotes": 1097,
+    "accords": [
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 89
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 73
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 52
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 39
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 31
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 28
+      },
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 24
+      }
+    ],
+    "fragranticaId": 88935,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "For Him Vetiver Musc",
+    "brandFa": "Narciso Rodriguez",
+    "nameFa": "For Him Vetiver Musc",
+    "genderFa": "مردانه",
+    "perfumerFa": "Mathilde Bijaoui",
+    "topNotesFa": [
+      "سرو کوهی",
+      "Cardamon",
+      "جوز هندی"
+    ],
+    "middleNotesFa": [
+      "موش",
+      "Bourbon Geranium",
+      "Red Algae",
+      "اسطوخودوس",
+      "کندر"
+    ],
+    "baseNotesFa": [
+      "وتیور",
+      "سرو",
+      "پچولی"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Gucci/Winter-s-Spring-Eau-de-Parfum-53091.html",
+    "extractedAt": "2026-12-01T03:49:31.508Z",
+    "name": "Winter's Spring Eau de Parfum",
+    "brand": "Gucci",
+    "family": "Floral",
+    "gender": "women and men. <b>Winter's Spring Eau de Parfum</b> was launched in 2019. The nose behind this fragrance is Alberto Morillas. The fragrance features Mimosa, Musk and Pepper",
+    "year": 2019,
+    "perfumer": "Alberto Morillas",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.53091.jpg",
+    "rating": 4.16,
+    "ratingVotes": 390,
+    "accords": [
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 100
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 93
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 53
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 44
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 39
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 26
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 17
+      },
+      {
+        "nameEn": "honey",
+        "nameFa": "عسلی",
+        "percent": 11
+      }
+    ],
+    "fragranticaId": 53091,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Eau de Parfum",
+    "baseName": "Winter's Spring",
+    "brandFa": "گوشی",
+    "nameFa": "Winter's Spring Eau de Parfum",
+    "concentrationFa": "ادو پرفیوم",
+    "familyFa": "گلی",
+    "genderFa": "women and men. <b>Winter's Spring Eau de Parfum</b> was launched in 2019. The nose behind this fragrance is Alberto Morillas. The fragrance features Mimosa, Musk and Pepper",
+    "perfumerFa": "Alberto Morillas",
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "زمستان",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Britney-Spears/Midnight-Fantasy-802.html",
+    "extractedAt": "2026-12-01T03:49:36.405Z",
+    "name": "Midnight Fantasy",
+    "brand": "Britney Spears",
+    "family": "Floral Fruity",
+    "gender": "women",
+    "year": 2006,
+    "perfumer": "Caroline Sabas",
+    "topNotes": [
+      "Plum",
+      "Sour Cherry",
+      "Raspberry"
+    ],
+    "middleNotes": [
+      "Orchid",
+      "Iris",
+      "Freesia"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Musk",
+      "Amber"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.802.jpg",
+    "rating": 3.96,
+    "ratingVotes": 12896,
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "cherry",
+        "nameFa": "cherry",
+        "percent": 53
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 40
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 37
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 28
+      },
+      {
+        "nameEn": "nutty",
+        "nameFa": "آجیلی",
+        "percent": 26
+      },
+      {
+        "nameEn": "almond",
+        "nameFa": "بادامی",
+        "percent": 21
+      }
+    ],
+    "fragranticaId": 802,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Midnight Fantasy",
+    "brandFa": "Britney Spears",
+    "nameFa": "Midnight Fantasy",
+    "familyFa": "گلی میوه‌ای",
+    "genderFa": "زنانه",
+    "perfumerFa": "Caroline Sabas",
+    "topNotesFa": [
+      "آلو",
+      "گیلاس ترش",
+      "تمشک"
+    ],
+    "middleNotesFa": [
+      "Orchid",
+      "زنبق",
+      "فریزیا"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "موش",
+      "کهربا"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Lake-Skye/222-142600.html",
+    "extractedAt": "2026-12-01T03:49:41.135Z",
+    "name": "222",
+    "brand": "Lake & Skye",
+    "family": null,
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Milk",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Almond Blossom",
+      "Cashew"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Vanilla"
+    ],
+    "description": "222 by Lake & Skye is an eau de parfum that opens with bergamot and milk, followed by cashew and almond blossom over a base of musk and vanilla.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.142600.jpg",
+    "rating": 4.09,
+    "ratingVotes": 43,
+    "accords": [
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 100
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 73
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 67
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 67
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 63
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 54
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 33
+      },
+      {
+        "nameEn": "almond",
+        "nameFa": "بادامی",
+        "percent": 17
+      }
+    ],
+    "fragranticaId": 142600,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "222",
+    "brandFa": "Lake & Skye",
+    "nameFa": "222",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "شیر",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "Almond Blossom",
+      "Cashew"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "وانیل"
+    ],
+    "descriptionFa": "222 از برند Lake & Skye یک ادو پرفیوم است که با رایحه ترنج و شیر آغاز می‌شود و سپس رایحه بادام هندی و شکوفه بادام بر روی رایحه پایه مشک و وانیل ظاهر می‌شود.",
+    "seasons": [
+      "spring",
+      "winter",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/J-Peterman/1903-30167.html",
+    "extractedAt": "2026-12-01T03:49:47.564Z",
+    "name": "1903",
+    "brand": "J. Peterman",
+    "family": "Woody Aromatic",
+    "gender": "men. Top notes are Citruses, Bergamot and Green Notes; middle notes are Clary Sage and Cardamom; base notes are Labdanum, Tobacco, Leather, Olibanum and elemi",
+    "topNotes": [
+      "Citruses",
+      "Bergamot",
+      "Green Notes"
+    ],
+    "middleNotes": [
+      "Clary Sage",
+      "Cardamom"
+    ],
+    "baseNotes": [
+      "Labdanum",
+      "Tobacco",
+      "Leather",
+      "Olibanum",
+      "elemi"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.30167.jpg",
+    "rating": 4.41,
+    "ratingVotes": 37,
+    "accords": [
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 100
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 88
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 85
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 50
+      },
+      {
+        "nameEn": "tobacco",
+        "nameFa": "تنباکویی",
+        "percent": 47
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 43
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 42
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 41
+      }
+    ],
+    "fragranticaId": 30167,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "1903",
+    "brandFa": "J. Peterman",
+    "nameFa": "1903",
+    "familyFa": "چوبی معطر",
+    "genderFa": "men. Top notes are Citruses, Bergamot and Green Notes; middle notes are Clary Sage and Cardamom; base notes are Labdanum, Tobacco, Leather, Olibanum and elemi",
+    "topNotesFa": [
+      "مرکبات",
+      "برگاموت",
+      "نت‌های سبز"
+    ],
+    "middleNotesFa": [
+      "مریم‌گلی",
+      "هل"
+    ],
+    "baseNotesFa": [
+      "لابدانوم",
+      "تنباکو",
+      "چرم",
+      "کندر",
+      "elemi"
+    ],
+    "seasons": [
+      "winter",
+      "spring",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "زمستان",
+      "بهار",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Strangers-Parfumerie/Cherry-Amaretto-81795.html",
+    "extractedAt": "2026-12-01T03:49:52.585Z",
+    "name": "Cherry Amaretto",
+    "brand": "Strangers Parfumerie",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women and men. <b>Cherry Amaretto</b> was launched in 2023. The nose behind this fragrance is Prin Lomros. The fragrance features Cherry, Maraschino Cherry, Cinnamon, Amaretto, Brandy, Red Wine, Almond, Tonka Bean, Apple juice, Grenadine, Heliotrope, Vanilla, Strawberry, Praline, Peach and White Chocolate",
+    "year": 2023,
+    "perfumer": "Prin Lomros",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.81795.jpg",
+    "rating": 4.05,
+    "ratingVotes": 210,
+    "accords": [
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 83
+      },
+      {
+        "nameEn": "cherry",
+        "nameFa": "cherry",
+        "percent": 64
+      },
+      {
+        "nameEn": "almond",
+        "nameFa": "بادامی",
+        "percent": 59
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 37
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 34
+      },
+      {
+        "nameEn": "cinnamon",
+        "nameFa": "دارچینی",
+        "percent": 27
+      },
+      {
+        "nameEn": "nutty",
+        "nameFa": "آجیلی",
+        "percent": 26
+      }
+    ],
+    "fragranticaId": 81795,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Cherry Amaretto",
+    "brandFa": "Strangers Parfumerie",
+    "nameFa": "Cherry Amaretto",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "women and men. <b>Cherry Amaretto</b> was launched in 2023. The nose behind this fragrance is Prin Lomros. The fragrance features Cherry, Maraschino Cherry, Cinnamon, Amaretto, Brandy, Red Wine, Almond, Tonka Bean, Apple juice, Grenadine, Heliotrope, Vanilla, Strawberry, Praline, Peach and White Chocolate",
+    "perfumerFa": "Prin Lomros",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Tauer-Perfumes/09-Orange-Star-8670.html",
+    "extractedAt": "2026-12-01T03:49:55.887Z",
+    "name": "09 Orange Star",
+    "brand": "Tauer Perfumes",
+    "family": "Oriental Floral",
+    "gender": "women and men",
+    "year": 2010,
+    "perfumer": "Andy Tauer",
+    "topNotes": [
+      "Mandarin Orange",
+      "Clementine"
+    ],
+    "middleNotes": [
+      "Orange Blossom",
+      "Lemongrass"
+    ],
+    "baseNotes": [
+      "Ambergris",
+      "Tonka Bean",
+      "Vanilla"
+    ],
+    "description": "Orange Star is the ninth fragrance by Andy Tauer, created on the contrast of fragile orange blossom and thick amber notes.</p> <p>Fresh mandarins and clementines open the composition, orange blossom and shiny lemongrass are in the heart. The oriental base is composed of ambergris, tonka beans and soft vanilla.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.8670.jpg",
+    "rating": 3.73,
+    "ratingVotes": 1004,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 34
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 31
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 24
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 22
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 21
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 15
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 14
+      }
+    ],
+    "fragranticaId": 8670,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "09 Orange Star",
+    "brandFa": "Tauer Perfumes",
+    "nameFa": "09 Orange Star",
+    "familyFa": "Oriental Floral",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Andy Tauer",
+    "topNotesFa": [
+      "نارنگی",
+      "کلمانتین"
+    ],
+    "middleNotesFa": [
+      "گل پرتقال",
+      "Lemongrass"
+    ],
+    "baseNotesFa": [
+      "کهربا خاکستری",
+      "لوبیا تونکا",
+      "وانیل"
+    ],
+    "descriptionFa": "Orange Star نهمین عطر اندی تاور است که بر اساس تضاد بین رایحه ظریف شکوفه پرتقال و نت‌های غلیظ عنبر ساخته شده است.</p> <p>ترکیب با نارنگی و کلمانتین تازه آغاز می‌شود و شکوفه پرتقال و علف لیمو در نت میانی قرار دارند. رایحه پایه شرقی از عنبر سائل، دانه‌های تونکا و وانیل ملایم تشکیل شده است.",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
   }
 ]
