@@ -258291,5 +258291,1420 @@
     ],
     "timeOfDay": "day",
     "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Natural-Oud-98243.html",
+    "extractedAt": "2026-12-01T14:00:25.694Z",
+    "name": "Natural Oud",
+    "brand": "Lattafa Perfumes",
+    "family": null,
+    "gender": "women and men",
+    "year": 2024,
+    "perfumer": null,
+    "topNotes": [
+      "Red Fruits",
+      "Saffron",
+      "Nutmeg"
+    ],
+    "middleNotes": [
+      "Rose",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Oud",
+      "Cedar",
+      "Benzoin",
+      "Amber"
+    ],
+    "description": "Lattafa Pride Natural Oud Eau de Parfum is a captivating fragrance that blends exotic spices and rich woods, creating a scent of opulence and mystery. It opens with an intriguing combination of saffron, juicy red fruits, and warm nutmeg, instantly drawing you in with its spicy-sweet allure. The heart of the fragrance unfolds with the romantic and timeless floral notes of rose and jasmine, adding a layer of elegance and depth. In the base, the powerful presence of oud is softened by the earthiness of cedar wood, enriched by the resinous warmth of benzoin and amber, leaving a luxurious, long-lasting trail.<br /> <br /> Top Notes: Saffron, Red Fruits, Nutmeg<br /> <br /> Middle Notes: Rose, Jasmine<br /> <br /> Base Notes: Oud, Cedar Wood, Benzoin, Amber",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.98243.jpg",
+    "rating": 4.01,
+    "ratingVotes": 255,
+    "accords": [
+      {
+        "nameEn": "oud",
+        "nameFa": "عودی",
+        "percent": 100
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 65
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 57
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 54
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 53
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 41
+      },
+      {
+        "nameEn": "metallic",
+        "nameFa": "فلزی",
+        "percent": 29
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 24
+      }
+    ],
+    "fragranticaId": 98243,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Natural Oud",
+    "brandFa": "Lattafa Perfumes",
+    "nameFa": "Natural Oud",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "Red Fruits",
+      "زعفران",
+      "جوز هندی"
+    ],
+    "middleNotesFa": [
+      "گل رز",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "عود",
+      "سرو",
+      "بنزوئین",
+      "کهربا"
+    ],
+    "descriptionFa": "ادو پرفیوم Lattafa Pride Natural Oud عطری فریبنده است که ترکیبی از ادویه‌های عجیب و چوب‌های غنی است و رایحه‌ای پرشکوه و اسرارآمیز ایجاد می‌کند. این عطر با ترکیبی جذاب از زعفران، میوه‌های قرمز آبدار و جوز هندی گرم آغاز می‌شود و فوراً با جذابیت تند و شیرین خود شما را مجذوب می‌کند. نت‌های میانی عطر با رایحه‌های گل‌فام رمانتیک و جاودانه رز و یاس آشکار می‌شوند و لایه‌ای از ظرافت و عمق را به آن اضافه می‌کنند. در رایحه پایه، قدرت",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Oriza-L-Legrand/Heliotrope-32962.html",
+    "extractedAt": "2026-12-01T14:00:33.229Z",
+    "name": "Héliotrope",
+    "brand": "Oriza L. Legrand",
+    "family": "Floral",
+    "gender": "women and men",
+    "year": 1886,
+    "perfumer": null,
+    "topNotes": [
+      "Heliotrope",
+      "Violet Leaf"
+    ],
+    "middleNotes": [
+      "Heliotrope",
+      "Almond",
+      "Iris",
+      "Mimosa"
+    ],
+    "baseNotes": [
+      "Heliotrope",
+      "Musk",
+      "Rice",
+      "Tonka Bean",
+      "Benzoin"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.32962.jpg",
+    "rating": 3.89,
+    "ratingVotes": 416,
+    "accords": [
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 100
+      },
+      {
+        "nameEn": "almond",
+        "nameFa": "بادامی",
+        "percent": 86
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 61
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 45
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 44
+      },
+      {
+        "nameEn": "nutty",
+        "nameFa": "آجیلی",
+        "percent": 35
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 29
+      },
+      {
+        "nameEn": "ozonic",
+        "nameFa": "اوزونی",
+        "percent": 28
+      }
+    ],
+    "fragranticaId": 32962,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Héliotrope",
+    "brandFa": "Oriza L. Legrand",
+    "nameFa": "Héliotrope",
+    "familyFa": "گلی",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "گل هلیوتروپ",
+      "برگ بنفشه"
+    ],
+    "middleNotesFa": [
+      "گل هلیوتروپ",
+      "بادام",
+      "زنبق",
+      "میموزا"
+    ],
+    "baseNotesFa": [
+      "گل هلیوتروپ",
+      "موش",
+      "Rice",
+      "لوبیا تونکا",
+      "بنزوئین"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Gulf-Orchid/Toffee-103867.html",
+    "extractedAt": "2026-12-01T14:00:36.763Z",
+    "name": "Toffee",
+    "brand": "Gulf Orchid",
+    "family": null,
+    "gender": "women and men. Top notes are Chocolate, Lactones and Fruity Notes; middle notes are Caramel, Milk and Rose; base notes are Vanilla, Musk and Amber",
+    "year": 2012,
+    "topNotes": [
+      "Chocolate",
+      "Lactones",
+      "Fruity Notes"
+    ],
+    "middleNotes": [
+      "Caramel",
+      "Milk",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Musk",
+      "Amber"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.103867.jpg",
+    "rating": 3.6,
+    "ratingVotes": 75,
+    "accords": [
+      {
+        "nameEn": "caramel",
+        "nameFa": "کاراملی",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 94
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 71
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 64
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 57
+      },
+      {
+        "nameEn": "lactonic",
+        "nameFa": "شیری",
+        "percent": 51
+      },
+      {
+        "nameEn": "chocolate",
+        "nameFa": "شکلاتی",
+        "percent": 40
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 25
+      }
+    ],
+    "fragranticaId": 103867,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Toffee",
+    "brandFa": "Gulf Orchid",
+    "nameFa": "Toffee",
+    "genderFa": "women and men. Top notes are Chocolate, Lactones and Fruity Notes; middle notes are Caramel, Milk and Rose; base notes are Vanilla, Musk and Amber",
+    "topNotesFa": [
+      "شکلات",
+      "Lactones",
+      "Fruity Notes"
+    ],
+    "middleNotesFa": [
+      "کارامل",
+      "شیر",
+      "گل رز"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "موش",
+      "کهربا"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Future-Society/Cloud-Reverie-130631.html",
+    "extractedAt": "2026-12-01T14:00:41.439Z",
+    "name": "Cloud Reverie",
+    "brand": "Future Society",
+    "family": "Floral Aquatic",
+    "gender": "women and men. This is a new fragrance. <b>Cloud Reverie</b> was launched in 2026. The nose behind this fragrance is Daniela Andrier. The fragrance features Aldehydes, Musk, Iris, Vanilla, Sugar, Aquatic notes and Red Algae",
+    "year": 2026,
+    "perfumer": "Daniela Andrier",
+    "description": "We didn’t imagine the clouds. We went there. Crafted with actual cloud microbes gathered from the sky, we translated that living atmosphere into scent.</p> <p>Its color is a soft purple glow of light moving high above the clouds in the cold air.<br /> Its look is a sheer, airy layer that floats around you. It's weightless and almost untouchable.<br /> Its mood is expansion and possibility. Your head in the clouds, horizon widening and a piece of sky for you to wear.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.130631.jpg",
+    "rating": 3.84,
+    "ratingVotes": 141,
+    "accords": [
+      {
+        "nameEn": "aldehydic",
+        "nameFa": "آلدهیدی",
+        "percent": 100
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 92
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 76
+      },
+      {
+        "nameEn": "iris",
+        "nameFa": "زنبق",
+        "percent": 71
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 60
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 49
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 41
+      },
+      {
+        "nameEn": "violet",
+        "nameFa": "بنفشه",
+        "percent": 36
+      }
+    ],
+    "fragranticaId": 130631,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Cloud Reverie",
+    "brandFa": "Future Society",
+    "nameFa": "Cloud Reverie",
+    "familyFa": "گلی آبی",
+    "genderFa": "women and men. This is a new fragrance. <b>Cloud Reverie</b> was launched in 2026. The nose behind this fragrance is Daniela Andrier. The fragrance features Aldehydes, Musk, Iris, Vanilla, Sugar, Aquatic notes and Red Algae",
+    "perfumerFa": "Daniela Andrier",
+    "descriptionFa": "ما ابرها را تصور نکردیم. ما به آنجا رفتیم. با استفاده از میکروب‌های واقعی ابر که از آسمان جمع‌آوری شده بودند، آن فضای زنده را به عطر تبدیل کردیم.</p> <p>رنگ آن درخشش بنفش ملایمی از نور است که در هوای سرد، در ارتفاعی بالای ابرها حرکت می‌کند.<br /> ظاهر آن یک لایه شفاف و سبک است که در اطراف شما شناور است. بی‌وزن و تقریباً غیرقابل لمس است.<br /> حس و حال آن گسترش و امکان است. سر شما در ابرها، افق در حال گسترش و تکه‌ای از",
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "زمستان",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Maison-Martin-Margiela/Blaze-of-Stillness-129373.html",
+    "extractedAt": "2026-12-01T14:00:47.465Z",
+    "name": "Blaze of Stillness",
+    "brand": "Maison Martin Margiela",
+    "family": "Oriental Floral",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Antoine Maisondieu",
+    "topNotes": [
+      "Neroli Essence",
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Fig",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Suede",
+      "Madagascar Vanilla",
+      "Patchouli"
+    ],
+    "description": "Blaze of Stillness is a parfum by Maison Margiela in the Scentsorium collection, presented as Chapter 1. The fragrance is framed around the idea of awakening and new beginnings, opening with bergamot and neroli, moving into a heart of fig accord and orange blossom absolute, and settling into Indonesian patchouli, Madagascar vanilla absolute, and suede accord. Its profile is best described as ambery floral, with citrus brightness, a soft green-fruity facet, and a warm, textured base.</p> <p><em>\"For me, Blaze of Stillness captures the scent of new beginnings - that fragile, exhilarating instant when imagination meets the world for the first time. I wanted it to feel like a promise taking shape, both delicate and full of light, and enduring.\"</em>Antoine Maisondieu.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.129373.jpg",
+    "rating": 3.92,
+    "ratingVotes": 59,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 97
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 83
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 79
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 44
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 41
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 32
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 31
+      }
+    ],
+    "fragranticaId": 129373,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Blaze of Stillness",
+    "brandFa": "Maison Martin Margiela",
+    "nameFa": "Blaze of Stillness",
+    "familyFa": "Oriental Floral",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Antoine Maisondieu",
+    "topNotesFa": [
+      "Neroli Essence",
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "انجیر",
+      "گل پرتقال"
+    ],
+    "baseNotesFa": [
+      "چرم جیر",
+      "وانیل ماداگاسکار",
+      "پچولی"
+    ],
+    "descriptionFa": "Blaze of Stillness عطری از Maison Margiela در مجموعه Scentsorium است که به عنوان فصل 1 ارائه شده است. این عطر حول محور ایده بیداری و آغازهای جدید شکل گرفته است، با رایحه ترنج و نرولی آغاز می‌شود، به سمت رایحه میانی ترکیبی از انجیر و عصاره خالص شکوفه پرتقال حرکت می‌کند و در نهایت به رایحه پایانی ترکیبی از نعناع هندی اندونزی، عصاره خالص وانیل ماداگاسکار و ترکیبی از رایحه جیر می‌رسد. بهترین توصیف برای رایحه آن، گل‌فام کهربایی با درخشندگی مرکبات و رایحه‌ای ملایم از میوه‌های سبز است.",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Guy-Laroche/Horizon-2070.html",
+    "extractedAt": "2026-12-01T14:00:54.965Z",
+    "name": "Horizon",
+    "brand": "Guy Laroche",
+    "family": "Aromatic Green",
+    "gender": "men",
+    "year": 1993,
+    "perfumer": "Alain Astori",
+    "topNotes": [
+      "Aldehydes",
+      "Cassia",
+      "Green Notes",
+      "Mint",
+      "Lavender",
+      "Artemisia",
+      "Bergamot",
+      "Mandarin Orange"
+    ],
+    "middleNotes": [
+      "Pine Tree Needles",
+      "Carnation",
+      "Caraway",
+      "Geranium",
+      "Cyclamen",
+      "Rose",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Leather",
+      "Cedar",
+      "Patchouli",
+      "Sandalwood",
+      "Musk",
+      "Sea Salt",
+      "Amber"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.2070.jpg",
+    "rating": 3.98,
+    "ratingVotes": 820,
+    "accords": [
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 75
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 72
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 52
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 34
+      },
+      {
+        "nameEn": "aldehydic",
+        "nameFa": "آلدهیدی",
+        "percent": 30
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 29
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 29
+      }
+    ],
+    "fragranticaId": 2070,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Horizon",
+    "brandFa": "Guy Laroche",
+    "nameFa": "Horizon",
+    "familyFa": "Aromatic Green",
+    "genderFa": "مردانه",
+    "perfumerFa": "Alain Astori",
+    "topNotesFa": [
+      "آلدهیدها",
+      "دارچین چینی",
+      "نت‌های سبز",
+      "نعناع",
+      "اسطوخودوس",
+      "افسنتین",
+      "برگاموت",
+      "نارنگی"
+    ],
+    "middleNotesFa": [
+      "Pine Tree Needles",
+      "میخک",
+      "زیره کوهی",
+      "گل جعفری",
+      "Cyclamen",
+      "گل رز",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "خزه بلوط",
+      "چرم",
+      "سرو",
+      "پچولی",
+      "چوب صندل",
+      "موش",
+      "نمک دریا",
+      "کهربا"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Byredo/Slow-Dance-57007.html",
+    "extractedAt": "2026-12-01T14:00:59.750Z",
+    "name": "Slow Dance",
+    "brand": "Byredo",
+    "family": null,
+    "gender": "women and men",
+    "year": 2019,
+    "perfumer": "Jérôme Epinette",
+    "topNotes": [
+      "Opoponax",
+      "Cognac"
+    ],
+    "middleNotes": [
+      "Labdanum",
+      "Violet",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Patchouli",
+      "Incense"
+    ],
+    "description": "\"The slow dance: A rites-of-passage moment for both girls and boys before they metamorphose into women and men. A feeling of exhilaration tempered by awkwardness, a heady collision of innocence and experience, not knowing and knowing, felt across countries, cultures and time. Slow Dance mixes ideas of the feminine and masculine, bitter and sweet, in a rich, intoxicating distillation redolent of warm skin and breathless exchange. Here (high school) clichés mingle and become something more; at once familiar and iconoclastic, the ancient perfumer’s arsenal is made modern and anew.\" - a note from the brand.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.57007.jpg",
+    "rating": 3.83,
+    "ratingVotes": 1826,
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 71
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 64
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 45
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 45
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 43
+      },
+      {
+        "nameEn": "patchouli",
+        "nameFa": "پچولی",
+        "percent": 30
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 28
+      }
+    ],
+    "fragranticaId": 57007,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Slow Dance",
+    "brandFa": "بایردو",
+    "nameFa": "Slow Dance",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Jérôme Epinette",
+    "topNotesFa": [
+      "اوپوپناکس",
+      "کوناک"
+    ],
+    "middleNotesFa": [
+      "لابدانوم",
+      "بنفشه",
+      "گل جعفری"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "پچولی",
+      "عود بخور"
+    ],
+    "descriptionFa": "«رقص آهسته: لحظه‌ای از آیین بلوغ برای دختران و پسران قبل از اینکه به زنان و مردان تبدیل شوند. احساسی از سرخوشی که با ناشی‌گری تعدیل شده است، تلاقی گیج‌کننده‌ای از معصومیت و تجربه، ندانستن و دانستن، که در سراسر کشورها، فرهنگ‌ها و زمان‌ها احساس می‌شود. Slow Dance ایده‌های زنانه و مردانه، تلخ و شیرین را در یک ترکیب غنی و مست‌کننده که یادآور پوست گرم و معاشرت نفس‌گیر است، در هم می‌آمیزد. در اینجا (دبیرستان",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Aura-Fragrances/Sara-121987.html",
+    "extractedAt": "2026-12-01T14:01:05.225Z",
+    "name": "Sara",
+    "brand": "Aura Fragrances",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women. <b>Sara</b> was launched in 2022. The nose behind this fragrance is Mohamed Alahbabi. The fragrance features Exotic Fruits, Powdery Notes, Fruity Notes, Floral Notes, Sweet Notes, Vanilla, Citrus and Musk",
+    "year": 2022,
+    "perfumer": "Mohamed Alahbabi",
+    "description": "Sara by Aura Fragrances is a women's fragrance introduced in 2022. It combines sweet and powdery nuances with fruity and exotic fruit accords, accented by touches of vanilla and citrus. Musk and floral notes add softness and depth, resulting in a scent that blends gourmand, fruity, and floral facets in a rounded, feminine composition.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.121987.jpg",
+    "rating": 4,
+    "ratingVotes": 3,
+    "accords": [
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 100
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 58
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 56
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 56
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 56
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 56
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 28
+      }
+    ],
+    "fragranticaId": 121987,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Sara",
+    "brandFa": "Aura Fragrances",
+    "nameFa": "Sara",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "women. <b>Sara</b> was launched in 2022. The nose behind this fragrance is Mohamed Alahbabi. The fragrance features Exotic Fruits, Powdery Notes, Fruity Notes, Floral Notes, Sweet Notes, Vanilla, Citrus and Musk",
+    "perfumerFa": "Mohamed Alahbabi",
+    "descriptionFa": "Sara از برند Aura Fragrances یک عطر زنانه است که در سال 2022 عرضه شد. این عطر ترکیبی از ظرافت‌های شیرین و پودری با نت‌های میوه‌ای و میوه‌های اگزوتیک است که با رایحه‌های وانیل و مرکبات برجسته می‌شود. نت‌های مشک و گل، لطافت و عمق به عطر می‌بخشند و در نتیجه عطری ایجاد می‌شود که جنبه‌های شیرین، میوه‌ای و گلی را در یک ترکیب متعادل و زنانه با هم ترکیب می‌کند.",
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Guerlain/Mitsouko-Extract-25317.html",
+    "extractedAt": "2026-12-01T14:01:11.036Z",
+    "name": "Mitsouko Extract",
+    "brand": "Guerlain",
+    "family": "Chypre Fruity",
+    "gender": "women",
+    "year": 1919,
+    "perfumer": "Jacques Guerlain",
+    "topNotes": [
+      "Bergamot",
+      "Jasmine",
+      "Rose",
+      "Citruses"
+    ],
+    "middleNotes": [
+      "Peach",
+      "Jasmine",
+      "Rose",
+      "Lilac",
+      "Ylang-Ylang"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Spices",
+      "Cinnamon",
+      "Vetiver",
+      "Amber"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.25317.jpg",
+    "rating": 4.54,
+    "ratingVotes": 774,
+    "accords": [
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 100
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 95
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 91
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 76
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 75
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 64
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 59
+      },
+      {
+        "nameEn": "cinnamon",
+        "nameFa": "دارچینی",
+        "percent": 54
+      }
+    ],
+    "fragranticaId": 25317,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Mitsouko Extract",
+    "brandFa": "گرلن",
+    "nameFa": "Mitsouko Extract",
+    "familyFa": "شیپر میوه‌ای",
+    "genderFa": "زنانه",
+    "perfumerFa": "Jacques Guerlain",
+    "topNotesFa": [
+      "برگاموت",
+      "یاسمن",
+      "گل رز",
+      "مرکبات"
+    ],
+    "middleNotesFa": [
+      "هلو",
+      "یاسمن",
+      "گل رز",
+      "گل یاس",
+      "ایلنگ‌ایلنگ"
+    ],
+    "baseNotesFa": [
+      "خزه بلوط",
+      "Spices",
+      "دارچین",
+      "وتیور",
+      "کهربا"
+    ],
+    "seasons": [
+      "autumn",
+      "winter",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "autumn",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "پاییز",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "پاییز",
+      "زمستان",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Sapil/Ma-Cherie-Cherry-122971.html",
+    "extractedAt": "2026-12-01T14:01:15.114Z",
+    "name": "Ma Cherie Cherry",
+    "brand": "Sapil",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Pitahaya",
+      "Cherry"
+    ],
+    "middleNotes": [
+      "Frangipani",
+      "Red Peony"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Vanilla"
+    ],
+    "description": "Ma Cherie Cherry by SAPIL is a women's fragrance built around a fruity-gourmand interpretation of cherry. The scent opens with a blend of cherry and pitahaya (dragon fruit), giving a juicy, slightly exotic impression. A floral heart of red peony and frangipani introduces a soft, feminine character, balancing brightness with gentle warmth. In the base, vanilla adds sweetness while patchouli provides depth and a subtle earthiness, creating a rounded and modern profile.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.122971.jpg",
+    "rating": 4,
+    "ratingVotes": 1,
+    "accords": [
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "tropical",
+        "nameFa": "استوایی",
+        "percent": 70
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 43
+      },
+      {
+        "nameEn": "cherry",
+        "nameFa": "cherry",
+        "percent": 43
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 39
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 29
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 28
+      },
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 22
+      }
+    ],
+    "fragranticaId": 122971,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Ma Cherie Cherry",
+    "brandFa": "Sapil",
+    "nameFa": "Ma Cherie Cherry",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "Pitahaya",
+      "گیلاس"
+    ],
+    "middleNotesFa": [
+      "Frangipani",
+      "Red Peony"
+    ],
+    "baseNotesFa": [
+      "پچولی",
+      "وانیل"
+    ],
+    "descriptionFa": "Ma Cherie Cherry از برند SAPIL یک عطر زنانه است که بر اساس تفسیر میوه‌ای-گورماند از رایحه گیلاس ساخته شده است. این عطر با ترکیبی از رایحه گیلاس و پیتاهایا (میوه اژدها) آغاز می‌شود که حسی آبدار و کمی اگزوتیک ایجاد می‌کند. نت میانی گل‌دار شامل گل صدتومانی قرمز و فرانجیپانی است که شخصیتی ملایم و زنانه را القا می‌کند و تعادلی بین طراوت و گرمای ملایم ایجاد می‌کند. در رایحه پایه، وانیل شیرینی می‌افزاید، در حالی که نعناع هندی عمق و رایحه‌ای ملایم از خاک را ایجاد می‌کند و ترکیبی متعادل و کامل را شکل می‌دهد.",
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Maison-Martin-Margiela/Anguish-Awe-129375.html",
+    "extractedAt": "2026-12-01T14:01:20.671Z",
+    "name": "Anguish & Awe",
+    "brand": "Maison Martin Margiela",
+    "family": "Leather",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Delphine Lebeau",
+    "topNotes": [
+      "Bergamot"
+    ],
+    "middleNotes": [
+      "Rose",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Cedarwood"
+    ],
+    "description": "Anguish & Awe is presented as Chapter 3 of Maison Margiela's Scentsorium collection, centered on the emotional contrast of stepping into the unknown. The composition opens with bergamot, develops through geranium and Madagascar rose absolute, and settles into Virginia cedarwood and a leather accord, giving the fragrance a floral profile with fresh, green and leathery facets.</p> <p><em>\"For me, 'Anguish and Awe' perfectly encapsulates that blend of excitement and apprehension inherent in first-time experiences, achieved through a striking collision of raw and pure ingredients: rose and leather.\"</em>Delphine Lebeau.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.129375.jpg",
+    "rating": 4.06,
+    "ratingVotes": 50,
+    "accords": [
+      {
+        "nameEn": "rose",
+        "nameFa": "رزی",
+        "percent": 100
+      },
+      {
+        "nameEn": "leather",
+        "nameFa": "چرمی",
+        "percent": 68
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 51
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 42
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 34
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 26
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 26
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 20
+      }
+    ],
+    "fragranticaId": 129375,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Anguish & Awe",
+    "brandFa": "Maison Martin Margiela",
+    "nameFa": "Anguish & Awe",
+    "familyFa": "چرمی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Delphine Lebeau",
+    "topNotesFa": [
+      "برگاموت"
+    ],
+    "middleNotesFa": [
+      "گل رز",
+      "گل جعفری"
+    ],
+    "baseNotesFa": [
+      "چرم",
+      "چوب سرو"
+    ],
+    "descriptionFa": "Anguish & Awe به عنوان فصل سوم مجموعه Scentsorium از Maison Margiela معرفی می‌شود که بر تضاد عاطفی ورود به دنیای ناشناخته متمرکز است. این ترکیب با رایحه ترنج آغاز می‌شود، سپس با رایحه شمعدانی و عصاره گل رز ماداگاسکار ادامه می‌یابد و در نهایت به رایحه چوب سدر ویرجینیا و ترکیبی از رایحه چرم می‌رسد. این ترکیب به عطر، طبعی گل‌دار با جلوه‌هایی تازه، سبز و چرمی می‌بخشد.</p> <p><em>«به نظر من، «Anguish and Awe» کاملاً این ترکیب را در خود جای داده است",
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "زمستان",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Burberry/Goddess-83483.html",
+    "extractedAt": "2026-12-01T14:01:26.040Z",
+    "name": "Goddess",
+    "brand": "Burberry",
+    "family": "Aromatic",
+    "gender": "women",
+    "year": 2023,
+    "perfumer": "Amandine Clerc-Marie",
+    "topNotes": [
+      "Vanilla",
+      "Lavender",
+      "Cacao",
+      "Ginger"
+    ],
+    "middleNotes": [
+      "Vanilla Caviar"
+    ],
+    "baseNotes": [
+      "Vanilla Absolute"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83483.jpg",
+    "rating": 4.15,
+    "ratingVotes": 15353,
+    "accords": [
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 100
+      },
+      {
+        "nameEn": "lavender",
+        "nameFa": "اسطوخودوسی",
+        "percent": 41
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 29
+      },
+      {
+        "nameEn": "cacao",
+        "nameFa": "cacao",
+        "percent": 23
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 19
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 19
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 16
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 14
+      }
+    ],
+    "fragranticaId": 83483,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Goddess",
+    "brandFa": "بربری",
+    "nameFa": "Goddess",
+    "familyFa": "معطر",
+    "genderFa": "زنانه",
+    "perfumerFa": "Amandine Clerc-Marie",
+    "topNotesFa": [
+      "وانیل",
+      "اسطوخودوس",
+      "کاکائو",
+      "زنجبیل"
+    ],
+    "middleNotesFa": [
+      "Vanilla Caviar"
+    ],
+    "baseNotesFa": [
+      "Vanilla Absolute"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Sapil/Pina-Colada-122968.html",
+    "extractedAt": "2026-12-01T14:01:30.829Z",
+    "name": "Pina Colada",
+    "brand": "Sapil",
+    "family": "Floral Fruity Gourmand",
+    "gender": "women",
+    "year": 2026,
+    "perfumer": null,
+    "topNotes": [
+      "Neroli",
+      "Bergamot",
+      "Pineapple"
+    ],
+    "middleNotes": [
+      "Tiare Flower",
+      "Ylang-Ylang"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Guaiac Wood",
+      "Labdanum",
+      "Coconut"
+    ],
+    "description": "Pina Colada by Sapil is a tropical-inspired fragrance for women built around a contrast of bright fruits, white florals, and creamy gourmand notes. The opening combines neroli and bergamot with pineapple, giving a fresh citrus lift to a sweet, juicy fruit accord. In the heart, tiaré flower and ylang-ylang add a lush, solar floral character that reinforces the holiday-like, beachy feel of the composition. The base brings a more enveloping and sensual tone with coconut and vanilla, rounded by guaiac wood and labdanum for a soft, slightly resinous depth. Overall, the fragrance focuses on a creamy, fruity-floral profile with pronounced gourmand facets, suitable for those who enjoy warm, tropical and sweet-leaning scents.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.122968.jpg",
+    "rating": 3,
+    "ratingVotes": 8,
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 77
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 69
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 61
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 55
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 32
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 31
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 30
+      }
+    ],
+    "fragranticaId": 122968,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Pina Colada",
+    "brandFa": "Sapil",
+    "nameFa": "Pina Colada",
+    "familyFa": "Floral Fruity Gourmand",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "نرولی",
+      "برگاموت",
+      "آناناس"
+    ],
+    "middleNotesFa": [
+      "Tiare Flower",
+      "ایلنگ‌ایلنگ"
+    ],
+    "baseNotesFa": [
+      "وانیل",
+      "چوب گوئیک",
+      "لابدانوم",
+      "نارگیل"
+    ],
+    "descriptionFa": "Pina Colada از برند Sapil یک عطر با الهام از مناطق گرمسیری برای خانم‌ها است که بر اساس تضاد میوه‌های شاداب، گل‌های سفید و نت‌های شیرین و خامه مانند ساخته شده است. نت ابتدایی ترکیبی از نرولی و ترنج با آناناس است که به ترکیب میوه‌ای شیرین و آبدار، طراوتی مرکباتی می‌بخشد. در نت میانی، گل تیاره و یلانگ-یلانگ شخصیتی گل‌دار سرسبز و آفتابی به عطر می‌بخشند که حس تعطیلات و ساحلی بودن ترکیب را تقویت می‌کند. نت پایه رایحه‌ای فراگیرتر و حسی‌تر ایجاد می‌کند.",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
   }
 ]
