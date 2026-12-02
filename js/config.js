@@ -7,10 +7,10 @@
   LPF.config = {
     name: 'Larsi Perfume Finder',
     nameFa: 'لارسی پرفیوم فایندر',
-    version: '8.2.1',
-    versionFa: '۸٫۲٫۱',
-    releaseFa: 'آذر ۱۴۰۵ · نسخه ۸٫۲: استخراج مستقیم Fragrantica به دیتابیس محلی، مرتب‌سازی بر اساس محبوبیت، حذف کش و معرفی از تنظیمات',
-    releaseISO: '2026-12-01',
+    version: '8.10',
+    versionFa: '۸٫۱۰',
+    releaseFa: 'آذر ۱۴۰۵ · نسخه ۸٫۱۰: پروفایل بویایی ۷محوره + moodScore، جستجوی این‌دکس‌شده با تحمل غلط، دستیار با CONTEXT واقعی، کش هوشمند خودکار',
+    releaseISO: '2026-12-02',
     author: 'هادی رسولی',
     /* Store link intentionally disabled. No code path may build a store link while enabled === false. */
     store: { enabled: false, url: '' },
@@ -22,8 +22,11 @@
     data: { syncIntervalHours: 1 },
     /* DATA_VERSION: When this changes, the app automatically clears IndexedDB cache
      * and Service Worker cache on next load. Bump this whenever the database is
-     * rebuilt or significantly changed. */
-    dataVersion: 'fragrantica-local-sync-2026-12',
+     * rebuilt or significantly changed. Bumped 2026-12-02: Phase 2 added p._prof (olfactory
+     * vector) to prepared items — old IndexedDB caches seeded before this lack _prof, so
+     * moodScore/weather/agent would break until the cache was re-seeded. This bump forces a
+     * one-time clear so every user gets fresh prepared items with the profile. */
+    dataVersion: 'olfactory-profile-2026-12',
     fonts: {
       default: 'vazir',
       keys: { vazir: 'وزیرمتن', naskh: 'نوتو نسخ', system: 'فونت سیستم' }

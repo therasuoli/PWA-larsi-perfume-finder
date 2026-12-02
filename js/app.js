@@ -2288,25 +2288,19 @@
     }
 
     let list = null, cacheAge = Infinity;
+    let usedCache = false;
     try {
-      // Speed tier 1: IndexedDB cache (instant — no network at all). But first verify the cache
-      // isn't stale: if the manifest watermark changed (new products extracted since the cache was
-      // seeded), clear it + fall through to loadBundled so fresh chunks are fetched. This is the
-      // auto-invalidation that makes new perfumes appear without a manual SW version bump.
+      // Phase 6: instant-paint-from-cache. loadCache is synchronous-ish (IndexedDB only, no
+      // network) — if it hits, render immediately WITHOUT waiting for the isCacheStale manifest
+      // fetch (which used to block first paint behind a network round-trip). The freshness check
+      // is deferred to AFTER the initial render (below) so the home paints from cache instantly,
+      // then reloads in the background if the watermark changed.
       list = await repo.catalog.loadCache();
-      if (list && await repo.catalog.isCacheStale()) {
-        console.log('[cache] catalogue watermark changed — clearing IndexedDB cache + reloading fresh');
-        await repo.catalog.clearCache();
-        list = null;
-      }
-      if (list && repo.catalog.meta && repo.catalog.meta.updatedAt) cacheAge = Date.now() - repo.catalog.meta.updatedAt;
+      if (list) { usedCache = true; if (repo.catalog.meta && repo.catalog.meta.updatedAt) cacheAge = Date.now() - repo.catalog.meta.updatedAt; }
       // Speed tier 2: Bundled JSON chunked files in the repo (served from GitHub Pages CDN).
-      // This is the SECOND fastest source (a single HTTP/2 multiplexed fetch of ~3MB),
-      // and the FIRST source on a fresh browser with no IndexedDB cache yet.
-      // Falls back to null on the very first deploy before data/ files exist.
       if (!list) {
         list = await repo.catalog.loadBundled();
-        if (list) cacheAge = 0; // bundled data is current as of the last fetch-to-repo.mjs run
+        if (list) cacheAge = 0;
       }
       // Speed tier 3: Live fetch from Supabase (slowest, but always up-to-date)
       if (!list) { list = await repo.catalog.load(); cacheAge = 0; }
@@ -2321,6 +2315,24 @@
     syncFilterUI(); render(); updateTray(); updateWardrobeBadge();
     LPF.settings.setCatalog(items, byId, live.filter(p => repo.images.get(p)).length);
     LPF.agent.init(live, FA, S.disliked, openDetail, ST);
+
+    // Phase 6: deferred freshness check. If we painted from the IndexedDB cache, verify the
+    // manifest watermark in the background. If it changed (new products landed), clear + reload
+    // fresh chunks + re-render — the user already sees the (slightly stale) home, this swaps in
+    // the fresh data without blocking first paint.
+    if (usedCache) {
+      repo.catalog.isCacheStale().then(async stale => {
+        if (!stale) return;
+        console.log('[cache] watermark changed (deferred check) — reloading fresh catalogue');
+        await repo.catalog.clearCache();
+        const fresh = await repo.catalog.loadBundled();
+        if (fresh && Array.isArray(fresh) && fresh.length) {
+          items = fresh; buildIndex(); buildFilterOptions(); renderHome(); syncFilterUI(); render(); updateTray();
+          LPF.settings.setCatalog(items, byId, live.filter(p => repo.images.get(p)).length);
+          LPF.agent.init(live, FA, S.disliked, openDetail, ST);
+        }
+      }).catch(() => {});
+    }
 
     // Speed: delta sync deferred to idle so it never blocks the first interaction
     if (cacheAge >= (cfg.data.syncIntervalHours || 6) * 3600000) {
