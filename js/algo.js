@@ -34,6 +34,9 @@
     p._s = FA.norm(searchable);
     p._nl = new Set(p.allNotes.map(n => n.toLowerCase()));
     p._name = FA.norm(p.name); p._brand = FA.norm(p.brand);
+    // Phase 2: cache the olfactive profile (7-axis vector + season/time scores) so mood/weather
+    // ranking is O(1) at render time. Computed once here, never recomputed per filter pass.
+    p._prof = olfactoryProfile(p);
     p.deleted = !!(p && p.deleted);
     return p;
   }
@@ -164,10 +167,114 @@
     return [...unique.values()];
   }
 
+  /* ================= olfactory profile (Phase 2) =================
+   * A perfume's family NAME (Fragrantica taxonomy: "Oriental Vanilla", "Woody Aromatic"…) is a
+   * coarse label that can't support mood/weather/quiz matching by score. This builds a numeric
+   * profile from the perfume's accords (weighted by their %) + family, projected onto 7 axes that
+   * capture the dimensions a mood/weather/quiz actually cares about:
+   *   warmth, fresh, sweet, spice, floral, woody, oriental
+   * Plus a seasonScore {spring, summer, autumn, winter} + timeScore {day, night} derived from the
+   * same axes. moodScore(p, moodKey) returns a 0..1 cosine fit against a mood's target vector —
+   * the mood buttons RANK by this instead of the old family-name match (which returned 0 for the
+   * fictional Larsi labels). */
+  const AXES = ['warmth', 'fresh', 'sweet', 'spice', 'floral', 'woody', 'oriental'];
+  // Each accord contributes a signed weight to one or more axes. Keyed by the lower-cased
+  // accord nameEn as it appears in the data ({nameEn, nameFa, percent}).
+  const ACCORD_VEC = {
+    'citrus': { fresh: 2, warmth: -1 }, 'bergamot': { fresh: 2 }, 'lemon': { fresh: 2 },
+    'fresh': { fresh: 2 }, 'watery': { fresh: 2 }, 'aquatic': { fresh: 2 }, 'marine': { fresh: 2 }, 'mint': { fresh: 2 },
+    'green': { fresh: 1, spice: 1 }, 'aromatic': { fresh: 1, spice: 1 }, 'herbal': { fresh: 1, spice: 1 },
+    'floral': { floral: 2 }, 'white floral': { floral: 2 }, 'rose': { floral: 2 }, 'jasmine': { floral: 2, sweet: 1 },
+    'tuberose': { floral: 2, sweet: 1 }, 'lily': { floral: 2 }, 'violet': { floral: 2 }, 'iris': { floral: 2 },
+    'fruity': { sweet: 1, fresh: 1 }, 'apple': { sweet: 1, fresh: 1 }, 'pear': { sweet: 1, fresh: 1 },
+    'sweet': { sweet: 2, warmth: 1 }, 'vanilla': { sweet: 2, warmth: 1, oriental: 1 },
+    'caramel': { sweet: 2, warmth: 1 }, 'honey': { sweet: 2, warmth: 1 }, 'lactonic': { sweet: 2 },
+    'gourmand': { sweet: 2, warmth: 1 }, 'chocolate': { sweet: 2, warmth: 1 }, 'coffee': { sweet: 1, warmth: 1, spice: 1 },
+    'amber': { warmth: 2, oriental: 2, sweet: 1 }, 'balsamic': { warmth: 2, oriental: 1, sweet: 1 },
+    'resinous': { warmth: 2, oriental: 1 }, 'incense': { warmth: 1, oriental: 1, spice: 1 },
+    'spicy': { spice: 2, warmth: 2, oriental: 1 }, 'warm spicy': { spice: 2, warmth: 2, oriental: 1 },
+    'cinnamon': { spice: 2, warmth: 2, sweet: 1 }, 'cardamom': { spice: 2, warmth: 1 },
+    'clove': { spice: 2, warmth: 1 }, 'nutmeg': { spice: 2, warmth: 1 }, 'pepper': { spice: 2 },
+    'pink pepper': { spice: 1, fresh: 1 }, 'saffron': { spice: 2, warmth: 1, oriental: 1 },
+    'woody': { woody: 2, warmth: 1 }, 'sandalwood': { woody: 2, warmth: 1, sweet: 1 },
+    'cedar': { woody: 2 }, 'patchouli': { woody: 2, warmth: 1 }, 'vetiver': { woody: 2, fresh: 1 },
+    'oud': { woody: 1, warmth: 1, oriental: 2, spice: 1 }, 'agarwood': { woody: 1, warmth: 1, oriental: 2, spice: 1 },
+    'leather': { woody: 1, warmth: 1, spice: 1 }, 'smoky': { warmth: 1, spice: 1 },
+    'animalic': { warmth: 1, spice: 1 }, 'musk': { warmth: 1, floral: 1 }, 'powdery': { warmth: 1, floral: 1 },
+    'earthy': { woody: 1 }, 'salty': { fresh: -1 }, 'metallic': { fresh: -1 },
+  };
+  // Map the ~30 Fragrantica families to a smaller Larsi group (for grouping chips + gift guides).
+  const FAM_GROUP = {
+    'Floral': 'Floral', 'Floral Woody Musk': 'Floral', 'Floral Fruity': 'Floral', 'Floral Aldehyde': 'Floral',
+    'Oriental': 'Oriental', 'Oriental Vanilla': 'Oriental', 'Oriental Woody': 'Oriental', 'Oriental Spicy': 'Oriental',
+    'Woody': 'Woody', 'Woody Aromatic': 'Woody', 'Woody Spicy': 'Woody', 'Woody Chypre': 'Woody',
+    'Chypre': 'Chypre', 'Citrus': 'Fresh', 'Citrus Aromatic': 'Fresh', 'Citrus Gourmand': 'Fresh',
+    'Aromatic': 'Aromatic', 'Aromatic Aquatic': 'Fresh', 'Aromatic Green': 'Fresh', 'Aromatic Fruity': 'Fresh',
+    'Leather': 'Woody', 'Gourmand': 'Gourmand',
+  };
+  // Mood → target vector. Keys match the MOODS array's first element mapped to a latin key.
+  const MOOD_VEC = {
+    'calm':       { fresh: 3, warmth: -2, floral: 1 },          // آرام و تازه
+    'romantic':   { floral: 3, sweet: 1, warmth: 1 },           // عاشقانه
+    'warm-night': { warmth: 3, oriental: 3, sweet: 2, spice: 1 }, // گرم و شبانه
+    'fresh':      { fresh: 3, sweet: 1 },                       // شاداب
+    'formal':     { woody: 3, spice: 1, warmth: 1 },            // رسمی و باوقار
+    'sweet':      { sweet: 3, warmth: 1, oriental: 1 },         // شیرین
+  };
+  /** Build the numeric olfactive profile {famGroup, vec, seasonScore, timeScore} from accords + family. */
+  function olfactoryProfile(p) {
+    const vec = { warmth: 0, fresh: 0, sweet: 0, spice: 0, floral: 0, woody: 0, oriental: 0 };
+    // Accords carry a percent (0..100) — weight each contribution by it so a 100% "woody" accord
+    // counts more than a 30% one. Fall back to main_accords if accords is absent.
+    const accords = Array.isArray(p.accords) ? p.accords : (Array.isArray(p.main_accords) ? p.main_accords : []);
+    for (const a of accords) {
+      if (!a) continue;
+      const name = String(a.nameEn || a.name || '').toLowerCase().trim();
+      const v = ACCORD_VEC[name];
+      if (!v) continue;
+      const w = (a.percent != null ? a.percent / 100 : 1);
+      for (const k in v) vec[k] = (vec[k] || 0) + v[k] * w;
+    }
+    // Family adds a baseline nudge so a perfume with thin accord data still profiles correctly
+    // (an "Oriental Vanilla" is oriental even if the accords didn't parse).
+    const fam = String(p.family || '').toLowerCase();
+    if (/oriental/.test(fam)) { vec.oriental += 1; vec.warmth += 0.5; }
+    if (/woody/.test(fam)) vec.woody += 1;
+    if (/floral/.test(fam)) vec.floral += 1;
+    if (/citrus/.test(fam)) vec.fresh += 1;
+    if (/chypre/.test(fam)) { vec.woody += 0.5; vec.floral += 0.5; }
+    if (/aromatic/.test(fam)) { vec.fresh += 0.5; vec.spice += 0.5; }
+    if (/gourmand/.test(fam)) vec.sweet += 1;
+    const seasonScore = {
+      spring: vec.floral + vec.fresh * 0.5 - vec.warmth * 0.5,
+      summer: vec.fresh - vec.warmth * 0.5 - vec.spice * 0.3,
+      autumn: vec.woody + vec.spice * 0.5 + vec.warmth * 0.3,
+      winter: vec.warmth + vec.oriental + vec.sweet * 0.5 - vec.fresh * 0.5,
+    };
+    const timeScore = { day: vec.fresh + vec.floral * 0.5, night: vec.warmth + vec.oriental + vec.spice * 0.5 };
+    const famGroup = FAM_GROUP[p.family] || (p.family || '');
+    return { famGroup, vec, seasonScore, timeScore };
+  }
+  /** Cosine similarity between a perfume's profile vector and a mood's target vector, mapped to 0..1.
+   *  Used by the mood buttons to RANK results (highest score first) instead of family-name match. */
+  function moodScore(p, moodKey) {
+    const prof = p._prof || olfactoryProfile(p);
+    const target = MOOD_VEC[moodKey];
+    if (!target) return 0;
+    let dot = 0, magP = 0, magT = 0;
+    for (const k of AXES) {
+      const pv = prof.vec[k] || 0, tv = target[k] || 0;
+      dot += pv * tv; magP += pv * pv; magT += tv * tv;
+    }
+    if (magP === 0 || magT === 0) return 0;
+    const cos = dot / (Math.sqrt(magP) * Math.sqrt(magT));
+    return Math.max(0, cos);   // negative correlation → 0 (not a fit)
+  }
+
   /** Shared slug helpers (used by prepare for id-less records and by bankNormalize). */
   const slugify = v => String(v || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   /** Small deterministic hash (djb2, base-36) so Persian-only names still get unique stable slugs. */
   const hash6 = s => { let h = 5381; for (let i = 0; i < String(s).length; i++) h = ((h * 33) ^ String(s).charCodeAt(i)) >>> 0; return h.toString(36).slice(0, 6).padStart(6, '0'); };
 
-  LPF.algo = { prepare, similarContext, similarLocal, PARTIAL_THRESHOLD, CLONE_BRANDS, isEconomicAlternative, bankParseCSV, bankList, bankNormalize, bankNormalizeAll, slugify, hash6 };
+  LPF.algo = { prepare, similarContext, similarLocal, PARTIAL_THRESHOLD, CLONE_BRANDS, isEconomicAlternative, bankParseCSV, bankList, bankNormalize, bankNormalizeAll, slugify, hash6, olfactoryProfile, moodScore, ACCORD_VEC, MOOD_VEC, FAM_GROUP, AXES };
 })(typeof window !== 'undefined' ? window : typeof self !== 'undefined' ? self : globalThis);

@@ -84,7 +84,7 @@
  * ===========================================================================
  */
 import { readFile, writeFile, mkdir, stat, readdir } from 'node:fs/promises';
-import { existsSync, appendFileSync } from 'node:fs';
+import { existsSync, appendFileSync, readFileSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
@@ -115,6 +115,7 @@ const argList = (name) => arg(name, '').split(',').map(s => s.trim()).filter(Boo
 
 // Discovery sources — can be combined:
 //   --brands "Dior,Chanel"        → fetch each /designers/{Brand}.html
+//   --brands-file path             → read brand slugs (one per line) from a file + merge with --brands
 //   --urls "url1,url2,..."        → fetch each perfume URL directly
 //   --search "oud|male,rose|female"  → query|gender pairs
 //   --whats-new                    → fetch /whats-new/ (latest releases)
@@ -122,6 +123,15 @@ const argList = (name) => arg(name, '').split(',').map(s => s.trim()).filter(Boo
 //   --country "France,Italy"       → fetch /country/{Country}.html
 //   --max-brands-from-index N      → limit brand count when using --designers-index
 const BRANDS = argList('brands');
+// --brands-file: read a curated brand list (one slug per line, e.g. data/extraction-brands.txt)
+// and merge with --brands (deduped, case-insensitive). Lets the weekly tier cover 300+ owner-
+// curated brands without a 12KB command line, and the file is the single source of truth.
+const BRANDS_FILE = arg('brands-file', '');
+if (BRANDS_FILE && existsSync(BRANDS_FILE)) {
+  const fileBrands = readFileSync(BRANDS_FILE, 'utf8').split('\n').map(s => s.trim()).filter(Boolean);
+  const seen = new Set(BRANDS.map(b => b.toLowerCase()));
+  for (const b of fileBrands) if (!seen.has(b.toLowerCase())) { BRANDS.push(b); seen.add(b.toLowerCase()); }
+}
 const URLS = argList('urls');
 const SEARCH = argList('search');  // each item: "query|gender" or just "query"
 const COUNTRIES = argList('country');
@@ -148,7 +158,7 @@ const REFRESH_OLDER_THAN_HOURS = parseInt(arg('refresh-older-than', '0'), 10);
 console.log('━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
 console.log('  Larsi Perfume Finder — Fragrantica Daily Extractor');
 console.log('━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
-if (BRANDS.length)         console.log(`  Brands:          ${BRANDS.join(', ')}`);
+if (BRANDS.length)         console.log(`  Brands:          ${BRANDS.length} (${BRANDS.slice(0, 6).join(', ')}${BRANDS.length > 6 ? ', …' : ''})${BRANDS_FILE ? ` from --brands-file ${BRANDS_FILE}` : ''}`);
 if (URLS.length)           console.log(`  Direct URLs:     ${URLS.length}`);
 if (SEARCH.length)         console.log(`  Search queries:  ${SEARCH.join(', ')}`);
 if (COUNTRIES.length)      console.log(`  Countries:       ${COUNTRIES.join(', ')}`);

@@ -216,13 +216,23 @@ jobs:
               CMD="$CMD --whats-new --from-catalog-stubs --refresh-older-than 168"
               ;;
             daily)
-              # Daily: full brand refresh, refresh records older than 3 days
-              BRANDS="Amouage,Dior,Chanel,Guerlain,Creed,Parfums-de-Marly,Frederic-Malle,Byredo"
+              # Daily: refresh the most active brands (new releases + popular Middle Eastern +
+              # French luxury) — records older than 3 days are re-fetched. 18 brands × ~30
+              # perfumes × ~4s ≈ 36 min, well within the 180-min daily timeout.
+              BRANDS="Amouage,Lattafa,Rasasi,Ajmal,Ard-Al-Zaafaran,Maison-Alhambra,Fragrance-World,Paris-Corner,Arabian-Oud,Al-Haramain,Dior,Chanel,Guerlain,Creed,Parfums-de-Marly,Frederic-Malle,Byredo,Tom-Ford"
               CMD="$CMD --brands $BRANDS --refresh-older-than 72"
               ;;
             weekly)
-              # Weekly: full designers index, refresh records older than 7 days
-              CMD="$CMD --designers-index --refresh-older-than 168"
+              # Weekly: the full owner-curated brand list (data/extraction-brands.txt — 312 brands
+              # spanning Middle Eastern houses, French/Italian luxury, designer, niche, indie).
+              # --resume + the progress map mean each weekly run picks up where the last one stopped,
+              # so 312 brands × ~30 perfumes each is chipped away over multiple weeks (an 8h run
+              # covers ~150-200 brands). --refresh-older-than 168 re-fetches records whose data is
+              # older than 7 days. The circuit breaker + SIGTERM handler stop cleanly on timeout.
+              # --designers-index is no longer used here (it fetches ALL Fragrantica brands —
+              # thousands — most of which the owner doesn't want); it remains available as a manual
+              # dispatch source for one-off broad sweeps.
+              CMD="$CMD --brands-file data/extraction-brands.txt --refresh-older-than 168"
               ;;
             manual)
               # Manual dispatch — use workflow_dispatch inputs

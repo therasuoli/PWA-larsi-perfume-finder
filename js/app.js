@@ -25,44 +25,139 @@
   const concLevel = c => (CONC_LEVEL[c] != null ? CONC_LEVEL[c] : 16);
   LPF.famLiq = famLiq; LPF.concLevel = concLevel; // shared with agent.js
 
-  // Mood → olfactive families. These must match the `family` values actually present in the data
-  // (the standard Fragrantica taxonomy: "Oriental Vanilla", "Woody Aromatic", etc.). The previous
-  // mapping used fictional Larsi labels ("Sunlit Citrus", "Petal Garden"…) that appear 0 times in
-  // the data, so every mood button returned 0 results. Verified against data/perfumes-*.json.
+  // Mood → [label, moodKey, fallbackFamilies]. moodKey drives moodScore ranking (cosine fit
+  // against the perfume's 7-axis olfactive profile); fallbackFamilies is used for the chip color
+  // AND as an inclusion fallback for perfumes whose accords didn't parse (so they still appear by
+  // family when the mood fits). This replaces the old family-name-only match (which returned 0
+  // for fictional labels) with score-based ranking.
   const MOODS = [
-    ['آرام و تازه',   ['Aromatic Aquatic', 'Aromatic Green', 'Floral Green', 'Citrus Aromatic']],
-    ['عاشقانه',       ['Floral', 'Floral Woody Musk', 'Woody Floral Musk', 'Floral Aldehyde']],
-    ['گرم و شبانه',   ['Oriental Vanilla', 'Oriental Woody', 'Oriental', 'Oriental Spicy']],
-    ['شاداب',         ['Citrus Aromatic', 'Citrus Gourmand', 'Citrus', 'Aromatic Fruity']],
-    ['رسمی و باوقار', ['Woody Aromatic', 'Woody Spicy', 'Woody', 'Leather', 'Woody Chypre']],
-    ['شیرین',         ['Floral Fruity Gourmand', 'Floral Fruity', 'Oriental Vanilla', 'Citrus Gourmand']]
+    ['آرام و تازه',   'calm',       ['Aromatic Aquatic', 'Aromatic Green', 'Floral Green', 'Citrus Aromatic']],
+    ['عاشقانه',       'romantic',   ['Floral', 'Floral Woody Musk', 'Woody Floral Musk', 'Floral Aldehyde']],
+    ['گرم و شبانه',   'warm-night', ['Oriental Vanilla', 'Oriental Woody', 'Oriental', 'Oriental Spicy']],
+    ['شاداب',         'fresh',      ['Citrus Aromatic', 'Citrus Gourmand', 'Citrus', 'Aromatic Fruity']],
+    ['رسمی و باوقار', 'formal',     ['Woody Aromatic', 'Woody Spicy', 'Woody', 'Leather', 'Woody Chypre']],
+    ['شیرین',         'sweet',      ['Floral Fruity Gourmand', 'Floral Fruity', 'Oriental Vanilla', 'Citrus Gourmand']]
   ];
+  // Brand → [flag, Persian country]. Expanded to cover the 312 owner-curated extraction brands
+  // (the old map had ~50 entries, so most Middle Eastern houses — Rasasi, Swiss Arabian, Ard Al
+  // Zaafaran, Maison Alhambra, Arabian Oud, Al Haramain… — showed no country in the country
+  // filter/chips). Lookup is case-insensitive (countryOf below) because the data's `brand` field
+  // is inconsistently cased ("PARIS CORNER" vs "Paris Corner").
   const COUNTRY = {
+    // ── United Arab Emirates (امارات) ──
     'Armaf': ['🇦🇪', 'امارات'], 'Lattafa': ['🇦🇪', 'امارات'], 'Afnan': ['🇦🇪', 'امارات'], 'Ajmal': ['🇦🇪', 'امارات'],
-    'Amouage': ['🇴🇲', 'عمان'], 'Dior': ['🇫🇷', 'فرانسه'], 'Guerlain': ['🇫🇷', 'فرانسه'], 'Yves Saint Laurent': ['🇫🇷', 'فرانسه'],
+    'Rasasi': ['🇦🇪', 'امارات'], 'Swiss Arabian': ['🇦🇪', 'امارات'], 'Ard Al Zaafaran': ['🇦🇪', 'امارات'],
+    'Maison Alhambra': ['🇦🇪', 'امارات'], 'Fragrance World': ['🇦🇪', 'امارات'], 'Paris Corner': ['🇦🇪', 'امارات'],
+    'Nabeel': ['🇦🇪', 'امارات'], 'Al Rehab': ['🇦🇪', 'امارات'], 'Ahmed Al Maghribi': ['🇦🇪', 'امارات'],
+    'Emper': ['🇦🇪', 'امارات'], 'Zimaya': ['🇦🇪', 'امارات'], 'Orientica': ['🇦🇪', 'امارات'], 'Khalis': ['🇦🇪', 'امارات'],
+    'Hind Al Oud': ['🇦🇪', 'امارات'], 'Oud Elite': ['🇦🇪', 'امارات'], 'Kayali': ['🇦🇪', 'امارات'],
+    'Gulf Orchid': ['🇦🇪', 'امارات'], 'Al Fares': ['🇦🇪', 'امارات'], 'Bait Al Bakhoor': ['🇦🇪', 'امارات'],
+    'Amaali': ['🇦🇪', 'امارات'], 'Arabiyat Prestige': ['🇦🇪', 'امارات'], 'Junaid Perfumes': ['🇦🇪', 'امارات'],
+    'Ghawali': ['🇦🇪', 'امارات'], 'Arcadia': ['🇦🇪', 'امارات'], 'Enliven': ['🇦🇪', 'امارات'],
+    'Widian': ['🇦🇪', 'امارات'], 'Perfumes Capital': ['🇦🇪', 'امارات'], 'Khadlaj': ['🇦🇪', 'امارات'],
+    'Khadlaj Perfumes': ['🇦🇪', 'امارات'], 'Dumont': ['🇦🇪', 'امارات'],
+    // ── Saudi Arabia (عربستان) ──
+    'Arabian Oud': ['🇸🇦', 'عربستان'], 'Al Haramain': ['🇸🇦', 'عربستان'], 'Al Haramain Perfumes': ['🇸🇦', 'عربستان'],
+    'Abdul Samad Al Qurashi': ['🇸🇦', 'عربستان'], 'Ibraheem Al Qurashi': ['🇸🇦', 'عربستان'],
+    'Al Majed Oud': ['🇸🇦', 'عربستان'], 'Banafa For Oud': ['🇸🇦', 'عربستان'], 'Hamidi Oud': ['🇸🇦', 'عربستان'],
+    'Assaf': ['🇸🇦', 'عربستان'], 'Gissah': ['🇸🇦', 'عربستان'], 'Dar Hamad': ['🇸🇦', 'عربستان'], 'Rave': ['🇸🇦', 'عربستان'],
+    // ── Oman (عمان) ──
+    'Amouage': ['🇴🇲', 'عمان'],
+    // ── France (فرانسه) ──
+    'Dior': ['🇫🇷', 'فرانسه'], 'Guerlain': ['🇫🇷', 'فرانسه'], 'Yves Saint Laurent': ['🇫🇷', 'فرانسه'],
     'Mancera': ['🇫🇷', 'فرانسه'], 'Ex Nihilo': ['🇫🇷', 'فرانسه'], 'Lalique': ['🇫🇷', 'فرانسه'], 'Montale': ['🇫🇷', 'فرانسه'],
-    'Juliette Has a Gun': ['🇫🇷', 'فرانسه'], 'Memo Paris': ['🇫🇷', 'فرانسه'], 'Maison Margiela Fragrances': ['🇫🇷', 'فرانسه'],
-    'Frédéric Malle': ['🇫🇷', 'فرانسه'], 'Kilian Paris': ['🇫🇷', 'فرانسه'], 'Mugler': ['🇫🇷', 'فرانسه'], 'Maison Crivelli': ['🇫🇷', 'فرانسه'],
-    'Diptyque': ['🇫🇷', 'فرانسه'], 'Initio Parfums Prives': ['🇫🇷', 'فرانسه'], 'Azzaro': ['🇫🇷', 'فرانسه'], 'Rabanne': ['🇫🇷', 'فرانسه'],
+    'Juliette Has a Gun': ['🇫🇷', 'فرانسه'], 'Memo Paris': ['🇫🇷', 'فرانسه'], 'Maison Margiela': ['🇫🇷', 'فرانسه'],
+    'Maison Margiela Fragrances': ['🇫🇷', 'فرانسه'], 'Frédéric Malle': ['🇫🇷', 'فرانسه'], 'Frederic Malle': ['🇫🇷', 'فرانسه'],
+    'Kilian': ['🇫🇷', 'فرانسه'], 'Kilian Paris': ['🇫🇷', 'فرانسه'], 'Mugler': ['🇫🇷', 'فرانسه'], 'Maison Crivelli': ['🇫🇷', 'فرانسه'],
+    'Diptyque': ['🇫🇷', 'فرانسه'], 'Initio': ['🇫🇷', 'فرانسه'], 'Initio Parfums Prives': ['🇫🇷', 'فرانسه'],
+    'Azzaro': ['🇫🇷', 'فرانسه'], 'Rabanne': ['🇫🇷', 'فرانسه'], 'Paco Rabanne': ['🇫🇷', 'فرانسه'],
     'Cartier': ['🇫🇷', 'فرانسه'], 'Caron': ['🇫🇷', 'فرانسه'], 'Parfums de Marly': ['🇫🇷', 'فرانسه'], 'Kenzo': ['🇫🇷', 'فرانسه'],
     'Jean Paul Gaultier': ['🇫🇷', 'فرانسه'], 'Givenchy': ['🇫🇷', 'فرانسه'], 'Chanel': ['🇫🇷', 'فرانسه'], 'Hermès': ['🇫🇷', 'فرانسه'],
-    'Lancôme': ['🇫🇷', 'فرانسه'],
-    'Byredo': ['🇸🇪', 'سوئد'],
-    'Tom Ford': ['🇺🇸', 'آمریکا'], 'Calvin Klein': ['🇺🇸', 'آمریکا'], 'Ralph Lauren': ['🇺🇸', 'آمریکا'], 'Marc Jacobs': ['🇺🇸', 'آمریکا'],
-    'Narciso Rodriguez': ['🇺🇸', 'آمریکا'], 'Clinique': ['🇺🇸', 'آمریکا'], 'Estée Lauder': ['🇺🇸', 'آمریکا'], 'Carolina Herrera': ['🇺🇸', 'آمریکا'],
-    'Creed': ['🇬🇧', 'بریتانیا'], 'Burberry': ['🇬🇧', 'بریتانیا'], 'Clive Christian': ['🇬🇧', 'بریتانیا'], 'Dunhill': ['🇬🇧', 'بریتانیا'],
-    'Boadicea the Victorious': ['🇬🇧', 'بریتانیا'], 'Jo Malone London': ['🇬🇧', 'بریتانیا'], "Penhaligon's": ['🇬🇧', 'بریتانیا'], 'Bentley': ['🇬🇧', 'بریتانیا'],
+    'Hermes': ['🇫🇷', 'فرانسه'], 'Lancôme': ['🇫🇷', 'فرانسه'], 'Lancome': ['🇫🇷', 'فرانسه'],
+    'Chloe': ['🇫🇷', 'فرانسه'], 'Nina Ricci': ['🇫🇷', 'فرانسه'], 'Rochas': ['🇫🇷', 'فرانسه'], 'Lacoste': ['🇫🇷', 'فرانسه'],
+    'Cacharel': ['🇫🇷', 'فرانسه'], 'Balmain': ['🇫🇷', 'فرانسه'], 'Guy Laroche': ['🇫🇷', 'فرانسه'], 'Lanvin': ['🇫🇷', 'فرانسه'],
+    'Gres': ['🇫🇷', 'فرانسه'], 'Lolita Lempicka': ['🇫🇷', 'فرانسه'], 'Ted Lapidus': ['🇫🇷', 'فرانسه'], 'Cerruti': ['🇫🇷', 'فرانسه'],
+    'Yves Rocher': ['🇫🇷', 'فرانسه'], "L'Occitane": ['🇫🇷', 'فرانسه'], 'Nuxe': ['🇫🇷', 'فرانسه'],
+    'Annick Goutal': ['🇫🇷', 'فرانسه'], "Etat Libre d'Orange": ['🇫🇷', 'فرانسه'], "L'Artisan Parfumeur": ['🇫🇷', 'فرانسه'],
+    'Jovoy Paris': ['🇫🇷', 'فرانسه'], 'Frapin': ['🇫🇷', 'فرانسه'], 'Parfums de Nicolai': ['🇫🇷', 'فرانسه'],
+    'Liquides Imaginaires': ['🇫🇷', 'فرانسه'], 'Olfactive Studio': ['🇫🇷', 'فرانسه'], 'Maison Violet': ['🇫🇷', 'فرانسه'],
+    'Isabey': ['🇫🇷', 'فرانسه'], 'Jean Patou': ['🇫🇷', 'فرانسه'], 'Lubin': ['🇫🇷', 'فرانسه'], 'Fragonard': ['🇫🇷', 'فرانسه'],
+    'Molinard': ['🇫🇷', 'فرانسه'], 'Galimard': ['🇫🇷', 'فرانسه'], 'Sisley': ['🇫🇷', 'فرانسه'], 'Courreges': ['🇫🇷', 'فرانسه'],
+    'Mizensir': ['🇫🇷', 'فرانسه'], 'Parfums Dusita': ['🇫🇷', 'فرانسه'], 'Amouroud': ['🇫🇷', 'فرانسه'],
+    'Eris Parfums': ['🇫🇷', 'فرانسه'], 'Atelier des Ors': ['🇫🇷', 'فرانسه'], 'Franck Boclet': ['🇫🇷', 'فرانسه'],
+    'Parfums de Rosine': ['🇫🇷', 'فرانسه'], 'Maison Tahite': ['🇫🇷', 'فرانسه'], 'Pierre Guillaume Paris': ['🇫🇷', 'فرانسه'],
+    'Parfums MDCI': ['🇫🇷', 'فرانسه'], 'Maitre Parfumeur et Gantier': ['🇫🇷', 'فرانسه'],
+    'Histoires de Parfums': ['🇫🇷', 'فرانسه'], "Parfum d'Empire": ['🇫🇷', 'فرانسه'], 'Atelier Cologne': ['🇫🇷', 'فرانسه'],
+    'Boucheron': ['🇫🇷', 'فرانسه'], 'Van Cleef and Arpels': ['🇫🇷', 'فرانسه'], 'Maison Francis Kurkdjian': ['🇫🇷', 'فرانسه'],
+    // ── Italy (ایتالیا) ──
     'Giorgio Armani': ['🇮🇹', 'ایتالیا'], 'Gucci': ['🇮🇹', 'ایتالیا'], 'Prada': ['🇮🇹', 'ایتالیا'], 'Acqua di Parma': ['🇮🇹', 'ایتالیا'],
     'Trussardi': ['🇮🇹', 'ایتالیا'], 'Versace': ['🇮🇹', 'ایتالیا'], 'Bvlgari': ['🇮🇹', 'ایتالیا'], 'Valentino': ['🇮🇹', 'ایتالیا'],
-    'Salvatore Ferragamo': ['🇮🇹', 'ایتالیا'], 'Roberto Cavalli': ['🇮🇹', 'ایتالیا'],
-    'Hugo Boss': ['🇩🇪', 'آلمان'], 'Montblanc': ['🇩🇪', 'آلمان'], 'Davidoff': ['🇨🇭', 'سوئیس'],
-    'Nishane': ['🇹🇷', 'ترکیه'], 'Issey Miyake': ['🇯🇵', 'ژاپن']
+    'Salvatore Ferragamo': ['🇮🇹', 'ایتالیا'], 'Roberto Cavalli': ['🇮🇹', 'ایتالیا'], 'Missoni': ['🇮🇹', 'ایتالیا'],
+    'Max Mara': ['🇮🇹', 'ایتالیا'], 'Gianfranco Ferre': ['🇮🇹', 'ایتالیا'], 'Laura Biagiotti': ['🇮🇹', 'ایتالیا'],
+    'Etro': ['🇮🇹', 'ایتالیا'], 'Diesel': ['🇮🇹', 'ایتالیا'], 'Miu Miu': ['🇮🇹', 'ایتالیا'], 'Acqua dell Elba': ['🇮🇹', 'ایتالیا'],
+    'Mazzolari': ['🇮🇹', 'ایتالیا'], 'Bois 1920': ['🇮🇹', 'ایتالیا'], 'Lorenzo Villoresi': ['🇮🇹', 'ایتالیا'],
+    'Eau d Italie': ['🇮🇹', 'ایتالیا'], 'Carthusia': ['🇮🇹', 'ایتالیا'], 'Santa Maria Novella': ['🇮🇹', 'ایتالیا'],
+    'Masque Milano': ['🇮🇹', 'ایتالیا'], 'Nobile 1942': ['🇮🇹', 'ایتالیا'], 'Giardini di Toscana': ['🇮🇹', 'ایتالیا'],
+    'Laboratorio Olfattivo': ['🇮🇹', 'ایتالیا'], 'Antonio Alessandria': ['🇮🇹', 'ایتالیا'], 'Meo Fusciuni': ['🇮🇹', 'ایتالیا'],
+    'Tiziana Terenzi': ['🇮🇹', 'ایتالیا'], 'Profumum Roma': ['🇮🇹', 'ایتالیا'], 'Acqua di Gioia': ['🇮🇹', 'ایتالیا'],
+    'Xinu': ['🇮🇹', 'ایتالیا'], 'Bogue Profumo': ['🇮🇹', 'ایتالیا'], 'Sospiro': ['🇮🇹', 'ایتالیا'], 'Aquolina': ['🇮🇹', 'ایتالیا'],
+    'Naj Oleari': ['🇮🇹', 'ایتالیا'], 'Cesare Paciotti': ['🇮🇹', 'ایتالیا'],
+    // ── United Kingdom (بریتانیا) ──
+    'Creed': ['🇬🇧', 'بریتانیا'], 'Burberry': ['🇬🇧', 'بریتانیا'], 'Clive Christian': ['🇬🇧', 'بریتانیا'], 'Dunhill': ['🇬🇧', 'بریتانیا'],
+    'Boadicea the Victorious': ['🇬🇧', 'بریتانیا'], 'Jo Malone': ['🇬🇧', 'بریتانیا'], 'Jo Malone London': ['🇬🇧', 'بریتانیا'],
+    "Penhaligon's": ['🇬🇧', 'بریتانیا'], 'Penhaligons': ['🇬🇧', 'بریتانیا'], 'Bentley': ['🇬🇧', 'بریتانیا'],
+    'Atkinsons': ['🇬🇧', 'بریتانیا'], 'Ormonde Jayne': ['🇬🇧', 'بریتانیا'], 'Miller Harris': ['🇬🇧', 'بریتانیا'],
+    'Jo Loves': ['🇬🇧', 'بریتانیا'], 'Illuminum': ['🇬🇧', 'بریتانیا'], 'Roja Parfums': ['🇬🇧', 'بریتانیا'],
+    'Roja': ['🇬🇧', 'بریتانیا'], 'Floris': ['🇬🇧', 'بریتانیا'], 'Houbigant': ['🇬🇧', 'بریتانیا'],
+    // ── United States (آمریکا) ──
+    'Tom Ford': ['🇺🇸', 'آمریکا'], 'Calvin Klein': ['🇺🇸', 'آمریکا'], 'Ralph Lauren': ['🇺🇸', 'آمریکا'], 'Marc Jacobs': ['🇺🇸', 'آمریکا'],
+    'Narciso Rodriguez': ['🇺🇸', 'آمریکا'], 'Clinique': ['🇺🇸', 'آمریکا'], 'Estée Lauder': ['🇺🇸', 'آمریکا'], 'Estee Lauder': ['🇺🇸', 'آمریکا'],
+    'Carolina Herrera': ['🇺🇸', 'آمریکا'], 'Bond No 9': ['🇺🇸', 'آمریکا'], 'Elizabeth Arden': ['🇺🇸', 'آمریکا'],
+    'Coach': ['🇺🇸', 'آمریکا'], 'Kate Spade': ['🇺🇸', 'آمریکا'], 'DKNY': ['🇺🇸', 'آمریکا'], 'Oscar de la Renta': ['🇺🇸', 'آمریکا'],
+    'Vera Wang': ['🇺🇸', 'آمریکا'], 'Tory Burch': ['🇺🇸', 'آمریکا'], 'Juicy Couture': ['🇺🇸', 'آمریکا'], 'Aerin': ['🇺🇸', 'آمریکا'],
+    'Imaginary Authors': ['🇺🇸', 'آمریکا'], 'DS and Durga': ['🇺🇸', 'آمریکا'], 'D S and Durga': ['🇺🇸', 'آمریکا'],
+    'Arquiste': ['🇺🇸', 'آمریکا'], 'Phlur': ['🇺🇸', 'آمریکا'], 'Ellis Brooklyn': ['🇺🇸', 'آمریکا'], 'Commodity': ['🇺🇸', 'آمریکا'],
+    'Maison Louis Marie': ['🇺🇸', 'آمریکا'], 'Henry Rose': ['🇺🇸', 'آمریکا'], 'Perry Ellis': ['🇺🇸', 'آمریکا'],
+    'Guess': ['🇺🇸', 'آمریکا'], 'Nautica': ['🇺🇸', 'آمریکا'], 'Anna Sui': ['🇺🇸', 'آمریکا'], 'Halston': ['🇺🇸', 'آمریکا'],
+    'Ariana Grande': ['🇺🇸', 'آمریکا'], 'Billie Eilish': ['🇺🇸', 'آمریکا'], 'Jennifer Lopez': ['🇺🇸', 'آمریکا'],
+    'Britney Spears': ['🇺🇸', 'آمریکا'], 'Tommy Hilfiger': ['🇺🇸', 'آمریکا'], 'Tommy Bahama': ['🇺🇸', 'آمریکا'],
+    'Abercrombie and Fitch': ['🇺🇸', 'آمریکا'], 'Bath and Body Works': ['🇺🇸', 'آمریکا'], "Victoria's Secret": ['🇺🇸', 'آمریکا'],
+    'Victorias Secret': ['🇺🇸', 'آمریکا'], 'Mary Kay': ['🇺🇸', 'آمریکا'], 'Avon': ['🇺🇸', 'آمریکا'], 'Revlon': ['🇺🇸', 'آمریکا'],
+    'Coty': ['🇺🇸', 'آمریکا'], 'Glossier': ['🇺🇸', 'آمریکا'], 'Sol de Janeiro': ['🇺🇸', 'آمریکا'], 'Dedcool': ['🇺🇸', 'آمریکا'],
+    'KKW Fragrance': ['🇺🇸', 'آمریکا'], 'Fenty': ['🇺🇸', 'آمریکا'],
+    // ── Germany / Switzerland / Spain (آلمان / سوئیس / اسپانیا) ──
+    'Hugo Boss': ['🇩🇪', 'آلمان'], 'Montblanc': ['🇩🇪', 'آلمان'], 'Escada': ['🇩🇪', 'آلمان'], 'Joop': ['🇩🇪', 'آلمان'],
+    'Jil Sander': ['🇩🇪', 'آلمان'], 'Maurer and Wirtz': ['🇩🇪', 'آلمان'], '4711': ['🇩🇪', 'آلمان'],
+    'Davidoff': ['🇨🇭', 'سوئیس'], 'Byredo': ['🇸🇪', 'سوئد'], 'Puig': ['🇪🇸', 'اسپانیا'],
+    'Antonio Banderas': ['🇪🇸', 'اسپانیا'], 'Tous': ['🇪🇸', 'اسپانیا'], 'Adolfo Dominguez': ['🇪🇸', 'اسپانیا'],
+    // ── Turkey (ترکیه) ──
+    'Nishane': ['🇹🇷', 'ترکیه'], 'Eyup Sabri Tuncer': ['🇹🇷', 'ترکیه'], 'Rebul': ['🇹🇷', 'ترکیه'],
+    // ── Russia (روسیه) ──
+    'Brocard': ['🇷🇺', 'روسیه'], 'Novaya Zarya': ['🇷🇺', 'روسیه'],
+    // ── Japan (ژاپن) ──
+    'Issey Miyake': ['🇯🇵', 'ژاپن'], 'Shiseido': ['🇯🇵', 'ژاپن'], 'Shiro': ['🇯🇵', 'ژاپن'], 'J Scent': ['🇯🇵', 'ژاپن'],
+    'Hanae Mori': ['🇯🇵', 'ژاپن'], 'Nonfiction': ['🇯🇵', 'ژاپن'], 'Tamburins': ['🇯🇵', 'ژاپن'], 'Scent Library': ['🇯🇵', 'ژاپن'],
+    // ── India (هند) ──
+    'Fogg': ['🇮🇳', 'هند'], 'Wild Stone': ['🇮🇳', 'هند'], 'Skinn': ['🇮🇳', 'هند'], 'Kama Ayurveda': ['🇮🇳', 'هند'],
+    'Junaid Jamshed': ['🇮🇳', 'هند'],
+    // ── Australia / Brazil (استرالیا / برزیل) ──
+    'Goldfield and Banks': ['🇦🇺', 'استرالیا'], 'Zoologist': ['🇦🇺', 'استرالیا'], 'Natura': ['🇧🇷', 'برزیل'],
+    'O Boticario': ['🇧🇷', 'برزیل'], 'Granado': ['🇧🇷', 'برزیل'],
+    // ── Netherlands (هلند) ──
+    'Maison Tahite': ['🇫🇷', 'فرانسه']
   };
-  const PAYLOAD_COUNTRY = { 'France': ['🇫🇷', 'فرانسه'], 'Italy': ['🇮🇹', 'ایتالیا'], 'Germany': ['🇩🇪', 'آلمان'], 'UAE': ['🇦🇪', 'امارات'], 'USA': ['🇺🇸', 'آمریکا'], 'United States': ['🇺🇸', 'آمریکا'], 'UK': ['🇬🇧', 'بریتانیا'], 'United Kingdom': ['🇬🇧', 'بریتانیا'], 'Switzerland': ['🇨🇭', 'سوئیس'], 'Turkey': ['🇹🇷', 'ترکیه'], 'Japan': ['🇯🇵', 'ژاپن'], 'Oman': ['🇴🇲', 'عمان'], 'Sweden': ['🇸🇪', 'سوئد'] };
+  const PAYLOAD_COUNTRY = { 'France': ['🇫🇷', 'فرانسه'], 'Italy': ['🇮🇹', 'ایتالیا'], 'Germany': ['🇩🇪', 'آلمان'], 'UAE': ['🇦🇪', 'امارات'], 'United Arab Emirates': ['🇦🇪', 'امارات'], 'USA': ['🇺🇸', 'آمریکا'], 'United States': ['🇺🇸', 'آمریکا'], 'UK': ['🇬🇧', 'بریتانیا'], 'United Kingdom': ['🇬🇧', 'بریتانیا'], 'Switzerland': ['🇨🇭', 'سوئیس'], 'Turkey': ['🇹🇷', 'ترکیه'], 'Japan': ['🇯🇵', 'ژاپن'], 'Oman': ['🇴🇲', 'عمان'], 'Sweden': ['🇸🇪', 'سوئد'], 'Saudi Arabia': ['🇸🇦', 'عربستان'], 'Spain': ['🇪🇸', 'اسپانیا'], 'Russia': ['🇷🇺', 'روسیه'], 'India': ['🇮🇳', 'هند'], 'Australia': ['🇦🇺', 'استرالیا'], 'Brazil': ['🇧🇷', 'برزیل'], 'Netherlands': ['🇳🇱', 'هلند'] };
+  // Case-insensitive brand→country lookup. The data's `brand` field is inconsistently cased
+  // ("PARIS CORNER" vs "Paris Corner"), so a direct COUNTRY[p.brand] lookup missed ~half the
+  // brands. Build a lowercased index once; countryOf falls back to it when the record has no
+  // explicit country/country_of_origin field (only 12 of ~4900 records do).
+  const COUNTRY_CI = {};
+  for (const [b, v] of Object.entries(COUNTRY)) COUNTRY_CI[b.toLowerCase()] = v;
   const countryOf = p => {
     const c = p.country || p.country_of_origin;
     if (typeof c === 'string' && PAYLOAD_COUNTRY[c]) return PAYLOAD_COUNTRY[c];
-    return COUNTRY[p.brand] || null;
+    if (p.brand && COUNTRY_CI[p.brand.toLowerCase()]) return COUNTRY_CI[p.brand.toLowerCase()];
+    return null;
   };
   // v7.9.15: Hafez "fal" verses removed per user request.
   const WX_CODES = [[0, '☀️', 'آسمان صاف'], [1, '🌤️', 'کمی ابری'], [2, '⛅', 'نیمه‌ابری'], [3, '☁️', 'ابری'], [45, '🌫️', 'مه‌آلود'], [48, '🌫️', 'مه یخ‌زده'], [51, '🌦️', 'ریزش سبک'], [53, '🌦️', 'ریزش'], [55, '🌦️', 'ریزش سنگین'], [61, '🌧️', 'باران سبک'], [63, '🌧️', 'باران'], [65, '🌧️', 'باران سنگین'], [71, '❄️', 'بارش برف'], [73, '❄️', 'برف'], [75, '❄️', 'برف سنگین'], [80, '🌦️', 'رگبار'], [81, '🌦️', 'رگبار'], [82, '🌦️', 'رگبار شدید'], [95, '⛈️', 'طوفان'], [96, '⛈️', 'طوفان با تندر'], [99, '⛈️', 'طوفان شدید']];
@@ -77,7 +172,7 @@
   const idfMemo = new Map();
   let simCtx = null;
   const compare = new Set();
-  const F = { q: '', family: '', famSet: null, conc: '', season: '', time: '', note: '', brand: '', country: '', chars: new Set(), fav: false, sort: 'popular' };
+  const F = { q: '', family: '', famSet: null, mood: null, moodFamilies: null, conc: '', season: '', time: '', note: '', brand: '', country: '', chars: new Set(), fav: false, sort: 'popular' };
   const dom = {};
   let current = null;
   let sentinelIO = null;
@@ -125,6 +220,14 @@
       else if (p.family !== F.family && p.family2 !== F.family) return false;
     }
     if (F.famSet && F.famSet.size && ![...F.famSet].some(f => p.family === f || p.family2 === f)) return false;
+    // Mood filter (Phase 2): a perfume fits a mood if its olfactive profile scores ≥ 0.35 cosine
+    // against the mood's target vector, OR its family is in the mood's fallback list (covers
+    // accord-less stubs). Results are then ranked by moodScore in computeView.
+    if (F.mood) {
+      const fits = LPF.algo.moodScore(p, F.mood) >= 0.35;
+      const famOk = F.moodFamilies && (F.moodFamilies.has(p.family) || F.moodFamilies.has(p.family2));
+      if (!fits && !famOk) return false;
+    }
     if (F.conc && p.conc !== F.conc) return false;
     if (F.season && !(p.seasons || []).includes(F.season)) return false;
     if (F.time && !(p.times || []).includes(F.time)) return false;
@@ -147,6 +250,13 @@
   function computeView() {
     const list = live.filter(matches);
     const q = FA.norm(F.q);
+    // Mood ranking (Phase 2): when a mood is active, sort by moodScore desc (best fit first),
+    // then by popularity. This is the score-based replacement for the old family-name filter.
+    if (F.mood) {
+      const m = F.mood;
+      list.sort((a, b) => LPF.algo.moodScore(b, m) - LPF.algo.moodScore(a, m) || rank(a) - rank(b));
+      return list;
+    }
     const by = {
       popular: q ? (a, b) => relevance(b, q) - relevance(a, q) || rank(a) - rank(b) : (a, b) => rank(a) - rank(b),
       name: (a, b) => a.name.localeCompare(b.name, 'en'),
@@ -257,7 +367,7 @@
     dom.count.textContent = (activeFilterCount() || F.q) ? `${fa(view.length)} عطر پیدا شد (از ${fa(live.length)})` : `${fa(live.length)} عطر`;
     renderActiveChips(); renderFamChips(); updateFilterCounters();
   }
-  const activeFilterCount = () => ['family', 'conc', 'season', 'time', 'brand', 'note', 'country'].filter(k => F[k]).length + (F.famSet ? 1 : 0) + F.chars.size + (F.fav ? 1 : 0);
+  const activeFilterCount = () => ['family', 'conc', 'season', 'time', 'brand', 'note', 'country'].filter(k => F[k]).length + (F.famSet ? 1 : 0) + (F.mood ? 1 : 0) + F.chars.size + (F.fav ? 1 : 0);
   function renderFamChips() {
     const fams = [undefined, ...new Set(live.flatMap(p => [p.family, p.family2]).filter(Boolean))];
     dom.famChips.innerHTML = fams.map(f => f === undefined
@@ -269,6 +379,7 @@
     const add = (k, label) => chips.push(`<button class="chip" type="button" data-unset="${esc(k)}">${esc(label)} ✕</button>`);
     if (F.family) add('family', F.family === '__uncategorized__' ? 'بدون دسته' : FA.family(F.family));
     if (F.famSet && F.famSet.size) add('famSet', [...F.famSet].map(f => FA.family(f)).join(' + '));
+    if (F.mood) { const m = MOODS.find(x => x[1] === F.mood); if (m) add('mood', m[0]); }
     if (F.conc) add('conc', FA.concentration(F.conc));
     if (F.season) add('season', FA.season(F.season));
     if (F.brand) add('brand', F.brand);
@@ -465,7 +576,7 @@
     const hq = $('#hq'); if (hq) hq.value = '';
     const hqClear = $('#hqClear'); if (hqClear) hqClear.hidden = true;
 
-    $('#moods').innerHTML = MOODS.map(([label, fams], i) => `<button class="mood" type="button" data-mood="${i}" style="--liq:${famLiq(fams[0])}">${esc(label)}</button>`).join('') + `<button class="mood ghost2" type="button" id="giftBtn" style="background:transparent;color:var(--ink);border:1px solid var(--line)">${icon('spark')}هدیه می‌خواهم</button>`;
+    $('#moods').innerHTML = MOODS.map(([label, key, fams], i) => `<button class="mood" type="button" data-mood="${i}" aria-pressed="${F.mood === key}" style="--liq:${famLiq(fams[0])}">${esc(label)}</button>`).join('') + `<button class="mood ghost2" type="button" id="giftBtn" style="background:transparent;color:var(--ink);border:1px solid var(--line)">${icon('spark')}هدیه می‌خواهم</button>`;
     const giftBtn = $('#giftBtn'); if (giftBtn) giftBtn.addEventListener('click', giftGuide);
 
     /* ---- NEWEST rail ---- */
@@ -1488,7 +1599,7 @@
 
   /* ================= events ================= */
   function resetFilters() {
-    Object.assign(F, { q: '', family: '', famSet: null, conc: '', season: '', time: '', note: '', brand: '', country: '', fav: false }); F.chars.clear();
+    Object.assign(F, { q: '', family: '', famSet: null, mood: null, moodFamilies: null, conc: '', season: '', time: '', note: '', brand: '', country: '', fav: false }); F.chars.clear();
     syncFilterUI(); syncSearchInputs(); render(); updateTray();
   }
   function syncFilterUI() {
@@ -1660,13 +1771,13 @@
       if (x = t.closest('[data-cmp]')) { toggleCompare(x.dataset.cmp); return; }
       if (x = t.closest('[data-dislike]')) { S.disliked.add(x.dataset.dislike); ST.saveDisliked(); const a = x.closest('.card'); if (a) a.remove(); toast('این پیشنهاد دیگر نمایش داده نمی‌شود'); return; }
       if (x = t.closest('[data-open]')) { openDetail(x.dataset.open); return; }
-      if (x = t.closest('[data-mood]')) { F.famSet = new Set(MOODS[+x.dataset.mood][1]); F.family = ''; F.q = ''; syncSearchInputs(); go('find'); render(); return; }
-      if (x = t.closest('[data-fam]')) { F.family = x.dataset.fam; F.famSet = null; F.q = ''; syncSearchInputs(); go('find'); render(); return; }
-      if (x = t.closest('#famChips [data-f]')) { F.family = x.dataset.f; F.famSet = null; render(); return; }
+      if (x = t.closest('[data-mood]')) { const m = MOODS[+x.dataset.mood]; F.mood = m[1]; F.moodFamilies = new Set(m[2]); F.family = ''; F.famSet = null; F.q = ''; syncSearchInputs(); go('find'); render(); return; }
+      if (x = t.closest('[data-fam]')) { F.family = x.dataset.fam; F.famSet = null; F.mood = null; F.moodFamilies = null; F.q = ''; syncSearchInputs(); go('find'); render(); return; }
+      if (x = t.closest('#famChips [data-f]')) { F.family = x.dataset.f; F.famSet = null; F.mood = null; F.moodFamilies = null; render(); return; }
       if (x = t.closest('[data-brand]')) { F.brand = x.dataset.brand; F.famSet = null; go('find'); syncFilterUI(); render(); return; }
       if (x = t.closest('[data-country]')) { F.country = x.dataset.country; F.famSet = null; go('find'); syncFilterUI(); render(); return; }
       if (x = t.closest('[data-suggest-query]')) { commitSearch(x.dataset.suggestQuery); return; }
-      if (x = t.closest('[data-unset]')) { const k = x.dataset.unset; if (k.startsWith('char:')) F.chars.delete(k.slice(5)); else if (k === 'famSet') F.famSet = null; else F[k] = ''; syncFilterUI(); render(); return; }
+      if (x = t.closest('[data-unset]')) { const k = x.dataset.unset; if (k.startsWith('char:')) F.chars.delete(k.slice(5)); else if (k === 'famSet') F.famSet = null; else if (k === 'mood') { F.mood = null; F.moodFamilies = null; } else F[k] = ''; syncFilterUI(); render(); return; }
       if (t.closest('[data-reset]')) { resetFilters(); return; }
       if (x = t.closest('[data-wf]')) { dom.wardFilter = x.dataset.wf; renderWardrobe(); return; }
       if (x = t.closest('[data-lightbox]')) { const urls = $$('[data-lightbox]', dom.dbody).map(i => i.dataset.lightbox); openLightbox(urls, urls.indexOf(x.dataset.lightbox), `${current ? current.name + ' · ' + current.brand : ''}`); return; }
