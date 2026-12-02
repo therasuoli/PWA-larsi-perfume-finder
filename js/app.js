@@ -2187,8 +2187,16 @@
 
     let list = null, cacheAge = Infinity;
     try {
-      // Speed tier 1: IndexedDB cache (instant — no network at all)
+      // Speed tier 1: IndexedDB cache (instant — no network at all). But first verify the cache
+      // isn't stale: if the manifest watermark changed (new products extracted since the cache was
+      // seeded), clear it + fall through to loadBundled so fresh chunks are fetched. This is the
+      // auto-invalidation that makes new perfumes appear without a manual SW version bump.
       list = await repo.catalog.loadCache();
+      if (list && await repo.catalog.isCacheStale()) {
+        console.log('[cache] catalogue watermark changed — clearing IndexedDB cache + reloading fresh');
+        await repo.catalog.clearCache();
+        list = null;
+      }
       if (list && repo.catalog.meta && repo.catalog.meta.updatedAt) cacheAge = Date.now() - repo.catalog.meta.updatedAt;
       // Speed tier 2: Bundled JSON chunked files in the repo (served from GitHub Pages CDN).
       // This is the SECOND fastest source (a single HTTP/2 multiplexed fetch of ~3MB),

@@ -1,7 +1,12 @@
-/* Larsi Perfume Finder — Service Worker v8.6 (data SWR + mood/search/worker fixes) */
-const VERSION = '8.6';
+/* Larsi Perfume Finder — Service Worker v8.7 (auto-invalidate cache on new products) */
+const VERSION = '8.7';
 const SHELL = `lpf-${VERSION}-shell`;
 const IMG = 'lpf-images-v2';
+// SW-scoped watermark tracker. Reset to null on SW restart (browser session). When the manifest
+// watermark changes (new perfumes extracted + committed), the manifest handler clears the stale
+// perfumes-NN.json chunk cache so the next chunk fetch is fresh — this is the SW half of the
+// auto-invalidation (the IndexedDB half is repo.isCacheStale + clearCache).
+let lastWatermark = null;
 const CORE = [
   './', './index.html', './css/app.css', './css/responsive-tablet.css', './css/responsive-desktop.css', './CHANGELOG.md',
   './js/boot.js', './js/config.js', './js/lang-fa.js', './js/algo.js', './js/identify.js', './js/location.js', './js/recommend.js', './js/store.js', './js/repo.js', './js/agent.js', './js/analytics.js', './js/settings.js', './js/app.js', './js/worker-catalog.js',
@@ -66,7 +71,34 @@ self.addEventListener('fetch', event => {
     //   - perfumes-NN.json chunks → stale-while-revalidate (serve cached instantly for a fast
     //     offline-friendly boot, refresh in the background so the NEXT visit has fresh data).
     if (url.pathname === base + '/data/manifest.json') {
-      event.respondWith(networkFirst(req, SHELL, 3000, req).catch(() => caches.match(req)));
+      event.respondWith((async () => {
+        const cache = await caches.open(SHELL);
+        try {
+          const res = await withTimeout(fetch(req), 3000);
+          if (res && res.ok) {
+            cache.put(req, res.clone());
+            // Auto-invalidate: if the manifest watermark changed since the last SW fetch (new
+            // perfumes were extracted + committed), delete all cached perfumes-NN.json chunks so
+            // the SWR chunk handler serves a cache miss → network → FRESH chunks. Awaits before
+            // returning so the chunk fetches (which loadBundled issues right after) see the clear.
+            try {
+              const wm = (await res.clone().json())?.watermark || '';
+              if (wm && wm !== lastWatermark) {
+                const keys = await cache.keys();
+                await Promise.all(keys
+                  .filter(k => /\/data\/perfumes-\d+\.json$/.test(new URL(k.url).pathname))
+                  .map(k => cache.delete(k)));
+                lastWatermark = wm;
+                console.log('[sw] watermark changed → cleared stale perfume chunks');
+              }
+            } catch {}
+          }
+          return res;
+        } catch {
+          const hit = await cache.match(req);
+          return hit || Response.error();
+        }
+      })());
       return;
     }
     if (url.pathname.startsWith(base + '/data/')) {

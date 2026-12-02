@@ -91,6 +91,24 @@
       catalog.meta = { total: cached.items.length, source: 'indexeddb', updatedAt: cached.updatedAt, watermark: cached.watermark || '' };
       return cached.items;
     },
+    /** Drop the IndexedDB catalogue cache. Called when the manifest watermark changed (new
+     *  products extracted) so the next load fetches fresh chunks instead of serving stale. */
+    async clearCache() { return cacheClear(); },
+    /** Compare the cached catalogue watermark against the live manifest watermark. Returns true
+     *  only when both are non-empty AND differ — i.e. new products landed since the cache was
+     *  seeded. A fresh browser (empty cached watermark) isn't stale; a network failure isn't
+     *  stale either (don't clear the cache when offline + we can't confirm a change). */
+    async isCacheStale() {
+      try {
+        const cached = await cacheRead();
+        const cachedWm = (cached && cached.watermark) || '';
+        const res = await fetch('data/manifest.json', { cache: 'no-cache' });
+        if (!res.ok) return false;
+        const manifest = await res.json();
+        const liveWm = (manifest && manifest.watermark) || '';
+        return !!(cachedWm && liveWm && cachedWm !== liveWm);
+      } catch { return false; }
+    },
     /** Load the catalogue from the chunked JSON files bundled in the repo (data/perfumes-NN.json).
      *  This is the FASTEST source on GitHub Pages because the files are served from the CDN
      *  alongside the rest of the app — no network round-trip to Supabase. Falls back to null
