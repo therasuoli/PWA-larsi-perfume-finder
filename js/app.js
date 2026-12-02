@@ -1406,7 +1406,7 @@
   // the confirmation prompt so the user decides whether to switch.
   function runRemote(text, w) {
     if (geminiChoice === 'fallback') { runFallback(text, w); return; }
-    // v8.15: no GitHub proxy token configured (visitor, or owner hasn't set it in تنظیمات yet)
+    // v8.16: no Worker APP_TOKEN configured (visitor, or owner hasn't set it in تنظیمات yet)
     // → skip Gemini silently + use the local assistant. No prompt spam for visitors.
     if (!(LPF.agent && LPF.agent.hasGeminiProxy && LPF.agent.hasGeminiProxy())) { runFallback(text, w); return; }
     const startedAt = Date.now();

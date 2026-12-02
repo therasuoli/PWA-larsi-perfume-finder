@@ -7,7 +7,7 @@
   LPF.config = {
     name: 'Larsi Perfume Finder',
     nameFa: 'لارسی پرفیوم فایندر',
-    version: '8.15',
+    version: '8.16',
     versionFa: '۸٫۱۰',
     releaseFa: 'آذر ۱۴۰۵ · نسخه ۸٫۱۰: پروفایل بویایی ۷محوره + moodScore، جستجوی این‌دکس‌شده با تحمل غلط، دستیار با CONTEXT واقعی، کش هوشمند خودکار',
     releaseISO: '2026-12-02',
@@ -36,7 +36,7 @@
       cacheMinutes: 15,
       refreshMinutes: 30
     },
-    agent: { enabled: true, puter: true, gemini: true },  // v8.15: Gemini primary via GitHub Action proxy (key in GitHub Secret); Puter = local fallback
+    agent: { enabled: true, puter: true, gemini: true },  // v8.16: Gemini primary via Cloudflare Worker proxy (key in Worker secret); Puter = local fallback
     supabase: {
       url: 'https://eixzihvihoammvremxrl.supabase.co',
       anonKey: 'sb_publishable_7OdhTeZxaRGSBDSutX4vxw_yZ4aiBjl',
@@ -45,11 +45,12 @@
       timeoutMs: 8000,
       functionsBase: 'https://eixzihvihoammvremxrl.supabase.co/functions/v1'
     },
-    // v8.15: GitHub repo for the Gemini Action proxy. The browser POSTs repository_dispatch to
-    // api.github.com/repos/{repo}/dispatches + polls .../contents/{rid}.json?ref=gemini-cache.
-    github: {
-      repo: 'therasuoli/PWA-larsi-perfume-finder',
-      cacheBranch: 'gemini-cache'
+    // v8.16: Cloudflare Worker that proxies Gemini from Cloudflare's edge (non-Iran IP → bypasses
+    // the geo-block, no VPN). The browser POSTs the payload + Bearer APP_TOKEN here; the Worker
+    // holds the GEMINI_API_KEY secret + validates APP_TOKEN. Source: worker/index.js (deploy via
+    // `npx wrangler deploy` in worker/, or the raw Cloudflare API).
+    gemini: {
+      workerUrl: 'https://larsi-gemini.didav2ry.workers.dev'
     },
     /* Bumped storagePrefix from v5 to v6 to force-clear all old personal data keys.
      * The store.js migrate() function will copy over favourites/wardrobe/ratings. */

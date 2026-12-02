@@ -1,5 +1,5 @@
-/* Larsi Perfume Finder — Service Worker v8.15 (auto-invalidate cache on new products) */
-const VERSION = '8.15';
+/* Larsi Perfume Finder — Service Worker v8.16 (auto-invalidate cache on new products) */
+const VERSION = '8.16';
 const SHELL = `lpf-${VERSION}-shell`;
 const IMG = 'lpf-images-v2';
 // SW-scoped watermark tracker. Reset to null on SW restart (browser session). When the manifest

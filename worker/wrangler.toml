@@ -1,0 +1,8 @@
+# Larsi Perfume Finder — Gemini proxy Worker (Cloudflare, v8.16)
+# Deploy:  CLOUDFLARE_ACCOUNT_ID=cf45a5506b23971a5fca97e3c13dde3e npx wrangler@latest deploy
+# Secrets: npx wrangler secret put GEMINI_API_KEY   (the Gemini key — set it once)
+#          npx wrangler secret put APP_TOKEN        (a random access string the browser sends)
+name = "larsi-gemini"
+main = "index.js"
+compatibility_date = "2024-09-23"
+workers_dev = true

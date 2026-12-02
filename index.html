@@ -386,19 +386,19 @@
     <button class="btn ghost set-action" type="button" id="dislikeClear">پاک‌کردن همه</button>
   </div>
 
-  <!-- دستیار هوشمند: توکن GitHub برای پروکسی Gemini (کلید Gemini در GitHub Secret است) -->
+  <!-- دستیار هوشمند: توکن APP_TOKEN برای پروکسی Cloudflare Worker (کلید Gemini در Worker Secret است) -->
   <div class="set-group">
     <h3 class="set-title">دستیار هوشمند (Gemini)</h3>
-    <p class="hint">برای فعال‌شدن Gemini <b>بدون VPN</b>: کلید Gemini در <b>GitHub Secret</b> نگه داشته می‌شود (نه در کد، نه در مرورگر). اینجا فقط یک <b>توکن GitHub (Fine-grained PAT)</b> با دسترسی <code>Actions: Write</code> وارد می‌کنی تا اپ بتواند یک GitHub Action را trigger کند؛ آن Action از یک سرور GitHub (خارج ایران) Gemini را صدا می‌زند و پاسخ را برمی‌گرداند. توکن فقط در همین مرورگر (localStorage) ذخیره می‌شود. <a href="#v-about" data-go="about">آموزش ساخت توکن</a></p>
+    <p class="hint">برای فعال‌شدن Gemini <b>بدون VPN</b>: کلید Gemini در <b>Secretهای Cloudflare Worker</b> نگه داشته می‌شود (نه در کد، نه در مرورگر). اینجا فقط <b>توکن دستیار (APP_TOKEN)</b> را وارد می‌کنی — یک رشتهٔ hex که من ساختم + در Worker ست کردم. اپ این توکن را به Worker می‌فرستد؛ Worker از یک سرور Cloudflare (خارج ایران) Gemini را صدا می‌زند و پاسخ را برمی‌گرداند. توکن فقط در همین مرورگر (localStorage) ذخیره می‌شود. <a href="#v-about" data-go="about">راهنما</a></p>
     <div class="set-field" style="margin-top:10px">
-      <span class="set-label">توکن GitHub (Fine-grained PAT)</span>
+      <span class="set-label">توکن دستیار (APP_TOKEN)</span>
       <div class="key-row" style="display:flex;gap:8px;flex-wrap:wrap">
-        <input id="ghTokenInput" type="password" class="search-input" placeholder="github_pat_…" autocomplete="off" spellcheck="false" style="flex:1;min-width:200px">
-        <button class="btn pri" type="button" id="ghTokenSave">ذخیره</button>
-        <button class="btn ghost" type="button" id="ghTokenClear">پاک‌کردن</button>
+        <input id="appTokenInput" type="password" class="search-input" placeholder="802b8af566…" autocomplete="off" spellcheck="false" style="flex:1;min-width:200px">
+        <button class="btn pri" type="button" id="appTokenSave">ذخیره</button>
+        <button class="btn ghost" type="button" id="appTokenClear">پاک‌کردن</button>
       </div>
-      <p class="hint" id="ghTokenStatus" style="margin-top:8px">—</p>
-      <p class="hint" style="margin-top:6px;color:var(--muted)">نکته: هر پاسخ حدود ۱۵-۲۵ ثانیه طول می‌کشد (GitHub Action سرد-استارت می‌خورد). صبور باش — زیر پیام «در حال پردازش…» می‌نویسد.</p>
+      <p class="hint" id="appTokenStatus" style="margin-top:8px">—</p>
+      <p class="hint" style="margin-top:6px;color:var(--muted)">نکته: هر پاسخ حدود <b>۰٫۵ ثانیه</b> طول می‌کشد (Cloudflare Worker، بدون سرد-استارت). اگر «no-key» دیدی یعنی هنوز GEMINI_API_KEY را در Worker ست نکرده‌ای — در راهنما ببین.</p>
     </div>
   </div>
 
