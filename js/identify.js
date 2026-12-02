@@ -148,11 +148,14 @@
   // loadImage returns { img, url } so the caller can revoke the blob URL after sampling.
   // Previously the URL was leaked on every successful load (only onerror revoked it),
   // crashing low-end phones after ~20-50 identifications.
+  // NOTE: no crossOrigin='anonymous' — the src is a blob: URL (same-origin), so the canvas in
+  // sampleDominantColour is never tainted. Setting crossOrigin on a blob URL is unnecessary AND
+  // breaks the load in some browsers (they issue a CORS request to the blob store, which returns
+  // no CORS headers → onerror → 'load-failed' → identify() throws → "بخش شناسایی کار نمی‌کنه").
   function loadImage(file) {
     return new Promise((resolve, reject) => {
       const url = URL.createObjectURL(file);
       const img = new Image();
-      img.crossOrigin = 'anonymous';
       img.onload = () => resolve({ img, url }); // caller is responsible for revokeObjectURL(url)
       img.onerror = () => { URL.revokeObjectURL(url); reject(new Error('load-failed')); };
       img.src = url;

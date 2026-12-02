@@ -205,16 +205,20 @@
     get(p) {
       const candidates = [p.image, p.image_url, p.imageUrl, p.photo, p.photo_url, p.primary_image, p.cover, p.image && (p.image.primary || p.image.src || p.image.url), p.image && p.image.gallery, ...(Array.isArray(p.images) ? p.images : [])].flat();
       const found = candidates.map(x => typeof x === 'string' ? x : x && (x.url || x.image || x.src)).find(isImageUrl);
-      if (found) return found;
       // Derive the Fragrantica thumbnail URL from the perfume's id when no explicit image is
-      // stored. ~85% of catalogue records have a fragranticaUrl (…/Brand/Name-NNN.html) but the
-      // extractor only captured the `image` field for ~15% — so without this, the grid showed the
-      // CSS bottle placeholder for 85% of perfumes. Fragrantica serves every perfume page a
-      // thumbnail at https://fimgs.net/mdimg/perfume-thumbs/375x500.{id}.jpg, so we derive it from
-      // the id in fragranticaUrl (or fragranticaId). A 404 (rare) is handled by the img onerror.
+      // stored. Fragrantica serves every perfume page a thumbnail at
+      // https://fimgs.net/mdimg/perfume-thumbs/375x500.{id}.jpg.
       const id = p.fragranticaId || (p.fragranticaUrl && String(p.fragranticaUrl).match(/-(\d+)\.html/) || [])[1];
-      if (id) return `https://fimgs.net/mdimg/perfume-thumbs/375x500.${id}.jpg`;
-      return '';
+      const derived = id ? `https://fimgs.net/mdimg/perfume-thumbs/375x500.${id}.jpg` : '';
+      const url = found || derived;
+      if (!url) return '';
+      // Route fimgs.net through the images.weserv.nl proxy (Cloudflare-backed image CDN that
+      // re-fetches + caches the image WITH CORS headers). fimgs.net itself is (a) frequently
+      // blocked in Iran — the app's primary audience — so product images silently failed for
+      // ~all users there, and (b) sends no CORS headers so any canvas read taints. weserv fixes
+      // both + is faster (CDN edge cache). Verified: returns the identical JPEG at 200.
+      if (url.includes('fimgs.net')) return 'https://images.weserv.nl/?url=' + url.replace(/^https?:\/\//, '');
+      return url;
     },
     gallery(p) { const g = Array.isArray(p.images) ? p.images : (Array.isArray(p.gallery) ? p.gallery : (p.image && Array.isArray(p.image.gallery) ? p.image.gallery : [])); return g.map(x => typeof x === 'string' ? x : x && (x.url || x.image || x.src)).filter(isImageUrl); },
     isImageUrl

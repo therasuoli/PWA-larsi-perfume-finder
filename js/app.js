@@ -428,7 +428,16 @@
     markReadyImages(dom.grid);
     if (sentinelIO && shown < view.length) { const s = $('#sentinel'); sentinelIO.unobserve(s); sentinelIO.observe(s); }
   }
-  const markReadyImages = root => $$('img.lpf-img:not(.ready)', root || document).forEach(i => { if (i.complete && i.naturalWidth) i.classList.add('ready'); });
+  // Mark already-complete (cached) images as 'ready' so the CSS opacity:0→1 fade-in doesn't
+  // leave them invisible. Inline onload can miss cached images that completed during innerHTML
+  // parsing (before the handler attached), so we re-check on the next frame + after 150ms to
+  // catch anything that completed slightly after the synchronous post-render pass.
+  const markReadyImages = root => {
+    const check = () => $$('img.lpf-img:not(.ready)', root || document).forEach(i => { if (i.complete && i.naturalWidth) i.classList.add('ready'); });
+    check();
+    requestAnimationFrame(check);
+    setTimeout(check, 150);
+  };
 
   function render() {
     if (!live.length) return;
