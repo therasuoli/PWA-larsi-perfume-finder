@@ -405,7 +405,7 @@
   function mediaHTML(p, idx, alt) {
     const url = repo.images.get(p);
     const eager = idx != null && idx < 4;
-    const img = url ? `<img class="lpf-img" src="${esc(url)}" sizes="${IMG_SIZES}" alt="${esc(alt || '')}" width="320" height="400" decoding="async" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'}>` : '';
+    const img = url ? `<img class="lpf-img" src="${esc(url)}" sizes="${IMG_SIZES}" alt="${esc(alt || '')}" width="320" height="400" decoding="async" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} onload="this.classList.add('ready')" onerror="this.style.display='none'">` : '';
     return `<span class="media" style="--liq:${famLiq(p.family)}"><span class="ph"><svg class="bottle" style="--liq:${famLiq(p.family)};--lv:${concLevel(p.conc)}px" aria-hidden="true"><use href="#b"/></svg></span>${img}</span>`;
   }
   function cardHTML(p, idx) {
@@ -617,7 +617,7 @@
     const img = repo.images.get(p);
     const fam = FA.family(p.family) || p.familyFa || 'عطر';
     return `<article class="hero-slide" data-id="${esc(p.id)}" style="--liq:${famLiq(p.family)}" ${i === 0 ? 'data-on' : ''} role="button" tabindex="0" aria-hidden="${i === 0 ? 'false' : 'true'}" aria-label="${esc(p.brand + ' ' + p.name + ' — ' + fam)}">
-      <div class="hero-slide-img"><img class="lpf-img" src="${esc(img)}" alt="${esc(p.name)}" width="320" height="400" decoding="async" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'}></div>
+      <div class="hero-slide-img"><img class="lpf-img" src="${esc(img)}" alt="${esc(p.name)}" width="320" height="400" decoding="async" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} onload="this.classList.add('ready')" onerror="this.style.display='none'"></div>
       <div class="hero-slide-info"><b class="name">${esc(p.name)}</b><span class="brand-n">${esc(p.brand)}</span><span class="meta">${esc(fam)}</span><span class="hero-slide-cta">دیدن عطر ←</span></div>
     </article>`;
   }
@@ -768,7 +768,7 @@
     const mainImg = repo.images.get(p);
     const badge = i === 0 ? `<span class="badge-day">امروز</span>` : '';
     const imgTag = mainImg
-      ? `<img class="lpf-img" src="${esc(mainImg)}" sizes="(max-width:640px) 64vw, (max-width:900px) 30vw, 30vw" alt="${esc(p.name)}" width="320" height="400" decoding="async" loading="${i < 3 ? 'eager' : 'lazy'}" ${i < 3 ? 'fetchpriority="high"' : ''}>`
+      ? `<img class="lpf-img" src="${esc(mainImg)}" sizes="(max-width:640px) 64vw, (max-width:900px) 30vw, 30vw" alt="${esc(p.name)}" width="320" height="400" decoding="async" loading="${i < 3 ? 'eager' : 'lazy'}" ${i < 3 ? 'fetchpriority="high"' : ''} onload="this.classList.add('ready')" onerror="this.style.display='none'">`
       : '';
     return `<article class="pdot-card" data-id="${id}" tabindex="0" style="--liq:${liq}" role="button" aria-label="${esc(p.brand + ' ' + p.name)}">
       ${badge}
@@ -1374,7 +1374,7 @@
         <button class="sheet-close" id="dClose" type="button" aria-label="بستن جزئیات">${icon('close')}</button>
       </div>
       <div class="modal-top">
-        <div class="modal-photo" id="dPhoto">${bottleHTML(p)}${mainImg ? `<img class="lpf-img" src="${esc(mainImg)}" sizes="${IMG_SIZES}" alt="${esc(p.name)}" width="320" height="400" decoding="async">` : ''}</div>
+        <div class="modal-photo" id="dPhoto">${bottleHTML(p)}${mainImg ? `<img class="lpf-img" src="${esc(mainImg)}" sizes="${IMG_SIZES}" alt="${esc(p.name)}" width="320" height="400" decoding="async" onload="this.classList.add('ready')" onerror="this.style.display='none'">` : ''}</div>
         <div class="modal-info">
           <p class="modal-brand">${esc(p.brand)} · ${esc(FA.family(p.family) || 'عطر')}</p>
           <h2 id="dt" class="modal-title">${esc(p.name)}</h2>
