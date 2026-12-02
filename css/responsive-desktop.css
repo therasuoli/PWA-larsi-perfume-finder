@@ -200,3 +200,69 @@
   .pdot-card .hero-d .bottle { width: 200px; height: 267px }
   .pdot-card h3 { font-size: 1.25rem }
 }
+
+/* ===================================================================== */
+/*  v8.5 DESKTOP SHELL — real sidebar + top bar (not stretched mobile).   */
+/*  The mobile UI is a bottom nav + a click-to-open drawer. On ≥1024px   */
+/*  we promote the drawer to a persistent right sidebar (RTL), hide the  */
+/*  bottom nav + hamburger, and offset main/header into the remaining    */
+/*  column. Caps the reading measure on chat/identify/find/settings so   */
+/*  Persian text + cards don't stretch to ~1400px.                        */
+/* ===================================================================== */
+@media (min-width: 1024px) {
+  /* --- Persistent sidebar (was an off-canvas drawer) --- */
+  .side-menu {
+    position: fixed; inset-inline-start: 0; top: 0;
+    height: 100dvh; width: 260px; max-width: 260px;
+    transform: none; border-inline-start: 1px solid var(--line);
+    box-shadow: -18px 0 40px -24px rgba(20,48,42,.22);
+    z-index: 40; border-radius: 0;
+  }
+  .side-menu[data-open] { transform: none }            /* never slides on desktop */
+  .menu-backdrop { display: none !important }
+  #menuBtn { display: none }                            /* sidebar is always open */
+  .side-head #menuClose { display: none }               /* no close button needed */
+
+  /* --- Offset the content column away from the sidebar (RTL: margin-right) --- */
+  main, .top.new-top { margin-inline-start: 260px }
+  .top.new-top { position: sticky; top: 0; z-index: 30; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(12px) }
+
+  /* --- Hide the mobile bottom nav on desktop (sidebar replaces it) --- */
+  nav.bnav { display: none !important }
+  main { padding-bottom: 32px }
+
+  /* --- Hero: fix the specificity bug (.hero.atelier-hero, not .hero) --- */
+  .hero.atelier-hero {
+    grid-template-columns: 1.15fr .85fr; gap: 32px;
+    padding: 56px 64px; min-height: 520px; max-width: 1280px; margin: 18px auto 26px;
+    border-radius: 32px;
+  }
+  .hero.atelier-hero .hero-content { max-width: none }
+  .hero.atelier-hero h1 { font-size: clamp(2.6rem, 4vw, 3.4rem) }
+  .hero.atelier-hero .hero-sub { max-width: 56ch; font-size: 1.0625rem }
+  .hero.atelier-hero .hero-potd { width: min(440px, 100%) }
+  .hero.atelier-hero .hero-art { min-height: 440px }
+
+  /* --- Reading-measure caps (Persian text is unreadable past ~75ch) --- */
+  .chat { max-width: 760px; margin-inline: auto; width: 100% }
+  .msg { max-width: 78% }
+  .agent-form { max-width: 760px; margin-inline: auto; bottom: 0 }
+  #v-agent { padding-bottom: calc(96px + env(safe-area-inset-bottom)) }
+  .identify-best, .identify-result, .identify-others, .identify-similar { max-width: 920px; margin-inline: auto }
+  .find-search, .find-controls, .result-bar, .more-row { max-width: 920px; margin-inline: auto }
+  #v-set, #v-ward, #v-about, #aboutBody { max-width: 920px; margin-inline: auto }
+  .set-row { grid-template-columns: 1fr 1fr }
+  .set-group--warn .set-row { grid-template-columns: 1fr }
+  .stat-row { max-width: 720px }
+  .moods { max-width: 920px; margin-inline: auto }
+  .fam-row { max-width: 920px; margin-inline: auto }
+
+  /* --- Toasts/trays clear the (now absent) bnav; rest on the content bottom --- */
+  .toast, .tray { bottom: calc(24px + env(safe-area-inset-bottom)) }
+
+  /* --- Section heading consistency --- */
+  .section-head h2 { font-size: 1.5rem }
+
+  /* --- Filter dock: anchor to the sidebar offset --- */
+  dialog#dlgFilter { inset-inline-end: 0; margin-inline-start: auto }
+}

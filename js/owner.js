@@ -130,4 +130,30 @@
     $('#analyticsRefresh').addEventListener('click', drawAnalytics);
     $('#analyticsReset').addEventListener('click', () => { LPF.analytics.reset(); drawAnalytics(); toast('آمار این دستگاه پاک شد'); });
   }
+
+  // v8.5: Extraction brand list — fetch data/extraction-brands.txt + render as searchable tags.
+  // Makes the owner's curated 312-brand list visible in the console so they can confirm their
+  // brands are wired into the weekly Fragrantica sync (the file IS the --brands-file source).
+  (async () => {
+    const tags = $('#brandTags'), search = $('#brandSearch'), count = $('#brandCount');
+    if (!tags || !search || !count) return;
+    let brands = [];
+    try {
+      const res = await fetch('data/extraction-brands.txt?v=' + (cfg.version || Date.now()));
+      if (!res.ok) throw new Error(String(res.status));
+      brands = (await res.text()).split('\n').map(s => s.trim()).filter(Boolean);
+    } catch (e) {
+      tags.innerHTML = '<p class="hint" style="color:var(--acc)">بارگذاری فهرست برندها ناموفق بود: ' + esc(String(e.message || e)) + '</p>';
+      return;
+    }
+    count.textContent = fa(brands.length) + ' برند';
+    const render = (q) => {
+      const needle = q.trim().toLowerCase().replace(/[^a-z0-9]+/g, '');
+      const list = needle ? brands.filter(b => b.toLowerCase().replace(/[^a-z0-9]+/g, '').includes(needle)) : brands;
+      tags.innerHTML = list.map(b => `<span class="chip brand-tag" role="listitem" style="pointer-events:none;direction:ltr">${esc(b.replace(/-/g, ' '))}</span>`).join('');
+      count.textContent = fa(list.length) + (needle ? ' از ' + fa(brands.length) : '') + ' برند';
+    };
+    render('');
+    search.addEventListener('input', () => render(search.value));
+  })();
 })();

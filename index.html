@@ -298,8 +298,16 @@
 
 <!-- ============ AGENT ============ -->
 <section class="view" id="v-agent" aria-label="دستیار هوشمند">
-  <h2 style="margin-top:20px">دستیار هوشمند</h2>
-  <p class="sub">دستیار هوشمند؛ با هوای شیراز و سلیقه‌ات پیشنهاد می‌دهد — با دلیل هر پیشنهاد.</p>
+  <!-- v8.5: redesigned assistant shell — persona header + live status + weather context -->
+  <div class="agent-hero">
+    <div class="agent-avatar" aria-hidden="true"><span class="spark">✦</span></div>
+    <div class="agent-meta">
+      <h2>دستیار هوشمند لارسی</h2>
+      <p class="agent-tag">با هوای شهرت و سلیقه‌ات پیشنهاد می‌دهد — با دلیل هر پیشنهاد.</p>
+      <span class="agent-status" id="agentStatus" data-state="connecting"><i class="dot" aria-hidden="true"></i><span class="lbl">در حال اتصال…</span></span>
+    </div>
+  </div>
+  <div class="agent-context" id="agentContext" hidden></div>
   <div class="chat" id="chat" aria-live="polite"></div>
   <div class="chips agent-chips" id="agentChips"></div>
   <form class="search agent-form" id="agentForm">
@@ -458,6 +466,27 @@
     </div>
     <h3 id="sortTitle" class="sheet-title">مرتب‌سازی</h3>
     <div class="sort-list" id="sortList" role="radiogroup" aria-label="مرتب‌سازی نتایج"></div>
+  </div>
+</dialog>
+<!-- v8.5: live camera capture dialog (getUserMedia) — replaces the low-res capture=environment
+     file input. Gives full-resolution frames on mobile + works on desktop webcams. Falls back to
+     the file input if getUserMedia is unavailable or permission is denied. -->
+<dialog id="dlgCam" aria-labelledby="camTitle">
+  <div class="cam-sheet">
+    <div class="cam-head">
+      <h3 id="camTitle">گرفتن عکس با دوربین</h3>
+      <button class="sheet-close" id="camClose" type="button" aria-label="بستن دوربین"><svg class="ic"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="cam-stage">
+      <video id="camVideo" autoplay playsinline muted aria-label="پیش‌نمایش دوربین"></video>
+      <div class="cam-guide" aria-hidden="true"></div>
+      <p class="cam-hint" id="camHint">بطری عطر را درون کادر قرار بده و فوکوس کن، بعد عکس بگیر.</p>
+      <div class="cam-error" id="camError" hidden></div>
+    </div>
+    <div class="cam-actions">
+      <button class="btn ghost" type="button" id="camSwitch" aria-label="تعویض دوربین جلو/پشت" hidden><svg class="ic"><use href="#i-camera"/></svg><span>تعویض دوربین</span></button>
+      <button class="btn pri cam-shutter" type="button" id="camShot" aria-label="گرفتن عکس"><span class="shutter-ring" aria-hidden="true"></span><span>عکس گرفتن</span></button>
+    </div>
   </div>
 </dialog>
 <!-- compare sheet -->

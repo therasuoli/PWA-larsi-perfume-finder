@@ -553,7 +553,20 @@
   /* ================= views & navigation ================= */
   // Tracks whether the side menu is open, and which view is currently active.
   let menuOpen = false;
+  // v8.5: on ≥1024px the side-menu is a persistent desktop sidebar (see responsive-desktop.css).
+  // Any setMenu() call must keep it visible + accessible — never hidden/aria-hidden — and must
+  // not lock body scroll or show the backdrop. Without this guard, navigating (go() → setMenu(false))
+  // would set menu.hidden=true and hide the whole sidebar on desktop.
+  const isDesktopShell = () => matchMedia('(min-width:1024px)').matches;
   function setMenu(open) {
+    if (isDesktopShell()) {
+      const menu = $('#sideMenu'), backdrop = $('#menuBackdrop');
+      if (menu) { menu.hidden = false; menu.setAttribute('data-open', 'true'); menu.setAttribute('aria-hidden', 'false'); }
+      if (backdrop) backdrop.hidden = true;
+      document.body.classList.remove('lock');
+      menuOpen = true;
+      return;
+    }
     menuOpen = open;
     const menu = $('#sideMenu'), backdrop = $('#menuBackdrop'), btn = $('#menuBtn');
     if (!menu || !backdrop || !btn) return;
@@ -1143,6 +1156,8 @@
       if (tempSeason) LPF.wx.season = tempSeason; // temperature-based overrides calendar
     }
     drawWeather();
+    // v8.5: refresh the agent header's weather context strip so it reflects the latest reading.
+    renderAgentContext();
   }
   function drawWeather() {
     // v7.9.15: the temperature/humidity/clock weather card (#wx) was removed per user request.
@@ -1269,7 +1284,32 @@
         if (txt) txt.textContent = { online: 'لارسی آنلاین', connecting: 'در حال اتصال…', offline: 'آفلاین — حالت محلی' }[newState];
       }
     });
+    // v8.5: also sync the persona-header status badge in the redesigned agent view.
+    const hdr = $('#agentStatus');
+    if (hdr && hdr.dataset.state !== newState) {
+      hdr.dataset.state = newState;
+      const lbl = hdr.querySelector('.lbl');
+      if (lbl) lbl.textContent = { online: 'لارسی آنلاین', connecting: 'در حال اتصال…', offline: 'آفلاین — حالت محلی' }[newState];
+    }
     if (puterOn) puterStatusKnown = true;
+  }
+  // v8.5: render the weather/location context strip in the agent header. The greeting promises
+  // "با هوای شهرت" — this makes that promise visible by showing the actual temp + condition the
+  // recommender is using, so the user sees WHY a given suggestion fits the weather.
+  function renderAgentContext() {
+    const el = $('#agentContext'); if (!el) return;
+    const wx = LPF.wx || {};
+    if (!wx.ok) { el.hidden = true; return; }
+    const emoji = ({ 0: '☀️', 1: '🌤️', 2: '⛅', 3: '☁️', 45: '🌫️', 48: '🌫️', 51: '🌦️', 53: '🌦️', 55: '🌧️', 61: '🌧️', 63: '🌧️', 65: '🌧️', 71: '🌨️', 73: '🌨️', 75: '❄️', 80: '🌦️', 81: '🌧️', 82: '⛈️', 95: '⛈️', 96: '⛈️', 99: '⛈️' })[wx.c] || '🌡️';
+    const loc = wx.location ? esc(String(wx.location).split(',')[0]) : 'شهر شما';
+    const parts = [
+      `<span class="ctx-item ctx-emoji" aria-hidden="true">${emoji}</span>`,
+      `<span class="ctx-item"><b>${fa(Math.round(wx.t))}°</b> در ${loc}</span>`,
+      wx.season ? `<span class="ctx-sep" aria-hidden="true"></span><span class="ctx-item">فصل: <b>${esc(FA.season ? FA.season(wx.season) : wx.season)}</b></span>` : '',
+      wx.h ? `<span class="ctx-sep" aria-hidden="true"></span><span class="ctx-item">رطوبت: <b>${fa(Math.round(wx.h))}٪</b></span>` : ''
+    ].filter(Boolean);
+    el.innerHTML = parts.join('');
+    el.hidden = false;
   }
   // v8.4: render a structured agent reply { text, picks } as a short sentence + a horizontal
   // carousel of perfume cards (reusing cardHTML so fav/compare/open all work). Only perfumes
@@ -1314,13 +1354,16 @@
       });
   }
   function agentView(text) {
+    // v8.5: sync the persona-header status badge + weather context every time the view opens.
+    refreshPuterBadge();
+    renderAgentContext();
     if (!agentGreeted) {
       agentGreeted = true;
       say(agentGreetingHTML());
       $('#agentChips').innerHTML = LPF.agent.QUICK.map(t => `<button class="chip" type="button" data-q="${esc(t)}">${esc(t)}</button>`).join('');
       // Poll briefly for Puter.js to come up, then flip the badge.
       let tries = 0;
-      const iv = setInterval(() => { refreshPuterBadge(); if (++tries > 6 || puterStatusKnown) clearInterval(iv); }, 1500);
+      const iv = setInterval(() => { refreshPuterBadge(); renderAgentContext(); if (++tries > 6 || puterStatusKnown) clearInterval(iv); }, 1500);
     }
     if (!text) return;
     say(esc(text), true);
@@ -1755,6 +1798,12 @@
     if (menuBackdrop) menuBackdrop.addEventListener('click', () => setMenu(false));
     // Close on Escape when the menu is open
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && menuOpen) { e.preventDefault(); setMenu(false); } });
+    // v8.5: desktop shell — the sidebar is persistent on ≥1024px. Initialize it open + keep it
+    // in sync if the viewport crosses the breakpoint (e.g. rotating a tablet, resizing a window).
+    const desktopMQ = matchMedia('(min-width:1024px)');
+    const syncDesktopShell = () => { if (desktopMQ.matches) setMenu(true); };
+    syncDesktopShell();
+    desktopMQ.addEventListener('change', syncDesktopShell);
     // v8.2.1 audit (a11y, item 10): trap Tab focus inside the drawer while it's open so
     // the user cannot Tab to controls behind the backdrop. Wraps first⇄last focusable.
     document.addEventListener('keydown', e => {
@@ -1857,7 +1906,78 @@
       idDrop.addEventListener('drop', e => { const f = e.dataTransfer.files[0]; if (f) showIdentifyPreview(f); });
     }
     if (idGalleryBtn && idFile) idGalleryBtn.addEventListener('click', () => idFile.click());
-    if (idCameraBtn && idFileCam) idCameraBtn.addEventListener('click', () => idFileCam.click());
+    // v8.5: "گرفتن عکس با دوربین" now opens a live in-browser camera (getUserMedia) capturing a
+    // full-resolution frame — far more accurate for identification than the low-res photo the
+    // capture=environment file input returns, AND it works on desktop webcams. Falls back to the
+    // file input (idFileCam) when getUserMedia is unavailable or permission is denied.
+    const camDlg = $('#dlgCam'), camVideo = $('#camVideo'), camShot = $('#camShot'),
+      camClose = $('#camClose'), camSwitch = $('#camSwitch'), camError = $('#camError'), camHint = $('#camHint');
+    let camStream = null, camFacing = 'environment';
+    const stopCamStream = () => { if (camStream) { camStream.getTracks().forEach(t => { try { t.stop(); } catch {} }); camStream = null; } };
+    const closeCamera = () => { stopCamStream(); if (camDlg && camDlg.open) camDlg.close(); if (camVideo) camVideo.srcObject = null; };
+    const showCamError = (title, msg, offerFallback) => {
+      if (!camError) return;
+      camError.hidden = false; if (camHint) camHint.hidden = true;
+      camError.innerHTML = `<b>${esc(title)}</b><span>${esc(msg)}</span>${offerFallback ? '<button class="btn ghost" type="button" id="camFallback" style="margin-top:8px">انتخاب از فایل</button>' : ''}`;
+      const fb = $('#camFallback'); if (fb) fb.addEventListener('click', () => { closeCamera(); if (idFileCam) idFileCam.click(); });
+    };
+    const startCamera = async () => {
+      if (!camVideo) return;
+      if (camError) { camError.hidden = true; }
+      if (camHint) camHint.hidden = false;
+      stopCamStream();
+      try {
+        if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) throw new Error('unsupported');
+        camStream = await navigator.mediaDevices.getUserMedia({
+          video: { facingMode: { ideal: camFacing }, width: { ideal: 1920 }, height: { ideal: 1440 } },
+          audio: false
+        });
+        camVideo.srcObject = camStream;
+        await camVideo.play().catch(() => {});
+        // Show the switch button only when multiple video inputs exist (e.g. front+back on phones).
+        if (camSwitch) {
+          const devs = await navigator.mediaDevices.enumerateDevices().catch(() => []);
+          camSwitch.hidden = devs.filter(d => d.kind === 'videoinput').length < 2;
+        }
+      } catch (e) {
+        const name = e && e.name || '';
+        if (name === 'NotAllowedError' || name === 'SecurityError') showCamError('دسترسی دوربین رد شد', 'برای گرفتن عکس، اجازهٔ استفاده از دوربین را بده. یا از گالری عکس انتخاب کن.', true);
+        else if (name === 'NotFoundError' || name === 'OverconstrainedError') showCamError('دوربین پیدا نشد', 'دوربینی روی این دستگاه detected نشد. می‌توانی از گالری عکس انتخاب کنی.', true);
+        else if (e && e.message === 'unsupported') showCamError('دوربین پشتیبانی نمی‌شود', 'مرورگرت از دوربین زند پشتیبانی نمی‌کند. عکس را از گالری انتخاب کن.', true);
+        else showCamError('خطای دوربین', 'باز شدن دوربین ناموفق بود. دوباره تلاش کن یا از گالری عکس انتخاب کن.', true);
+      }
+    };
+    const openCamera = () => {
+      if (!camDlg || !navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) { if (idFileCam) idFileCam.click(); return; }
+      if (camDlg.open) return;
+      camDlg.showModal();
+      startCamera();
+    };
+    const captureShot = () => {
+      if (!camVideo || !camStream) return;
+      const w = camVideo.videoWidth, h = camVideo.videoHeight;
+      if (!w || !h) { showCamError('عکس آماده نیست', 'دوربین هنوز آماده نشده. یک ثانیه صبر کن و دوباره بزن.', false); return; }
+      // Draw the FULL-resolution video frame (not the small preview) — this is the accuracy win:
+      // the old capture=environment input often returned a ~640px photo; this captures up to 1920×1440.
+      const c = document.createElement('canvas');
+      c.width = w; c.height = h;
+      const ctx = c.getContext('2d');
+      // Un-mirror: the preview is mirrored for natural feel, so flip the captured frame back.
+      ctx.translate(w, 0); ctx.scale(-1, 1);
+      ctx.drawImage(camVideo, 0, 0, w, h);
+      c.toBlob(blob => {
+        if (!blob) { showCamError('عکس گرفته نشد', 'تبدیل تصویر ناموفق بود. دوباره تلاش کن.', true); return; }
+        const file = new File([blob], 'camera-capture.jpg', { type: 'image/jpeg', lastModified: Date.now() });
+        closeCamera();
+        showIdentifyPreview(file);
+      }, 'image/jpeg', 0.92);
+    };
+    if (idCameraBtn) idCameraBtn.addEventListener('click', openCamera);
+    if (camShot) camShot.addEventListener('click', captureShot);
+    if (camClose) camClose.addEventListener('click', closeCamera);
+    if (camSwitch) camSwitch.addEventListener('click', () => { camFacing = camFacing === 'environment' ? 'user' : 'environment'; startCamera(); });
+    if (camDlg) camDlg.addEventListener('close', () => { stopCamStream(); if (camVideo) camVideo.srcObject = null; });
+    if (camDlg) camDlg.addEventListener('cancel', e => { e.preventDefault(); closeCamera(); }); // Esc → stop camera, don't leave stream running
     // Both inputs reset their own value after picking so the SAME file can be re-selected later.
     if (idFile) idFile.addEventListener('change', e => { if (e.target.files[0]) showIdentifyPreview(e.target.files[0]); e.target.value = ''; });
     if (idFileCam) idFileCam.addEventListener('change', e => { if (e.target.files[0]) showIdentifyPreview(e.target.files[0]); e.target.value = ''; });

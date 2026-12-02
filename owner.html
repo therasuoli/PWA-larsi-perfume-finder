@@ -54,6 +54,18 @@
     <p class="hint" style="margin-top:10px">راهنمای کامل راه‌اندازی: فایل <code style="direction:ltr">docs/OWNER-SETUP.md</code>.</p>
   </div>
 
+  <!-- v8.5: Extraction brand list — makes the curated 312-brand list visible in the Owner Console
+       so the owner can confirm their brands are wired into the weekly Fragrantica sync. -->
+  <div class="page-body bank-dev" id="brandsBox" style="border:1px solid var(--line);border-radius:18px;padding:18px;background:var(--surface);margin-top:18px">
+    <h3>فهرست برندهای استخراج</h3>
+    <p class="hint">این برندها از <code style="direction:ltr">data/extraction-brands.txt</code> خوانده می‌شوند و سنک هفتگی (یکشنبه ۰۶:۰۰ تهران) آن‌ها را از Fragrantica استخراج می‌کند. برای افزودن برند، آن را به آن فایل اضافه کن و commit بزن.</p>
+    <div class="brand-list-head">
+      <input id="brandSearch" type="search" autocomplete="off" placeholder="جستجوی برند…" style="direction:ltr;flex:1;min-height:40px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit">
+      <span class="muted" id="brandCount" style="white-space:nowrap;font-size:.8125rem">—</span>
+    </div>
+    <div class="brand-tags" id="brandTags" role="list" aria-label="برندهای استخراج"></div>
+  </div>
+
   <div class="page-body bank-dev" id="analyticsBox" style="border:1px solid var(--line);border-radius:18px;padding:18px;background:var(--surface);margin-top:18px">
     <h3>آمار استفاده این دستگاه (بدون کوکی)</h3>
     <p class="hint">روی هر مرورگر جدا ذخیره می‌شود؛ فقط برای آزمایش جریان رویدادها. رویدادها: جست‌وجو، باز شدن جزئیات، پیام عطرساز، راهنمای هدیه و اشتراک کمد — رویداد خرید وجود ندارد.</p>

@@ -1223,6 +1223,36 @@ code { font-family: monospace; background: rgba(240,184,58,.12); color: var(--ac
 /* keep agent content above the sticky composer + bnav */
 #v-agent { padding-bottom: calc(130px + env(safe-area-inset-bottom)) }
 
+/* ============ v8.5 AGENT REDESIGN — persona header + live status + context ============ */
+.agent-hero { display: flex; align-items: center; gap: 14px; margin: 16px 0 12px; padding: 18px; border-radius: 22px; background: linear-gradient(135deg, color-mix(in srgb, var(--acc) 14%, var(--card)), color-mix(in srgb, var(--acc) 4%, var(--card))); border: 1px solid color-mix(in srgb, var(--acc) 22%, var(--line)); box-shadow: 0 14px 36px -18px color-mix(in srgb, var(--acc) 40%, transparent) }
+.agent-avatar { flex: none; width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; background: radial-gradient(circle at 35% 30%, color-mix(in srgb, var(--acc) 60%, var(--ink)), var(--ink)); box-shadow: 0 6px 18px -6px color-mix(in srgb, var(--acc) 50%, transparent), inset 0 1px 0 rgba(255,255,255,.18) }
+.agent-avatar .spark { font-size: 1.5rem; color: #fff; filter: drop-shadow(0 0 6px color-mix(in srgb, var(--acc) 70%, transparent)) }
+.agent-meta { flex: 1; min-width: 0 }
+.agent-meta h2 { margin: 0 0 2px; font-size: 1.125rem; font-weight: 800; letter-spacing: -.01em; line-height: 1.3 }
+.agent-tag { margin: 0 0 8px; font-size: .8125rem; line-height: 1.6; opacity: .82 }
+.agent-status { display: inline-flex; align-items: center; gap: 6px; font-size: .75rem; font-weight: 600; padding: 3px 10px 3px 6px; border-radius: 20px; background: var(--card); border: 1px solid var(--line); color: var(--ink) }
+.agent-status .dot { width: 8px; height: 8px; border-radius: 50%; background: #e0a93a; box-shadow: 0 0 0 3px color-mix(in srgb, #e0a93a 22%, transparent) }
+.agent-status[data-state="online"] .dot { background: #2faa5e; box-shadow: 0 0 0 3px color-mix(in srgb, #2faa5e 22%, transparent) }
+.agent-status[data-state="online"] .lbl { color: #2faa5e }
+.agent-status[data-state="offline"] .dot { background: #b0413e; box-shadow: 0 0 0 3px color-mix(in srgb, #b0413e 22%, transparent) }
+.agent-status[data-state="offline"] .lbl { color: #b0413e }
+.agent-status .lbl:empty { display: none }
+
+/* Weather / location context strip (shown only when LPF.wx.ok). */
+.agent-context { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin: 0 0 14px; padding: 12px 16px; border-radius: 16px; background: var(--card); border: 1px solid var(--line); font-size: .8125rem }
+.agent-context .ctx-item { display: inline-flex; align-items: center; gap: 6px }
+.agent-context .ctx-item b { font-weight: 700; color: var(--ink) }
+.agent-context .ctx-sep { width: 1px; height: 16px; background: var(--line) }
+.agent-context .ctx-emoji { font-size: 1rem }
+
+/* Bot reply bubbles get a small spark avatar so the conversation reads as assistant⇄user. */
+#chat .msg:not(.u) { display: grid; grid-template-columns: 28px 1fr; gap: 10px; align-items: start; max-width: 88%; padding: 0; background: transparent; border: 0 }
+#chat .msg:not(.u)::before { content: '✦'; grid-column: 1; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-size: .8125rem; color: #fff; background: radial-gradient(circle at 35% 30%, color-mix(in srgb, var(--acc) 60%, var(--ink)), var(--ink)); margin-top: 2px }
+#chat .msg:not(.u) > * { grid-column: 2; background: var(--card); border: 1px solid var(--line); padding: 12px 16px; border-radius: 4px 18px 18px 18px; line-height: 1.9 }
+#chat .msg:not(.u).with-picks { max-width: 100% }
+#chat .msg:not(.u).with-picks > * { background: var(--card); border-radius: 4px 18px 18px 18px }
+#chat .msg.u { background: var(--ink); color: var(--bg); border: 0; border-radius: 18px 4px 18px 18px; max-width: 80% }
+
 /* ================= v8.4 — hero «perfume of the day» carousel =================
    Replaces the decorative .orb/.larsi-bottle with a real-image glass card that crossfades
    between 3 perfumes. Badges sit over the image. Falls back to the CSS bottle if no images. */
@@ -1368,4 +1398,32 @@ button:focus-visible, .chip:focus-visible, [role="option"]:focus-visible { outli
   dialog#dlgFilter[open], dialog#dlgSort[open] { animation: none }
   .acc-item .chev { transition: none }
 }
+
+/* ============ v8.5 LIVE CAMERA CAPTURE (identify) ============ */
+dialog#dlgCam { margin: auto; width: min(560px, 94vw); max-width: 560px; padding: 0; border: 0; border-radius: 22px; overflow: hidden; background: var(--card) }
+dialog#dlgCam::backdrop { background: rgba(8,6,5,.66); backdrop-filter: blur(4px) }
+.cam-sheet { display: grid; gap: 0; background: var(--card) }
+.cam-head { display: flex; align-items: center; justify-content: space-between; padding: 14px 16px; border-bottom: 1px solid var(--line) }
+.cam-head h3 { margin: 0; font-size: 1.0625rem; font-weight: 700 }
+.cam-stage { position: relative; background: #0a0a0a; aspect-ratio: 3/4; overflow: hidden }
+.cam-stage video { width: 100%; height: 100%; object-fit: cover; display: block; transform: scaleX(-1) } /* mirror for natural feel */
+.cam-guide { position: absolute; inset: 8% 14%; border: 2px dashed rgba(255,255,255,.5); border-radius: 16px; pointer-events: none; box-shadow: 0 0 0 100vmax rgba(8,6,5,.28) inset }
+.cam-hint { position: absolute; bottom: 12px; inset-inline: 12px; margin: 0; text-align: center; color: #fff; font-size: .8125rem; text-shadow: 0 1px 4px rgba(0,0,0,.6); background: rgba(0,0,0,.32); padding: 6px 10px; border-radius: 10px; backdrop-filter: blur(4px) }
+.cam-error { position: absolute; inset: 0; display: grid; place-content: center; gap: 10px; padding: 24px; text-align: center; color: var(--ink); background: var(--card); font-size: .9rem; line-height: 1.7 }
+.cam-error b { color: var(--acc); font-size: 1rem }
+.cam-actions { display: flex; gap: 10px; padding: 14px 16px calc(14px + env(safe-area-inset-bottom)); align-items: center; justify-content: center }
+.cam-actions .btn { min-height: 52px; flex: 1 }
+.cam-actions .cam-shutter { flex: 1.4; position: relative; font-weight: 700 }
+.shutter-ring { display: inline-block; width: 18px; height: 18px; border: 3px solid currentColor; border-radius: 50%; margin-inline-end: 8px; vertical-align: middle }
+.cam-shutter:active .shutter-ring { transform: scale(.8); transition: transform .12s }
+@media (max-width: 480px) {
+  dialog#dlgCam { width: 96vw; border-radius: 18px }
+  .cam-actions { flex-wrap: wrap }
+  .cam-actions .btn { flex: 1 1 100% }
+}
+
+/* ============ v8.5 OWNER CONSOLE — extraction brand list ============ */
+.brand-list-head { display: flex; align-items: center; gap: 10px; margin: 12px 0 14px }
+.brand-tags { display: flex; flex-wrap: wrap; gap: 6px; max-height: 320px; overflow-y: auto; padding: 4px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg) }
+.brand-tag { font-size: .75rem; padding: 4px 10px; background: color-mix(in srgb, var(--acc) 10%, var(--card)); border: 1px solid color-mix(in srgb, var(--acc) 26%, var(--line)); border-radius: 8px; color: var(--ink); text-transform: capitalize }
 
