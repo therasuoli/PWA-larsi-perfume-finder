@@ -333,6 +333,24 @@ if (newPerfumesJson !== oldPerfumesJson) {
   console.log(`perfumes.json unchanged — skipped write`);
 }
 
+// ── Sync fragrantica-extracted.json ← catalog so the extraction file + catalogue agree on the
+//    record count. Before this, extracted.json held only fully-fetched records (3310) while the
+//    catalogue also held discovered-but-unfetched URL stubs (4898), so the two counts never
+//    matched — the owner saw "extracted 3310" in the sync log but "4898 عطر" in the app. Now
+//    both files report the same total. The extractor loads this on --resume and indexes by
+//    fragranticaUrl; re-fetching a stub replaces it with a full record. id/rank are re-assigned
+//    by the merge on the next run, so there is no drift. Stubs stay in the catalogue chunks so
+//    --from-catalog-stubs can still backfill them. ──
+const newExtractedJson = JSON.stringify(deduped);
+let oldExtractedJson = '';
+try { oldExtractedJson = await readFile(EXTRACTED, 'utf8'); } catch {}
+if (newExtractedJson !== oldExtractedJson) {
+  await writeFile(EXTRACTED, newExtractedJson);
+  console.log(`Synced fragrantica-extracted.json ← catalogue (${deduped.length} records — counts now match perfumes.json)`);
+} else {
+  console.log(`fragrantica-extracted.json already in sync — skipped write`);
+}
+
 // ── Rebuild chunked files (500/chunk) — write ONLY chunks whose content changed.
 //    This is what makes a no-op merge a true no-op for git: if extraction added no new data,
 //    every chunk is byte-identical to the previous run, none get rewritten, and `git diff` is
