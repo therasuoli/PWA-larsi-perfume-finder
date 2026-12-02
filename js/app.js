@@ -198,14 +198,77 @@
   }
 
   /* ================= matching, filtering, sorting ================= */
+  /* Phase 4 — inverted index + tokenizer + typo tolerance. The old search did a linear
+   * `p._s.includes(tok)` scan over every perfume for every token (O(n·blob) per render) with
+   * no stop-word removal and no typo handling — a misspelled token returned 0. This builds a
+   * token→Set<id> index in buildIndex() so search is O(tokens · set-intersection), drops FA/EN
+   * stop-words, falls back to prefix matching (rose→roses) then Levenshtein≤2 for typos. */
+  const STOP_WORDS = new Set(['the', 'a', 'an', 'and', 'or', 'of', 'for', 'to', 'in', 'on', 'at', 'by', 'with', 'de', 'la', 'le', 'et', 'du', 'des',
+    'و', 'از', 'به', 'در', 'با', 'برای', 'که', 'این', 'آن', 'را', 'هم', 'است', 'بود', 'یک', 'خود', 'ها', 'های']);
+  const tokenIndex = new Map();   // token → Set<perfumeId>
+  function tokenize(s) {
+    return FA.norm(s).split(' ').filter(t => t.length > 1 && !STOP_WORDS.has(t));
+  }
+  function levenshtein(a, b) {
+    const m = a.length, n = b.length;
+    if (!m) return n; if (!n) return m;
+    if (Math.abs(m - n) > 2) return 99;   // early-out: length diff > 2 → can't be ≤ 2
+    let prev = Array.from({ length: n + 1 }, (_, i) => i);
+    for (let i = 1; i <= m; i++) {
+      const curr = [i];
+      for (let j = 1; j <= n; j++) curr.push(Math.min(prev[j] + 1, curr[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)));
+      prev = curr;
+    }
+    return prev[n];
+  }
+  /** Query the inverted index. Returns a Set<id> (AND across tokens), or null = match-all.
+   *  Per-token fallback chain: exact → prefix (rose→roses, oud→oudwood) → Levenshtein≤2 (typos). */
+  function searchIds(q) {
+    const tokens = tokenize(q);
+    if (!tokens.length) return null;
+    let result = null;
+    for (const tok of tokens) {
+      let ids = tokenIndex.get(tok);
+      if (!ids) {
+        ids = new Set();
+        // Prefix fallback: tokens that start with the query token (or vice-versa) — handles
+        // plurals + compound words without the cost of a full fuzzy scan.
+        for (const [k, v] of tokenIndex) {
+          if (k.length >= 3 && (k.startsWith(tok) || (tok.length >= 3 && tok.startsWith(k)))) for (const id of v) ids.add(id);
+        }
+        // Typo fallback: Levenshtein ≤ 2, only if prefix found nothing + token is ≥ 4 chars
+        // (short tokens have too many near-neighbours). Capped scan: break once a few keys match.
+        if (!ids.size && tok.length >= 4) {
+          let scanned = 0, hits = 0;
+          for (const [k, v] of tokenIndex) {
+            if (++scanned > 20000) break;
+            if (k.length >= 3 && levenshtein(k, tok) <= 2) { for (const id of v) ids.add(id); if (++hits > 30) break; }
+          }
+        }
+      }
+      result = result ? new Set([...result].filter(id => ids.has(id))) : ids;   // AND (intersect)
+      if (!result.size) return result;
+    }
+    return result;
+  }
+  // Cache the last query result so matches() doesn't recompute per perfume. Invalidated on F.q change.
+  let _qCache = { q: null, ids: null };
+  function qIds() {
+    if (_qCache.q !== F.q) { _qCache.q = F.q; _qCache.ids = F.q ? searchIds(F.q) : null; }
+    return _qCache.ids;
+  }
+
   function buildIndex() {
-    byId.clear(); bySlug.clear(); df.clear(); idfMemo.clear(); simCtx = null; brandOptions = []; noteOptions = [];
+    byId.clear(); bySlug.clear(); df.clear(); idfMemo.clear(); simCtx = null; brandOptions = []; noteOptions = []; tokenIndex.clear(); _qCache = { q: null, ids: null };
     live = items.filter(p => !p.deleted);
     for (const p of items) {
       byId.set(p.id, p); if (!bySlug.has(p.slug)) bySlug.set(p.slug, p);
       if (!p.deleted) {
         const c = countryOf(p); p._country = c ? c[1] : '';
         for (const n of p.allNotes) { const k = n.toLowerCase(); df.set(k, (df.get(k) || 0) + 1); }
+        // Phase 4: populate the inverted index (token → Set<id>) from the searchable blob.
+        const toks = new Set(tokenize(p._s));
+        for (const t of toks) { if (!tokenIndex.has(t)) tokenIndex.set(t, new Set()); tokenIndex.get(t).add(p.id); }
       }
     }
     brandOptions = [...new Set(live.map(p => p.brand).filter(Boolean))];
@@ -235,7 +298,10 @@
     if (F.country && p._country !== F.country) return false;
     if (F.chars.size) { const c = p.character || []; for (const x of F.chars) if (!c.includes(x)) return false; }
     if (F.note) { const n = FA.norm(F.note); if (!p._notesN.some(x => x.includes(n))) return false; }
-    if (F.q) { for (const tok of FA.norm(F.q).split(' ')) if (tok && !p._s.includes(tok)) return false; }
+    // Phase 4: inverted-index search (qIds) instead of the O(n·blob) linear substring scan.
+    // qIds() returns null when the query has no meaningful tokens (all stop-words/empty) → match
+    // all; otherwise a Set<id> (AND across tokens, with prefix + Levenshtein typo fallbacks).
+    if (F.q) { const ids = qIds(); if (ids && !ids.has(p.id)) return false; }
     return true;
   }
   function relevance(p, q) {
@@ -2173,6 +2239,23 @@
     // comboboxes: hero search, catalogue search, note filter
     attachCombobox('hq', 'hqSug', (q, state) => buildSuggestRows(q, state));
     attachCombobox('q', 'qSug', (q, state) => buildSuggestRows(q, state));
+    // Phase 4: live debounced search. The combobox refresh (suggestions) fires immediately on
+    // input; this debounced handler commits the query (F.q + render) 280ms after typing stops,
+    // so the grid filters live as you type without re-rendering on every keystroke + without
+    // clearing the mood/family filters or closing the suggestion panel (commitSearch does both,
+    // which would interrupt typing).
+    const debounce = (fn, ms) => { let t; return (...a) => { clearTimeout(t); t = setTimeout(() => fn(...a), ms); }; };
+    const liveCommit = debounce((val, switchView) => {
+      const v = String(val || '').trim();
+      if (F.q === v && !switchView) return;
+      F.q = v; _qCache = { q: null, ids: null };   // invalidate the query-result cache
+      const qc = $('#qClear'); if (qc) qc.hidden = !v;
+      const hqc = $('#hqClear'); if (hqc) hqc.hidden = !v;
+      if (switchView) { saveSearch(v); go('find'); syncSearchInputs(); }
+      render();
+    }, 280);
+    const qEl = $('#q'); if (qEl) qEl.addEventListener('input', () => liveCommit(qEl.value, false));
+    const hqEl = $('#hq'); if (hqEl) hqEl.addEventListener('input', () => liveCommit(hqEl.value, true));
     attachCombobox('fNote', 'fNoteSug', q => {
       const n = FA.norm(q); if (!n) return [];
       return noteOptions.filter(x2 => FA.norm(x2).includes(n)).slice(0, 7).map(x2 => ({ label: FA.note(x2) || x2, sub: x2, run: () => { F.note = x2; dom.fNote.value = x2; render(); } }));
