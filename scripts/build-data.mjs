@@ -71,8 +71,22 @@ if (arg && arg.endsWith('.json')) {
   }
 }
 if (!arg) {
+  // Base catalogue: perfumes.json (the merge working file) if present, otherwise the committed
+  // chunk files (data/perfumes-NN.json). perfumes.json is gitignored to avoid ~7.3MB/commit
+  // churn, so on a fresh checkout (e.g. CI) it's absent — rebuild from chunks, exactly like
+  // merge-fragrantica-into-catalog.mjs does. Without this fallback the CI smoke test produced
+  // an empty catalogue and validate-data failed.
   const baseFile = resolve(ROOT, 'data/perfumes.json');
-  try { const base = JSON.parse(await readFile(baseFile, 'utf8')); if (Array.isArray(base)) for (const raw of base) if (raw && raw.id && raw.name && !seen.has(String(raw.id))) { const o = normalizeImported(raw); seen.add(o.id); items.push(o); } } catch {}
+  let base = null;
+  try { base = JSON.parse(await readFile(baseFile, 'utf8')); } catch {}
+  if (!Array.isArray(base)) {
+    base = [];
+    const files = (await readdir(resolve(ROOT, 'data')).catch(() => [])).filter(f => /^perfumes-\d+\.json$/.test(f)).sort();
+    for (const f of files) {
+      try { const part = JSON.parse(await readFile(resolve(ROOT, 'data', f), 'utf8')); if (Array.isArray(part)) base.push(...part); } catch {}
+    }
+  }
+  if (Array.isArray(base)) for (const raw of base) if (raw && raw.id && raw.name && !seen.has(String(raw.id))) { const o = normalizeImported(raw); seen.add(o.id); items.push(o); }
 }
 // ---- Owner-managed import files: data/extra/*.json (store stubs, Bank-Dev imports, hand-made lists) ----
 // Owner-managed import files are merged without any remote catalogue dependency. Existing
