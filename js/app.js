@@ -1253,6 +1253,10 @@
   /* ================= agent chat view ================= */
   let agentGreeted = false;
   let puterStatusKnown = false;
+  // v8.13: Gemini-primary assistant. null = undecided (try Gemini), 'gemini' = Gemini is
+  // answering, 'fallback' = user confirmed switching to the local Puter/rule-based path. Set
+  // once per session so the user isn't re-prompted on every message.
+  let geminiChoice = null;
   function say(html, user) {
     const d = document.createElement('div'); d.className = 'msg' + (user ? ' u' : ''); d.innerHTML = html;
     $('#chat').append(d);
@@ -1275,13 +1279,21 @@
   }
   function refreshPuterBadge() {
     const puterOn = !!(LPF.agent && LPF.agent.isPuterReady && LPF.agent.isPuterReady());
-    // Update visible status indicator in the first bot message (and any others that exist)
-    const newState = puterOn ? 'online' : (puterStatusKnown === false ? 'offline' : 'connecting');
+    // v8.13: Gemini-primary. Once Gemini has answered (geminiChoice='gemini') the badge reflects
+    // Gemini online; if the user switched to the local fallback ('fallback') it shows local mode.
+    // Before either happens, fall back to the Puter connecting/online/offline states.
+    let newState, label;
+    if (geminiChoice === 'gemini') { newState = 'online'; label = 'لارسی آنلاین · Gemini'; }
+    else if (geminiChoice === 'fallback') { newState = 'offline'; label = 'حالت محلی · الگوریتم'; }
+    else {
+      newState = puterOn ? 'online' : (puterStatusKnown === false ? 'offline' : 'connecting');
+      label = { online: 'لارسی آنلاین', connecting: 'در حال اتصال…', offline: 'آفلاین — حالت محلی' }[newState];
+    }
     document.querySelectorAll('#chat .ai-status').forEach(el => {
       if (el.dataset.state !== newState) {
         el.dataset.state = newState;
         const txt = el.querySelector('.ai-status-text');
-        if (txt) txt.textContent = { online: 'لارسی آنلاین', connecting: 'در حال اتصال…', offline: 'آفلاین — حالت محلی' }[newState];
+        if (txt) txt.textContent = label;
       }
     });
     // v8.5: also sync the persona-header status badge in the redesigned agent view.
@@ -1289,7 +1301,7 @@
     if (hdr && hdr.dataset.state !== newState) {
       hdr.dataset.state = newState;
       const lbl = hdr.querySelector('.lbl');
-      if (lbl) lbl.textContent = { online: 'لارسی آنلاین', connecting: 'در حال اتصال…', offline: 'آفلاین — حالت محلی' }[newState];
+      if (lbl) lbl.textContent = label;
     }
     if (puterOn) puterStatusKnown = true;
   }
@@ -1326,31 +1338,77 @@
   }
   // Runs the async remote() call into a given bubble, rendering the structured reply or a
   // Persian error with a «تلاش دوباره» button (re-runs without re-echoing the user message).
-  function runRemote(text, w) {
-    const startedAt = Date.now();
+  // v8.13: render a {text, picks} reply (or plain string) into a chat bubble. Shared by the
+  // Gemini primary path + the local fallback so both render identically.
+  function renderAgentResult(reply, w, startedAt) {
     const minDelay = reduced() ? 60 : 400;
+    const wait = Math.max(0, minDelay - (Date.now() - (startedAt || Date.now())));
+    setTimeout(() => {
+      if (typeof reply === 'string') { w.classList.remove('with-picks'); w.innerHTML = esc(reply); }
+      else if (reply && typeof reply === 'object' && 'text' in reply) {
+        w.classList.toggle('with-picks', !!(reply.picks && reply.picks.filter(r => r && r.p && byId.has(r.p.id)).length));
+        w.innerHTML = renderAgentReply(reply);
+        markReadyImages(w);
+      } else { w.classList.remove('with-picks'); w.innerHTML = esc(String(reply)); }
+      w.scrollIntoView({ block: 'end', behavior: reduced() ? 'auto' : 'smooth' });
+    }, wait);
+  }
+  // Local fallback (Puter.js → rule-based engine). Used after the user confirms switching.
+  function runFallback(text, w) {
+    const startedAt = Date.now();
     Promise.resolve()
       .then(() => LPF.agent.remote(text))
-      .then(reply => {
-        const wait = Math.max(0, minDelay - (Date.now() - startedAt));
-        setTimeout(() => {
-          if (typeof reply === 'string') { w.classList.remove('with-picks'); w.innerHTML = esc(reply); }
-          else if (reply && typeof reply === 'object' && 'text' in reply) {
-            w.classList.toggle('with-picks', !!(reply.picks && reply.picks.filter(r => r && r.p && byId.has(r.p.id)).length));
-            w.innerHTML = renderAgentReply(reply);
-            markReadyImages(w);
-          } else { w.classList.remove('with-picks'); w.innerHTML = esc(String(reply)); }
-          w.scrollIntoView({ block: 'end', behavior: reduced() ? 'auto' : 'smooth' });
-        }, wait);
-      })
+      .then(reply => renderAgentResult(reply, w, startedAt))
       .catch(err => {
-        console.error('[LPF.agent] remote failed:', err);
+        console.error('[LPF.agent] fallback failed:', err);
         w.classList.remove('with-picks');
         w.innerHTML = `<p class="muted">یک لحظه مشکلی پیش آمد؛ دوباره امتحان کن.</p>`;
         const rb = document.createElement('button'); rb.className = 'btn'; rb.type = 'button'; rb.textContent = 'تلاش دوباره';
         rb.onclick = () => { w.classList.remove('with-picks'); w.innerHTML = '<span class="dots"><i></i><i></i><i></i></span>'; runRemote(text, w); };
         w.appendChild(rb);
         w.scrollIntoView({ block: 'end', behavior: reduced() ? 'auto' : 'smooth' });
+      });
+  }
+  // v8.13: Gemini unavailable → ask the user before switching to the local fallback. Maps the
+  // error code to a short Persian reason so the user understands WHY Gemini is down.
+  function promptGeminiFallback(text, w, err) {
+    const code = (err && err.code) || 'unknown';
+    const reason = ({
+      'no-endpoint': 'سرویس Gemini پیکربندی نشده',
+      'network': 'خطای شبکه در رسیدن به Gemini',
+      'timeout': 'پاسخ Gemini خیلی طول کشید',
+      'quota': 'سهمیهٔ Gemini تمام شده',
+      'forbidden': 'کلید Gemini نامعتبر است',
+      'no-key': 'کلید Gemini تنظیم نشده',
+      'empty': 'Gemini پاسخ خالی داد',
+      'bad-response': 'پاسخ Gemini نامعتبر بود',
+      'http-404': 'سرویس Gemini هنوز مستقر نشده',
+      'http-502': 'گره Gemini خطا داد',
+      'http-503': 'سرویس Gemini در دسترس نیست',
+      'http-504': 'پاسخ Gemini تایم‌اوت شد'
+    }[code] || code);
+    w.classList.remove('with-picks');
+    w.innerHTML = `<p class="muted">جیمنی الان در دسترس نیست (<b>${esc(reason)}</b>). ادامه با دستیار محلی لارسی (الگوریتم پیشنهاد)?</p>`;
+    const yes = document.createElement('button'); yes.className = 'btn pri'; yes.type = 'button'; yes.textContent = 'بله، ادامه بده';
+    yes.onclick = () => { geminiChoice = 'fallback'; refreshPuterBadge(); w.classList.remove('with-picks'); w.innerHTML = '<span class="dots"><i></i><i></i><i></i></span>'; runFallback(text, w); };
+    const no = document.createElement('button'); no.className = 'btn ghost'; no.type = 'button'; no.textContent = 'خیر';
+    no.onclick = () => { w.classList.remove('with-picks'); w.innerHTML = '<p class="muted">باشه. وقتی جیمنی در دسترس شد دوباره امتحان کن.</p>'; w.scrollIntoView({ block: 'end', behavior: reduced() ? 'auto' : 'smooth' }); };
+    const row = document.createElement('div'); row.className = 'id-upload-btns'; row.style.marginTop = '10px';
+    row.append(yes, no); w.append(row);
+    w.scrollIntoView({ block: 'end', behavior: reduced() ? 'auto' : 'smooth' });
+  }
+  // v8.13: Gemini is the PRIMARY provider. If the user already chose the local fallback this
+  // session, skip straight to it (no re-prompting). Otherwise try Gemini; on any failure show
+  // the confirmation prompt so the user decides whether to switch.
+  function runRemote(text, w) {
+    if (geminiChoice === 'fallback') { runFallback(text, w); return; }
+    const startedAt = Date.now();
+    Promise.resolve()
+      .then(() => LPF.agent.gemini(text))
+      .then(reply => { geminiChoice = 'gemini'; refreshPuterBadge(); renderAgentResult(reply, w, startedAt); })
+      .catch(err => {
+        console.warn('[LPF.agent] Gemini unavailable, prompting for fallback:', (err && err.code) || err);
+        promptGeminiFallback(text, w, err);
       });
   }
   function agentView(text) {
