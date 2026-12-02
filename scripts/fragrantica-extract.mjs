@@ -1035,6 +1035,16 @@ async function gracefulShutdown(signal) {
 process.on('SIGTERM', () => gracefulShutdown('SIGTERM'));
 process.on('SIGINT', () => gracefulShutdown('SIGINT'));
 
+// Per-tier runtime timeout (LPF_TIMEOUT_MIN env, set by the workflow). GitHub Actions does NOT
+// accept a dynamic expression in `timeout-minutes:`, so the step passes the budget here and the
+// extractor self-terminates cleanly (flushState + exit 0) when it's exceeded — the circuit
+// breaker + SIGTERM handler already do this, the timer just adds the time-budget bound.
+const TIMEOUT_MIN = parseInt(process.env.LPF_TIMEOUT_MIN || '0', 10);
+if (TIMEOUT_MIN > 0) {
+  setTimeout(() => gracefulShutdown('runtime-timeout'), Math.max(1, TIMEOUT_MIN) * 60 * 1000);
+  console.log(`[timeout] extractor will self-terminate after ${TIMEOUT_MIN}min (flushes state on exit)`);
+}
+
 // ---------------------------------------------------------------------------
 // MAIN
 // ---------------------------------------------------------------------------

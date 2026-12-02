@@ -259,7 +259,11 @@ jobs:
 
       - name: Run extractor
         # v8.4: per-tier timeout bounds a stuck Cloudflare block so it can't burn the whole job.
-        timeout-minutes: ${{ steps.tier.outputs.timeout }}
+        # The budget is passed as LPF_TIMEOUT_MIN env (GitHub Actions rejects a dynamic expression
+        # in timeout-minutes, so the extractor self-terminates via its SIGTERM handler + flushState
+        # when the budget is up). The job-level timeout-minutes: 480 is the hard backstop.
+        env:
+          LPF_TIMEOUT_MIN: ${{ steps.tier.outputs.timeout }}
         run: ${{ steps.cmd.outputs.command }}
 
       - name: Show extraction summary
@@ -338,8 +342,12 @@ jobs:
         run: |
           git config user.name 'fragrantica-bot'
           git config user.email 'fragrantica-bot@users.noreply.github.com'
-          # Stage only the data JSON the extraction/merge produced.
-          git add data/*.json
+          # Stage the data JSON the extraction/merge produced. Use the explicit chunk glob
+          # (data/perfumes-*.json — requires the hyphen, so it matches chunks NOT perfumes.json)
+          # plus the other data files. `data/*.json` would expand to include perfumes.json which
+          # is gitignored (Phase 1 repo-size fix), and `git add` exits 1 when a glob matches an
+          # ignored file — that was making the commit step fail on every sync run.
+          git add data/perfumes-*.json data/manifest.json data/meta.json data/fragrantica-extracted.json data/fragrantica-progress.json 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "No data changes — nothing to commit."
             exit 0
