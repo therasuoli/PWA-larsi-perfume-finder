@@ -23,15 +23,23 @@
  * Exit codes: 0 success, 1 missing input.
  * ===========================================================================
  */
-import { readFile, writeFile, readdir, unlink } from 'node:fs/promises';
+import { readFile, writeFile, readdir, unlink, appendFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const DATA = resolve(ROOT, 'data');
+const arg = (name, dflt) => { const i = process.argv.indexOf('--' + name); return i > -1 && process.argv[i + 1] ? process.argv[i + 1] : dflt; };
+const DATA = resolve(ROOT, arg('data-dir', 'data'));   // --data-dir for tests (points at a fixture)
 const EXTRACTED = resolve(DATA, 'fragrantica-extracted.json');
 const PERFUMES = resolve(DATA, 'perfumes.json');
+const PKG = resolve(ROOT, 'package.json');
+
+// appVersion is read from package.json (single source of truth) instead of being hardcoded —
+// the old code pinned '8.2.0' here while config.js shipped '8.2.1', so meta.json always lied
+// about the app version. Falls back to '8.2.0' only if package.json is unreadable.
+let APP_VERSION = '8.2.0';
+try { APP_VERSION = JSON.parse(await readFile(PKG, 'utf8')).version || APP_VERSION; } catch {}
 
 const slugify = v => String(v || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const hash6 = s => { let h = 5381; for (let i = 0; i < String(s).length; i++) h = ((h * 33) ^ String(s).charCodeAt(i)) >>> 0; return h.toString(36).slice(0, 6).padStart(6, '0'); };
@@ -113,8 +121,23 @@ function richness(p) {
 const brandNameKey = p => `${String(p.brand || '').toLowerCase().trim()}|${String(p.name || '').toLowerCase().trim()}`;
 
 // ── Load existing catalog ──
+// perfumes.json is the merge working file. When it is absent (fresh checkout, or because it is
+// gitignored to avoid 7.3MB/commit bloat), we rebuild the catalog from the committed chunk
+// files (data/perfumes-NN.json) — those are the PWA's actual data source, always present, and
+// carry the owner ids that favourites/wardrobe depend on. Either way ids are preserved.
 let catalog = [];
-try { catalog = JSON.parse(await readFile(PERFUMES, 'utf8')); } catch { catalog = []; }
+if (existsSync(PERFUMES)) {
+  try { catalog = JSON.parse(await readFile(PERFUMES, 'utf8')); } catch { catalog = []; }
+} else {
+  try {
+    const files = (await readdir(DATA)).filter(f => /^perfumes-\d+\.json$/.test(f)).sort();
+    for (const f of files) {
+      const part = JSON.parse(await readFile(resolve(DATA, f), 'utf8'));
+      if (Array.isArray(part)) catalog.push(...part);
+    }
+    console.log(`Rebuilt catalog from ${files.length} chunk files (perfumes.json absent)`);
+  } catch { catalog = []; }
+}
 if (!Array.isArray(catalog)) catalog = [];
 console.log(`Existing catalog: ${catalog.length} records`);
 
@@ -123,6 +146,45 @@ if (!existsSync(EXTRACTED)) { console.error(`ERROR: ${EXTRACTED} not found. Run 
 const frag = JSON.parse(await readFile(EXTRACTED, 'utf8'));
 if (!Array.isArray(frag)) { console.error('fragrantica-extracted.json is not an array'); process.exit(1); }
 console.log(`Fragrantica records: ${frag.length}`);
+
+// ── Pre-merge: dedupe the catalog by fragranticaId. Two records sharing a fid are the same
+//    physical perfume (typically an owner-imported stub mis-attributed to a different brand
+//    spelling + the real Fragrantica record). Without this, byFid maps fid→only the last record,
+//    the other is never enriched, and both survive the final brand|name dedupe (different
+//    spellings) — leaving a stub with empty volatile fields that re-flips on every run. This is
+//    the audit's "95 empty stubs whose data is in extracted.json" root cause.
+//    Merge strategy: keep the owner-style (non-numeric) id when available so favourites/wardrobe
+//    keys survive; take the richer value of every other field. ──
+const isOwnerStyleId = id => id && !/^\d+$/.test(String(id));
+const MERGE_FIELDS = ['name','brand','nameFa','brandFa','conc','concFa','family','familyFa','gender','genderFa','year','perfumers','top','heart','base','accords','rating','ratingVotes','image','images','desc','descriptionFa','description_fa','seasons','times','fragranticaUrl'];
+let fidDeduped = 0;
+{
+  const byFidMerge = new Map();
+  const mergedList = [];
+  for (const p of catalog) {
+    if (!p || p.deleted === true) { mergedList.push(p); continue; }
+    const fid = p.fragranticaId ? String(p.fragranticaId) : '';
+    if (fid && byFidMerge.has(fid)) {
+      const ex = byFidMerge.get(fid);
+      if (isOwnerStyleId(p.id) && !isOwnerStyleId(ex.id)) ex.id = p.id;   // keep owner id
+      if (!ex.slug && p.slug) ex.slug = p.slug;
+      for (const k of MERGE_FIELDS) {
+        const ev = ex[k], pv = p[k];
+        const eHas = Array.isArray(ev) ? ev.length : (ev != null && ev !== '');
+        const pHas = Array.isArray(pv) ? pv.length : (pv != null && pv !== '');
+        if (!eHas && pHas) ex[k] = pv;
+        else if (eHas && pHas && Array.isArray(pv) && Array.isArray(ev) && pv.length > ev.length) ex[k] = pv;
+      }
+      fidDeduped++;
+    } else {
+      const copy = { ...p };
+      if (fid) byFidMerge.set(fid, copy);
+      mergedList.push(copy);
+    }
+  }
+  catalog = mergedList;
+}
+if (fidDeduped) console.log(`Pre-merge fid dedupe: merged ${fidDeduped} duplicate-fid records → ${catalog.length} records`);
 
 // ── Index existing by brand|name AND by fragranticaId ──
 // The fragranticaId index is what makes the merge IDEMPOTENT: re-running on an
@@ -143,7 +205,19 @@ catalog.forEach((p, i) => {
 
 // ── Merge: enrich matching stubs (keep their id), add new records otherwise ──
 let enriched = 0, added = 0, skipped = 0;
-const FILL_FIELDS = ['nameFa','brandFa','conc','concFa','family','familyFa','gender','genderFa','year','perfumers','top','heart','base','notes','accords','rating','ratingVotes','image','images','desc','descriptionFa','description_fa','seasons','times','fragranticaId','fragranticaUrl'];
+// FILL_ONLY — owner/manual + stable identity fields: fill ONLY if empty. Never overwrite,
+//   so a manually-edited nameFa, a curated family, or an owner-set year survives every re-merge.
+//   id/slug are intentionally absent (set in normalize, immutable here).
+const FILL_ONLY = ['nameFa','brandFa','conc','concFa','family','familyFa','gender','genderFa','year','perfumers','fragranticaId','fragranticaUrl'];
+// VOLATILE — re-fetched every run. Overwrite when the new value is non-empty (for arrays, only
+//   when at least as rich as the old one). This is the fix for the audit finding "rating,
+//   ratingVotes, accords and image never refresh after the first fetch" — the old FILL_FIELDS
+//   logic only filled empty fields, so a stale rating/missing image stuck forever once set.
+//   top/heart/base are included so a later extraction with a richer pyramid can replace a thin one.
+const VOLATILE = ['rating','ratingVotes','accords','image','images','desc','descriptionFa','description_fa','top','heart','base','seasons','times'];
+const nonEmpty = v => Array.isArray(v) ? v.length : (v != null && v !== '');
+const asRich = (nv, ov) => Array.isArray(nv) ? (Array.isArray(ov) ? nv.length >= ov.length : true) : true;
+let volatileUpdated = 0;
 for (const f of frag) {
   const nf = normalize(f);
   if (!nf) { skipped++; continue; }
@@ -153,13 +227,14 @@ for (const f of frag) {
   const idx = (fid && byFid.has(fid)) ? byFid.get(fid) : byBN.get(brandNameKey(nf));
   if (idx != null) {
     const ex = catalog[idx];
-    for (const k of FILL_FIELDS) {
-      const ev = ex[k];
-      const has = Array.isArray(ev) ? ev.length : (ev != null && ev !== '');
-      if (!has) {
-        const nv = nf[k];
-        const nhas = Array.isArray(nv) ? nv.length : (nv != null && nv !== '');
-        if (nhas) ex[k] = nv;
+    // Owner fields: fill-if-empty only.
+    for (const k of FILL_ONLY) {
+      if (!nonEmpty(ex[k]) && nonEmpty(nf[k])) ex[k] = nf[k];
+    }
+    // Volatile fields: overwrite when new is non-empty and (old empty OR new at least as rich).
+    for (const k of VOLATILE) {
+      if (nonEmpty(nf[k]) && (!nonEmpty(ex[k]) || asRich(nf[k], ex[k]))) {
+        if (JSON.stringify(ex[k]) !== JSON.stringify(nf[k])) { ex[k] = nf[k]; volatileUpdated++; }
       }
     }
     if (ex.deleted !== true) ex.deleted = false;
@@ -172,7 +247,7 @@ for (const f of frag) {
     added++;
   }
 }
-console.log(`Merge: enriched ${enriched} existing stubs, added ${added} new, skipped ${skipped} invalid`);
+console.log(`Merge: enriched ${enriched} existing stubs (volatile fields updated on ${volatileUpdated}), added ${added} new, skipped ${skipped} invalid`);
 
 // ── Clean: drop soft-deleted and nameless records; ensure id/slug ──
 const cleaned = [];
@@ -247,28 +322,54 @@ deduped.sort((a, b) => {
 });
 for (let i = 0; i < deduped.length; i++) deduped[i].rank = i + 1;
 
-// ── Write perfumes.json (minified) ──
-await writeFile(PERFUMES, JSON.stringify(deduped));
-console.log(`Wrote perfumes.json (${deduped.length} records, ${(JSON.stringify(deduped).length / 1024 / 1024).toFixed(2)} MB)`);
-
-// ── Rebuild chunked files (remove old, write new, 500/chunk) ──
-const CHUNK = 500;
-for (const f of await readdir(DATA)) {
-  if (/^perfumes-\d+\.json$/.test(f)) await unlink(resolve(DATA, f));
+// ── Write perfumes.json (working file; write only if changed) ──
+const newPerfumesJson = JSON.stringify(deduped);
+let oldPerfumesJson = '';
+try { oldPerfumesJson = await readFile(PERFUMES, 'utf8'); } catch {}
+if (newPerfumesJson !== oldPerfumesJson) {
+  await writeFile(PERFUMES, newPerfumesJson);
+  console.log(`Wrote perfumes.json (${deduped.length} records, ${(newPerfumesJson.length / 1024 / 1024).toFixed(2)} MB)`);
+} else {
+  console.log(`perfumes.json unchanged — skipped write`);
 }
+
+// ── Rebuild chunked files (500/chunk) — write ONLY chunks whose content changed.
+//    This is what makes a no-op merge a true no-op for git: if extraction added no new data,
+//    every chunk is byte-identical to the previous run, none get rewritten, and `git diff` is
+//    empty so the workflow's commit step skips the commit (no spurious "hourly sync" commits). ──
+const CHUNK = 500;
+const newChunkNames = new Set();
 const chunks = [];
+let chunksWritten = 0;
 for (let i = 0; i < deduped.length; i += CHUNK) {
   const slice = deduped.slice(i, i + CHUNK);
   const n = Math.floor(i / CHUNK) + 1;
   const file = `perfumes-${String(n).padStart(2, '0')}.json`;
-  await writeFile(resolve(DATA, file), JSON.stringify(slice));
+  const content = JSON.stringify(slice);
+  const fullPath = resolve(DATA, file);
+  newChunkNames.add(file);
+  let old = '';
+  try { old = await readFile(fullPath, 'utf8'); } catch {}
+  if (old !== content) { await writeFile(fullPath, content); chunksWritten++; }
   chunks.push({ file, count: slice.length, start: i, end: i + slice.length });
 }
+// Remove stale chunk files (catalog shrank below a chunk boundary)
+let chunksRemoved = 0;
+for (const f of await readdir(DATA)) {
+  if (/^perfumes-\d+\.json$/.test(f) && !newChunkNames.has(f)) { await unlink(resolve(DATA, f)); chunksRemoved++; }
+}
+const catalogShapeChanged = chunksWritten > 0 || chunksRemoved > 0;
+console.log(`Chunks: ${chunks.length} total, ${chunksWritten} rewritten, ${chunksRemoved} removed${catalogShapeChanged ? '' : ' (no change)'}`);
 
-// ── manifest.json + meta.json ──
-const watermark = new Date().toISOString();
-const manifest = { total: deduped.length, chunk_size: CHUNK, chunks, watermark, generatedAt: new Date().toISOString() };
-await writeFile(resolve(DATA, 'manifest.json'), JSON.stringify(manifest));
+// ── manifest.json + meta.json — only when data actually changed, so the watermark is a
+//    meaningful "new data available" signal for the PWA cache, not a per-run heartbeat. ──
+const MANIFEST = resolve(DATA, 'manifest.json');
+let watermark;
+if (catalogShapeChanged) {
+  watermark = new Date().toISOString();
+} else {
+  try { watermark = JSON.parse(await readFile(MANIFEST, 'utf8')).watermark; } catch { watermark = new Date().toISOString(); }
+}
 
 const brands = new Set(), families = new Set();
 let withNotes = 0, withImages = 0, withAccords = 0, withRating = 0;
@@ -280,15 +381,31 @@ for (const p of deduped) {
   if (p.accords && p.accords.length) withAccords++;
   if (p.rating) withRating++;
 }
-const meta = {
-  generatedAt: new Date().toISOString(), count: deduped.length,
-  brands: brands.size, families: families.size, deletedCount: 0,
-  withNotes, withImages, withAccords, withRating,
-  source: 'fragrantica-merge', appVersion: '8.2.0', watermark,
-};
-await writeFile(resolve(DATA, 'meta.json'), JSON.stringify(meta));
 
-console.log(`Wrote manifest.json (${chunks.length} chunks) + meta.json`);
+if (catalogShapeChanged) {
+  const manifest = { total: deduped.length, chunk_size: CHUNK, chunks, watermark, generatedAt: new Date().toISOString() };
+  await writeFile(MANIFEST, JSON.stringify(manifest));
+  const meta = {
+    generatedAt: new Date().toISOString(), count: deduped.length,
+    brands: brands.size, families: families.size, deletedCount: 0,
+    withNotes, withImages, withAccords, withRating,
+    source: 'fragrantica-merge', appVersion: APP_VERSION, watermark,
+  };
+  await writeFile(resolve(DATA, 'meta.json'), JSON.stringify(meta));
+  console.log(`Wrote manifest.json (${chunks.length} chunks) + meta.json (appVersion ${APP_VERSION})`);
+} else {
+  console.log(`manifest.json + meta.json unchanged — skipped write (watermark preserved)`);
+}
+
+// Machine-readable signal for the workflow: NEW_PERFUMES>0 means fresh slugs exist and build-seo
+// should regenerate the p/<slug>.html pages. Rating/accords refreshes do NOT need new SEO pages.
+// Written to $GITHUB_OUTPUT (modern Actions) so the build-seo step can gate on it; the console
+// line is for local visibility.
+if (process.env.GITHUB_OUTPUT) {
+  try { await appendFile(process.env.GITHUB_OUTPUT, `new_perfumes=${added}\nshape_changed=${catalogShapeChanged ? 1 : 0}\n`); } catch {}
+}
+console.log(`NEW_PERFUMES=${added} SHAPE_CHANGED=${catalogShapeChanged ? 1 : 0}`);
+
 console.log(`\n========== SUMMARY ==========`);
 console.log(`Total live records: ${deduped.length}`);
 console.log(`Brands: ${brands.size} | Families: ${families.size}`);
@@ -296,4 +413,5 @@ console.log(`withNotes:   ${withNotes} (${Math.round(100 * withNotes / deduped.l
 console.log(`withImages:  ${withImages} (${Math.round(100 * withImages / deduped.length)}%)`);
 console.log(`withAccords: ${withAccords} (${Math.round(100 * withAccords / deduped.length)}%)`);
 console.log(`withRating:  ${withRating} (${Math.round(100 * withRating / deduped.length)}%)`);
+console.log(`appVersion:  ${APP_VERSION}`);
 console.log(`DONE`);

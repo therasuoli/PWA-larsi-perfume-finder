@@ -83,8 +83,8 @@
  * OUTPUT: data/fragrantica-extracted.json (and data/fragrantica-progress.json)
  * ===========================================================================
  */
-import { readFile, writeFile, mkdir, stat } from 'node:fs/promises';
-import { existsSync } from 'node:fs';
+import { readFile, writeFile, mkdir, stat, readdir } from 'node:fs/promises';
+import { existsSync, appendFileSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
@@ -101,6 +101,7 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT_DIR = resolve(ROOT, 'data');
 const OUT_FILE = resolve(OUT_DIR, 'fragrantica-extracted.json');
 const PROGRESS_FILE = resolve(OUT_DIR, 'fragrantica-progress.json');
+const PERFUMES_CATALOG = resolve(OUT_DIR, 'perfumes.json');   // committed catalogue (or rebuilt from chunks)
 const CACHE_DIR = resolve(OUT_DIR, '.frag-cache');
 
 // ---------------------------------------------------------------------------
@@ -132,13 +133,17 @@ const DELAY_MIN = parseInt(arg('delay-min', '4000'), 10);
 const DELAY_MAX = parseInt(arg('delay-max', '8000'), 10);
 const RESUME = process.argv.includes('--resume');
 const VERBOSE = process.argv.includes('--verbose');
-// Continuous mode: re-fetch perfumes whose extractedAt is older than N hours.
-// Used by the hourly cron to refresh stale data without re-discovering everything.
-// Values:
-//   -2 (default, OFF): only extract URLs that haven't been processed yet
-//   -1 or 0: force full refresh (re-fetch everything)
-//   >0: refresh records whose extractedAt is older than N hours
-const REFRESH_OLDER_THAN_HOURS = parseInt(arg('refresh-older-than', '-2'), 10);
+// Backfill mode: read the committed catalogue chunks (data/perfumes-NN.json), find records that
+// have a fragranticaUrl but no top/heart/base AND no accords (never-extracted stubs), and extract
+// just those URLs. Used by the hourly run AFTER whats-new to chip away at the ~1100 empty stubs.
+const FROM_CATALOG_STUBS = process.argv.includes('--from-catalog-stubs');
+// Continuous refresh mode: re-fetch perfumes whose extractedAt is older than N hours.
+//   0  = OFF (default when not specified) — only extract URLs not yet processed.
+//   -1 = force full refresh (re-fetch everything).
+//   >0 = refresh records whose extractedAt is older than N hours.
+// NOTE: 0 means OFF, not "refresh all". The workflow input description matches this. A separate
+// "refresh all" is -1 (rarely needed; the weekly run covers full refresh).
+const REFRESH_OLDER_THAN_HOURS = parseInt(arg('refresh-older-than', '0'), 10);
 
 console.log('━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
 console.log('  Larsi Perfume Finder — Fragrantica Daily Extractor');
@@ -200,6 +205,27 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 // Persistent cookie jar — shared across all fetches in this run
 const COOKIE_JAR = resolve(CACHE_DIR, 'session', 'cookies.txt');
+
+// Circuit breaker (audit Phase 1): after this many CONSECUTIVE Cloudflare blocks (403/429/503)
+// or curl errors, abort the run with exit code 2 so a persistent block can't burn the whole
+// 8-hour job timeout retrying a wall. Reset to 0 on any successful 200. The reason is appended
+// to $GITHUB_STEP_SUMMARY so the failure shows up in the Actions UI.
+let consecutiveBlocks = 0;
+const CIRCUIT_BREAKER_THRESHOLD = 10;
+const BACKOFF_CAP_MS = 120000;   // 2 minutes — backoff never exceeds this (was up to 5 min)
+function tripCircuitBreaker(reason, lastUrl) {
+  const msg = `Aborting after ${CIRCUIT_BREAKER_THRESHOLD} consecutive failures (Cloudflare block / network). ` +
+              `Last failure: ${reason}. Last URL: ${lastUrl || '(none)'}`;
+  console.error(`\n[circuit breaker] ${msg}`);
+  const summary = process.env.GITHUB_STEP_SUMMARY;
+  if (summary) {
+    try { appendFileSync(summary, `\n\n## ⚠️ Extraction aborted — circuit breaker\n\n${msg}\n\n` +
+      `The hourly run hit ${CIRCUIT_BREAKER_THRESHOLD} consecutive Cloudflare/network failures and ` +
+      `stopped early to avoid burning the job timeout. Data extracted so far is still merged + committed. ` +
+      `The next scheduled run will resume.\n`); } catch {}
+  }
+  process.exit(2);
+}
 
 /**
  * Warm up the Cloudflare session by visiting the home page first.
@@ -334,34 +360,41 @@ async function fetchHtml(url, { useCache = true, retries = 5 } = {}) {
       const size = parseInt(sizeStr, 10);
 
       if (status === 200 && size > 5000) {
+        consecutiveBlocks = 0;   // success — reset the circuit breaker
         const html = await readFile(cachePath, 'utf8');
         return html;
       }
 
-      // 429 Too Many Requests — exponential backoff
+      // 429 Too Many Requests — exponential backoff (capped at 2 min), circuit breaker
       if (status === 429) {
-        const wait = 15000 * Math.pow(2, attempt);
-        console.warn(`  [429] rate limited on ${url} — waiting ${wait}ms (attempt ${attempt + 1}/${retries})`);
+        consecutiveBlocks++;
+        if (consecutiveBlocks >= CIRCUIT_BREAKER_THRESHOLD) tripCircuitBreaker('429 rate limit', url);
+        const wait = Math.min(15000 * Math.pow(2, attempt), BACKOFF_CAP_MS);
+        console.warn(`  [429] rate limited on ${url} — waiting ${wait}ms (attempt ${attempt + 1}/${retries}, consecutive blocks: ${consecutiveBlocks})`);
         await sleep(wait);
         continue;
       }
       // 403 Cloudflare block
       if (status === 403) {
+        consecutiveBlocks++;
+        if (consecutiveBlocks >= CIRCUIT_BREAKER_THRESHOLD) tripCircuitBreaker('403 Cloudflare block', url);
         // First, try re-warming the session (cookie may have expired)
         if (attempt === 1 || attempt === 3) {
-          console.warn(`  [403] re-warming Cloudflare session (attempt ${attempt + 1}/${retries})`);
+          console.warn(`  [403] re-warming Cloudflare session (attempt ${attempt + 1}/${retries}, consecutive: ${consecutiveBlocks})`);
           await warmupSession();
         } else {
-          const wait = 30000 * Math.pow(2, attempt);
-          console.warn(`  [403] cloudflare block on ${url} — waiting ${wait}ms (attempt ${attempt + 1}/${retries})`);
+          const wait = Math.min(30000 * Math.pow(2, attempt), BACKOFF_CAP_MS);
+          console.warn(`  [403] cloudflare block on ${url} — waiting ${wait}ms (attempt ${attempt + 1}/${retries}, consecutive: ${consecutiveBlocks})`);
           await sleep(wait);
         }
         continue;
       }
       // 503 Service unavailable
       if (status === 503) {
-        const wait = 20000 * Math.pow(2, attempt);
-        console.warn(`  [503] service unavailable on ${url} — waiting ${wait}ms`);
+        consecutiveBlocks++;
+        if (consecutiveBlocks >= CIRCUIT_BREAKER_THRESHOLD) tripCircuitBreaker('503 service unavailable', url);
+        const wait = Math.min(20000 * Math.pow(2, attempt), BACKOFF_CAP_MS);
+        console.warn(`  [503] service unavailable on ${url} — waiting ${wait}ms (consecutive: ${consecutiveBlocks})`);
         await sleep(wait);
         continue;
       }
@@ -373,11 +406,13 @@ async function fetchHtml(url, { useCache = true, retries = 5 } = {}) {
       }
       throw new Error(`HTTP ${status} after ${retries} attempts`);
     } catch (e) {
-      // curl itself failed (e.g. timeout, network error)
+      // curl itself failed (e.g. timeout, network error) — counts toward the circuit breaker too
       if (e.message?.startsWith('HTTP ')) throw e;
+      consecutiveBlocks++;
+      if (consecutiveBlocks >= CIRCUIT_BREAKER_THRESHOLD) tripCircuitBreaker(`curl error: ${e.message?.slice(0, 80)}`, url);
       if (attempt === retries - 1) throw e;
-      const wait = 10000 * Math.pow(2, attempt);
-      console.warn(`  [curl error] ${e.message?.slice(0, 100)} — retrying in ${wait}ms (attempt ${attempt + 1}/${retries})`);
+      const wait = Math.min(10000 * Math.pow(2, attempt), BACKOFF_CAP_MS);
+      console.warn(`  [curl error] ${e.message?.slice(0, 100)} — retrying in ${wait}ms (attempt ${attempt + 1}/${retries}, consecutive: ${consecutiveBlocks})`);
       await sleep(wait);
     }
   }
@@ -934,21 +969,61 @@ async function enrichWithPersian(record) {
 }
 
 // ---------------------------------------------------------------------------
-// RESUME / PROGRESS
+// RESUME / PROGRESS — efficient Map-based state (audit Phase 1)
 // ---------------------------------------------------------------------------
+// processed: Map<url, extractedAtIso>  — dedup by design (was an array with duplicates:
+//   observed 2437 entries vs 2409 unique). O(1) has() replaces the O(n) array scan.
+// failed:    Map<url, {error, attempts, lastAt}> — deduped + attempt count, capped at 200
+//   entries (was an unbounded array). The file is written COMPACT (no indent) — the indented
+//   form bloated the 7.8MB progress file and re-serialized every record on each periodic save.
+// results:   the extracted records array; resultsByUrl maps url→index for O(1) replace (was
+//   results.findIndex, O(n²) over ~4000 records per run).
+const processedMap = new Map();
+const failedMap = new Map();
+let results = [];
+const resultsByUrl = new Map();   // url → index into results
+let saveCounter = 0;              // records extracted since last periodic save
 
 async function loadProgress() {
   if (!RESUME) return { processed: [], failed: [] };
   try {
     const p = JSON.parse(await readFile(PROGRESS_FILE, 'utf8'));
-    console.log(`[resume] loaded progress: ${p.processed.length} done, ${p.failed.length} failed`);
+    const procLen = Array.isArray(p.processed) ? p.processed.length : (p.processed ? Object.keys(p.processed).length : 0);
+    console.log(`[resume] loaded progress: ${procLen} done, ${Array.isArray(p.failed) ? p.failed.length : (p.failed ? Object.keys(p.failed).length : 0)} failed`);
     return p;
   } catch { return { processed: [], failed: [] }; }
 }
 
-async function saveProgress(progress) {
-  await writeFile(PROGRESS_FILE, JSON.stringify(progress, null, 2));
+/** Write results + progress compactly. Called every 25 records, on SIGTERM/SIGINT, and at end. */
+async function flushState() {
+  // Cap failed map at 200 entries (evict oldest by lastAt) so a persistently-broken URL can't
+  // grow the file without bound.
+  if (failedMap.size > 200) {
+    const sorted = [...failedMap.entries()].sort((a, b) => (a[1].lastAt || '').localeCompare(b[1].lastAt || ''));
+    for (let i = 0; i < sorted.length - 200; i++) failedMap.delete(sorted[i][0]);
+  }
+  const progress = {
+    processed: Object.fromEntries(processedMap),
+    failed: Object.fromEntries(failedMap),
+  };
+  await writeFile(OUT_FILE, JSON.stringify(results));
+  await writeFile(PROGRESS_FILE, JSON.stringify(progress));
 }
+
+// Graceful shutdown on cancel/timeout (GitHub Actions sends SIGTERM, then SIGKILL after 7.5s).
+// Without this, the records fetched since the last periodic save are lost — and since the
+// workflow's merge+commit step now runs with `if: always()`, flushing here means partial work
+// still ships instead of being discarded.
+let shuttingDown = false;
+async function gracefulShutdown(signal) {
+  if (shuttingDown) return;
+  shuttingDown = true;
+  console.log(`\n[shutdown] received ${signal} — flushing ${results.length} records + ${processedMap.size} processed...`);
+  try { await flushState(); console.log('[shutdown] state saved ✓'); } catch (e) { console.error('[shutdown] flush failed:', e.message); }
+  process.exit(0);
+}
+process.on('SIGTERM', () => gracefulShutdown('SIGTERM'));
+process.on('SIGINT', () => gracefulShutdown('SIGINT'));
 
 // ---------------------------------------------------------------------------
 // MAIN
@@ -1046,6 +1121,39 @@ async function saveProgress(progress) {
     }
   }
 
+  // Source: catalog stubs (--from-catalog-stubs)
+  // Read the committed catalogue (perfumes.json, or the chunk files if perfumes.json is
+  // gitignored), find records that have a fragranticaUrl but NO top/heart/base AND NO accords
+  // (never-extracted stubs), and extract just those URLs. This is the backfill that chips away
+  // at the ~1100 empty stubs the audit flagged. The hourly run does whats-new first, then this.
+  if (FROM_CATALOG_STUBS) {
+    try {
+      let catalog = [];
+      if (existsSync(PERFUMES_CATALOG)) {
+        catalog = JSON.parse(await readFile(PERFUMES_CATALOG, 'utf8'));
+      } else {
+        const files = (await readdir(OUT_DIR)).filter(f => /^perfumes-\d+\.json$/.test(f)).sort();
+        for (const f of files) {
+          const part = JSON.parse(await readFile(resolve(OUT_DIR, f), 'utf8'));
+          if (Array.isArray(part)) catalog.push(...part);
+        }
+      }
+      if (!Array.isArray(catalog)) catalog = [];
+      const stubUrls = [];
+      for (const p of catalog) {
+        if (!p || p.deleted === true) continue;
+        if (!p.fragranticaUrl) continue;
+        const hasNotes = (p.top && p.top.length) || (p.heart && p.heart.length) || (p.base && p.base.length);
+        const hasAccords = p.accords && p.accords.length;
+        if (!hasNotes && !hasAccords) stubUrls.push(p.fragranticaUrl);
+      }
+      addUrls(stubUrls, 'catalog-stubs');
+      console.log(`[discover:catalog-stubs] ${stubUrls.length} empty stubs with fragranticaUrl queued for backfill`);
+    } catch (e) {
+      console.error(`[error] catalog-stubs discovery failed: ${e.message}`);
+    }
+  }
+
   if (!urls.length) {
     console.error('No URLs discovered. Specify at least one of:');
     console.error('  --brands Amouage,Chanel        fetch brand pages');
@@ -1060,12 +1168,8 @@ async function saveProgress(progress) {
   if (LIMIT > 0) urls = urls.slice(0, LIMIT);
   console.log(`\n[main] will extract ${urls.length} perfume pages (deduped)\n`);
 
-  // 2. Load progress
+  // 2. Load progress + results (module-level state: processedMap, failedMap, results, resultsByUrl)
   const progress = await loadProgress();
-  const processedSet = new Set(progress.processed);
-
-  // 3. Load existing output file (if resuming)
-  let results = [];
   if (RESUME && existsSync(OUT_FILE)) {
     try {
       results = JSON.parse(await readFile(OUT_FILE, 'utf8'));
@@ -1073,22 +1177,40 @@ async function saveProgress(progress) {
     } catch {}
   }
 
-  // Index existing records by URL so we can look up extractedAt timestamps
-  // for the --refresh-older-than option (continuous hourly mode).
-  const resultsByUrl = new Map();
-  for (const r of results) {
-    if (r.fragranticaUrl) resultsByUrl.set(r.fragranticaUrl, r);
+  // Index existing records by URL → position. O(1) replace in the extraction loop (was
+  // results.findIndex, O(n²) over ~4000 records per run) and O(1) extractedAt lookup for refresh.
+  for (let i = 0; i < results.length; i++) {
+    const r = results[i];
+    if (r && r.fragranticaUrl) resultsByUrl.set(r.fragranticaUrl, i);
+  }
+
+  // Normalise loaded progress into the Map-based state (deduped + with attempt counts).
+  // Old files store `processed` as a duplicate-laden array + `failed` as an unbounded array;
+  // convert both, recovering extractedAt from resultsByUrl where available.
+  if (Array.isArray(progress.processed)) {
+    for (const u of progress.processed) {
+      const idx = resultsByUrl.get(u);
+      processedMap.set(u, (idx != null && results[idx]?.extractedAt) || '');
+    }
+  } else if (progress.processed && typeof progress.processed === 'object') {
+    for (const [u, t] of Object.entries(progress.processed)) processedMap.set(u, t);
+  }
+  const failedRaw = Array.isArray(progress.failed) ? progress.failed : (progress.failed ? Object.values(progress.failed) : []);
+  for (const f of failedRaw) {
+    if (!f || !f.url) continue;
+    const ex = failedMap.get(f.url);
+    if (ex) { ex.attempts = (ex.attempts || 1) + 1; ex.lastAt = f.lastAt || f.at; ex.error = f.error || ex.error; }
+    else failedMap.set(f.url, { error: f.error, attempts: 1, lastAt: f.lastAt || f.at });
   }
 
   // Compute the cutoff timestamp for stale-data refresh (if enabled)
   // REFRESH_OLDER_THAN_HOURS values:
-  //   -2 = no refresh at all (default behaviour when not specified)
-  //   -1 = refresh ALL records (re-fetch everything)
-  //    0 = refresh ALL records (alias for -1, easier to remember)
-  //   >0 = refresh records whose extractedAt is older than N hours
+  //    0 = OFF (default) — only extract URLs not yet processed.
+  //   -1 = refresh ALL records (re-fetch everything; rarely needed).
+  //   >0 = refresh records whose extractedAt is older than N hours.
   let refreshCutoffMs = 0;
   let refreshAll = false;
-  if (REFRESH_OLDER_THAN_HOURS === -1 || REFRESH_OLDER_THAN_HOURS === 0) {
+  if (REFRESH_OLDER_THAN_HOURS === -1) {
     refreshAll = true;
     console.log(`[refresh] refreshing ALL records (forced refresh)\n`);
   } else if (REFRESH_OLDER_THAN_HOURS > 0) {
@@ -1098,6 +1220,8 @@ async function saveProgress(progress) {
       new Date(r.extractedAt).getTime() < refreshCutoffMs
     ).length;
     console.log(`[refresh] will re-fetch records older than ${REFRESH_OLDER_THAN_HOURS}h (${staleCount} stale of ${results.length})\n`);
+  } else {
+    console.log(`[refresh] OFF (refresh-older-than=0) — only new URLs will be fetched\n`);
   }
 
   // 4. Extract each URL
@@ -1106,14 +1230,15 @@ async function saveProgress(progress) {
     const url = urls[i];
 
     // Skip if already processed (unless we're refreshing stale/all data)
-    if (processedSet.has(url)) {
+    if (processedMap.has(url)) {
       if (refreshAll) {
         // Forced full refresh — re-fetch below
         refreshed++;
       } else if (refreshCutoffMs) {
-        const existing = resultsByUrl.get(url);
-        if (!existing || !existing.extractedAt ||
-            new Date(existing.extractedAt).getTime() < refreshCutoffMs) {
+        const idx = resultsByUrl.get(url);
+        const ext = idx != null ? results[idx] : null;
+        if (!ext || !ext.extractedAt ||
+            new Date(ext.extractedAt).getTime() < refreshCutoffMs) {
           // Stale — re-fetch below
           refreshed++;
         } else {
@@ -1127,7 +1252,7 @@ async function saveProgress(progress) {
     }
 
     const pct = Math.round((i / urls.length) * 100);
-    const mode = processedSet.has(url) ? 'refresh' : 'new';
+    const mode = processedMap.has(url) ? 'refresh' : 'new';
     process.stdout.write(`[${i + 1}/${urls.length} ${pct}% ${mode}] `);
 
     try {
@@ -1135,13 +1260,19 @@ async function saveProgress(progress) {
       const record = extractFromHtml(html, url);
       await enrichWithPersian(record);
 
-      // Replace existing record with same fragranticaUrl
-      const idx = results.findIndex(r => r.fragranticaUrl === url);
-      if (idx >= 0) results[idx] = record;
-      else results.push(record);
+      // Replace existing record (O(1) via resultsByUrl) or append new. Keeps resultsByUrl in
+      // sync so the next URL's lookup stays O(1). Was results.findIndex — O(n) per URL, O(n²) per run.
+      const idx = resultsByUrl.get(url);
+      if (idx != null) {
+        results[idx] = record;
+      } else {
+        resultsByUrl.set(url, results.length);
+        results.push(record);
+      }
 
       success++;
-      progress.processed.push(url);
+      processedMap.set(url, record.extractedAt || new Date().toISOString());
+      saveCounter++;
       const summary = [
         record.brand, record.baseName || record.name,
         record.concentration ? `(${record.concentration})` : '',
@@ -1152,14 +1283,18 @@ async function saveProgress(progress) {
       console.log(summary);
     } catch (e) {
       fail++;
-      progress.failed.push({ url, error: e.message, at: new Date().toISOString() });
+      const ex = failedMap.get(url);
+      if (ex) { ex.attempts = (ex.attempts || 1) + 1; ex.error = e.message; ex.lastAt = new Date().toISOString(); }
+      else failedMap.set(url, { error: e.message, attempts: 1, lastAt: new Date().toISOString() });
       console.log(`FAIL: ${e.message}`);
     }
 
-    // Save progress every 5 records
-    if ((i + 1) % 5 === 0 || i === urls.length - 1) {
-      await writeFile(OUT_FILE, JSON.stringify(results, null, 2));
-      await saveProgress(progress);
+    // Save progress every 25 records (was 5 — less I/O, still frequent enough that a SIGTERM
+    // between periodic saves loses at most 25 records of in-memory work; the signal handler
+    // also flushes on shutdown).
+    if (saveCounter >= 25 || i === urls.length - 1) {
+      await flushState();
+      saveCounter = 0;
     }
 
     // Random delay between requests
@@ -1170,8 +1305,7 @@ async function saveProgress(progress) {
   }
 
   // 5. Final save
-  await writeFile(OUT_FILE, JSON.stringify(results, null, 2));
-  await saveProgress(progress);
+  await flushState();
 
   console.log('\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
   console.log('  EXTRACTION COMPLETE');

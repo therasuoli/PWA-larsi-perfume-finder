@@ -204,8 +204,12 @@ jobs:
 
           case "$TIER" in
             hourly)
-              # Hourly: just whats-new, refresh stale (>7d) records
-              CMD="$CMD --whats-new --refresh-older-than 168"
+              # Hourly: whats-new FIRST (~10min for ~69 new releases), then --from-catalog-stubs
+              # backfills empty catalogue stubs (records with a fragranticaUrl but no notes/accords)
+              # until the per-tier timeout (60min) or circuit breaker stops the run. This chips
+              # away at the ~1100 never-extracted stubs the audit flagged. Stubs already
+              # processed are skipped via the resume/progress map, so each hour makes progress.
+              CMD="$CMD --whats-new --from-catalog-stubs --refresh-older-than 168"
               ;;
             daily)
               # Daily: full brand refresh, refresh records older than 3 days
@@ -288,6 +292,7 @@ jobs:
           fi
 
       - name: Merge Fragrantica into the local catalogue DB
+        id: merge   # exposes outputs.new_perfumes / outputs.shape_changed for the build-seo gate
         # v8.4: if: always() so a partial extraction (extractor timed out or hit the circuit
         # breaker) is still merged + committed below — the records fetched so far are not lost.
         if: always()
@@ -298,6 +303,14 @@ jobs:
         # manifest.json + meta.json in place. The commit below then ships the rebuilt catalogue
         # so the live PWA reflects every extraction run.
         run: node scripts/merge-fragrantica-into-catalog.mjs
+
+      - name: Build SEO pages (only when new perfumes were added)
+        # Regenerate p/<slug>.html only when the merge actually ADDED perfumes (new slugs). A
+        # rating/accords refresh doesn't need new SEO pages, so this is gated on new_perfumes>0
+        # to avoid a multi-minute SEO rebuild on every hourly rating refresh. Reads the freshly
+        # merged perfumes.json via --offline (no Supabase round-trip).
+        if: steps.merge.outputs.new_perfumes && steps.merge.outputs.new_perfumes != '0'
+        run: node scripts/build-seo.mjs --offline data/perfumes.json
 
       - name: Commit + rebase + push data JSON
         # v8.4 FIX (the non-fast-forward push failure): the old git-auto-commit-action fetched

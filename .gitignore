@@ -20,3 +20,10 @@ data/.frag-cache/
 # Fragrantica extractor: progress file is committed (small, useful for resume)
 # but if you want to ignore it, uncomment the line below:
 # data/fragrantica-progress.json
+
+# perfumes.json is the merge WORKING file — regenerated from the committed chunk files by
+# merge-fragrantica-into-catalog.mjs on every sync. Gitignoring it avoids ~7.3MB of redundant
+# per-commit churn (the PWA loads data/perfumes-NN.json chunks via manifest.json, NOT
+# perfumes.json). On a fresh checkout the merge script rebuilds it from the committed chunks,
+# so owner ids / favourites / wardrobe keys are preserved. build-seo reads it via --offline.
+data/perfumes.json
