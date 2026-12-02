@@ -201,37 +201,38 @@
       S.disliked.delete(b.dataset.undislike); ST.saveDisliked(); renderDisliked();
       toastFn('این عطر دوباره در پیشنهادها دیده می‌شود');
     });
-    // v8.14: Gemini API key — stored in the browser's localStorage ONLY (never committed to the
-    // repo; GitHub Push Protection blocks live GCP keys anyway). The owner pastes it once here.
+    // v8.15: GitHub proxy token — a fine-grained PAT (Actions:Write + Contents:Read) stored in the
+    // browser's localStorage. Used to trigger the Gemini proxy Action. The Gemini key itself lives
+    // ONLY in the GitHub Secret (never in the browser). If leaked, the token can at most trigger
+    // the proxy (quota drain) — it cannot read or modify the repo's code (read-only Contents).
     (function () {
-      const KEY_LS = 'larsi_gemini_key';
-      const keyInput = $('#geminiKeyInput'), keyStatus = $('#geminiKeyStatus');
-      if (!keyInput || !keyStatus) return;
-      function renderGeminiKeyStatus() {
-        const fileKey = !!(window.GEMINI_API_KEY);
-        const lsKey = !!localStorage.getItem(KEY_LS);
-        if (fileKey || lsKey) {
-          const src = fileKey ? 'در فایل gemini-key.js' : 'در این مرورگر ذخیره شده';
-          keyStatus.innerHTML = '<b style="color:var(--ok)">✓ کلید فعال است</b> — ' + src;
+      const TOKEN_LS = 'larsi_github_token';
+      const inp = $('#ghTokenInput'), status = $('#ghTokenStatus');
+      if (!inp || !status) return;
+      function render() {
+        const has = !!localStorage.getItem(TOKEN_LS);
+        if (has) {
+          status.innerHTML = '<b style="color:var(--ok)">✓ توکن GitHub ذخیره شد</b> — پروکسی Gemini فعال است (هر پاسخ ~۱۵-۲۵ ثانیه)';
         } else {
-          keyStatus.textContent = 'کلیدی ذخیره نشده — لارسی از دستیار محلی استفاده می‌کند.';
+          status.textContent = 'توکنی ذخیره نشده — لارسی از دستیار محلی استفاده می‌کند.';
         }
       }
-      renderGeminiKeyStatus();
-      $('#geminiKeySave').addEventListener('click', () => {
-        const v = (keyInput.value || '').trim();
-        if (!v) { toastFn('کلیدی وارد نکرده‌ای'); return; }
-        try { localStorage.setItem(KEY_LS, v); } catch { toastFn('ذخیره نشد — حافظهٔ مرورگر پر است'); return; }
-        keyInput.value = '';
-        renderGeminiKeyStatus();
-        toastFn('کلید Gemini ذخیره شد — دستیار از Gemini استفاده می‌کند');
+      render();
+      $('#ghTokenSave').addEventListener('click', () => {
+        const v = (inp.value || '').trim();
+        if (!v) { toastFn('توکنی وارد نکرده‌ای'); return; }
+        if (!/^github_pat_|^ghp_/.test(v)) { toastFn('این شبیه توکن GitHub نیست (باید github_pat_… شروع شود)'); return; }
+        try { localStorage.setItem(TOKEN_LS, v); } catch { toastFn('ذخیره نشد — حافظهٔ مرورگر پر است'); return; }
+        inp.value = '';
+        render();
+        toastFn('توکن GitHub ذخیره شد — دستیار از Gemini استفاده می‌کند');
         window.dispatchEvent(new Event('larsi:gemini-key'));
       });
-      $('#geminiKeyClear').addEventListener('click', () => {
-        localStorage.removeItem(KEY_LS);
-        keyInput.value = '';
-        renderGeminiKeyStatus();
-        toastFn('کلید Gemini پاک شد — لارسی به حالت محلی برمی‌گردد');
+      $('#ghTokenClear').addEventListener('click', () => {
+        localStorage.removeItem(TOKEN_LS);
+        inp.value = '';
+        render();
+        toastFn('توکن GitHub پاک شد — لارسی به حالت محلی برمی‌گردد');
         window.dispatchEvent(new Event('larsi:gemini-key'));
       });
     })();

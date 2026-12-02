@@ -1,0 +1,45 @@
+# Larsi Perfume Finder — Gemini proxy (v8.15)
+# Triggered by repository_dispatch (event_type: 'gemini') from the browser (fine-grained PAT).
+# Runs .github/scripts/gemini-proxy.mjs, which calls Gemini from a GitHub Actions runner
+# (US/EU IP — bypasses the Iran geo-block) using the GEMINI_API_KEY secret, then writes the
+# reply to the orphan `gemini-cache` branch for the browser to poll.
+#
+# Setup (owner, once):
+#   1. Repo → Settings → Secrets and variables → Actions → New repository secret:
+#        Name:  GEMINI_API_KEY
+#        Value: <your Gemini API key>
+#   2. Create a fine-grained PAT (github.com/settings/personal-access-tokens/new):
+#        - Resource owner: therasuoli
+#        - Repository access: Only select repositories → therasuoli/PWA-larsi-perfume-finder
+#        - Permissions → Repository permissions:
+#            Actions: Read and write   (to trigger repository_dispatch)
+#            Contents: Read            (read-only; the proxy writes via its own GITHUB_TOKEN)
+#        - Expiration: 90 days (rotate when it expires)
+#   3. In the app → تنظیمات → «دستیار هوشمند (Gemini)» → paste the PAT → ذخیره.
+#
+# Latency: ~15-25s per message (Actions cold-start). The browser polls up to 70s.
+name: Gemini Proxy
+on:
+  repository_dispatch:
+    types: [gemini]
+permissions:
+  contents: write
+concurrency:
+  group: gemini-${{ github.event.client_payload.rid }}
+  cancel-in-progress: false
+jobs:
+  proxy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Run Gemini proxy
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          RID: ${{ github.event.client_payload.rid }}
+          PAYLOAD: ${{ github.event.client_payload.payload }}
+          REPO: ${{ github.repository }}
+        run: node .github/scripts/gemini-proxy.mjs
