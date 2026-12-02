@@ -136,29 +136,35 @@
     if (!weather || weather.temp == null || !LPF.location || !LPF.location.tempToMood) return [];
     const maxResults = (opts && opts.maxResults) || 10;
     const mood = LPF.location.tempToMood(weather.temp, weather.humidity, season);
-    if (!mood) return []; // out-of-range temp → no mood, no recommendations
-    const preferredFamilies = new Set(mood.families || []);
-    const avoidFamilies = new Set(mood.avoid || []);
+    if (!mood || !mood.moodKey) return []; // out-of-range temp or no moodKey → no recommendations
+    const moodKey = mood.moodKey;
+    const moodLabel = mood.mood === 'hot' ? 'گرم' : mood.mood === 'cold' ? 'سرد' : mood.mood === 'cool' ? 'خنک' : mood.mood === 'warm' ? 'مطبوع' : 'معتدل';
     const disliked = (opts && opts.disliked) || new Set();
+    const algo = LPF.algo;
+    if (!algo || !algo.moodScore) return [];
 
     const candidates = [];
     for (const p of items) {
       if (p.deleted || disliked.has(p.id)) continue;
-      // Map familyFa → English for matching. Null-guard LPF.identify (load-order coupling).
-      const famEn = p.family || (LPF.identify && LPF.identify.mapFamilyFa ? LPF.identify.mapFamilyFa(p.familyFa) : null);
-      let score = 0;
-      const reasons = [];
-      if (preferredFamilies.has(famEn)) {
-        score += 40; reasons.push(`مناسب هوای ${mood.mood === 'hot' ? 'گرم' : mood.mood === 'cold' ? 'سرد' : mood.mood === 'cool' ? 'خنک' : 'مطبوع'}`);
+      // Phase 2: rank by cosine fit (moodScore, 0..1) of the perfume's olfactive profile against
+      // the temperature-derived mood vector. This replaces the old family-name match against
+      // fictional Larsi labels ('Sunlit Citrus'…) that appear 0 times in the data.
+      const fit = algo.moodScore(p, moodKey);
+      if (fit < 0.35) continue;   // below threshold → not a fit for today's weather
+      let score = Math.round(fit * 70);   // 0..70 from olfactive fit
+      const reasons = [`مناسب هوای ${moodLabel}`];
+      // Season match — use the profile's seasonScore (Phase 2) if available, else the seasons array.
+      if (p._prof && p._prof.seasonScore && season in p._prof.seasonScore) {
+        const ss = p._prof.seasonScore[season];
+        if (ss > 0) { score += Math.min(20, Math.round(ss * 5)); reasons.push('مناسب فصل'); }
+      } else if (p.seasons && p.seasons.includes(season)) {
+        score += 20; reasons.push('مناسب فصل');
       }
-      if (avoidFamilies.has(famEn)) continue; // skip unsuitable
-      // Season match
-      if (p.seasons && p.seasons.includes(season)) { score += 25; reasons.push('مناسب فصل'); }
       // Popularity
       if (p.rank && p.rank < 500) score += Math.max(0, 10 - p.rank / 100);
       // Image present
       if (LPF.repo && LPF.repo.images && LPF.repo.images.get(p)) score += 3;
-      if (score >= 25) candidates.push({ p, score: Math.min(100, Math.round(score)), reasons });
+      candidates.push({ p, score: Math.min(100, score), reasons });
     }
     return enforceBrandDiversity(candidates.sort((a, b) => b.score - a.score), maxResults);
   }

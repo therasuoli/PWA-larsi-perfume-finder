@@ -197,37 +197,30 @@
    * This is the core of the weather-aware recommendation engine.
    */
   function tempToMood(temp, humidity, season) {
-    // Temperature-based mood (hemisphere-independent)
-    if (temp == null) return { mood: 'neutral', advice: 'هوای امروز را بررسی کن.' };
+    // Temperature → moodKey (Phase 2). The moodKey matches LPF.algo.MOOD_VEC so the
+    // recommendation engine ranks by cosine fit (moodScore) instead of the old family-name
+    // match against fictional Larsi labels ('Sunlit Citrus', 'Petal Garden'…) that appear 0
+    // times in the data and so always returned 0 results.
+    if (temp == null) return { moodKey: null, mood: 'neutral', advice: 'هوای امروز را بررسی کن.' };
     if (temp >= 30) return {
-      mood: 'hot',
-      advice: 'هوای گرم؛ عطرهای سبک و معطر بهتر پخش می‌شوند.',
-      families: ['Sunlit Citrus', 'Green Leaf', 'Salt & Mineral'],
-      avoid: ['Amber & Resin', 'Oud Court', 'Velvet Sweet']
+      moodKey: 'fresh', mood: 'hot',
+      advice: 'هوای گرم؛ عطرهای سبک، مرکباتی و آبی بهتر پخش می‌شوند.'
     };
     if (temp >= 22) return {
-      mood: 'warm',
-      advice: 'هوای گرم و مطبوع؛ عطرهای گلی و مرکباتی امروز نرم‌تر می‌نشینند.',
-      families: ['Petal Garden', 'White Bloom', 'Sunlit Citrus', 'Green Leaf'],
-      avoid: ['Smoke & Leather', 'Oud Court']
+      moodKey: 'calm', mood: 'warm',
+      advice: 'هوای گرم و مطبوع؛ عطرهای تازه و گلی نرم امروز می‌نشینند.'
     };
     if (temp >= 15) return {
-      mood: 'mild',
-      advice: 'هوای معتدل؛ تقریباً هر خانواده‌ای می‌شود.',
-      families: ['Petal Garden', 'Wood & Root', 'Velvet Sweet', 'Spice Route'],
-      avoid: []
+      moodKey: 'romantic', mood: 'mild',
+      advice: 'هوای معتدل؛ عطرهای گلی و میوه‌ای امروز دل‌نشین‌اند.'
     };
     if (temp >= 8) return {
-      mood: 'cool',
-      advice: 'هوای خنک؛ عنبری و چوبی امروز ماندگارترند.',
-      families: ['Amber & Resin', 'Wood & Root', 'Smoke & Leather', 'Spice Route'],
-      avoid: ['Sunlit Citrus', 'Salt & Mineral']
+      moodKey: 'formal', mood: 'cool',
+      advice: 'هوای خنک؛ چوبی و ادویه‌ای امروز ماندگارترند.'
     };
     return {
-      mood: 'cold',
-      advice: 'هوای سرد؛ وقت عطرهای غلیظ و گرم است.',
-      families: ['Amber & Resin', 'Oud Court', 'Smoke & Leather', 'Velvet Sweet'],
-      avoid: ['Sunlit Citrus', 'Green Leaf', 'Salt & Mineral']
+      moodKey: 'warm-night', mood: 'cold',
+      advice: 'هوای سرد؛ وقت عطرهای غلیظ، عنبری و گورماند است.'
     };
   }
 

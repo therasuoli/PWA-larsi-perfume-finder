@@ -1078,7 +1078,17 @@
       tickClock();
     }
     const season = LPF.wx.season || monthSeason(LPF.wx.location?.lat);
-    const ws = $('#ws'); if (ws) ws.textContent = `پیشنهادهای مناسب ${FA.season(season)} — به ترتیب تناسب با هوای امروز.`;
+    const ws = $('#ws'); if (ws) {
+      // Phase 3: when weather is live, show the temperature-derived mood advice (tempToMood →
+      // moodKey) so the user sees WHY the rail is ranked the way it is ("هوای سرد؛ وقت عطرهای
+      // غلیظ…" instead of a generic season label).
+      let header = `پیشنهادهای مناسب ${FA.season(season)} — به ترتیب تناسب با هوای امروز.`;
+      if (LPF.wx.ok && LPF.location && LPF.location.tempToMood) {
+        const tm = LPF.location.tempToMood(LPF.wx.t, LPF.wx.h, season);
+        if (tm && tm.advice) header = `${tm.advice} — ${FA.season(season)}`;
+      }
+      ws.textContent = header;
+    }
     renderWeatherRail();
     // v7.9.5: AI today card removed per user request
   }
@@ -1110,8 +1120,16 @@
   function renderWeatherRail() {
     const el = $('#wrail'); if (!el || !live.length) return;
     const season = LPF.wx.season || monthSeason();
-    const scored = live.filter(p => (p.seasons || []).includes(season)).sort((a, b) => ((b.seasons || []).length - (a.seasons || []).length) || rank(a) - rank(b)).slice(0, 6);
-    el.innerHTML = scored.map(p => `<div class="rail-item">${cardHTML(p, 99)}</div>`).join('');
+    // Phase 2: rank by the olfactive profile's seasonScore (warmth/fresh-derived) so the rail
+    // surfaces perfumes that actually fit today's season olfactively, not just ones tagged with
+    // the season string. Falls back to the seasons array for accord-less stubs.
+    const scored = live.map(p => {
+      let s = 0;
+      if (p._prof && p._prof.seasonScore && season in p._prof.seasonScore) s = p._prof.seasonScore[season];
+      else if (p.seasons && p.seasons.includes(season)) s = 1;
+      return { p, s };
+    }).filter(x => x.s > 0).sort((a, b) => b.s - a.s || rank(a.p) - rank(b.p)).slice(0, 6);
+    el.innerHTML = scored.map(x => `<div class="rail-item">${cardHTML(x.p, 99)}</div>`).join('');
     markReadyImages(el);
   }
 
@@ -1151,7 +1169,8 @@
       offline: 'آفلاین — حالت محلی'
     }[state];
     const statusDot = `<span class="ai-status" data-state="${state}" role="status" aria-live="polite"><span class="ai-status-dot"></span><span class="ai-status-text">${stateText}</span></span>`;
-    const weatherLine = LPF.wx.ok ? `الان شیراز ${fa(LPF.wx.t)} درجه‌ست و ${FA.season(LPF.wx.season || monthSeason())} سراغمون رسیده. ` : '';
+    const cityName = (LPF.wx.location && LPF.wx.location.name) || 'شیراز';
+    const weatherLine = LPF.wx.ok ? `الان ${esc(cityName)} ${fa(LPF.wx.t)} درجه‌ست و ${FA.season(LPF.wx.season || monthSeason())} سراغمون رسیده. ` : '';
     return `${statusDot}<p style="margin:8px 0 0">سلام! من لارسی‌ام، دستیار خودمونیِ تو برای عطر. ${weatherLine}هر چی دوست داری بپرس — از عطر و رایحه تا چیزای دیگه؛ اگه بتونم جواب می‌دم. اگه پیشنهاد عطر بخوای، قشنگ با دلیلش بهت می‌گم. بگو دنبال چه حسی هستی؟ 🌿</p>`;
   }
   function refreshPuterBadge() {
