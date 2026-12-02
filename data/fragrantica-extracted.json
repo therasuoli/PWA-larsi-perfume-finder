@@ -16140,7 +16140,7 @@
   },
   {
     "fragranticaUrl": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Khamrah-Mira-143928.html",
-    "extractedAt": "2026-11-23T21:43:23.343Z",
+    "extractedAt": "2026-12-02T00:07:18.869Z",
     "name": "Khamrah Mira",
     "brand": "Lattafa Perfumes",
     "family": "Oriental Vanilla",
@@ -16162,48 +16162,48 @@
       "Madagascar Vanilla",
       "Musk",
       "Cacao",
-      "Tonka Bean",
-      "Benzoin"
+      "Benzoin",
+      "Tonka Bean"
     ],
     "description": "Khamrah Mira by Lattafa Perfumes is an Oriental Vanilla fragrance launched in 2026. It opens with red currant, cinnamon and mandarin orange, followed by jasmine sambac, orange blossom, Rosyfolia and chestnut, over a base of benzoin, tonka bean, Madagascar vanilla, cacao and musk.",
     "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.143928.jpg",
-    "rating": 4.17,
-    "ratingVotes": 199,
+    "rating": 4.2,
+    "ratingVotes": 241,
     "accords": [
-      {
-        "nameEn": "white floral",
-        "nameFa": "گل سفید",
-        "percent": 100
-      },
       {
         "nameEn": "warm spicy",
         "nameFa": "ادویه‌ای گرم",
-        "percent": 97
+        "percent": 100
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 98
       },
       {
         "nameEn": "vanilla",
         "nameFa": "وانیلی",
-        "percent": 86
+        "percent": 93
       },
       {
         "nameEn": "sweet",
         "nameFa": "شیرین",
-        "percent": 79
+        "percent": 81
       },
       {
         "nameEn": "fruity",
         "nameFa": "میوه‌ای",
-        "percent": 77
+        "percent": 80
       },
       {
         "nameEn": "citrus",
         "nameFa": "مرکباتی",
-        "percent": 76
+        "percent": 77
       },
       {
         "nameEn": "amber",
         "nameFa": "کهربایی",
-        "percent": 53
+        "percent": 56
       },
       {
         "nameEn": "musky",
@@ -16235,10 +16235,10 @@
       "وانیل ماداگاسکار",
       "موش",
       "کاکائو",
-      "لوبیا تونکا",
-      "بنزوئین"
+      "بنزوئین",
+      "لوبیا تونکا"
     ],
-    "descriptionFa": "Khamrah Mira از Lattafa Perfumes یک عطر شرقی وانیلی است که در سال ۲۰۲۶ عرضه می‌شود. این عطر با رایحه‌های انگور فرنگی قرمز، دارچین و نارنگی ماندارین آغاز می‌شود، سپس رایحه‌های یاس سامباک، شکوفه پرتقال، رزی‌فولیا و شاه‌بلوط به مشام می‌رسند و در نهایت رایحه‌های بنزوئین، دانه‌ی تونکا، وانیل ماداگاسکار، کاکائو و مشک به عنوان نت‌های پایه حس می‌شوند.",
+    "descriptionFa": "Khamrah Mira از Lattafa Perfumes یک عطر شرقی وانیلی است که در سال ۲۰۲۶ عرضه شد. این عطر با رایحه‌های انگور فرنگی قرمز، دارچین و نارنگی ماندارین آغاز می‌شود و سپس رایحه‌های یاس سامباک، شکوفه پرتقال، رزی‌فولیا و شاه‌بلوط به مشام می‌رسند. در نهایت، رایحه‌های پایه شامل بنزوئین، دانه‌ی تونکا، وانیل ماداگاسکار، کاکائو و مشک هستند.",
     "seasons": [
       "winter",
       "summer",
@@ -261824,5 +261824,1142 @@
     ],
     "timeOfDay": "day",
     "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Jovan/White-Musk-7524.html",
+    "extractedAt": "2026-12-02T00:06:30.190Z",
+    "name": "White Musk",
+    "brand": "Jovan",
+    "family": "Floral",
+    "gender": "women. <b>White Musk</b> was launched in 1990. The fragrance features Musk, Honeysuckle, Ylang-Ylang, Jasmine, Amber and Woody Notes",
+    "year": 1990,
+    "description": "This is clear, a warm and purely feminine fragrance. Jasmine, ylang-ylang, and honeysuckle blend with sensual musk and amber.</p> <p> It is available as 10 ml Musk Oil with Touch Stick, 25 and 60 ml Cologne Concentrate Spray, 100 ml Cologne Spray and 70 ml All-Over Body Spray.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.7524.jpg",
+    "rating": 3.94,
+    "ratingVotes": 1718,
+    "accords": [
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 100
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 76
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 54
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 50
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 36
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 28
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 26
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 24
+      }
+    ],
+    "fragranticaId": 7524,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "White Musk",
+    "brandFa": "Jovan",
+    "nameFa": "White Musk",
+    "familyFa": "گلی",
+    "genderFa": "women. <b>White Musk</b> was launched in 1990. The fragrance features Musk, Honeysuckle, Ylang-Ylang, Jasmine, Amber and Woody Notes",
+    "descriptionFa": "این یک عطر واضح، گرم و کاملاً زنانه است. یاس، یلانگ-یلانگ و پیچ امین‌الدوله با مشک و عنبر شهوانی ترکیب می‌شوند.</p> <p> این عطر به صورت روغن مشک 10 میلی‌لیتری با اپلیکاتور استیکی، اسپری ادکلن کنسانتره 25 و 60 میلی‌لیتری، اسپری ادکلن 100 میلی‌لیتری و اسپری بدن 70 میلی‌لیتری عرضه می‌شود.",
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "بهار",
+      "پاییز",
+      "زمستان",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Prince-Matchabelli/Wind-Song-3340.html",
+    "extractedAt": "2026-12-02T00:06:35.949Z",
+    "name": "Wind Song",
+    "brand": "Prince Matchabelli",
+    "family": "Floral",
+    "gender": "women",
+    "year": 1953,
+    "perfumer": null,
+    "topNotes": [
+      "Coriander",
+      "Tarragon",
+      "Neroli",
+      "Orange Leaf",
+      "Bergamot",
+      "Mandarin Orange",
+      "Lemon"
+    ],
+    "middleNotes": [
+      "Carnation",
+      "Cloves",
+      "Ylang-Ylang",
+      "Orris Root",
+      "Rose",
+      "Brazilian Rosewood",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Musk",
+      "Vetiver",
+      "Cedar",
+      "Benzoin",
+      "Amber"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.3340.jpg",
+    "rating": 3.71,
+    "ratingVotes": 680,
+    "accords": [
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 99
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 97
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 64
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 60
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 46
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 33
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 29
+      }
+    ],
+    "fragranticaId": 3340,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Wind Song",
+    "brandFa": "Prince Matchabelli",
+    "nameFa": "Wind Song",
+    "familyFa": "گلی",
+    "genderFa": "زنانه",
+    "topNotesFa": [
+      "گشنیز",
+      "Tarragon",
+      "نرولی",
+      "Orange Leaf",
+      "برگاموت",
+      "نارنگی",
+      "لیمو"
+    ],
+    "middleNotesFa": [
+      "میخک",
+      "Cloves",
+      "ایلنگ‌ایلنگ",
+      "ریشه زنبق",
+      "گل رز",
+      "Brazilian Rosewood",
+      "یاسمن"
+    ],
+    "baseNotesFa": [
+      "چوب صندل",
+      "موش",
+      "وتیور",
+      "سرو",
+      "بنزوئین",
+      "کهربا"
+    ],
+    "seasons": [
+      "winter",
+      "spring",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "زمستان",
+      "بهار",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Issey-Miyake/Le-Sel-d-Issey-95642.html",
+    "extractedAt": "2026-12-02T00:06:39.343Z",
+    "name": "Le Sel d’Issey",
+    "brand": "Issey Miyake",
+    "family": "Woody Aquatic",
+    "gender": "men",
+    "year": 2024,
+    "perfumer": "Quentin Bisch",
+    "topNotes": [
+      "Sea Salt",
+      "Ginger"
+    ],
+    "middleNotes": [
+      "Seaweed",
+      "Vetiver"
+    ],
+    "baseNotes": [
+      "Cedarwood",
+      "Oakmoss"
+    ],
+    "description": "Le Sel d’Issey by Issey Miyake is a woody aromatic fragrance that encapsulates the essence of a salt-sprayed voyage.</p> <p>\"Marine meets woody: the contrast of the elements gives birth to Le Sel d’Issey, a revitalizing fragrance born between the Ocean and the earth in a tribute to the salt of life.\"",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.95642.jpg",
+    "rating": 4.31,
+    "ratingVotes": 4884,
+    "accords": [
+      {
+        "nameEn": "marine",
+        "nameFa": "دریایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 77
+      },
+      {
+        "nameEn": "salty",
+        "nameFa": "شور",
+        "percent": 70
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 52
+      },
+      {
+        "nameEn": "aquatic",
+        "nameFa": "آبی",
+        "percent": 46
+      },
+      {
+        "nameEn": "earthy",
+        "nameFa": "خاکی",
+        "percent": 45
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 39
+      },
+      {
+        "nameEn": "mossy",
+        "nameFa": "خزه‌ای",
+        "percent": 38
+      }
+    ],
+    "fragranticaId": 95642,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Le Sel d’Issey",
+    "brandFa": "Issey Miyake",
+    "nameFa": "Le Sel d’Issey",
+    "familyFa": "Woody Aquatic",
+    "genderFa": "مردانه",
+    "perfumerFa": "Quentin Bisch",
+    "topNotesFa": [
+      "نمک دریا",
+      "زنجبیل"
+    ],
+    "middleNotesFa": [
+      "جلبک دریایی",
+      "وتیور"
+    ],
+    "baseNotesFa": [
+      "چوب سرو",
+      "خزه بلوط"
+    ],
+    "descriptionFa": "Le Sel d’Issey از برند Issey Miyake یک عطر معطر چوبی است که ماهیت یک سفر دریایی با امواج نمکی را در خود جای داده است.</p> <p>«ترکیب رایحه‌های دریایی و چوبی: تضاد عناصر، Le Sel d’Issey را خلق می‌کند، عطری نشاط‌بخش که بین اقیانوس و زمین متولد شده و ادای احترامی است به نمک زندگی.»",
+    "seasons": [
+      "summer",
+      "autumn",
+      "spring",
+      "winter"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "تابستان",
+      "پاییز",
+      "بهار",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Maison-Martin-Margiela/Flying-41188.html",
+    "extractedAt": "2026-12-02T00:06:44.907Z",
+    "name": "Flying",
+    "brand": "Maison Martin Margiela",
+    "family": "Citrus Aromatic",
+    "gender": "women and men",
+    "year": 2016,
+    "perfumer": null,
+    "topNotes": [
+      "Orange Blossom",
+      "Bergamot",
+      "Petitgrain"
+    ],
+    "middleNotes": [
+      "Neroli Essence",
+      "Ylang-Ylang",
+      "Almond Blossom"
+    ],
+    "baseNotes": [
+      "Ozonic notes",
+      "Musk",
+      "Moss"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.41188.jpg",
+    "rating": 3.58,
+    "ratingVotes": 703,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 79
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 40
+      },
+      {
+        "nameEn": "ozonic",
+        "nameFa": "اوزونی",
+        "percent": 36
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 35
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 33
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 30
+      },
+      {
+        "nameEn": "green",
+        "nameFa": "سبز",
+        "percent": 27
+      }
+    ],
+    "fragranticaId": 41188,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Flying",
+    "brandFa": "Maison Martin Margiela",
+    "nameFa": "Flying",
+    "familyFa": "مرکباتی معطر",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "گل پرتقال",
+      "برگاموت",
+      "پتیت‌گرین"
+    ],
+    "middleNotesFa": [
+      "Neroli Essence",
+      "ایلنگ‌ایلنگ",
+      "Almond Blossom"
+    ],
+    "baseNotesFa": [
+      "Ozonic notes",
+      "موش",
+      "خزه"
+    ],
+    "seasons": [
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Al-Qiam-Silver-81763.html",
+    "extractedAt": "2026-12-02T00:06:48.954Z",
+    "name": "Al Qiam Silver",
+    "brand": "Lattafa Perfumes",
+    "family": null,
+    "gender": "women and men",
+    "year": 2022,
+    "perfumer": null,
+    "topNotes": [
+      "Grapefruit",
+      "Ginger"
+    ],
+    "middleNotes": [
+      "Ambroxan",
+      "Sandalwood"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Vetiver"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.81763.jpg",
+    "rating": 4.33,
+    "ratingVotes": 894,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 80
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 71
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 64
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 51
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 47
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 33
+      },
+      {
+        "nameEn": "fresh",
+        "nameFa": "تازه",
+        "percent": 27
+      }
+    ],
+    "fragranticaId": 81763,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Al Qiam Silver",
+    "brandFa": "Lattafa Perfumes",
+    "nameFa": "Al Qiam Silver",
+    "genderFa": "مردانه و زنانه",
+    "topNotesFa": [
+      "گریپ‌فروت",
+      "زنجبیل"
+    ],
+    "middleNotesFa": [
+      "آمبروکسان",
+      "چوب صندل"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "وتیور"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Afnan/Mystique-Bouquet-92434.html",
+    "extractedAt": "2026-12-02T00:06:52.901Z",
+    "name": "Mystique Bouquet",
+    "brand": "Afnan",
+    "family": "Floral Fruity",
+    "gender": "women",
+    "year": 2024,
+    "perfumer": "Imran Fazlani",
+    "topNotes": [
+      "White Peach",
+      "Bergamot",
+      "Mandarin Orange",
+      "Litchi"
+    ],
+    "middleNotes": [
+      "Orange Blossom",
+      "Peony",
+      "Vetiver",
+      "Mahonia"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Ambroxan",
+      "oak moss",
+      "Vanilla"
+    ],
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.92434.jpg",
+    "rating": 4.07,
+    "ratingVotes": 1633,
+    "accords": [
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 100
+      },
+      {
+        "nameEn": "musky",
+        "nameFa": "مشی",
+        "percent": 95
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 72
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 56
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 46
+      },
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 45
+      },
+      {
+        "nameEn": "floral",
+        "nameFa": "گلی",
+        "percent": 45
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 43
+      }
+    ],
+    "fragranticaId": 92434,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Mystique Bouquet",
+    "brandFa": "افنان",
+    "nameFa": "Mystique Bouquet",
+    "familyFa": "گلی میوه‌ای",
+    "genderFa": "زنانه",
+    "perfumerFa": "Imran Fazlani",
+    "topNotesFa": [
+      "White Peach",
+      "برگاموت",
+      "نارنگی",
+      "Litchi"
+    ],
+    "middleNotesFa": [
+      "گل پرتقال",
+      "گل داوودی",
+      "وتیور",
+      "Mahonia"
+    ],
+    "baseNotesFa": [
+      "موش",
+      "آمبروکسان",
+      "oak moss",
+      "وانیل"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "summer",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "تابستان",
+    "seasonsFa": [
+      "بهار",
+      "تابستان",
+      "پاییز",
+      "زمستان"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Chanel/Gabrielle-Parfum-75185.html",
+    "extractedAt": "2026-12-02T00:06:57.327Z",
+    "name": "Gabrielle Parfum",
+    "brand": "Chanel",
+    "family": "Floral",
+    "gender": "women. <b>Gabrielle Parfum</b> was launched in 2022. The nose behind this fragrance is Olivier Polge. The fragrance features Orange Blossom, Tuberose, Jasmine, Ylang-Ylang, Vanilla Absolute and Sandalwood",
+    "year": 2022,
+    "perfumer": "Olivier Polge",
+    "description": "<strong>The Product</strong></p> <p>The most precious and sensual interpretation of GABRIELLE CHANEL. Striking from the first drop, it is worn directly on the skin to feel the full intensity of its floral power. In its square, thin-walled bottle, the fragrance seems to levitate. The box, the cover and the label are tinted with a deep gold. For the first time, CHANEL is presenting a bottle of Extrait topped with a spray that allows precise perfuming for an intensely feminine trail.</p> <p><strong>The Composition</strong></p> <p>Perfume, often called Extrait, expresses the quintessence of CHANEL Parfumeur's know-how. GABRIELLE CHANEL PARFUM is an intense and multi-faceted floral composition, in which jasmine, ylang-ylang, orange blossom and tuberose from Grasse unfold in turn. Considered the most bewitching of all flowers, Grasse tuberose is obtained by a unique extraction process that captures the freshness of its petals. Its floral heart, surrounded by the comfort of sandalwood and vanilla absolute, makes it a particularly sensual composition.<br /> For <strong>Olivier Polge</strong>, Perfumer-Creator of Maison CHANEL, “GABRIELLE CHANEL PARFUM is a floral jewel. The most precious expression of GABRIELLE CHANEL, which will leave no one indifferent, like the woman who wears it”.</p> <p><strong>The Inspiration</strong></p> <p>“I chose what I wanted to be and I am”. (<em>Gabrielle Chanel)</em><br /> Before being the name of a perfume, Gabrielle is the first name of a woman: Coco Chanel. A woman who made history by changing the rules. GABRIELLE CHANEL is the fragrance of a free and passionate woman, who asserts herself and who decides her destiny.</p> <p><strong>The Art of Perfume</strong></p> <p>The GABRIELLE CHANEL PARFUM bottle was designed with a vaporizer for an intensely feminine fragrance. A precise gesture that targets the pulse points: behind the ear, the tip of the neckline and in the hollow of the wrist.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.75185.jpg",
+    "rating": 3.98,
+    "ratingVotes": 870,
+    "accords": [
+      {
+        "nameEn": "white floral",
+        "nameFa": "گل سفید",
+        "percent": 100
+      },
+      {
+        "nameEn": "tuberose",
+        "nameFa": "گل شیپوری",
+        "percent": 37
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 34
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 31
+      },
+      {
+        "nameEn": "yellow floral",
+        "nameFa": "گل زرد",
+        "percent": 28
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 28
+      },
+      {
+        "nameEn": "animalic",
+        "nameFa": "حیوانی",
+        "percent": 20
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 20
+      }
+    ],
+    "fragranticaId": 75185,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Parfum",
+    "baseName": "Gabrielle",
+    "brandFa": "شنل",
+    "nameFa": "Gabrielle Parfum",
+    "concentrationFa": "پرفیوم",
+    "familyFa": "گلی",
+    "genderFa": "women. <b>Gabrielle Parfum</b> was launched in 2022. The nose behind this fragrance is Olivier Polge. The fragrance features Orange Blossom, Tuberose, Jasmine, Ylang-Ylang, Vanilla Absolute and Sandalwood",
+    "perfumerFa": "Olivier Polge",
+    "descriptionFa": "<strong>محصول</strong></p> <p>گران‌قیمت‌ترین و شهوانی‌ترین تفسیر از GABRIELLE CHANEL. از همان قطره اول خیره‌کننده است و مستقیماً روی پوست استفاده می‌شود تا شدت کامل قدرت گل‌های آن احساس شود. در بطری مربعی و دیواره نازکش، به نظر می‌رسد که عطر در حال معلق شدن است. جعبه، درب و برچسب آن به رنگ طلایی تیره هستند. برای اولین بار، CHANEL یک شیشه عطر Extrait را معرفی می‌کند که دارای یک اسپری است که امکان استفاده دقیق از عطر را فراهم می‌کند.",
+    "seasons": [
+      "spring",
+      "winter",
+      "autumn",
+      "summer"
+    ],
+    "primarySeason": "spring",
+    "secondarySeason": "winter",
+    "primarySeasonFa": "بهار",
+    "secondarySeasonFa": "زمستان",
+    "seasonsFa": [
+      "بهار",
+      "زمستان",
+      "پاییز",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Profumum-Roma/Acqua-di-Sale-3886.html",
+    "extractedAt": "2026-12-02T00:07:02.255Z",
+    "name": "Acqua di Sale",
+    "brand": "Profumum Roma",
+    "family": null,
+    "gender": "women and men. <b>Acqua di Sale</b> was launched during the 2000's. The fragrance features Salt, Seaweed, Myrtle and Virginia Cedar",
+    "year": 1996,
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.3886.jpg",
+    "rating": 4.15,
+    "ratingVotes": 2597,
+    "accords": [
+      {
+        "nameEn": "marine",
+        "nameFa": "دریایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 83
+      },
+      {
+        "nameEn": "salty",
+        "nameFa": "شور",
+        "percent": 59
+      },
+      {
+        "nameEn": "aquatic",
+        "nameFa": "آبی",
+        "percent": 49
+      },
+      {
+        "nameEn": "herbal",
+        "nameFa": "گیاهی",
+        "percent": 46
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 40
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 32
+      },
+      {
+        "nameEn": "powdery",
+        "nameFa": "پودری",
+        "percent": 6
+      }
+    ],
+    "fragranticaId": 3886,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Acqua di Sale",
+    "brandFa": "Profumum Roma",
+    "nameFa": "Acqua di Sale",
+    "genderFa": "women and men. <b>Acqua di Sale</b> was launched during the 2000's. The fragrance features Salt, Seaweed, Myrtle and Virginia Cedar",
+    "seasons": [
+      "summer",
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "primarySeason": "summer",
+    "secondarySeason": "spring",
+    "primarySeasonFa": "تابستان",
+    "secondarySeasonFa": "بهار",
+    "seasonsFa": [
+      "تابستان",
+      "بهار",
+      "زمستان",
+      "پاییز"
+    ],
+    "timeOfDay": "day",
+    "timeOfDayFa": "روز"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Fantome/Firebird-83607.html",
+    "extractedAt": "2026-12-02T00:07:07.014Z",
+    "name": "Firebird",
+    "brand": "Fantôme",
+    "family": "Aromatic Fruity",
+    "gender": "women and men. The fragrance features Orange, Coal, Fire, Cloves, Smoke, Saffron, Apple and Green Forest",
+    "year": 2012,
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83607.jpg",
+    "rating": 3.44,
+    "ratingVotes": 27,
+    "accords": [
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 100
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 88
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 66
+      },
+      {
+        "nameEn": "mineral",
+        "nameFa": "معدنی",
+        "percent": 37
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 35
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 26
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 21
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 20
+      }
+    ],
+    "fragranticaId": 83607,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "Firebird",
+    "brandFa": "Fantôme",
+    "nameFa": "Firebird",
+    "familyFa": "Aromatic Fruity",
+    "genderFa": "women and men. The fragrance features Orange, Coal, Fire, Cloves, Smoke, Saffron, Apple and Green Forest",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Kintsugi-Perfumes/Ambre-Extrait-de-Parfum-100096.html",
+    "extractedAt": "2026-12-02T00:07:12.059Z",
+    "name": "Ambré Extrait de Parfum",
+    "brand": "Kintsugi Perfumes",
+    "family": "Oriental",
+    "gender": "women and men",
+    "year": 2024,
+    "perfumer": "Martin Švach",
+    "topNotes": [
+      "Rum",
+      "Cacao",
+      "Dried Fruits",
+      "Bitter Orange",
+      "Paprika"
+    ],
+    "middleNotes": [
+      "Plum",
+      "Tonka",
+      "Osmanthus",
+      "Neroli",
+      "Oak"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Vanilla Absolute",
+      "Indian Sandalwood",
+      "Myrrh",
+      "Labdanum"
+    ],
+    "description": "\"Imagine yourself in a world so breathtaking where beauty rushes in from all directions, filling your heart with awe and delight. Each moment wraps you in a warm, quiet embrace that makes you feel loved and safe. But there’s more— beneath this serenity, there’s a pulse of strength. You feel so powerful. It feels as if everything that surrounds you, with all its complexity, lies at your feet, waiting for you to shape its destiny. Whatever you dream, the world will follow.</p> <p>When getting lost in Ambré, each of us finds ourselves in a different place and time. What connects us is the air infused with the relaxing note of cacao, touched by a sprinkle of paprika and a hint of rum that keeps the spirit of adventure alive. Soft trails of dried fruits and oakwood settle around you, steadying your heartbeat once more. A flow of vanilla absolute and Indian sandalwood lingers, grounding you in comfort, while myrrh stirs an ancient strength.\"",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.100096.jpg",
+    "rating": 4.26,
+    "ratingVotes": 101,
+    "accords": [
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 100
+      },
+      {
+        "nameEn": "fruity",
+        "nameFa": "میوه‌ای",
+        "percent": 61
+      },
+      {
+        "nameEn": "sweet",
+        "nameFa": "شیرین",
+        "percent": 60
+      },
+      {
+        "nameEn": "vanilla",
+        "nameFa": "وانیلی",
+        "percent": 52
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 52
+      },
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 38
+      },
+      {
+        "nameEn": "rum",
+        "nameFa": "rum",
+        "percent": 30
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 29
+      }
+    ],
+    "fragranticaId": 100096,
+    "imageUrlSource": "pattern1-id",
+    "concentration": "Extrait de Parfum",
+    "baseName": "Ambré",
+    "brandFa": "Kintsugi Perfumes",
+    "nameFa": "Ambré Extrait de Parfum",
+    "concentrationFa": "اکستره پرفیوم",
+    "familyFa": "شرقی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Martin Švach",
+    "topNotesFa": [
+      "رام",
+      "کاکائو",
+      "Dried Fruits",
+      "پرتقال تلخ",
+      "Paprika"
+    ],
+    "middleNotesFa": [
+      "آلو",
+      "Tonka",
+      "اسمانتوس",
+      "نرولی",
+      "Oak"
+    ],
+    "baseNotesFa": [
+      "کهربا",
+      "Vanilla Absolute",
+      "Indian Sandalwood",
+      "مور",
+      "لابدانوم"
+    ],
+    "descriptionFa": "«خودتان را در دنیایی تصور کنید که آنقدر خیره‌کننده است که زیبایی از همه طرف سرازیر می‌شود و قلب شما را از شگفتی و لذت لبریز می‌کند. هر لحظه شما را در آغوشی گرم و آرام می‌پیچد که باعث می‌شود احساس دوست‌داشتنی بودن و امنیت کنید. اما این همه ماجرا نیست— در زیر این آرامش، ضربان قدرتی وجود دارد. احساس می‌کنید که بسیار قدرتمند هستید. احساس می‌کنید که انگار همه چیزهایی که در اطراف شما هستند، با تمام پیچیدگی‌هایشان، زیر پای شما قرار دارند و منتظرند تا شما سرنوشت آنها را رقم بزنید. هر چیزی که آرزو می‌کنید",
+    "seasons": [
+      "winter",
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "تابستان",
+      "بهار"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
+  },
+  {
+    "fragranticaUrl": "https://www.fragrantica.com/perfume/Filippo-Sorcinelli/LAVS-XXV-146578.html",
+    "extractedAt": "2026-12-02T00:07:25.334Z",
+    "name": "LAVS XXV",
+    "brand": "Filippo Sorcinelli",
+    "family": "Oriental Woody",
+    "gender": "women and men",
+    "year": 2026,
+    "perfumer": "Filippo Sorcinelli",
+    "topNotes": [
+      "Wool",
+      "Palo Santo",
+      "White Pepper"
+    ],
+    "middleNotes": [
+      "Incense",
+      "Copal",
+      "Caraway"
+    ],
+    "baseNotes": [
+      "Guaiac Wood",
+      "Oak",
+      "Opoponax"
+    ],
+    "description": "LAVS XXV by Filippo Sorcinelli is a 2026 Oriental Woody fragrance created by Filippo Sorcinelli. It marks 25 years since the olfactory signature developed through his daily work began its evolution into an independent fragrance and a wider artistic language associated with the sacred, the body, memory, vulnerability and desire. The composition combines white pepper, wool, palo santo and caraway with incense, copal, guaiac wood, opoponax and oak.",
+    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.146578.jpg",
+    "rating": 3.54,
+    "ratingVotes": 39,
+    "accords": [
+      {
+        "nameEn": "woody",
+        "nameFa": "چوبی",
+        "percent": 100
+      },
+      {
+        "nameEn": "amber",
+        "nameFa": "کهربایی",
+        "percent": 78
+      },
+      {
+        "nameEn": "fresh spicy",
+        "nameFa": "ادویه‌ای تازه",
+        "percent": 46
+      },
+      {
+        "nameEn": "balsamic",
+        "nameFa": "بالسامی",
+        "percent": 41
+      },
+      {
+        "nameEn": "warm spicy",
+        "nameFa": "ادویه‌ای گرم",
+        "percent": 36
+      },
+      {
+        "nameEn": "smoky",
+        "nameFa": "دودی",
+        "percent": 36
+      },
+      {
+        "nameEn": "aromatic",
+        "nameFa": "معطر",
+        "percent": 30
+      },
+      {
+        "nameEn": "citrus",
+        "nameFa": "مرکباتی",
+        "percent": 13
+      }
+    ],
+    "fragranticaId": 146578,
+    "imageUrlSource": "pattern1-id",
+    "concentration": null,
+    "baseName": "LAVS XXV",
+    "brandFa": "Filippo Sorcinelli",
+    "nameFa": "LAVS XXV",
+    "familyFa": "شرقی چوبی",
+    "genderFa": "مردانه و زنانه",
+    "perfumerFa": "Filippo Sorcinelli",
+    "topNotesFa": [
+      "Wool",
+      "Palo Santo",
+      "فلفل سفید"
+    ],
+    "middleNotesFa": [
+      "عود بخور",
+      "کوپال",
+      "زیره کوهی"
+    ],
+    "baseNotesFa": [
+      "چوب گوئیک",
+      "Oak",
+      "اوپوپناکس"
+    ],
+    "descriptionFa": "LAVS XXV از Filippo Sorcinelli یک عطر شرقی چوبی متعلق به سال ۲۰۲۶ است که توسط Filippo Sorcinelli ساخته شده است. این عطر نشان‌دهنده ۲۵ سال از زمانی است که امضای بویایی شکل‌گرفته از طریق کار روزانه او، تکامل خود را به سمت یک عطر مستقل و یک زبان هنری گسترده‌تر مرتبط با مفاهیم مقدس، بدن، حافظه، آسیب‌پذیری و میل آغاز کرد. این ترکیب شامل فلفل سفید، پشم، چوب پالوسانتو و زیره همراه با کندر، کوپال، چوب گوایاک، اوپوپوناکس و بلوط است.",
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring",
+      "summer"
+    ],
+    "primarySeason": "winter",
+    "secondarySeason": "autumn",
+    "primarySeasonFa": "زمستان",
+    "secondarySeasonFa": "پاییز",
+    "seasonsFa": [
+      "زمستان",
+      "پاییز",
+      "بهار",
+      "تابستان"
+    ],
+    "timeOfDay": "night",
+    "timeOfDayFa": "شب"
   }
 ]
