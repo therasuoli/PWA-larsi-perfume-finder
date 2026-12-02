@@ -180,19 +180,19 @@
       {
         id: 'who', text: 'هدیه برای کیست؟',
         options: [
-          { value: 'me', label: 'خودم', families: null },
-          { value: 'partner', label: 'عزیزم', families: ['Petal Garden', 'White Bloom', 'Velvet Sweet'] },
-          { value: 'formal', label: 'همکار / رسمی', families: ['Wood & Root', 'Smoke & Leather', 'Amber & Resin'] },
-          { value: 'young', label: 'جوان', families: ['Sunlit Citrus', 'Orchard Fruit', 'Velvet Sweet'] }
+          { value: 'me', label: 'خودم', moodKey: null },
+          { value: 'partner', label: 'عزیزم', moodKey: 'romantic' },
+          { value: 'formal', label: 'همکار / رسمی', moodKey: 'formal' },
+          { value: 'young', label: 'جوان', moodKey: 'fresh' }
         ]
       },
       {
         id: 'vibe', text: 'چه حسی مدنظر است؟',
         options: [
-          { value: 'classic', label: 'کلاسیک و باوقار', families: ['Wood & Root', 'Powder Veil', 'Amber & Resin'] },
-          { value: 'warm', label: 'گرم و شبانه', families: ['Amber & Resin', 'Oud Court', 'Spice Route'] },
-          { value: 'sweet', label: 'شیرین', families: ['Velvet Sweet', 'Orchard Fruit'] },
-          { value: 'fresh', label: 'تازه و شاداب', families: ['Sunlit Citrus', 'Green Leaf', 'Salt & Mineral'] }
+          { value: 'classic', label: 'کلاسیک و باوقار', moodKey: 'formal' },
+          { value: 'warm', label: 'گرم و شبانه', moodKey: 'warm-night' },
+          { value: 'sweet', label: 'شیرین', moodKey: 'sweet' },
+          { value: 'fresh', label: 'تازه و شاداب', moodKey: 'fresh' }
         ]
       },
       {
@@ -212,37 +212,47 @@
     if (!items || !items.length) return [];
     const maxResults = (opts && opts.maxResults) || 6;
     const disliked = (opts && opts.disliked) || new Set();
-    const fams = new Set();
+    // Phase 7: collect moodKeys (from who + vibe) + season. The old quiz matched fictional
+    // family labels ('Petal Garden'…) → 0 results. Now ranks by moodScore (cosine fit) +
+    // seasonScore from the Phase 2 olfactory profile.
+    const moodKeys = new Set();
     let season = null;
     for (const q of QUIZ.questions) {
       const ans = answers[q.id];
       if (!ans) continue;
       const opt = q.options.find(o => o.value === ans);
       if (!opt) continue;
-      if (opt.families) opt.families.forEach(f => fams.add(f));
+      if (opt.moodKey) moodKeys.add(opt.moodKey);
       if (opt.season !== undefined) season = opt.season;
     }
-    // Relax the score threshold when there's no family signal (e.g. user picked "me" + "any").
-    // Previously this could return an empty list with no fallback, leaving a blank results screen.
-    const threshold = fams.size ? 20 : 8;
+    const algo = LPF.algo;
+    const hasMood = moodKeys.size > 0 && algo && algo.moodScore;
+    // Relax the score threshold when there's no mood/season signal (e.g. "me" + "any").
+    const threshold = hasMood ? 15 : 8;
+    const MOOD_REASON = { calm: 'آرامش‌بخش', romantic: 'عاشقانه', 'warm-night': 'گرم و شبانه', fresh: 'تازه و شاداب', formal: 'رسمی و باوقار', sweet: 'شیرین' };
     const candidates = [];
     for (const p of items) {
       if (p.deleted || disliked.has(p.id)) continue;
-      const famEn = p.family || (LPF.identify && LPF.identify.mapFamilyFa ? LPF.identify.mapFamilyFa(p.familyFa) : null);
       let score = 0; const reasons = [];
-      if (fams.size && fams.has(famEn)) {
-        score += 30;
-        reasons.push('خانوادهٔ ' + ((LPF.fa && LPF.fa.family ? LPF.fa.family(famEn) : null) || famEn || ''));
+      if (hasMood) {
+        for (const mk of moodKeys) {
+          const fit = algo.moodScore(p, mk);
+          if (fit >= 0.35) { score += Math.round(fit * 40); if (!reasons.length) reasons.push(MOOD_REASON[mk] || 'مناسب انتخاب تو'); }
+        }
       }
-      if (season && p.seasons && p.seasons.includes(season)) {
-        score += 20;
-        if (LPF.fa && LPF.fa.season) reasons.push('مناسب ' + LPF.fa.season(season));
+      if (season) {
+        if (p._prof && p._prof.seasonScore && season in p._prof.seasonScore) {
+          const ss = p._prof.seasonScore[season];
+          if (ss > 0) { score += Math.min(20, Math.round(ss * 5)); reasons.push('مناسب ' + (LPF.fa && LPF.fa.season ? LPF.fa.season(season) : season)); }
+        } else if (p.seasons && p.seasons.includes(season)) {
+          score += 20; if (LPF.fa && LPF.fa.season) reasons.push('مناسب ' + LPF.fa.season(season));
+        }
       }
       if (p.rank && p.rank < 500) score += Math.max(0, 8 - p.rank / 100);
       if (LPF.repo && LPF.repo.images && LPF.repo.images.get(p)) score += 3;
       if (score >= threshold) candidates.push({ p, score: Math.min(100, Math.round(score)), reasons });
     }
-    // If still empty (small catalogue with no family/season overlap), fall back to popularity.
+    // If still empty (small catalogue with no overlap), fall back to popularity.
     if (!candidates.length) {
       return items
         .filter(p => !p.deleted && !disliked.has(p.id))

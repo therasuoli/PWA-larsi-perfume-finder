@@ -15,6 +15,16 @@
 
   /* ================= presentation vocabulary ================= */
   const FAM_LIQ = {
+    // ── REAL Fragrantica families (the data's `family` values). Was missing these, so every
+    //    family chip + mood button was gray (#999 fallback) for the ~30 real families. Colors
+    //    match the olfactive character (floral→rose, oriental→amber, woody→brown, citrus→green). ──
+    'Floral': '#C8648A', 'Floral Fruity': '#D67A8E', 'Floral Woody Musk': '#A8647A', 'Floral Aldehyde': '#B87898',
+    'Oriental': '#9B5A3C', 'Oriental Vanilla': '#B5652D', 'Oriental Woody': '#7A4A2E', 'Oriental Spicy': '#A64828',
+    'Woody': '#8A5A3B', 'Woody Aromatic': '#6A7A4E', 'Woody Spicy': '#8A4A3B', 'Woody Chypre': '#6B5A3E',
+    'Chypre': '#7A6A3E', 'Citrus': '#8FAE2E', 'Citrus Aromatic': '#7A9E2E', 'Citrus Gourmand': '#B5AE2E',
+    'Aromatic': '#5A8A68', 'Aromatic Aquatic': '#3A7A93', 'Aromatic Green': '#3F8A68', 'Aromatic Fruity': '#6A9E4E',
+    'Leather': '#6B5B4A', 'Gourmand': '#A05A2D',
+    // ── Legacy fictional Larsi labels (kept for backward-compat with any cached render). ──
     'Wood & Root': '#8A5A3B', 'White Bloom': '#D4A5B5', 'Petal Garden': '#C8648A', 'Sunlit Citrus': '#8FAE2E',
     'Green Leaf': '#3F8A68', 'Velvet Sweet': '#B5652D', 'Spice Route': '#A64828', 'Orchard Fruit': '#C24E3A',
     'Amber & Resin': '#C98A1E', 'Powder Veil': '#9B7FB8', 'Skin Musk': '#A08A6F', 'Smoke & Leather': '#6B5B4A',
