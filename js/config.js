@@ -7,7 +7,7 @@
   LPF.config = {
     name: 'Larsi Perfume Finder',
     nameFa: 'لارسی پرفیوم فایندر',
-    version: '8.13',
+    version: '8.14',
     versionFa: '۸٫۱۰',
     releaseFa: 'آذر ۱۴۰۵ · نسخه ۸٫۱۰: پروفایل بویایی ۷محوره + moodScore، جستجوی این‌دکس‌شده با تحمل غلط، دستیار با CONTEXT واقعی، کش هوشمند خودکار',
     releaseISO: '2026-12-02',
@@ -36,7 +36,7 @@
       cacheMinutes: 15,
       refreshMinutes: 30
     },
-    agent: { enabled: true, puter: true, gemini: true },  // v8.13: Gemini primary via Supabase Edge Function; Puter = local fallback
+    agent: { enabled: true, puter: true, gemini: true },  // v8.14: Gemini primary, called DIRECTLY from the browser (key in js/gemini-key.js); Puter = local fallback
     supabase: {
       url: 'https://eixzihvihoammvremxrl.supabase.co',
       anonKey: 'sb_publishable_7OdhTeZxaRGSBDSutX4vxw_yZ4aiBjl',

@@ -386,6 +386,22 @@
     <button class="btn ghost set-action" type="button" id="dislikeClear">پاک‌کردن همه</button>
   </div>
 
+  <!-- دستیار هوشمند: کلید Gemini (در مرورگر شما ذخیره می‌شود، نه در مخزن) -->
+  <div class="set-group">
+    <h3 class="set-title">دستیار هوشمند (Gemini)</h3>
+    <p class="hint">کلید API جیمنی را اینجا وارد کن تا «لارسی» از Gemini به‌عنوان موتور اصلی پاسخ‌گویی استفاده کند. کلید فقط در همین مرورگر (localStorage) ذخیره می‌شود و مستقیماً به API جیمنی فرستاده می‌شود — در مخزن عمومی قرار نمی‌گیرد. <a href="#v-about" data-go="about">چطور کلید بگیرم؟</a></p>
+    <div class="set-field" style="margin-top:10px">
+      <span class="set-label">کلید Gemini API</span>
+      <div class="key-row" style="display:flex;gap:8px;flex-wrap:wrap">
+        <input id="geminiKeyInput" type="password" class="search-input" placeholder="AIza… یا AQ.Ab…" autocomplete="off" spellcheck="false" style="flex:1;min-width:200px">
+        <button class="btn pri" type="button" id="geminiKeySave">ذخیره</button>
+        <button class="btn ghost" type="button" id="geminiKeyClear">پاک‌کردن</button>
+      </div>
+      <p class="hint" id="geminiKeyStatus" style="margin-top:8px">—</p>
+      <p class="hint" style="margin-top:6px;color:var(--muted)">نکته: جیمنی از IPهای ایران مسدود است (FAILED_PRECONDITION). اگر داخل ایران هستی، با VPN فعالش کن؛ وگرنه لارسی پس از یک تأیید به حالت محلی برمی‌گردد.</p>
+    </div>
+  </div>
+
 </section>
 
 <!-- ============ ABOUT ============ -->
@@ -570,6 +586,7 @@
 <script src="js/recommend.js" defer></script>
 <script src="js/store.js" defer></script>
 <script src="js/repo.js" defer></script>
+<script src="js/gemini-key.js" defer></script>
 <script src="js/agent.js" defer></script>
 <script src="js/analytics.js" defer></script>
 <script src="js/settings.js" defer></script>

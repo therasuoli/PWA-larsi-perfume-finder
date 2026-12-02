@@ -1257,6 +1257,9 @@
   // answering, 'fallback' = user confirmed switching to the local Puter/rule-based path. Set
   // once per session so the user isn't re-prompted on every message.
   let geminiChoice = null;
+  // v8.14: when the owner sets/clears the Gemini key in تنظیمات, reset the session choice so the
+  // next message re-evaluates (Gemini if a key now exists, local otherwise) + refresh the badge.
+  window.addEventListener('larsi:gemini-key', () => { geminiChoice = null; refreshPuterBadge(); });
   function say(html, user) {
     const d = document.createElement('div'); d.className = 'msg' + (user ? ' u' : ''); d.innerHTML = html;
     $('#chat').append(d);
@@ -1374,15 +1377,16 @@
   function promptGeminiFallback(text, w, err) {
     const code = (err && err.code) || 'unknown';
     const reason = ({
-      'no-endpoint': 'سرویس Gemini پیکربندی نشده',
+      'geo-blocked': 'محدودیت منطقه‌ای — از ایران مسدود است (با VPN امتحان کن)',
       'network': 'خطای شبکه در رسیدن به Gemini',
       'timeout': 'پاسخ Gemini خیلی طول کشید',
       'quota': 'سهمیهٔ Gemini تمام شده',
-      'forbidden': 'کلید Gemini نامعتبر است',
+      'forbidden': 'کلید Gemini نامعتبر یا مسدود شده',
       'no-key': 'کلید Gemini تنظیم نشده',
+      'bad-model': 'نام مدل Gemini نامعتبر است',
       'empty': 'Gemini پاسخ خالی داد',
       'bad-response': 'پاسخ Gemini نامعتبر بود',
-      'http-404': 'سرویس Gemini هنوز مستقر نشده',
+      'http-400': 'درخواست نامعتبر به Gemini',
       'http-502': 'گره Gemini خطا داد',
       'http-503': 'سرویس Gemini در دسترس نیست',
       'http-504': 'پاسخ Gemini تایم‌اوت شد'
@@ -1402,6 +1406,9 @@
   // the confirmation prompt so the user decides whether to switch.
   function runRemote(text, w) {
     if (geminiChoice === 'fallback') { runFallback(text, w); return; }
+    // v8.14: no Gemini key configured (visitor, or owner hasn't set it in تنظیمات yet) → skip
+    // Gemini silently + use the local assistant. No prompt spam for visitors without a key.
+    if (!(LPF.agent && LPF.agent.hasGeminiKey && LPF.agent.hasGeminiKey())) { runFallback(text, w); return; }
     const startedAt = Date.now();
     Promise.resolve()
       .then(() => LPF.agent.gemini(text))
