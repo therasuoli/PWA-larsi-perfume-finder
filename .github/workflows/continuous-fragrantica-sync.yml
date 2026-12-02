@@ -142,7 +142,11 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-
+        with:
+          # Full history (not the default depth-1 shallow clone). The commit step does
+          # `git pull --rebase` against origin/main, and a shallow clone can't rebase across
+          # commits it doesn't have — which made the sync fail whenever main moved during a run.
+          fetch-depth: 0
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
@@ -335,12 +339,27 @@ jobs:
           # Commit on the runner's checkout SHA first (working tree is then clean for the rebase).
           git commit -m "chore(data): ${{ steps.tier.outputs.tier }} Fragrantica sync — ${{ github.run_id }}" \
             --author="therasuoli <351071888+therasuoli@users.noreply.github.com>"
-          # Rebase onto the latest origin/main BEFORE pushing. This is the core fix: it brings
-          # in any concurrent commits (manual deploys, other queued runs) so our push fast-forwards.
-          # Data JSON rarely conflicts with non-data commits, so rebase conflicts are unlikely;
-          # if one happens the run fails cleanly and the next queued run retries.
-          git pull --rebase origin main
-          git push origin main
+          # Rebase onto the latest origin/main BEFORE pushing. fetch-depth: 0 (checkout step)
+          # gives full history so the rebase can find the common ancestor even when main moved
+          # during this run. Data JSON rarely conflicts with non-data commits; if it does, the
+          # run fails cleanly and the next queued run retries.
+          git fetch origin main
+          git rebase origin/main
+          # Push with a retry: if another push landed between our fetch and our push (a true
+          # race), the push is rejected as non-fast-forward. Re-fetch + rebase once + retry.
+          for attempt in 1 2 3; do
+            if git push origin main; then
+              echo "Push succeeded on attempt $attempt."
+              break
+            fi
+            if [ "$attempt" = "3" ]; then
+              echo "::warning::Push failed after 3 attempts (concurrent pushes). The next scheduled run will retry."
+              exit 1
+            fi
+            echo "Push rejected (race) — re-fetching + rebasing (attempt $attempt)..."
+            git fetch origin main
+            git rebase origin/main
+          done
 
       - name: Upload to Supabase (optional)
         if: ${{ github.event.inputs.skip_supabase != 'yes' }}
