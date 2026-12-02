@@ -3,7 +3,11 @@
    Protocol: postMessage({ id, items: [rawPayload...] }) → { id, items: [prepared...] } or { id, error }. */
 'use strict';
 self.window = self; // lang-fa.js and algo.js attach to the LPF namespace via `window`
-importScripts('js/lang-fa.js', 'js/algo.js');
+// importScripts resolves relative to THIS worker script's URL (js/worker-catalog.js), not the
+// page URL. So 'js/lang-fa.js' became js/js/lang-fa.js (404) → the worker failed to import LPF,
+// rejected every job, and repo.js fell back to the slow main-thread prepare path. Use paths
+// relative to the worker's own directory.
+importScripts('./lang-fa.js', './algo.js');
 
 self.onmessage = function (event) {
   const data = event.data || {};

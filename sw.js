@@ -1,5 +1,5 @@
-/* Larsi Perfume Finder — Service Worker v8.4 */
-const VERSION = '8.4';
+/* Larsi Perfume Finder — Service Worker v8.5 (data SWR + mood/search/worker fixes) */
+const VERSION = '8.5';
 const SHELL = `lpf-${VERSION}-shell`;
 const IMG = 'lpf-images-v2';
 const CORE = [
@@ -55,9 +55,30 @@ self.addEventListener('fetch', event => {
   const req = event.request; if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin === self.location.origin) {
+    const base = self.location.pathname.replace(/\/[^/]*$/, '');   // repo subpath on GitHub Pages
     // Owner-only heavyweight assets (SheetJS under /lib/) are never precached or stored for regular visitors.
-    if (url.pathname.startsWith(self.location.pathname.replace(/\/[^/]*$/, '') + '/lib/')) return;
+    if (url.pathname.startsWith(base + '/lib/')) return;
     if (req.mode === 'navigate') { event.respondWith(networkFirst(req, SHELL, 3500, './index.html').catch(() => caches.match('./index.html'))); return; }
+    // Data catalogue JSON: was pure cache-first (precached on install) so users NEVER saw new
+    // extraction data until the SW VERSION was manually bumped. Now:
+    //   - manifest.json → network-first (tiny file; always fresh so repo.js can detect a new
+    //     watermark + reload changed chunks immediately, with a cache fallback when offline).
+    //   - perfumes-NN.json chunks → stale-while-revalidate (serve cached instantly for a fast
+    //     offline-friendly boot, refresh in the background so the NEXT visit has fresh data).
+    if (url.pathname === base + '/data/manifest.json') {
+      event.respondWith(networkFirst(req, SHELL, 3000, req).catch(() => caches.match(req)));
+      return;
+    }
+    if (url.pathname.startsWith(base + '/data/')) {
+      event.respondWith((async () => {
+        const cache = await caches.open(SHELL);
+        const hit = await cache.match(req);
+        const net = fetch(req).then(res => { if (res && res.ok) cache.put(req, res.clone()); return res; }).catch(() => null);
+        if (hit) { event.waitUntil(net); return hit; }      // serve cached, refresh in background
+        const res = await net; return res || Response.error();   // cache miss → network
+      })());
+      return;
+    }
     event.respondWith((async () => { const cache = await caches.open(SHELL), hit = await cache.match(req); if (hit) return hit; const res = await fetch(req); if (res.ok) cache.put(req, res.clone()); return res; })());
     return;
   }

@@ -21,8 +21,13 @@
       p.name, p.nameFa, p.name_fa, p.persian_name, p.brand, p.brandFa, p.brand_fa, p.house,
       p.conc, FA.concentration(p.conc), p.family, FA.family(p.family), p.family2, FA.family(p.family2),
       p.description, p.long_description, p.desc, p.short_description, p.short_description_fa,
-      p.short_desc_fa, p.shortDesc, p.description_fa, p.description_en, p.story, p.review, p.accords,
-      p.main_accords, p.tags, p.keywords, p.aliases, p.alternative_names, p.perfume_type,
+      p.short_desc_fa, p.shortDesc, p.description_fa, p.description_en, p.story, p.review,
+      // accords/main_accords are arrays of {nameEn, nameFa, percent} objects — joining them
+      // verbatim produced "[object Object]" tokens (every accord search matched nothing, and a
+      // literal search for "object" returned every record). Map to the nameEn/nameFa strings.
+      ...(p.accords || []).flatMap(a => [a && a.nameEn, a && a.nameFa].filter(Boolean)),
+      ...(p.main_accords || []).flatMap(a => [a && a.nameEn, a && a.nameFa].filter(Boolean)),
+      p.tags, p.keywords, p.aliases, p.alternative_names, p.perfume_type,
       ...(p.character || []).map(c => c + ' ' + FA.char(c)), ...noteText,
       ...(p.perfumers || []), p.year || ''
     ].flat().filter(Boolean).join(' ');

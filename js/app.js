@@ -25,13 +25,17 @@
   const concLevel = c => (CONC_LEVEL[c] != null ? CONC_LEVEL[c] : 16);
   LPF.famLiq = famLiq; LPF.concLevel = concLevel; // shared with agent.js
 
+  // Mood → olfactive families. These must match the `family` values actually present in the data
+  // (the standard Fragrantica taxonomy: "Oriental Vanilla", "Woody Aromatic", etc.). The previous
+  // mapping used fictional Larsi labels ("Sunlit Citrus", "Petal Garden"…) that appear 0 times in
+  // the data, so every mood button returned 0 results. Verified against data/perfumes-*.json.
   const MOODS = [
-    ['آرام و تازه', ['Green Leaf', 'Salt & Mineral']],
-    ['عاشقانه', ['Petal Garden', 'White Bloom']],
-    ['گرم و شبانه', ['Amber & Resin', 'Oud Court']],
-    ['شاداب', ['Sunlit Citrus']],
-    ['رسمی و باوقار', ['Wood & Root', 'Smoke & Leather']],
-    ['شیرین', ['Velvet Sweet', 'Orchard Fruit']]
+    ['آرام و تازه',   ['Aromatic Aquatic', 'Aromatic Green', 'Floral Green', 'Citrus Aromatic']],
+    ['عاشقانه',       ['Floral', 'Floral Woody Musk', 'Woody Floral Musk', 'Floral Aldehyde']],
+    ['گرم و شبانه',   ['Oriental Vanilla', 'Oriental Woody', 'Oriental', 'Oriental Spicy']],
+    ['شاداب',         ['Citrus Aromatic', 'Citrus Gourmand', 'Citrus', 'Aromatic Fruity']],
+    ['رسمی و باوقار', ['Woody Aromatic', 'Woody Spicy', 'Woody', 'Leather', 'Woody Chypre']],
+    ['شیرین',         ['Floral Fruity Gourmand', 'Floral Fruity', 'Oriental Vanilla', 'Citrus Gourmand']]
   ];
   const COUNTRY = {
     'Armaf': ['🇦🇪', 'امارات'], 'Lattafa': ['🇦🇪', 'امارات'], 'Afnan': ['🇦🇪', 'امارات'], 'Ajmal': ['🇦🇪', 'امارات'],
