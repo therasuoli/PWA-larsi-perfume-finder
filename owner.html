@@ -6,7 +6,7 @@
 <title>کنسول مالک — Larsi Perfume Finder</title>
 <meta name="robots" content="noindex, nofollow">
 <meta name="description" content="کنسول مدیریت بانک عطر — فقط برای مالک برنامه">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https: data:; font-src 'self'; connect-src 'self' https://eixzihvihoammvremxrl.supabase.co; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="theme-color" content="#101411">
 <meta name="color-scheme" content="dark light">
 <link rel="icon" href="icons/logo.svg" type="image/svg+xml">
@@ -22,7 +22,7 @@
 
 <main class="section" style="max-width:760px;margin:0 auto;padding:22px var(--gutter) 60px">
   <h1 style="font-size:1.4rem">کنسول مالک · توسعه و نگهداشت بانک</h1>
-  <p class="muted" style="margin:6px 0 18px">این صفحه در هیچ جای رابط عمومی برنامه لینک نمی‌شود. رمز و توکن در مرورگر ذخیره نمی‌شوند؛ احراز هویت و نوشتن داده در Edge Function انجام می‌شود.</p>
+  <p class="muted" style="margin:6px 0 18px">این صفحه در هیچ جای رابط عمومی برنامه لینک نمی‌شود. v9.0: آپلود به سرور حذف شد — کاتالوگ فایل‌های JSON باندل‌شده در <code style="direction:ltr">data/</code> هستند و با اسکریپت‌های build + git commit به‌روز می‌شوند. اینجا فقط پیش‌نمایش/اعتبارسنجی محلی فایل کار می‌کند.</p>
 
   <div class="page-body bank-dev" id="ownerBody" style="border:1px solid var(--line);border-radius:18px;padding:18px;background:var(--surface)">
     <section class="bank-dev-intro"><b>افزودن یا به‌روزرسانی گروهی عطرها</b>
@@ -33,19 +33,16 @@
     <p id="bankFileInfo" class="hint">حداکثر حجم پیشنهادی: ۱۰ مگابایت. ردیف اول فایل جدولی باید عنوان ستون‌ها باشد.</p>
 
     <div class="bank-dev-divider"></div>
-    <h3>احراز هویت مالک</h3>
-    <p class="hint">رمز در SUPABASE_SECRET با کلید <code style="direction:ltr">BANK_UPLOAD_PASSWORD</code> تنظیم می‌شود و هرگز در کد مرورگر نیست.</p>
-    <label class="field-label" for="ownerPassword">رمز مالک</label>
-    <input id="ownerPassword" type="password" autocomplete="off" spellcheck="false" placeholder="رمز تعیین‌شده در Supabase Secret">
+    <h3>پیش‌نمایش و اعتبارسنجی (محلی)</h3>
+    <p class="hint">v9.0: ارسال به سرور حذف شد. فایل را اینجا اعتبارسنجی کن (بدون شبکه)؛ برای ثبت در کاتالوگ، خروجی <code style="direction:ltr">scripts/build-data.mjs</code> را در <code style="direction:ltr">data/</code> commit کن.</p>
 
     <div class="bank-dev-actions">
       <button class="btn ghost" type="button" id="bankPreviewBtn" disabled>پیش‌نمایش و شمارش</button>
-      <button class="btn primary" type="button" id="bankUploadBtn" disabled>اعتبارسنجی و ارسال</button>
     </div>
 
     <div class="bank-dev-divider"></div>
     <h3>حذف نرم رکورد (deleted:true)</h3>
-    <p class="hint">شناسه‌ها را با ویرگول جدا کن. رکورد از بانک پاک نمی‌شود؛ با پرچم deleted برای همه کاربرها پنهان می‌شود و با یک آپلود مجدد بدون پرچم برمی‌گردد.</p>
+    <p class="hint">v9.0: حذف نرم روی سرور حذف شد. برای حذف عطر، رکورد را از <code style="direction:ltr">data/perfumes-*.json</code> پاک کن یا فیلد <code style="direction:ltr">deleted</code> را <code>true</code> کن و commit بزن. دکمهٔ زیر فقط یادآوری مسیر است.</p>
     <label class="field-label" for="deleteIds">شناسه‌ها (id)</label>
     <input id="deleteIds" type="text" autocomplete="off" placeholder="مثلاً creed-aventus, dior-sauvage" style="direction:ltr">
     <button class="btn ghost" type="button" id="deleteBtn">علامت‌گذاری به‌عنوان حذف‌شده</button>

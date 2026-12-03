@@ -7,8 +7,8 @@
  * NO store/buy links anywhere (config.store is disabled).
  *
  * Usage:
- *   node scripts/build-seo.mjs [--base https://<owner>.github.io/<repo>/] [--count 100] [--offline path/to/catalog.json]
- * Without --offline the catalogue is fetched from the public Supabase REST endpoint.
+ *   node scripts/build-seo.mjs --base https://<owner>.github.io/<repo>/ --offline data/perfumes.json [--count 100]
+ * v9.0: Supabase removed — --offline (path to the bundled catalogue JSON) is required.
  */
 import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
 import { resolve, dirname } from 'node:path';
@@ -35,25 +35,13 @@ const LPF = globalThis.LPF, FA = LPF.fa, algo = LPF.algo;
 const cfgSrc = await readFile(resolve(ROOT, 'js/config.js'), 'utf8');
 const cfg = {
   version: (cfgSrc.match(/version:\s*'([^']+)'/) || [])[1],
-  name: (cfgSrc.match(/name:\s*'([^']+)'/) || [])[1],
-  supabaseUrl: (cfgSrc.match(/url:\s*'(https:[^']+supabase[^']*)'/) || [])[1],
-  anonKey: (cfgSrc.match(/anonKey:\s*'([^']+)'/) || [])[1],
-  table: (cfgSrc.match(/table:\s*'([^']+)'/) || [])[1] || 'perfumes'
+  name: (cfgSrc.match(/name:\s*'([^']+)'/) || [])[1]
 };
 
-/* ---- fetch catalogue ---- */
+/* ---- fetch catalogue (v9.0: offline-only — the bundled JSON in data/ is the single source) ---- */
 async function fetchCatalog() {
-  if (OFFLINE) return JSON.parse(await readFile(OFFLINE, 'utf8'));
-  const size = 1000, all = [];
-  for (let offset = 0; ; offset += size) {
-    const url = `${cfg.supabaseUrl}/rest/v1/${encodeURIComponent(cfg.table)}?select=payload&order=id.asc`;
-    const res = await fetch(url, { headers: { apikey: cfg.anonKey, Authorization: 'Bearer ' + cfg.anonKey, Accept: 'application/json', Range: `${offset}-${offset + size - 1}`, 'Range-Unit': 'items' } });
-    if (!res.ok) throw new Error('supabase-http-' + res.status);
-    const rows = await res.json();
-    all.push(...rows.map(r => r.payload).filter(Boolean));
-    if (rows.length < size) break;
-  }
-  return all;
+  if (!OFFLINE) throw new Error('build-seo requires --offline <path-to-catalogue.json> (Supabase was removed in v9.0). Use data/perfumes.json (produced by scripts/build-data.mjs).');
+  return JSON.parse(await readFile(OFFLINE, 'utf8'));
 }
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const strip = s => String(s || '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();

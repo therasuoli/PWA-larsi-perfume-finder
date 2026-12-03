@@ -1,5 +1,7 @@
-/* Data repository: Supabase-only catalogue with local IndexedDB cache, delta sync on updated_at,
-   soft-deleted records (payload.deleted) and off-main-thread parsing via a Web Worker. */
+/* Data repository: the catalogue is the bundled JSON in data/ (chunks listed by data/manifest.json),
+   with a local IndexedDB cache for instant/offline boot + off-main-thread parsing via a Web Worker.
+   v9.0: Supabase removed — no live fetch, no delta sync. Freshness = manifest watermark check
+   (isCacheStale → clearCache → loadBundled). Soft-deleted records (payload.deleted) still honoured. */
 (function () {
   'use strict';
   const LPF = (window.LPF = window.LPF || {});
@@ -58,32 +60,11 @@
     return new Promise(resolve => { const tx = db.transaction(CACHE_STORE, 'readwrite'); tx.objectStore(CACHE_STORE).delete('catalog'); tx.oncomplete = () => { db.close(); resolve(true); }; tx.onerror = tx.onabort = () => { db.close(); resolve(false); }; });
   }
 
-  /* ---------- Supabase REST ---------- */
-  function endpoint() {
-    const sb = cfg.supabase || {};
-    if (!sb.url || !sb.anonKey) throw new Error('supabase-config-missing');
-    return sb.url.replace(/\/$/, '') + '/rest/v1/' + encodeURIComponent(sb.table || 'perfumes');
-  }
-  const headers = () => {
-    const sb = cfg.supabase || {};
-    return { apikey: sb.anonKey, Authorization: 'Bearer ' + sb.anonKey, Accept: 'application/json', 'Range-Unit': 'items' };
-  };
-  async function fetchRows(query, offset, size) {
-    const sb = cfg.supabase || {};
-    const url = endpoint() + query;
-    const ctl = new AbortController(); const timer = setTimeout(() => ctl.abort(), sb.timeoutMs || 12000); let res;
-    try { res = await fetch(url, { headers: { ...headers(), Range: `${offset}-${offset + size - 1}` }, signal: ctl.signal }); }
-    finally { clearTimeout(timer); }
-    if (!res.ok) throw new Error('supabase-http-' + res.status);
-    const rows = await res.json();
-    if (!Array.isArray(rows)) throw new Error('supabase-invalid-response');
-    return rows;
-  }
-  const later = (a, b) => (String(a || '') > String(b || '') ? String(a || '') : String(b || ''));
+  /* (v9.0: Supabase REST helpers removed — the catalogue is bundled JSON in data/, no live fetch.) */
 
   /* ---------- catalogue API ---------- */
   const catalog = {
-    meta: null, source: 'supabase',
+    meta: null, source: 'bundled-json',
     /** Instant cache read; sets catalog.meta and returns prepared items (or null). */
     async loadCache() {
       const cached = await cacheRead();
@@ -142,55 +123,6 @@
         // Likely a network error or the manifest doesn't exist yet (first deploy without data/)
         return null;
       }
-    },
-    /** Full catalogue fetch (first run or after cache clear). */
-    async load() {
-      const size = Math.max(1, Math.min(Number((cfg.supabase || {}).pageSize) || 1000, 1000));
-      const all = []; let watermark = '';
-      for (let offset = 0; ; offset += size) {
-        const rows = await fetchRows('?select=payload,updated_at&order=id.asc', offset, size);
-        for (const r of rows) { if (r && r.payload && typeof r.payload === 'object') { all.push(r.payload); watermark = later(watermark, r.updated_at); } }
-        if (rows.length < size) break;
-      }
-      if (!all.length) throw new Error('supabase-empty-catalog');
-      const items = await prepareAll(all);
-      catalog.meta = { total: items.length, source: 'supabase', updatedAt: Date.now(), watermark };
-      catalog.source = 'supabase';
-      cacheWrite(items, watermark).catch(() => { });
-      return items;
-    },
-    /** Delta sync: only rows changed since the cached watermark (updated_at). Merges by id,
-        honours payload.deleted soft-deletes, and returns fresh items plus change counts. */
-    async sync() {
-      const cached = await cacheRead();
-      const have = cached && Array.isArray(cached.items) && cached.items.length ? cached.items : null;
-      if (!have) { const items = await catalog.load(); return { items, changed: items.length, added: items.length, updated: 0, deleted: 0, watermark: catalog.meta.watermark }; }
-      const watermark = cached.watermark || '';
-      const size = Math.max(1, Math.min(Number((cfg.supabase || {}).pageSize) || 1000, 1000));
-      const changedRows = []; let newWatermark = watermark;
-      for (let offset = 0; ; offset += size) {
-        // gt (exclusive): rows at exactly the watermark were already merged by the previous full load.
-        const query = '?select=payload,updated_at&order=updated_at.asc' + (watermark ? '&updated_at=gt.' + encodeURIComponent(watermark) : '');
-        const rows = await fetchRows(query, offset, size);
-        for (const r of rows) { if (r && r.payload && typeof r.payload === 'object') { changedRows.push(r); newWatermark = later(newWatermark, r.updated_at); } }
-        if (rows.length < size) break;
-      }
-      if (!changedRows.length) { catalog.meta = { total: have.length, source: 'indexeddb', updatedAt: cached.updatedAt, watermark }; return { items: have, changed: 0, added: 0, updated: 0, deleted: 0, watermark }; }
-      const prepared = await prepareAll(changedRows.map(r => r.payload));
-      const byId = new Map(have.map(p => [p.id, p]));
-      let added = 0, updated = 0, deleted = 0;
-      for (const p of prepared) {
-        const prev = byId.get(p.id);
-        if (prev && !prev.deleted && p.deleted) deleted++;       // record soft-deleted since last sync
-        else if (!prev && !p.deleted) added++;                    // brand new record
-        else if (prev) updated++;                                 // record content refreshed
-        byId.set(p.id, p); // soft-deleted records stay in the mirror so they cannot resurrect
-      }
-      const items = [...byId.values()]; // stable order: existing stay in place, new ones append
-      catalog.meta = { total: items.length, source: 'supabase', updatedAt: Date.now(), watermark: newWatermark };
-      catalog.source = 'supabase';
-      cacheWrite(items, newWatermark).catch(() => { });
-      return { items, changed: changedRows.length, added, updated, deleted, watermark: newWatermark };
     },
     clearCache: cacheClear,
     prepare

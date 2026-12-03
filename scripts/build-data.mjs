@@ -129,7 +129,7 @@ for (let i = 0; i < items.length; i += chunkSize) {
   await writeFile(resolve(ROOT, 'data', file), JSON.stringify(part));
   chunks.push({ file, count: part.length, start: i + 1, end: i + part.length });
 }
-// Emit merged JSON and chunked import artifacts for validation and database sync; the PWA itself reads Supabase.
+// Emit merged JSON and chunked import artifacts for validation; the PWA reads the bundled chunks in data/.
 await writeFile(resolve(ROOT, 'data/perfumes.json'), JSON.stringify(items));
 const manifest = { total: items.length, chunk_size: chunkSize, chunks };
 await writeFile(resolve(ROOT, 'data/manifest.json'), JSON.stringify(manifest, null, 2) + '\n');

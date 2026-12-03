@@ -26,11 +26,6 @@ jobs:
         run: node scripts/build-data.mjs
       - name: Validate chunks and metadata
         run: node scripts/validate-data.mjs
-      - name: Sync catalogue to Supabase (optional)
-        env:
-          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
-          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
-        run: node scripts/sync-supabase.mjs
       - name: Commit updated data files
         run: |
           git config user.name 'github-actions[bot]'

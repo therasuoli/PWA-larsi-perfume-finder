@@ -1252,14 +1252,14 @@
 
   /* ================= agent chat view ================= */
   let agentGreeted = false;
-  let puterStatusKnown = false;
-  // v8.13: Gemini-primary assistant. null = undecided (try Gemini), 'gemini' = Gemini is
-  // answering, 'fallback' = user confirmed switching to the local Puter/rule-based path. Set
-  // once per session so the user isn't re-prompted on every message.
+  // v9.0: Gemini-primary assistant. null = undecided (try Gemini), 'gemini' = Gemini answered,
+  // 'fallback' = user confirmed switching to the local rule-based engine. Set once per session so
+  // the user isn't re-prompted on every message. (Puter removed — the local engine is always ready.)
   let geminiChoice = null;
-  // v8.14: when the owner sets/clears the Gemini key in تنظیمات, reset the session choice so the
-  // next message re-evaluates (Gemini if a key now exists, local otherwise) + refresh the badge.
-  window.addEventListener('larsi:gemini-key', () => { geminiChoice = null; refreshPuterBadge(); });
+  // v8.14/v9.0: reset the session choice when the Gemini provisioning changes + refresh the badge.
+  // (The larsi:gemini-key event is no longer fired from settings in v9.0 — there is no key field —
+  // but the listener is kept for future use + is harmless.)
+  window.addEventListener('larsi:gemini-key', () => { geminiChoice = null; refreshAgentBadge(); });
   function say(html, user) {
     const d = document.createElement('div'); d.className = 'msg' + (user ? ' u' : ''); d.innerHTML = html;
     $('#chat').append(d);
@@ -1267,31 +1267,21 @@
     return d;
   }
   function agentGreetingHTML() {
-    const puterOn = LPF.agent && LPF.agent.isPuterReady && LPF.agent.isPuterReady();
-    // Three states: online (green), connecting (yellow), offline (red/grey)
-    const state = puterOn ? 'online' : (puterStatusKnown === false ? 'offline' : 'connecting');
-    const stateText = {
-      online: 'لارسی آنلاین',
-      connecting: 'در حال اتصال…',
-      offline: 'آفلاین — حالت محلی'
-    }[state];
+    // v9.0: no Puter. Before the first message the badge shows the local engine is ready; once
+    // Gemini answers it flips to online, or to local-mode if the user chose the fallback.
+    const state = 'offline';
+    const stateText = 'حالت محلی — آماده';
     const statusDot = `<span class="ai-status" data-state="${state}" role="status" aria-live="polite"><span class="ai-status-dot"></span><span class="ai-status-text">${stateText}</span></span>`;
     const cityName = (LPF.wx.location && LPF.wx.location.name) || 'شیراز';
     const weatherLine = LPF.wx.ok ? `الان ${esc(cityName)} ${fa(LPF.wx.t)} درجه‌ست و ${FA.season(LPF.wx.season || monthSeason())} سراغمون رسیده. ` : '';
     return `${statusDot}<p style="margin:8px 0 0">سلام! من لارسی‌ام، دستیار خودمونیِ تو برای عطر. ${weatherLine}هر چی دوست داری بپرس — از عطر و رایحه تا چیزای دیگه؛ اگه بتونم جواب می‌دم. اگه پیشنهاد عطر بخوای، قشنگ با دلیلش بهت می‌گم. بگو دنبال چه حسی هستی؟ 🌿</p>`;
   }
-  function refreshPuterBadge() {
-    const puterOn = !!(LPF.agent && LPF.agent.isPuterReady && LPF.agent.isPuterReady());
-    // v8.13: Gemini-primary. Once Gemini has answered (geminiChoice='gemini') the badge reflects
-    // Gemini online; if the user switched to the local fallback ('fallback') it shows local mode.
-    // Before either happens, fall back to the Puter connecting/online/offline states.
+  // v9.0: refresh the agent status badge (Gemini online vs local-engine offline). Puter removed.
+  function refreshAgentBadge() {
     let newState, label;
     if (geminiChoice === 'gemini') { newState = 'online'; label = 'لارسی آنلاین · Gemini'; }
     else if (geminiChoice === 'fallback') { newState = 'offline'; label = 'حالت محلی · الگوریتم'; }
-    else {
-      newState = puterOn ? 'online' : (puterStatusKnown === false ? 'offline' : 'connecting');
-      label = { online: 'لارسی آنلاین', connecting: 'در حال اتصال…', offline: 'آفلاین — حالت محلی' }[newState];
-    }
+    else { newState = 'offline'; label = 'حالت محلی — آماده'; }
     document.querySelectorAll('#chat .ai-status').forEach(el => {
       if (el.dataset.state !== newState) {
         el.dataset.state = newState;
@@ -1306,7 +1296,6 @@
       const lbl = hdr.querySelector('.lbl');
       if (lbl) lbl.textContent = label;
     }
-    if (puterOn) puterStatusKnown = true;
   }
   // v8.5: render the weather/location context strip in the agent header. The greeting promises
   // "با هوای شهرت" — this makes that promise visible by showing the actual temp + condition the
@@ -1356,7 +1345,7 @@
       w.scrollIntoView({ block: 'end', behavior: reduced() ? 'auto' : 'smooth' });
     }, wait);
   }
-  // Local fallback (Puter.js → rule-based engine). Used after the user confirms switching.
+  // Local fallback (rule-based engine). Used after the user confirms switching from Gemini.
   function runFallback(text, w) {
     const startedAt = Date.now();
     Promise.resolve()
@@ -1394,7 +1383,7 @@
     w.classList.remove('with-picks');
     w.innerHTML = `<p class="muted">جیمنی الان در دسترس نیست (<b>${esc(reason)}</b>). ادامه با دستیار محلی لارسی (الگوریتم پیشنهاد)?</p>`;
     const yes = document.createElement('button'); yes.className = 'btn pri'; yes.type = 'button'; yes.textContent = 'بله، ادامه بده';
-    yes.onclick = () => { geminiChoice = 'fallback'; refreshPuterBadge(); w.classList.remove('with-picks'); w.innerHTML = '<span class="dots"><i></i><i></i><i></i></span>'; runFallback(text, w); };
+    yes.onclick = () => { geminiChoice = 'fallback'; refreshAgentBadge(); w.classList.remove('with-picks'); w.innerHTML = '<span class="dots"><i></i><i></i><i></i></span>'; runFallback(text, w); };
     const no = document.createElement('button'); no.className = 'btn ghost'; no.type = 'button'; no.textContent = 'خیر';
     no.onclick = () => { w.classList.remove('with-picks'); w.innerHTML = '<p class="muted">باشه. وقتی جیمنی در دسترس شد دوباره امتحان کن.</p>'; w.scrollIntoView({ block: 'end', behavior: reduced() ? 'auto' : 'smooth' }); };
     const row = document.createElement('div'); row.className = 'id-upload-btns'; row.style.marginTop = '10px';
@@ -1406,13 +1395,13 @@
   // the confirmation prompt so the user decides whether to switch.
   function runRemote(text, w) {
     if (geminiChoice === 'fallback') { runFallback(text, w); return; }
-    // v8.16: no Worker APP_TOKEN configured (visitor, or owner hasn't set it in تنظیمات yet)
-    // → skip Gemini silently + use the local assistant. No prompt spam for visitors.
+    // v9.0: if the Worker URL isn't configured (e.g. running from a fork without the Worker),
+    // skip Gemini silently + use the local engine. No prompt spam for visitors.
     if (!(LPF.agent && LPF.agent.hasGeminiProxy && LPF.agent.hasGeminiProxy())) { runFallback(text, w); return; }
     const startedAt = Date.now();
     Promise.resolve()
       .then(() => LPF.agent.gemini(text))
-      .then(reply => { geminiChoice = 'gemini'; refreshPuterBadge(); renderAgentResult(reply, w, startedAt); })
+      .then(reply => { geminiChoice = 'gemini'; refreshAgentBadge(); renderAgentResult(reply, w, startedAt); })
       .catch(err => {
         console.warn('[LPF.agent] Gemini unavailable, prompting for fallback:', (err && err.code) || err);
         promptGeminiFallback(text, w, err);
@@ -1420,15 +1409,14 @@
   }
   function agentView(text) {
     // v8.5: sync the persona-header status badge + weather context every time the view opens.
-    refreshPuterBadge();
+    refreshAgentBadge();
     renderAgentContext();
     if (!agentGreeted) {
       agentGreeted = true;
       say(agentGreetingHTML());
       $('#agentChips').innerHTML = LPF.agent.QUICK.map(t => `<button class="chip" type="button" data-q="${esc(t)}">${esc(t)}</button>`).join('');
-      // Poll briefly for Puter.js to come up, then flip the badge.
-      let tries = 0;
-      const iv = setInterval(() => { refreshPuterBadge(); renderAgentContext(); if (++tries > 6 || puterStatusKnown) clearInterval(iv); }, 1500);
+      // v9.0: no Puter to wait for — one badge refresh + a weather-context render suffices.
+      refreshAgentBadge(); renderAgentContext();
     }
     if (!text) return;
     say(esc(text), true);
@@ -2506,10 +2494,11 @@
         list = await repo.catalog.loadBundled();
         if (list) cacheAge = 0;
       }
-      // Speed tier 3: Live fetch from Supabase (slowest, but always up-to-date)
-      if (!list) { list = await repo.catalog.load(); cacheAge = 0; }
+      // (v9.0: Supabase removed. The catalogue is the bundled JSON in data/ — served from the
+      // GitHub Pages CDN alongside the app. If both the IndexedDB cache + the bundled chunks are
+      // unavailable, the app cannot boot; show a retry. Offline users always have the cache.)
     } catch (e) {
-      dom.grid.innerHTML = `<div class="empty"><p>بارگذاری بانک عطرها از Supabase انجام نشد. اتصال را بررسی کن و دوباره تلاش کن.</p><button class="btn pri" type="button" data-retry>تلاش دوباره</button></div>`;
+      dom.grid.innerHTML = `<div class="empty"><p>بارگذاری بانک عطرها ناموفق بود. اتصال اینترنت را بررسی کن و دوباره تلاش کن.</p><button class="btn pri" type="button" data-retry>تلاش دوباره</button></div>`;
       return;
     }
     items = list; buildIndex(); buildFilterOptions();
@@ -2538,30 +2527,9 @@
       }).catch(() => {});
     }
 
-    // Speed: delta sync deferred to idle so it never blocks the first interaction
-    if (cacheAge >= (cfg.data.syncIntervalHours || 6) * 3600000) {
-      const runSync = () => repo.catalog.sync().then(res => {
-        // Strict validation: a truthy-but-non-array `res.items` (e.g. an HTML error page parsed
-        // into an object, or a string) used to reassign `items` to a non-array and then crash
-        // inside buildIndex() — `live = items.filter(...)` — leaving `byId` already cleared and
-        // every subsequent openDetail silently failing for the rest of the session.
-        if (!res || !Array.isArray(res.items) || !res.items.length) return;
-        items = res.items; buildIndex(); buildFilterOptions(); renderHome(); syncFilterUI(); render(); updateTray();
-        LPF.settings.setCatalog(items, byId, live.filter(p => repo.images.get(p)).length);
-        LPF.agent.init(live, FA, S.disliked, openDetail, ST);
-        // Reconcile the open detail sheet against the fresh catalogue: if the perfume was
-        // deleted in sync, close the sheet; if it was updated, re-render with the new object
-        // so the user never sees stale notes/name from the pre-sync product.
-        if (current) {
-          const fresh = byId.get(current.id);
-          if (!fresh || fresh.deleted) { if (dom.dlg && dom.dlg.open) dom.dlg.close(); current = null; }
-          else if (fresh !== current) { current = fresh; renderDetail(fresh); }
-        }
-      }).catch(() => { });
-      // Use requestIdleCallback so the sync doesn't compete with the user's first scroll
-      if (window.requestIdleCallback) requestIdleCallback(runSync, { timeout: 4000 });
-      else setTimeout(runSync, 800);
-    }
+    // v9.0: Supabase delta-sync removed. Freshness is handled by the deferred isCacheStale check
+    // above (manifest watermark → clearCache + loadBundled). The bundled chunks are the only source;
+    // offline users keep their last IndexedDB cache.
     routeDeepLink();
     registerSW();
   }

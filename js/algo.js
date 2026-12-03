@@ -62,7 +62,7 @@
     return { df, idf };
   }
 
-  /** Weighted note-overlap similarity against the whole catalogue (Supabase-only, no external data).
+  /** Weighted note-overlap similarity against the whole catalogue (catalogue-only, no external data).
    *  opts.disliked: Set of ids to hide. Returns [{p, score(0-99), shared}] sorted, max 14. */
   function similarLocal(p, items, ctx, opts) {
     const disliked = opts && opts.disliked;

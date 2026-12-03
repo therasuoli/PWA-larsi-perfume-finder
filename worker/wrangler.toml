@@ -1,8 +1,24 @@
-# Larsi Perfume Finder — Gemini proxy Worker (Cloudflare, v8.16)
-# Deploy:  CLOUDFLARE_ACCOUNT_ID=cf45a5506b23971a5fca97e3c13dde3e npx wrangler@latest deploy
-# Secrets: npx wrangler secret put GEMINI_API_KEY   (the Gemini key — set it once)
-#          npx wrangler secret put APP_TOKEN        (a random access string the browser sends)
+# Larsi Perfume Finder — Gemini proxy Worker (Cloudflare, v9.0)
+#
+# Deploy (one-time, or on every push to worker/ via .github/workflows/deploy-worker.yml):
+#   CLOUDFLARE_API_TOKEN=<token> CLOUDFLARE_ACCOUNT_ID=cf45a5506b23971a5fca97e3c13dde3e \
+#     npx wrangler@latest deploy
+#
+# Secret (set once, then idempotent on each deploy):
+#   echo "<gemini-key>" | npx wrangler@latest secret put GEMINI_API_KEY
+# (The GitHub Action sets GEMINI_API_KEY automatically from the repo secret of the same name.)
+#
+# Abuse-resistance layers live in index.js: origin allowlist, per-IP rate limit (KV below),
+# 4MB body cap, model allowlist, payload validation, upstream timeout. NO APP_TOKEN — the browser
+# holds nothing (CORS is not authentication; see index.js header for the full threat model).
 name = "larsi-gemini"
 main = "index.js"
 compatibility_date = "2024-09-23"
 workers_dev = true
+
+# Per-IP rate-limit store. Namespace id is stable per account — created once via
+# `wrangler kv:namespace create RATE_LIMIT` (or the Cloudflare API). Reuse this id on every deploy
+# so the rate-limit counters persist. Account: cf45a5506b23971a5fca97e3c13dde3e.
+[[kv_namespaces]]
+binding = "RATE_LIMIT"
+id = "a26aa016f0fe4b09814829671abcf557"

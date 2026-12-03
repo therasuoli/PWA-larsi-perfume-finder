@@ -1,7 +1,7 @@
 // Phase 4 verification: inverted-index search (exact, stop-word, prefix, typo, Persian).
 // Replicates the app.js searchIds logic against the real catalogue + prints result counts.
 import { readFileSync } from 'node:fs';
-globalThis.window = globalThis; globalThis.self = globalThis; globalThis.LPF = { config: { supabase: {} }, fa: {} };
+globalThis.window = globalThis; globalThis.self = globalThis; globalThis.LPF = { config: {}, fa: {} };
 await import('../js/lang-fa.js');
 await import('../js/algo.js');
 await import('../js/repo.js');

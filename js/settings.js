@@ -201,40 +201,19 @@
       S.disliked.delete(b.dataset.undislike); ST.saveDisliked(); renderDisliked();
       toastFn('این عطر دوباره در پیشنهادها دیده می‌شود');
     });
-    // v8.16: Cloudflare Worker APP_TOKEN — a low-privilege access string stored in the browser's
-    // localStorage. Sent as Bearer to the Worker (cfg.gemini.workerUrl), which validates it before
-    // calling Gemini with the GEMINI_API_KEY secret. If leaked, APP_TOKEN can at most trigger Gemini
-    // chats (quota drain) — it cannot read the Gemini key (that lives only in the Worker secret).
+    // v9.0: Gemini-proxy status (read-only). The Worker URL is set in config.js; there is NO
+    // browser-held token (the Worker is public + abuse-resistant: origin allowlist + per-IP rate
+    // limit). This just tells the owner whether the proxy is configured. The Gemini key lives only
+    // in the Worker secret GEMINI_API_KEY (set via the dashboard or the deploy-worker Action).
     (function () {
-      const TOKEN_LS = 'larsi_app_token';
-      const inp = $('#appTokenInput'), status = $('#appTokenStatus');
-      if (!inp || !status) return;
-      function render() {
-        const has = !!localStorage.getItem(TOKEN_LS);
-        if (has) {
-          status.innerHTML = '<b style="color:var(--ok)">✓ توکن دستیار ذخیره شد</b> — پروکسی Gemini فعال است (هر پاسخ ~۰٫۵ ثانیه)';
-        } else {
-          status.textContent = 'توکنی ذخیره نشده — لارسی از دستیار محلی استفاده می‌کند.';
-        }
+      const status = $('#geminiProxyStatus');
+      if (!status) return;
+      const workerUrl = (cfg.gemini && cfg.gemini.workerUrl) || '';
+      if (workerUrl) {
+        status.innerHTML = '<b style="color:var(--ok)">✓ Gemini فعال</b> — پروکسی Cloudflare Worker متصل است (هر پاسخ ~۰٫۵ ثانیه، بدون VPN).';
+      } else {
+        status.textContent = 'Worker پیکربندی نشده — لارسی از دستیار محلی استفاده می‌کند.';
       }
-      render();
-      $('#appTokenSave').addEventListener('click', () => {
-        const v = (inp.value || '').trim();
-        if (!v) { toastFn('توکنی وارد نکرده‌ای'); return; }
-        if (!/^[0-9a-f]{16,}$/i.test(v)) { toastFn('توکن درست نیست — باید رشتهٔ hex باشد که از Cloudflare ساخته شده'); return; }
-        try { localStorage.setItem(TOKEN_LS, v); } catch { toastFn('ذخیره نشد — حافظهٔ مرورگر پر است'); return; }
-        inp.value = '';
-        render();
-        toastFn('توکن دستیار ذخیره شد — Gemini فعال شد');
-        window.dispatchEvent(new Event('larsi:gemini-key'));
-      });
-      $('#appTokenClear').addEventListener('click', () => {
-        localStorage.removeItem(TOKEN_LS);
-        inp.value = '';
-        render();
-        toastFn('توکن دستیار پاک شد — لارسی به حالت محلی برمی‌گردد');
-        window.dispatchEvent(new Event('larsi:gemini-key'));
-      });
     })();
     // PWA install
     let deferred = null;

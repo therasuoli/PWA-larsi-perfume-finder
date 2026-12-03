@@ -80,4 +80,4 @@ console.log(`Total enriched records processed: ${enriched.length}`);
 // Save the merged catalogue back
 await writeFile(OUT, JSON.stringify(catalogue));
 console.log(`\nSaved merged catalogue → ${OUT}`);
-console.log('NOTE: run scripts/fetch-to-repo.mjs next to rebuild the chunked files.');
+console.log('NOTE: run scripts/build-data.mjs next to rebuild the chunked files in data/.');

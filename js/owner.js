@@ -1,6 +1,8 @@
-/* Larsi Perfume Finder — owner console (v7.2).
-   Unlisted page (owner.html). Catalogue management via the Supabase Edge Function:
-   no GitHub token, no password hash and no service key ever reach the browser. */
+/* Larsi Perfume Finder — owner console (v9.0).
+   Unlisted page (owner.html). v9.0: Supabase removed — the bank-upload Edge Function is gone.
+   Catalogue updates now flow through the build scripts (scripts/build-data.mjs → data/perfumes-*.json)
+   + a git commit, deployed by GitHub Pages. This console keeps the local file preview + analytics;
+   the upload/delete buttons explain the new path. No secrets reach the browser. */
 (function () {
   'use strict';
   const LPF = window.LPF, cfg = LPF.config, algo = LPF.algo;
@@ -50,68 +52,44 @@
     return records;
   }
 
-  /* ---- Edge Function calls ---- */
-  function endpoint() { return (cfg.supabase.functionsBase || '').replace(/\/$/, '') + '/bank-upload'; }
-  async function callBank(action, body) {
-    const password = $('#ownerPassword').value;
-    if (!password) throw new Error('رمز مالک را وارد کن');
-    const res = await fetch(endpoint(), {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'x-bank-password': password },
-      body: JSON.stringify({ action, ...body }),
-    });
-    const data = await res.json().catch(() => ({}));
-    if (!res.ok) throw new Error(data.error || ('HTTP ' + res.status));
-    return data;
-  }
+  /* ---- catalogue management (v9.0: Supabase removed) ----
+   * The bank-upload Edge Function + the Supabase backend are gone. Catalogue updates now happen via
+   * the build scripts (scripts/build-data.mjs reads the enriched JSON → writes data/perfumes-*.json
+   * chunks) + a git commit, deployed by GitHub Pages. The owner console keeps the local file
+   * preview (parse + validate, no network) so the owner can sanity-check a batch before committing;
+   * the "upload" + "delete" buttons now explain the new path instead of calling a dead endpoint. */
 
   /* ---- bindings ---- */
-  $('#bankFile').addEventListener('change', e => {
-    state.file = e.target.files[0] || null;
-    $('#bankPreviewBtn').disabled = $('#bankUploadBtn').disabled = !state.file;
-    $('#bankFileInfo').textContent = state.file ? `${state.file.name} · ${fa(Math.round(state.file.size / 1024))} کیلوبایت` : 'فایلی انتخاب نشده است.';
-    state.rows = [];
-    status(state.file ? 'فایل انتخاب شد؛ برای بررسی روی «پیش‌نمایش و شمارش» بزن.' : 'هنوز فایلی انتخاب نشده است.');
-  });
-
-  $('#bankPreviewBtn').addEventListener('click', async () => {
-    try {
-      state.rows = await readRecords(state.file);
-      const withNotes = state.rows.filter(p => (p.top || []).length + (p.heart || []).length + (p.base || []).length || (p.notes || []).length).length;
-      status(`${fa(state.rows.length)} رکورد معتبر آماده ارسال است (${fa(withNotes)} رکورد دارای نت). رکوردهای هم‌شناسه با داده جدید به‌روزرسانی می‌شوند.`);
-    } catch (e) { status('خطا: ' + e.message, true); }
-  });
-
-  $('#bankUploadBtn').addEventListener('click', async () => {
-    const btn = $('#bankUploadBtn');
-    btn.disabled = true; btn.textContent = 'در حال اعتبارسنجی…';
-    try {
-      const records = state.rows.length ? state.rows : await readRecords(state.file);
-      // The Edge Function accepts at most 2000 records per call; larger files are chunked.
-      const CHUNK = 2000;
-      let sent = 0, upserted = 0;
-      for (let i = 0; i < records.length; i += CHUNK) {
-        status(`در حال ارسال ${fa(i + 1)} تا ${fa(Math.min(i + CHUNK, records.length))} از ${fa(records.length)}…`);
-        const res = await callBank('upsert', { records: records.slice(i, i + CHUNK) });
-        upserted += res.upserted || 0; sent += Math.min(CHUNK, records.length - i);
-      }
-      status(`ارسال موفق بود: ${fa(upserted)} رکورد ثبت/به‌روزرسانی شد. «بررسی به‌روزرسانی برنامه» را در تنظیمات بزن تا کلاینت‌ها فقط همین تغییرات را دریافت کنند.`);
-      toast('بانک عطر به‌روزرسانی شد');
+  const bankFile = $('#bankFile');
+  if (bankFile) {
+    bankFile.addEventListener('change', e => {
+      state.file = e.target.files[0] || null;
+      const previewBtn = $('#bankPreviewBtn'), uploadBtn = $('#bankUploadBtn');
+      if (previewBtn) previewBtn.disabled = !state.file;
+      if (uploadBtn) uploadBtn.disabled = true;
+      const info = $('#bankFileInfo');
+      if (info) info.textContent = state.file ? `${state.file.name} · ${fa(Math.round(state.file.size / 1024))} کیلوبایت` : 'فایلی انتخاب نشده است.';
       state.rows = [];
-    } catch (e) {
-      status('خطا: ' + e.message, true);
-      toast('ارسال انجام نشد');
-    } finally { btn.disabled = !state.file; btn.textContent = 'اعتبارسنجی و ارسال'; }
-  });
-
-  $('#deleteBtn').addEventListener('click', async () => {
-    try {
-      const ids = $('#deleteIds').value.split(/[,،\s]+/).map(s => s.trim()).filter(Boolean);
-      if (!ids.length) throw new Error('حداقل یک شناسه وارد کن');
-      const res = await callBank('delete', { ids });
-      status(`علامت‌گذاری حذف انجام شد: ${fa(res.deleted || 0)} رکورد با پرچم deleted:true پنهان شد.`);
-      toast('رکوردها حذف نرم شدند');
-    } catch (e) { status('خطا: ' + e.message, true); }
+      status(state.file ? 'فایل انتخاب شد؛ برای بررسی روی «پیش‌نمایش و شمارش» بزن.' : 'هنوز فایلی انتخاب نشده است.');
+    });
+    const previewBtn = $('#bankPreviewBtn');
+    if (previewBtn) previewBtn.addEventListener('click', async () => {
+      try {
+        state.rows = await readRecords(state.file);
+        const withNotes = state.rows.filter(p => (p.top || []).length + (p.heart || []).length + (p.base || []).length || (p.notes || []).length).length;
+        status(`${fa(state.rows.length)} رکورد معتبر (${fa(withNotes)} دارای نت). ارسال به سرور حذف شده — برای ثبت، خروجی build-data را commit کن.`);
+      } catch (e) { status('خطا: ' + e.message, true); }
+    });
+    const uploadBtn = $('#bankUploadBtn');
+    if (uploadBtn) uploadBtn.addEventListener('click', () => {
+      status('در نسخه ۹٫۰ ارسال به سرور (Supabase) حذف شد. مسیر جدید: scripts/build-data.mjs → data/perfumes-*.json → git commit → GitHub Pages.', true);
+      toast('ارسال غیرفعال است — از اسکریپت‌ها و git استفاده کن');
+    });
+  }
+  const deleteBtn = $('#deleteBtn');
+  if (deleteBtn) deleteBtn.addEventListener('click', () => {
+    status('حذف نرم روی سرور حذف شد (Supabase برداشته شد). برای حذف عطر، رکورد را از data/perfumes-*.json پاک کن و commit کن.', true);
+    toast('حذف غیرفعال است — از git استفاده کن');
   });
 
   /* ---- local analytics viewer (no cookies, per-device) ---- */

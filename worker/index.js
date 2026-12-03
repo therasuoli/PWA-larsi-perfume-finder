@@ -1,93 +1,188 @@
-// Larsi Perfume Finder — Gemini proxy (Cloudflare Worker, v8.16)
+// Larsi Perfume Finder — Gemini proxy (Cloudflare Worker, v9.0)
 // ---------------------------------------------------------------------------
-// WHY: Gemini blocks requests from Iranian IPs (FAILED_PRECONDITION "User location is not
-// supported"). This Worker runs on Cloudflare's edge (non-Iran IP), so Gemini sees a non-Iran
-// origin + responds normally. The browser never holds the Gemini key — it lives only in the
-// Worker secret GEMINI_API_KEY, set via the Cloudflare dashboard (or `wrangler secret put`).
+// WHY: Gemini blocks Iranian IPs (FAILED_PRECONDITION "User location is not supported"). This
+// Worker runs on Cloudflare's edge (non-Iran IP), so Gemini sees a non-Iran origin + responds.
+// The Gemini API key lives ONLY in the Worker secret GEMINI_API_KEY — never in the browser/repo.
 //
-// ACCESS CONTROL: the Worker validates a low-privilege APP_TOKEN (Bearer header) from the
-// browser. The browser stores APP_TOKEN in localStorage (entered once in تنظیمات). If leaked,
-// APP_TOKEN can at most trigger Gemini chats (quota drain) — it cannot read the Gemini key.
+// ABUSE RESISTANCE (this is a PUBLIC PWA — there is NO browser-held secret; CORS is NOT
+// authentication). Layers, in order:
+//   1. ORIGIN allowlist: only the app's origin (https://therasuoli.github.io) + local dev may call
+//      from a browser. CORS reflects that single origin (never "*") AND the Worker checks the
+//      Origin header server-side. Stops cross-site browser abuse. (curl can spoof Origin — that is
+//      exactly what layers 2-4 are for.)
+//   2. PER-IP RATE LIMIT (Cloudflare KV namespace RATE_LIMIT): max RATE_LIMIT.max requests per
+//      RATE_LIMIT.windowSec per client IP (CF-Connecting-IP). Caps any single source. KV is
+//      eventually-consistent so the count is approximate — good enough for abuse throttling.
+//   3. REQUEST SIZE LIMIT + INPUT VALIDATION: body ≤ MAX_BODY_BYTES; model must be in
+//      ALLOWED_MODELS; contents a bounded array of valid text/inlineData parts; generationConfig
+//      bounded. Rejects malformed/oversized/unsupported-model requests before they reach Gemini.
+//   4. GEMINI TIMEOUT: the Worker aborts the upstream Gemini call after GEMINI_TIMEOUT_MS so a
+//      stalled request cannot tie up a request slot.
+// Residual risk (acknowledged, honest): a determined actor with many rotating IPs + a spoofed
+// Origin header could still consume some quota. That is the ceiling for a public, signup-less
+// PWA. To raise the bar further, add Cloudflare Turnstile (human verification) — see worker/README.
 //
-// FLOW: browser POSTs {model, contents, systemInstruction, generationConfig} + Authorization:
-// Bearer APP_TOKEN → Worker validates APP_TOKEN → calls Gemini with env.GEMINI_API_KEY →
-// returns {ok:true, text} or {ok:false, error}. Latency ~200-800ms (no cold-start polling).
-//
-// Deploy: see worker/wrangler.toml. Secrets (set via dashboard or wrangler secret put):
-//   GEMINI_API_KEY — the Gemini key (high value, NEVER in the browser/repo).
-//   APP_TOKEN      — a random string the browser sends (low privilege).
+// DEPLOY: worker/wrangler.toml (KV binding RATE_LIMIT). `npx wrangler deploy`, or the GitHub
+// Action .github/workflows/deploy-worker.yml (secrets CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID
+// / GEMINI_API_KEY). Secrets: GEMINI_API_KEY (high value). NO APP_TOKEN — the browser holds nothing.
 
 const GEMINI_BASE = 'https://generativelanguage.googleapis.com/v1beta/models/';
+const ALLOWED_ORIGINS = new Set([
+  'https://therasuoli.github.io'   // the PWA (GitHub Pages). Origin = scheme+host, no path.
+]);
+const ALLOWED_MODELS = new Set([
+  'gemini-flash-latest', 'gemini-2.5-flash', 'gemini-2.0-flash', 'gemini-2.0-flash-lite',
+  'gemini-1.5-flash', 'gemini-1.5-flash-8b'
+]);
+const MAX_BODY_BYTES = 4 * 1024 * 1024;        // 4MB — fits a base64 image (vision) at ~1024px JPEG
+const RATE_LIMIT = { max: 20, windowSec: 60 }; // 20 req/min/IP — generous for chat, caps abuse
+const GEMINI_TIMEOUT_MS = 45000;               // vision can be slower than text
 
-function json(body, status = 200, extra = {}) {
+function allowedOrigin(origin) {
+  if (ALLOWED_ORIGINS.has(origin)) return true;
+  // Local dev on any port (no real abuse risk; the Worker is public anyway).
+  return /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(origin);
+}
+function corsHeaders(origin) {
+  if (!allowedOrigin(origin)) return { Vary: 'Origin' }; // no ACAO → browser blocks the request
+  return {
+    'Access-Control-Allow-Origin': origin,
+    'Access-Control-Allow-Headers': 'Content-Type',
+    'Access-Control-Allow-Methods': 'POST, OPTIONS',
+    Vary: 'Origin'
+  };
+}
+function json(body, status, origin, extra) {
   return new Response(JSON.stringify(body), {
     status,
-    headers: {
-      'Content-Type': 'application/json; charset=utf-8',
-      'Access-Control-Allow-Origin': '*',
-      'Access-Control-Allow-Headers': 'Authorization, Content-Type',
-      'Access-Control-Allow-Methods': 'POST, OPTIONS',
-      'Cache-Control': 'no-store',
-      ...extra
-    }
+    headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', ...corsHeaders(origin), ...(extra || {}) }
   });
+}
+
+// Per-IP rate limit via KV. Returns true if allowed, false if over the limit. Fail-open (allow) if
+// KV is unbound or the IP is missing — availability over strictness for a public PWA.
+async function rateLimitOk(env, ip) {
+  if (!env.RATE_LIMIT || !ip) return true;
+  const key = 'rl:' + ip;
+  const now = Date.now();
+  let rec = null;
+  try { rec = await env.RATE_LIMIT.get(key, 'json'); } catch {}
+  const arr = Array.isArray(rec) ? rec : [];
+  const cutoff = now - RATE_LIMIT.windowSec * 1000;
+  const recent = arr.filter(t => typeof t === 'number' && t > cutoff);
+  if (recent.length >= RATE_LIMIT.max) return false;
+  recent.push(now);
+  try { await env.RATE_LIMIT.put(key, JSON.stringify(recent), { expirationTtl: RATE_LIMIT.windowSec + 10 }); } catch {}
+  return true;
+}
+
+// Validate the Gemini payload shape. Returns {ok:true} or {ok:false,error}.
+function validatePayload(p) {
+  if (!p || typeof p !== 'object') return { ok: false, error: 'bad-payload' };
+  const model = typeof p.model === 'string' ? p.model : '';
+  if (!ALLOWED_MODELS.has(model)) return { ok: false, error: 'bad-model' };
+  const contents = p.contents;
+  if (!Array.isArray(contents) || !contents.length) return { ok: false, error: 'bad-contents' };
+  if (contents.length > 8) return { ok: false, error: 'too-many-turns' };
+  for (const c of contents) {
+    if (!c || typeof c !== 'object') return { ok: false, error: 'bad-contents' };
+    const parts = c.parts;
+    if (!Array.isArray(parts) || !parts.length || parts.length > 12) return { ok: false, error: 'bad-parts' };
+    for (const part of parts) {
+      if (!part || typeof part !== 'object') return { ok: false, error: 'bad-parts' };
+      if (typeof part.text === 'string') { if (part.text.length > 32000) return { ok: false, error: 'text-too-long' }; continue; }
+      const inline = part.inlineData;
+      if (inline && typeof inline === 'object' && typeof inline.data === 'string' && typeof inline.mimeType === 'string') continue;
+      return { ok: false, error: 'bad-parts' };
+    }
+  }
+  const gc = p.generationConfig;
+  if (gc && typeof gc === 'object') {
+    if (gc.temperature != null && (typeof gc.temperature !== 'number' || gc.temperature < 0 || gc.temperature > 2)) return { ok: false, error: 'bad-config' };
+    if (gc.maxOutputTokens != null && (typeof gc.maxOutputTokens !== 'number' || gc.maxOutputTokens < 1 || gc.maxOutputTokens > 2048)) return { ok: false, error: 'bad-config' };
+    if (gc.topP != null && (typeof gc.topP !== 'number' || gc.topP < 0 || gc.topP > 1)) return { ok: false, error: 'bad-config' };
+  }
+  return { ok: true };
 }
 
 export default {
   async fetch(request, env) {
+    const origin = request.headers.get('Origin') || '';
+
     // CORS preflight
-    if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: {
-      'Access-Control-Allow-Origin': '*',
-      'Access-Control-Allow-Headers': 'Authorization, Content-Type',
-      'Access-Control-Allow-Methods': 'POST, OPTIONS',
-      'Access-Control-Max-Age': '86400'
-    }});
-    if (request.method !== 'POST') return json({ ok: false, error: 'method' }, 405);
+    if (request.method === 'OPTIONS') {
+      if (!allowedOrigin(origin)) return new Response(null, { status: 403 });
+      return new Response(null, { status: 204, headers: { ...corsHeaders(origin), 'Access-Control-Max-Age': '86400' } });
+    }
+    if (request.method !== 'POST') return json({ ok: false, error: 'method' }, 405, origin);
 
-    // Access control: validate APP_TOKEN.
-    const auth = request.headers.get('Authorization') || '';
-    const token = auth.replace(/^Bearer\s+/i, '').trim();
-    if (!env.APP_TOKEN) return json({ ok: false, error: 'no-app-token-configured' }, 500);
-    if (!token || token !== env.APP_TOKEN) return json({ ok: false, error: 'bad-token' }, 401);
+    // 1. ORIGIN allowlist (server-side). Reject browsers from other origins.
+    if (!allowedOrigin(origin)) return json({ ok: false, error: 'bad-origin' }, 403, origin);
 
-    // Gemini key must be set as a Worker secret.
-    if (!env.GEMINI_API_KEY) return json({ ok: false, error: 'no-key' }, 500);
+    // 2. REQUEST SIZE LIMIT (Content-Length + re-check after read).
+    const cl = Number(request.headers.get('Content-Length') || 0);
+    if (cl > MAX_BODY_BYTES) return json({ ok: false, error: 'too-large' }, 413, origin);
 
     let payload;
-    try { payload = await request.json(); }
-    catch { return json({ ok: false, error: 'bad-payload' }, 400); }
-
-    const model = payload.model || 'gemini-flash-latest';
-    const url = GEMINI_BASE + encodeURIComponent(model) + ':generateContent';
-
     try {
-      const res = await fetch(url, {
+      const text = await request.text();
+      if (text.length > MAX_BODY_BYTES) return json({ ok: false, error: 'too-large' }, 413, origin);
+      payload = JSON.parse(text);
+    } catch { return json({ ok: false, error: 'bad-payload' }, 400, origin); }
+
+    // 3. INPUT VALIDATION (model allowlist + payload shape).
+    const v = validatePayload(payload);
+    if (!v.ok) return json({ ok: false, error: v.error }, 400, origin);
+
+    // 4. PER-IP RATE LIMIT.
+    const ip = request.headers.get('CF-Connecting-IP') || '';
+    const allowed = await rateLimitOk(env, ip);
+    if (!allowed) return json({ ok: false, error: 'rate-limited' }, 429, origin);
+
+    // 5. GEMINI KEY must be set as a Worker secret.
+    if (!env.GEMINI_API_KEY) return json({ ok: false, error: 'no-key' }, 500, origin);
+
+    const model = payload.model;
+    const url = GEMINI_BASE + encodeURIComponent(model) + ':generateContent';
+    const body = JSON.stringify({
+      contents: payload.contents,
+      systemInstruction: payload.systemInstruction,
+      generationConfig: payload.generationConfig || { temperature: 0.7, maxOutputTokens: 600, topP: 0.95 }
+    });
+
+    // 6. CALL GEMINI with a hard timeout.
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), GEMINI_TIMEOUT_MS);
+    let res;
+    try {
+      res = await fetch(url, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'X-goog-api-key': env.GEMINI_API_KEY },
-        body: JSON.stringify({
-          contents: payload.contents,
-          systemInstruction: payload.systemInstruction,
-          generationConfig: payload.generationConfig || { temperature: 0.7, maxOutputTokens: 600, topP: 0.95 }
-        })
+        body,
+        signal: controller.signal
       });
-      const data = await res.json().catch(() => ({}));
-      if (!res.ok) {
-        const gerr = (data && data.error) || {};
-        const combined = `${gerr.message || ''} ${gerr.status || ''}`;
-        let code;
-        if (res.status === 400 && /location is not supported|FAILED_PRECONDITION/i.test(combined)) code = 'geo-blocked';
-        else if (res.status === 403) code = 'forbidden';
-        else if (res.status === 429) code = 'quota';
-        else if (res.status === 404) code = 'bad-model';
-        else code = 'http-' + res.status;
-        return json({ ok: false, error: code, detail: String(gerr.message || '').slice(0, 200) }, 502);
-      }
-      const cand = (data && data.candidates && data.candidates[0]) || null;
-      const text = cand && cand.content && cand.content.parts && cand.content.parts.map(p => p.text || '').join('').trim();
-      if (!text) return json({ ok: false, error: 'empty', finishReason: cand && cand.finishReason ? String(cand.finishReason) : '' }, 502);
-      return json({ ok: true, text });
     } catch (e) {
-      return json({ ok: false, error: 'network', detail: String((e && e.message) || '').slice(0, 200) }, 502);
+      clearTimeout(timer);
+      return json({ ok: false, error: (e && e.name === 'AbortError') ? 'upstream-timeout' : 'network', detail: String((e && e.message) || '').slice(0, 160) }, 502, origin);
     }
+    clearTimeout(timer);
+
+    let data;
+    try { data = await res.json(); } catch { return json({ ok: false, error: 'bad-upstream' }, 502, origin); }
+    if (!res.ok) {
+      const gerr = (data && data.error) || {};
+      const combined = `${gerr.message || ''} ${gerr.status || ''}`;
+      let code;
+      if (res.status === 400 && /location is not supported|FAILED_PRECONDITION/i.test(combined)) code = 'geo-blocked';
+      else if (res.status === 403) code = 'forbidden';
+      else if (res.status === 429) code = 'quota';
+      else if (res.status === 404) code = 'bad-model';
+      else code = 'http-' + res.status;
+      return json({ ok: false, error: code, detail: String(gerr.message || '').slice(0, 200) }, 502, origin);
+    }
+    const cand = (data && data.candidates && data.candidates[0]) || null;
+    const text = cand && cand.content && cand.content.parts && cand.content.parts.map(p => p.text || '').join('').trim();
+    if (!text) return json({ ok: false, error: 'empty', finishReason: cand && cand.finishReason ? String(cand.finishReason) : '' }, 502, origin);
+    return json({ ok: true, text }, 200, origin);
   }
 };

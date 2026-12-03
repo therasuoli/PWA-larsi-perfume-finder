@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>لارسی | پیدا کردن عطر</title>
 <meta name="description" content="Larsi Perfume Finder؛ جستجو، مقایسه و کشف عطر بر اساس نت‌ها، خانواده بویایی و سلیقه شما — بدون ثبت‌نام.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://js.puter.com; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob:; font-src 'self'; connect-src 'self' https://eixzihvihoammvremxrl.supabase.co https://api.open-meteo.com https://api.bigdatacloud.net https://api.puter.com https://puter.com https://api.js.puter.com; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob:; font-src 'self'; connect-src 'self' https://larsi-gemini.didav2ry.workers.dev https://api.open-meteo.com https://api.bigdatacloud.net; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="theme-color" content="#f7f3ec">
 <meta name="color-scheme" content="dark light">
 <meta name="application-name" content="Larsi Perfume Finder">
@@ -386,20 +386,11 @@
     <button class="btn ghost set-action" type="button" id="dislikeClear">پاک‌کردن همه</button>
   </div>
 
-  <!-- دستیار هوشمند: توکن APP_TOKEN برای پروکسی Cloudflare Worker (کلید Gemini در Worker Secret است) -->
+  <!-- دستیار هوشمند: Gemini via Cloudflare Worker (v9.0 — no browser-held key; the Worker is public + abuse-resistant) -->
   <div class="set-group">
     <h3 class="set-title">دستیار هوشمند (Gemini)</h3>
-    <p class="hint">برای فعال‌شدن Gemini <b>بدون VPN</b>: کلید Gemini در <b>Secretهای Cloudflare Worker</b> نگه داشته می‌شود (نه در کد، نه در مرورگر). اینجا فقط <b>توکن دستیار (APP_TOKEN)</b> را وارد می‌کنی — یک رشتهٔ hex که من ساختم + در Worker ست کردم. اپ این توکن را به Worker می‌فرستد؛ Worker از یک سرور Cloudflare (خارج ایران) Gemini را صدا می‌زند و پاسخ را برمی‌گرداند. توکن فقط در همین مرورگر (localStorage) ذخیره می‌شود. <a href="#v-about" data-go="about">راهنما</a></p>
-    <div class="set-field" style="margin-top:10px">
-      <span class="set-label">توکن دستیار (APP_TOKEN)</span>
-      <div class="key-row" style="display:flex;gap:8px;flex-wrap:wrap">
-        <input id="appTokenInput" type="password" class="search-input" placeholder="802b8af566…" autocomplete="off" spellcheck="false" style="flex:1;min-width:200px">
-        <button class="btn pri" type="button" id="appTokenSave">ذخیره</button>
-        <button class="btn ghost" type="button" id="appTokenClear">پاک‌کردن</button>
-      </div>
-      <p class="hint" id="appTokenStatus" style="margin-top:8px">—</p>
-      <p class="hint" style="margin-top:6px;color:var(--muted)">نکته: هر پاسخ حدود <b>۰٫۵ ثانیه</b> طول می‌کشد (Cloudflare Worker، بدون سرد-استارت). اگر «no-key» دیدی یعنی هنوز GEMINI_API_KEY را در Worker ست نکرده‌ای — در راهنما ببین.</p>
-    </div>
+    <p class="hint">Gemini <b>بدون VPN</b> فعال است: کلید Gemini فقط در <b>Secretهای Cloudflare Worker</b> نگه داشته می‌شود (نه در کد، نه در مرورگر). اپ مستقیم Worker را صدا می‌زند؛ Worker از یک سرور Cloudflare (خارج ایران) Gemini را فراخوانی می‌کند، با محدودیت نرخ و اعتبارسنجی مبدا. هیچ توکن یا کلیدی در مرورگر ذخیره نمی‌شود. هر پاسخ ~۰٫۵ ثانیه. <a href="#v-about" data-go="about">راهنما</a></p>
+    <p class="hint" id="geminiProxyStatus" style="margin-top:8px">—</p>
   </div>
 
 </section>
@@ -591,7 +582,6 @@
 <script src="js/analytics.js" defer></script>
 <script src="js/settings.js" defer></script>
 <script src="js/app.js" defer></script>
-<!-- Puter.js — public, no API key needed. Loaded async so it never blocks the app. -->
-<script src="https://js.puter.com/v2" async></script>
+<!-- v9.0: Puter.js removed. Gemini (text + vision) is proxied through the Cloudflare Worker (cfg.gemini.workerUrl). -->
 </body>
 </html>

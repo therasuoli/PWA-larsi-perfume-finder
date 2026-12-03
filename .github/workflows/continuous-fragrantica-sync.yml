@@ -24,9 +24,9 @@
 # PIPELINE:
 #   1. Extract data from Fragrantica → data/fragrantica-extracted.json
 #   2. Merge into the local catalogue DB → data/perfumes-NN.json + manifest + meta (v8.2:
-#      extraction writes DIRECTLY to the local DB — no Supabase round-trip needed)
+#      extraction writes DIRECTLY to the local DB — the bundled JSON is the only source)
 #   3. Commit ALL data/*.json to repo (always) — the live PWA reflects every extraction run
-#   4. Upload to Supabase (optional, only if SUPABASE_SERVICE_ROLE_KEY is configured)
+# (v9.0: Supabase removed — no upload step. The bundled JSON in data/ is the single source of truth.)
 #
 # IMAGE EXTRACTION (strict, per spec):
 #   Pattern 1 (PRIMARY): construct URL from product ID
@@ -42,16 +42,11 @@
 #
 # RESUME / DEDUP:
 #   - data/fragrantica-progress.json tracks all processed URLs (committed to repo)
-#   - data/fragrantica-extracted.json holds all records (committed to repo + uploaded to Supabase)
+#   - data/fragrantica-extracted.json holds all records (committed to repo)
 #   - Hourly runs skip already-processed URLs unless --refresh-older-than fires
 #
-# REQUIRED GITHUB SECRETS (configure in repo Settings → Secrets → Actions):
-#   - SUPABASE_URL                — e.g. https://eixzihvihoammvremxrl.supabase.co
-#   - SUPABASE_SERVICE_ROLE_KEY   — server-side service role key (NOT the anon key)
-#
-#   The anon/publishable key is already in js/config.js (safe to ship in browser).
-#   The service_role key can WRITE to the database and must be kept secret.
-#   Without these secrets, the Supabase upload step is skipped (data still goes to repo JSON).
+# v9.0: no GitHub secrets required for this workflow (Supabase removed). Extraction writes
+# directly to the committed JSON in data/ + pushes it back to main.
 name: Continuous Fragrantica sync
 
 on:
@@ -98,14 +93,6 @@ on:
         description: 'Hours: re-fetch records older than this (0=off, 168=1 week)'
         required: false
         default: '168'
-      skip_supabase:
-        description: 'Skip the Supabase upload step?'
-        required: false
-        type: choice
-        default: 'no'
-        options:
-          - 'no'
-          - 'yes'
       limit:
         description: 'Max perfumes to extract (0 = unlimited)'
         required: false
@@ -115,7 +102,6 @@ on:
     paths:
       - '.github/workflows/continuous-fragrantica-sync.yml'
       - 'scripts/fragrantica-extract.mjs'
-      - 'scripts/upload-fragrantica-to-supabase.mjs'
       - 'data/fragrantica-dictionary.mjs'
 
 permissions:
@@ -314,8 +300,8 @@ jobs:
         # v8.4: if: always() so a partial extraction (extractor timed out or hit the circuit
         # breaker) is still merged + committed below — the records fetched so far are not lost.
         if: always()
-        # v8.2: extraction now writes DIRECTLY to the local database — no Supabase round-trip
-        # required. Normalises data/fragrantica-extracted.json to the PWA schema, enriches
+        # v8.2/v9.0: extraction writes DIRECTLY to the local database (the bundled JSON in data/).
+        # Normalises data/fragrantica-extracted.json to the PWA schema, enriches
         # existing owner stubs by brand+name, adds new perfumes, drops soft-deleted/nameless
         # records, assigns a popularity `rank`, and rebuilds perfumes.json + chunked files +
         # manifest.json + meta.json in place. The commit below then ships the rebuilt catalogue
@@ -326,7 +312,7 @@ jobs:
         # Regenerate p/<slug>.html only when the merge actually ADDED perfumes (new slugs). A
         # rating/accords refresh doesn't need new SEO pages, so this is gated on new_perfumes>0
         # to avoid a multi-minute SEO rebuild on every hourly rating refresh. Reads the freshly
-        # merged perfumes.json via --offline (no Supabase round-trip).
+        # merged perfumes.json via --offline (the local catalogue JSON).
         if: steps.merge.outputs.new_perfumes && steps.merge.outputs.new_perfumes != '0'
         run: node scripts/build-seo.mjs --offline data/perfumes.json
 
@@ -378,17 +364,6 @@ jobs:
             git fetch origin main
             git rebase origin/main
           done
-
-      - name: Upload to Supabase (optional)
-        if: ${{ github.event.inputs.skip_supabase != 'yes' }}
-        continue-on-error: true   # don't fail the workflow if Supabase upload fails (data is already in repo)
-        env:
-          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
-          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
-        run: |
-          echo "=== Uploading fragrantica-extracted.json to Supabase ==="
-          node scripts/upload-fragrantica-to-supabase.mjs || true
-          echo "Supabase upload step completed (exit code ignored — see warning above for status)"
 
       - name: Clean up cache (don't commit HTML cache files)
         run: |

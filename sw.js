@@ -1,5 +1,5 @@
-/* Larsi Perfume Finder — Service Worker v8.16 (auto-invalidate cache on new products) */
-const VERSION = '8.16';
+/* Larsi Perfume Finder — Service Worker v9.0 (auto-invalidate cache on new products) */
+const VERSION = '9.0';
 const SHELL = `lpf-${VERSION}-shell`;
 const IMG = 'lpf-images-v2';
 // SW-scoped watermark tracker. Reset to null on SW restart (browser session). When the manifest
@@ -34,7 +34,7 @@ self.addEventListener('install', event => {
           }));
         }
       }
-    } catch { /* bundled data is best-effort — the app falls back to Supabase */ }
+    } catch { /* bundled data is best-effort — the app falls back to the IndexedDB cache */ }
     await self.skipWaiting();
   })());
 });
