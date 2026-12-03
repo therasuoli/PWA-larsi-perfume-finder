@@ -16,6 +16,21 @@ main = "index.js"
 compatibility_date = "2024-09-23"
 workers_dev = true
 
+# Smart Placement: run the Worker near the BACKEND (Gemini's servers, US) instead of near the
+# caller. Without this, the Worker runs at the Cloudflare PoP closest to the user — and Google
+# geo-blocks the Worker's outbound IP ("User location is not supported") because that PoP can be in
+# a restricted region. Smart Placement moves execution to a colo near generativelanguage.googleapis.com
+# so the outbound IP is US-based and Gemini accepts the call. NOTE: it needs a handful of requests
+# to "learn" the placement; the first few may still run at the edge.
+placement = { mode = "smart" }
+
+# Region Selection (FORCES US execution — the definitive geo-block fix). REQUIRES the Workers PAID
+# plan ($5/mo). On the free plan this field is silently ignored (verified: setting it via the API
+# returns success but does not persist). After upgrading to Workers Paid, redeploy and the Worker
+# runs in Western North America (US) → outbound IP is US → Gemini accepts. Until then, rely on
+# Smart Placement above (free but not instantaneous).
+region = "wnam"
+
 # Per-IP rate-limit store. Namespace id is stable per account — created once via
 # `wrangler kv:namespace create RATE_LIMIT` (or the Cloudflare API). Reuse this id on every deploy
 # so the rate-limit counters persist. Account: cf45a5506b23971a5fca97e3c13dde3e.
