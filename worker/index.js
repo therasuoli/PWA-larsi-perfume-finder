@@ -1,8 +1,13 @@
-// Larsi Perfume Finder — Gemini proxy (Cloudflare Worker, v9.0)
+// Larsi Perfume Finder — Gemini proxy (Cloudflare Worker, v9.1)
 // ---------------------------------------------------------------------------
-// WHY: Gemini blocks Iranian IPs (FAILED_PRECONDITION "User location is not supported"). This
-// Worker runs on Cloudflare's edge (non-Iran IP), so Gemini sees a non-Iran origin + responds.
-// The Gemini API key lives ONLY in the Worker secret GEMINI_API_KEY — never in the browser/repo.
+// WHY: Gemini geo-blocks the regions the Worker lands in. The Worker runs on Cloudflare's FREE
+// plan, which CANNOT pin a region — so it executes at the PoP nearest the CALLER (for users in
+// Iran, a PoP near Iran; from the test sandbox, HKG). Google returns "User location is not
+// supported" from those PoPs. So the Worker does NOT call Gemini directly in production: it
+// forwards to a US-region Vercel relay (env.RELAY_URL) that calls Gemini from a US IP. The relay
+// is authenticated with a shared secret (env.RELAY_TOKEN, header X-Relay-Token) and holds
+// GEMINI_API_KEY itself; it returns the RAW Gemini JSON, which this Worker parses below. A direct
+// fallback (env.GEMINI_API_KEY) is kept for when RELAY_URL is unset.
 //
 // ABUSE RESISTANCE (this is a PUBLIC PWA — there is NO browser-held secret; CORS is NOT
 // authentication). Layers, in order:
@@ -15,16 +20,17 @@
 //      eventually-consistent so the count is approximate — good enough for abuse throttling.
 //   3. REQUEST SIZE LIMIT + INPUT VALIDATION: body ≤ MAX_BODY_BYTES; model must be in
 //      ALLOWED_MODELS; contents a bounded array of valid text/inlineData parts; generationConfig
-//      bounded. Rejects malformed/oversized/unsupported-model requests before they reach Gemini.
-//   4. GEMINI TIMEOUT: the Worker aborts the upstream Gemini call after GEMINI_TIMEOUT_MS so a
+//      bounded. Rejects malformed/oversized/unsupported-model requests before they reach the relay.
+//   4. UPSTREAM TIMEOUT: the Worker aborts the relay/Gemini call after GEMINI_TIMEOUT_MS so a
 //      stalled request cannot tie up a request slot.
-// Residual risk (acknowledged, honest): a determined actor with many rotating IPs + a spoofed
-// Origin header could still consume some quota. That is the ceiling for a public, signup-less
-// PWA. To raise the bar further, add Cloudflare Turnstile (human verification) — see worker/README.
+// The relay (relay/api/gemini.js) re-checks model + X-Relay-Token, so even if its URL leaks it is
+// not an open proxy. Residual risk: a determined actor with many rotating IPs + a spoofed Origin
+// header could still consume some quota — the ceiling for a public, signup-less PWA.
 //
 // DEPLOY: worker/wrangler.toml (KV binding RATE_LIMIT). `npx wrangler deploy`, or the GitHub
 // Action .github/workflows/deploy-worker.yml (secrets CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID
-// / GEMINI_API_KEY). Secrets: GEMINI_API_KEY (high value). NO APP_TOKEN — the browser holds nothing.
+// / GEMINI_API_KEY). Secrets in relay mode: RELAY_URL + RELAY_TOKEN (the relay holds GEMINI_API_KEY).
+// In direct-fallback mode: GEMINI_API_KEY. See relay/README.md for the Vercel relay setup.
 
 const GEMINI_BASE = 'https://generativelanguage.googleapis.com/v1beta/models/';
 const ALLOWED_ORIGINS = new Set([
@@ -139,28 +145,49 @@ export default {
     const allowed = await rateLimitOk(env, ip);
     if (!allowed) return json({ ok: false, error: 'rate-limited' }, 429, origin);
 
-    // 5. GEMINI KEY must be set as a Worker secret.
-    if (!env.GEMINI_API_KEY) return json({ ok: false, error: 'no-key' }, 500, origin);
+    // 5. UPSTREAM CALL — relay mode (preferred) or direct Gemini (fallback).
+    // RELAY MODE (env.RELAY_URL + env.RELAY_TOKEN set): forward the validated payload to a Vercel
+    // serverless function running in US region iad1. That function calls Gemini from a US IP, so
+    // Google's region restriction is bypassed (the free Cloudflare Worker cannot pin a region, so
+    // it runs at the caller's nearest PoP — often a restricted region — and Gemini geo-blocks it).
+    // The relay returns the RAW Gemini JSON, parsed below exactly as the direct path. The relay is
+    // authenticated with a shared secret (X-Relay-Token) so it is not an open proxy; it holds
+    // GEMINI_API_KEY itself, so in relay mode the Worker does NOT need GEMINI_API_KEY.
+    // DIRECT FALLBACK (RELAY_URL unset): call Gemini directly with env.GEMINI_API_KEY. Kept so the
+    // Worker still functions if the relay is undeployed/removed (will hit geo-block in restricted
+    // regions, but does not break the contract). Response format is identical in both modes.
+    const useRelay = !!(env.RELAY_URL && env.RELAY_TOKEN);
+    if (!useRelay && !env.GEMINI_API_KEY) return json({ ok: false, error: 'no-key' }, 500, origin);
 
     const model = payload.model;
-    const url = GEMINI_BASE + encodeURIComponent(model) + ':generateContent';
-    const body = JSON.stringify({
+    const upBody = JSON.stringify({
+      model,
       contents: payload.contents,
       systemInstruction: payload.systemInstruction,
       generationConfig: payload.generationConfig || { temperature: 0.7, maxOutputTokens: 600, topP: 0.95 }
     });
 
-    // 6. CALL GEMINI with a hard timeout.
+    // 6. CALL UPSTREAM with a hard timeout.
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), GEMINI_TIMEOUT_MS);
     let res;
     try {
-      res = await fetch(url, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'X-goog-api-key': env.GEMINI_API_KEY },
-        body,
-        signal: controller.signal
-      });
+      if (useRelay) {
+        res = await fetch(env.RELAY_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'X-Relay-Token': env.RELAY_TOKEN },
+          body: upBody,
+          signal: controller.signal
+        });
+      } else {
+        const url = GEMINI_BASE + encodeURIComponent(model) + ':generateContent';
+        res = await fetch(url, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'X-goog-api-key': env.GEMINI_API_KEY },
+          body: upBody,
+          signal: controller.signal
+        });
+      }
     } catch (e) {
       clearTimeout(timer);
       return json({ ok: false, error: (e && e.name === 'AbortError') ? 'upstream-timeout' : 'network', detail: String((e && e.message) || '').slice(0, 160) }, 502, origin);
