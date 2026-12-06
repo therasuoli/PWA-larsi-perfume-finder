@@ -110,12 +110,26 @@
         return [...results, ...pad].slice(0, maxResults);
       }
     }
-    // Fallback: perfumes with the richest data (most notes + image + year)
-    return items
+    // Fallback (fresh user / no analytics): perfumes with the richest data, ROTATED BY LOCAL DAY
+    // so the «پیشنهاد امروز» rail changes daily (stable within one local day; new day → new window).
+    // v10.1: previously always sliced the same top-richness set → "doesn't change daily".
+    const pool = items
       .filter(p => !p.deleted && p.year && (p.top || p.notes))
       .sort((a, b) => richness(b) - richness(a))
-      .slice(0, maxResults)
-      .map(p => ({ p, score: richness(p), reasons: ['دادهٔ کامل'] }));
+      .slice(0, 60);
+    if (!pool.length) return items.filter(p => !p.deleted).slice(0, maxResults).map(p => ({ p, score: 0, reasons: ['پیشنهاد لارسی'] }));
+    const todayKey = new Date().toLocaleDateString('en-CA', { timeZone: Intl.DateTimeFormat().resolvedOptions().timeZone || undefined });
+    let hh = 2166136261; for (let i = 0; i < todayKey.length; i++) { hh ^= todayKey.charCodeAt(i); hh = Math.imul(hh, 16777619); }
+    const daySeed = (hh >>> 0);
+    const stride = 1 + (daySeed % 7);
+    const picked = []; const taken = new Set();
+    for (let i = 0; picked.length < maxResults && i < pool.length * 2; i++) {
+      let idx = (daySeed + i * stride) % pool.length;
+      if (taken.has(idx)) { for (let j = 1; j < pool.length; j++) { const k = (idx + j) % pool.length; if (!taken.has(k)) { idx = k; break; } } }
+      if (taken.has(idx)) break;
+      taken.add(idx); picked.push(pool[idx]);
+    }
+    return picked.map(p => ({ p, score: richness(p), reasons: ['دادهٔ کامل'] }));
   }
 
   function richness(p) {

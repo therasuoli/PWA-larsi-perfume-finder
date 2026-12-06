@@ -121,21 +121,59 @@
   // puter.ai.chat resolves to a ChatResponse; the text is at resp.message.content
   // (a string when normalize:true, or an array of blocks for some providers). Cover
   // the common shapes so a provider/response difference never breaks extraction.
+  // Also handles the raw OpenAI shape {choices:[{message:{content}}]} in case
+  // normalize isn't applied by the provider.
   function extractText(resp) {
     if (!resp) return '';
     if (typeof resp === 'string') return resp;
+    // Shape 1: Puter normalized — resp.message.content (string | block[])
     if (resp.message && typeof resp.message === 'object') {
       const c = resp.message.content;
       if (typeof c === 'string') return c;
-      if (Array.isArray(c)) return c.map(b => (b && typeof b === 'object' && typeof b.text === 'string') ? b.text : (typeof b === 'string' ? b : '')).join('');
+      if (Array.isArray(c)) return c.map(b => (b && typeof b === 'object' && typeof b.text === 'string') ? b.text : (typeof b === 'string' ? b : (typeof (b && b.content) === 'string' ? b.content : ''))).join('');
+      if (typeof c === 'string') return c;
     }
+    // Shape 2: raw OpenAI — resp.choices[0].message.content
+    if (Array.isArray(resp.choices) && resp.choices[0] && resp.choices[0].message) {
+      const c = resp.choices[0].message.content;
+      if (typeof c === 'string') return c;
+      if (Array.isArray(c)) return c.map(b => (b && typeof b.text === 'string') ? b.text : (typeof b === 'string' ? b : '')).join('');
+    }
+    // Shape 3: direct fields
     if (typeof resp.text === 'string') return resp.text;
     if (typeof resp.content === 'string') return resp.content;
+    if (typeof resp.output === 'string') return resp.output;
+    if (typeof resp.response === 'string') return resp.response;
+    // Shape 4: toString — but NEVER return '[object Object]'
     if (typeof resp.toString === 'function') {
       const s = resp.toString();
-      if (s && s !== '[object Object]') return s;
+      if (s && s !== '[object Object]' && s !== '[object Object]') return s;
     }
+    // Extraction failed — log the shape once so the issue is diagnosable, then return ''.
+    try { console.debug('[LPF.ai] unextractable response shape:', Object.keys(resp), JSON.stringify(resp).slice(0, 200)); } catch (_) {}
     return '';
+  }
+
+  /* ===================== SAFE TEXT (never [object Object]) =============== */
+  // Coerce ANY value (string, object, array, Error, null) to a display string without
+  // ever producing '[object Object]'. Used by render paths in app.js/identify.js so the
+  // UI can never show '[object Object]' for a malformed reply or error.
+  function safeText(v) {
+    if (v == null) return '';
+    if (typeof v === 'string') return v;
+    if (typeof v === 'number' || typeof v === 'boolean') return String(v);
+    if (v instanceof Error) return v.message || v.name || 'خطا';
+    if (typeof v === 'object') {
+      // try common text fields
+      if (typeof v.text === 'string') return v.text;
+      if (typeof v.message === 'string') return v.message;
+      if (typeof v.content === 'string') return v.content;
+      if (v.message && typeof v.message === 'object' && typeof v.message.content === 'string') return v.message.content;
+      if (Array.isArray(v.choices) && v.choices[0] && v.choices[0].message && typeof v.choices[0].message.content === 'string') return v.choices[0].message.content;
+      // last resort: a short JSON dump (never [object Object])
+      try { const s = JSON.stringify(v); return typeof s === 'string' ? s.slice(0, 200) : ''; } catch (_) { return ''; }
+    }
+    return String(v);
   }
 
   /* ===================== TEXT AI ENGINE ================================ */
@@ -213,7 +251,7 @@
     /* init */ ready, isPuterAvailable, waitForPuter,
     /* auth */ isSignedIn, signIn,
     /* engines */ chat, vision,
-    /* error */ normalizeError, extractText,
+    /* error */ normalizeError, extractText, safeText,
     /* usage */ usage: usageState, usageAllowed
   };
 })();

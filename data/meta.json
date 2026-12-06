@@ -1,1 +1,14 @@
-{"generatedAt":"2026-12-06T13:08:35.513Z","count":5048,"brands":876,"families":35,"deletedCount":0,"withNotes":1565,"withImages":1918,"withAccords":4924,"withRating":4128,"source":"fragrantica-merge","appVersion":"9.0","watermark":"2026-12-06T13:08:35.509Z"}
+{
+  "generatedAt": "2026-12-06T13:08:35.513Z",
+  "count": 5048,
+  "brands": 876,
+  "families": 35,
+  "deletedCount": 0,
+  "withNotes": 1565,
+  "withImages": 1918,
+  "withAccords": 4924,
+  "withRating": 4128,
+  "source": "fragrantica-merge",
+  "appVersion": "10.0",
+  "watermark": "2026-12-06T13:08:35.509Z"
+}

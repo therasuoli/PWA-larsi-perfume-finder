@@ -605,6 +605,7 @@
     // v8.4: close any open filter/sort sheet when leaving the find view.
     closeFilterSheet(); closeSortSheet();
     $$('.view').forEach(e => e.classList.toggle('on', e.id === 'v-' + v));
+    document.body.dataset.view = v; // v10.1: lets CSS hide the footer + tune layout per-view
     $$('nav.bnav button').forEach(b => { if (b.dataset.go === v) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
     // Keep the side menu aria-current in sync too
     $$('.side-nav button[data-go]').forEach(b => { if (b.dataset.go === v) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
@@ -651,12 +652,22 @@
     clearInterval(heroPotdTimer); heroPotdTimer = null;
     const badges = `<span class="hero-badge one">✦ <b>رایحه پیشنهادی</b></span><span class="hero-badge two">هوش مصنوعی · <b>همراه کشف تو</b></span>`;
     if (!live.length) { el.classList.add('fallback'); el.innerHTML = badges + '<div class="larsi-bottle" aria-hidden="true"><span class="bottle-label">LARSI</span></div>'; return; }
-    const dayIndex = Math.floor(Date.now() / 86400000);
+    // v10.1: local-calendar day seed (YYYY-MM-DD in the user's timezone) → stable throughout one
+    // local day + flips at LOCAL midnight (not 03:30 UTC). Same pick across refreshes; new day → new pick.
+    const todayKey = new Date().toLocaleDateString('en-CA', { timeZone: Intl.DateTimeFormat().resolvedOptions().timeZone || undefined });
+    let hh = 2166136261; for (let i = 0; i < todayKey.length; i++) { hh ^= todayKey.charCodeAt(i); hh = Math.imul(hh, 16777619); }
+    const daySeed = (hh >>> 0);
     const candidates = live.filter(p => !p.deleted && !S.disliked.has(p.id) && repo.images.get(p)).sort((a, b) => (a.rank || 1e9) - (b.rank || 1e9)).slice(0, 60);
     const want = Math.min(3, candidates.length);
-    const start = want ? (dayIndex * 3) % candidates.length : 0;
+    const start = want ? daySeed % candidates.length : 0;
     heroPotdItems = [];
-    for (let i = 0; i < want; i++) heroPotdItems.push(candidates[(start + i) % candidates.length]);
+    const taken = new Set();
+    for (let i = 0; heroPotdItems.length < want && i < candidates.length * 2; i++) {
+      let idx = (start + i * (1 + (daySeed % 5))) % candidates.length;
+      if (taken.has(idx)) { for (let j = 1; j < candidates.length; j++) { const k = (idx + j) % candidates.length; if (!taken.has(k)) { idx = k; break; } } }
+      if (taken.has(idx)) break;
+      taken.add(idx); heroPotdItems.push(candidates[idx]);
+    }
     el.classList.toggle('fallback', !heroPotdItems.length);
     if (!heroPotdItems.length) { el.innerHTML = badges + '<div class="larsi-bottle" aria-hidden="true"><span class="bottle-label">LARSI</span></div>'; return; }
     el.innerHTML = badges + heroPotdItems.map((p, i) => heroPotdSlideHTML(p, i)).join('');
@@ -683,6 +694,16 @@
     if (withYear.length) {
       $('#newest').innerHTML = withYear.map(p => `<div class="rail-item">${cardHTML(p, 99)}<p class="sub" style="text-align:center;margin:6px 0 0">عرضه ${fa(p.year)}</p></div>`).join('');
       if (newestSection) newestSection.hidden = false;
+      // v10.1: show the real catalogue build timestamp so users see WHEN the bank was last refreshed
+      // (the catalogue is bundled JSON — it updates only when the data pipeline commits a rebuild).
+      const upd = $('#newestUpdated');
+      if (upd) {
+        const wm = (repo.catalog && repo.catalog.meta && repo.catalog.meta.watermark) || '';
+        try {
+          const d = wm ? new Date(wm) : null;
+          upd.textContent = d && !isNaN(d) ? 'آخرین به‌روزرسانی بانک: ' + d.toLocaleDateString('fa-IR', { year: 'numeric', month: 'long', day: 'numeric' }) : '';
+        } catch { upd.textContent = ''; }
+      }
     } else if (newestSection) {
       newestSection.hidden = true;   // hide the whole section-block, not just the rail
     }
@@ -767,20 +788,35 @@
   let potdIdx = 0, potdItems = [], potdVp = null;
   function pickPerfumeOfTheDay() {
     if (!live.length) return [];
-    const dayIndex = Math.floor(Date.now() / 86400000);
+    // v10.1: use the user's LOCAL calendar day (YYYY-MM-DD in their timezone) as the day key, so the
+    // pick is stable throughout one local day + flips at LOCAL midnight — not at 03:30 UTC. The old
+    // Date.now()/86400000 math changed the day at UTC midnight = 03:30 in Iran, so a refresh near
+    // midnight could flip the pick. Stable across refreshes within the same local day; a new local
+    // day → a new pick. Falls back to the catalogue if no valid candidates.
+    const tz = (Intl.DateTimeFormat().resolvedOptions().timeZone) || undefined;
+    const todayKey = new Date().toLocaleDateString('en-CA', { timeZone: tz }); // YYYY-MM-DD, local
+    let h = 2166136261; // FNV-1a 32-bit hash of the date string → per-day seed
+    for (let i = 0; i < todayKey.length; i++) { h ^= todayKey.charCodeAt(i); h = Math.imul(h, 16777619); }
+    const daySeed = (h >>> 0);
     // Prefer perfumes that have images and a known family, ranked by popularity.
     const candidates = live
       .filter(p => !p.deleted && !S.disliked.has(p.id))
       .filter(p => repo.images.get(p) || p.family)
       .sort((a, b) => (a.rank || 1e9) - (b.rank || 1e9));
     const top = candidates.slice(0, Math.min(candidates.length, 60));
-    // Rotate by day so the same set doesn't always show.
-    const start = (dayIndex * 6) % Math.max(1, top.length);
-    // Dedup-safe selection: cap at top.length and never push a duplicate.
-    // Previously, when top.length < 6, the modulo wrap produced repeated cards.
-    const picked = [];
+    if (!top.length) return [];
+    // v10.1: date-seeded rotation — a per-day start offset + a per-day stride (1..7) so the same
+    // window doesn't repeat on a short cycle. Dedup-safe via a taken-Set + linear probe.
     const want = Math.min(6, top.length);
-    for (let i = 0; i < want; i++) picked.push(top[(start + i) % top.length]);
+    const start = daySeed % top.length;
+    const stride = 1 + (daySeed % 7);
+    const picked = []; const taken = new Set();
+    for (let i = 0; picked.length < want && i < top.length * 2; i++) {
+      let idx = (start + i * stride) % top.length;
+      if (taken.has(idx)) { for (let j = 1; j < top.length; j++) { const k = (idx + j) % top.length; if (!taken.has(k)) { idx = k; break; } } }
+      if (taken.has(idx)) break;
+      taken.add(idx); picked.push(top[idx]);
+    }
     return picked;
   }
   function potdCardHTML(p, i) {
@@ -973,7 +1009,9 @@
       idState.lastResult = res;
       renderIdentifyResult(res);
     } catch (e) {
-      if (analysis) analysis.innerHTML = identifyErrorHTML('error', String(e.message || e));
+      // v10.1: never show '[object Object]' — coerce via safeText (e may be an object/Error).
+      const msg = (LPF.ai && LPF.ai.safeText) ? LPF.ai.safeText(e) : String((e && e.message) || e || '');
+      if (analysis) analysis.innerHTML = identifyErrorHTML('error', msg);
       const retry = $('#idRetry'); if (retry) retry.onclick = () => runIdentify();
       const manual = $('#idManual'); if (manual) manual.onclick = () => go('find');
     } finally {
@@ -1019,15 +1057,22 @@
         ${ai.name ? `<div class="swatch"><b style="color:var(--ink);font-size:.9375rem">نام: ${esc(ai.name)}</b></div>` : ''}
         ${ai.confidence ? `<div class="stat-row"><div class="stat"><b>${fa(ai.confidence)}٪</b><span>اطمینان</span></div></div>` : ''}
         ${(() => {
-          // v10.0: notes come from the MATCHED catalogue item (the DB), NOT from the AI. The vision
-          // model only reads brand+name; top/heart/base notes are authoritative data looked up here.
+          // v10.1: notes come from the MATCHED catalogue item (the DB), NOT from the AI. The vision
+          // model only reads brand+name; top/heart/base are authoritative data looked up here. When
+          // the matched item has no top/heart/base (69% of the catalogue), fall back to its accords
+          // (98% have accords) so the user always sees real olfactory data — never guessed by the AI.
           const mp = res.results[0] && res.results[0].p;
           if (!mp) return '';
           const groups = [['نت‌های ابتدایی', mp.top], ['نت‌های میانی', mp.heart], ['نت‌های پایانی', mp.base]];
           const blocks = groups.map(([title, arr]) => Array.isArray(arr) && arr.length
             ? `<div style="margin:4px 0"><small style="color:var(--mut)">${title}:</small> ${arr.map(n => `<span class="chip" style="pointer-events:none">${esc(FA.note ? (FA.note(n) || n) : n)}</span>`).join(' ')}</div>`
             : '').filter(Boolean).join('');
-          return blocks ? `<div style="margin:8px 0"><small style="color:var(--mut)">نت‌های بویایی (از بانک لارسی):</small>${blocks}</div>` : '';
+          if (blocks) return `<div style="margin:8px 0"><small style="color:var(--mut)">نت‌های بویایی (از بانک لارسی):</small>${blocks}</div>`;
+          // fallback: accords (already Persian via nameFa) with their strength percent
+          const accords = Array.isArray(mp.accords) ? mp.accords.filter(a => a && (a.nameFa || a.nameEn)).slice(0, 8) : [];
+          if (!accords.length) return '';
+          const chips = accords.map(a => `<span class="chip" style="pointer-events:none">${esc(a.nameFa || a.nameEn)}${a.percent ? ` · ${fa(a.percent)}٪` : ''}</span>`).join(' ');
+          return `<div style="margin:8px 0"><small style="color:var(--mut)">اکسوردهای بویایی (از بانک لارسی):</small><div style="margin:4px 0">${chips}</div></div>`;
         })()}
         ${ai.description ? `<p class="muted" style="font-size:.8125rem">${esc(ai.description)}</p>` : ''}`;
     } else {
@@ -1297,12 +1342,46 @@
         if (txt) txt.textContent = label;
       }
     });
-    // v8.5: also sync the persona-header status badge in the redesigned agent view.
+    // v10.1: sync the persona-header status badge with the REAL connection state (not just aiChoice)
+    // + show the sign-in button when Puter is loaded but the user isn't signed in. States:
+    //   'online'  = Puter loaded + signed in (AI ready) OR aiChoice==='ai' (AI answered this session)
+    //   'signin'  = Puter loaded but NOT signed in → show the «ورود به هوش مصنوعی» button
+    //   'offline' = Puter not loaded, or user chose the local fallback
     const hdr = $('#agentStatus');
-    if (hdr && hdr.dataset.state !== newState) {
-      hdr.dataset.state = newState;
-      const lbl = hdr.querySelector('.lbl');
-      if (lbl) lbl.textContent = label;
+    const signinBtn = $('#agentSignIn');
+    const puterLoaded = !!(LPF.ai && LPF.ai.isPuterAvailable && LPF.ai.isPuterAvailable());
+    const signedIn = !!(puterLoaded && LPF.ai.isSignedIn && LPF.ai.isSignedIn());
+    let hdrState, hdrLabel, showSignIn = false, signInLabel = 'ورود به هوش مصنوعی';
+    if (aiChoice === 'ai' || (signedIn && aiChoice !== 'fallback')) { hdrState = 'online'; hdrLabel = 'لارسی آنلاین · هوش مصنوعی'; }
+    else if (aiChoice === 'fallback') {
+      hdrState = 'offline'; hdrLabel = 'حالت محلی · الگوریتم';
+      // offer a way back to the AI engine when Puter is available
+      if (puterLoaded) { showSignIn = true; signInLabel = signedIn ? 'فعال‌سازی هوش مصنوعی' : 'ورود به هوش مصنوعی'; }
+    }
+    else if (puterLoaded && !signedIn) { hdrState = 'signin'; hdrLabel = 'Puter آماده — برای فعال‌سازی وارد شو'; showSignIn = true; }
+    else if (puterLoaded) { hdrState = 'online'; hdrLabel = 'لارسی آنلاین · هوش مصنوعی'; }
+    else { hdrState = 'offline'; hdrLabel = 'حالت محلی — آماده'; }
+    if (hdr) {
+      if (hdr.dataset.state !== hdrState) hdr.dataset.state = hdrState;
+      const lbl = hdr.querySelector('.lbl'); if (lbl) lbl.textContent = hdrLabel;
+    }
+    if (signinBtn) {
+      signinBtn.hidden = !showSignIn;
+      const sp = signinBtn.querySelector('span'); if (sp && showSignIn) sp.textContent = signInLabel;
+      if (showSignIn && !signinBtn._bound) {
+        signinBtn._bound = true;
+        signinBtn.addEventListener('click', () => {
+          if (!(LPF.ai && LPF.ai.signIn)) { aiChoice = null; refreshAgentBadge(); return; }
+          const orig = sp ? sp.textContent : '';
+          signinBtn.disabled = true; if (sp) sp.textContent = 'در حال اتصال…';
+          const afterAuth = () => { aiChoice = null; refreshAgentBadge(); window.dispatchEvent(new Event('larsi:ai-changed')); };
+          if (signedIn) { afterAuth(); signinBtn.disabled = false; return; }
+          Promise.resolve(LPF.ai.signIn())
+            .then(afterAuth)
+            .catch(() => { if (sp) sp.textContent = orig; })
+            .finally(() => { signinBtn.disabled = false; });
+        });
+      }
     }
   }
   // v8.5: render the weather/location context strip in the agent header. The greeting promises
@@ -1349,7 +1428,13 @@
         w.classList.toggle('with-picks', !!(reply.picks && reply.picks.filter(r => r && r.p && byId.has(r.p.id)).length));
         w.innerHTML = renderAgentReply(reply);
         markReadyImages(w);
-      } else { w.classList.remove('with-picks'); w.innerHTML = esc(String(reply)); }
+      } else {
+        // v10.1: NEVER render '[object Object]'. Coerce safely via LPF.ai.safeText; if nothing
+        // extractable, show a Persian «پاسخ نامعتبر» + retry instead of a raw object dump.
+        w.classList.remove('with-picks');
+        const safe = (LPF.ai && LPF.ai.safeText) ? LPF.ai.safeText(reply) : '';
+        w.innerHTML = safe ? esc(safe) : `<p class="muted">پاسخ هوش مصنوعی نامعتبر بود. دوباره امتحان کن یا از دستیار محلی استفاده کن.</p>`;
+      }
       w.scrollIntoView({ block: 'end', behavior: reduced() ? 'auto' : 'smooth' });
     }, wait);
   }
@@ -1394,21 +1479,64 @@
     row.append(yes, no); w.append(row);
     w.scrollIntoView({ block: 'end', behavior: reduced() ? 'auto' : 'smooth' });
   }
-  // v10.0: Puter (AI) is the PRIMARY provider. If the user already chose the local fallback this
-  // session, skip straight to it (no re-prompting). Otherwise try Puter; on any failure show the
-  // confirmation prompt so the user decides whether to switch.
+  // v10.1: Puter needs the user to be signed in (User-Pays). If they aren't, calling puter.ai.chat
+  // would open a sign-in popup from an ASYNC context (after .then/await in this function) → popup
+  // blockers kill it (the gesture is lost) → the call hangs up to the 60s timeout → the user sees
+  // "Puter not active" + eventually a silent fallback. Instead, short-circuit BEFORE calling: show
+  // a «ورود به هوش مصنوعی» prompt. The sign-in button click is a DIRECT user gesture, so
+  // puter.auth.signIn()'s popup is allowed. After sign-in, we retry the message (now signed in →
+  // agent.ai runs without a popup). The user can always pick the local engine instead.
+  function promptSignIn(text, w) {
+    w.classList.remove('with-picks');
+    w.innerHTML = `<p class="muted">برای پاسخ هوش مصنوعی لارسی، باید یک‌بار به <b>Puter</b> وارد شوی (رایگان، مدل User-Pays). ورود فقط روی همین دستگاه می‌ماند و بعدش هوش مصنوعی آمادهٔ پاسخ‌گویی می‌شود.</p>`;
+    const signInBtn = document.createElement('button'); signInBtn.className = 'btn pri'; signInBtn.type = 'button';
+    signInBtn.innerHTML = '<svg class="ic"><use href="#i-spark"/></svg><span>ورود به Puter</span>';
+    signInBtn.onclick = () => {
+      signInBtn.disabled = true; const sp = signInBtn.querySelector('span'); if (sp) sp.textContent = 'در حال اتصال…';
+      Promise.resolve(LPF.ai.signIn())
+        .then(() => {
+          aiChoice = null; refreshAgentBadge();
+          window.dispatchEvent(new Event('larsi:ai-changed'));
+          w.classList.remove('with-picks'); w.innerHTML = '<span class="dots"><i></i><i></i><i></i></span>';
+          runRemote(text, w); // now signed in → agent.ai path
+        })
+        .catch(err => {
+          console.warn('[LPF.ai] signIn failed:', err);
+          signInBtn.disabled = false; if (sp) sp.textContent = 'ورود به Puter';
+          const ne = LPF.ai.normalizeError(err);
+          w.innerHTML = `<p class="muted">ورود به Puter انجام نشد (${esc(ne.message)}). می‌توانی با دستیار محلی ادامه دهی.</p>`;
+          const local = document.createElement('button'); local.className = 'btn ghost'; local.type = 'button'; local.textContent = 'ادامه با دستیار محلی';
+          local.onclick = () => { aiChoice = 'fallback'; refreshAgentBadge(); w.classList.remove('with-picks'); w.innerHTML = '<span class="dots"><i></i><i></i><i></i></span>'; runFallback(text, w); };
+          w.appendChild(local);
+          w.scrollIntoView({ block: 'end', behavior: reduced() ? 'auto' : 'smooth' });
+        });
+    };
+    const localBtn = document.createElement('button'); localBtn.className = 'btn ghost'; localBtn.type = 'button'; localBtn.textContent = 'ادامه با دستیار محلی';
+    localBtn.onclick = () => { aiChoice = 'fallback'; refreshAgentBadge(); w.classList.remove('with-picks'); w.innerHTML = '<span class="dots"><i></i><i></i><i></i></span>'; runFallback(text, w); };
+    const row = document.createElement('div'); row.className = 'id-upload-btns'; row.style.marginTop = '10px';
+    row.append(signInBtn, localBtn); w.append(row);
+    w.scrollIntoView({ block: 'end', behavior: reduced() ? 'auto' : 'smooth' });
+  }
+  // v10.1: Puter (AI) is the PRIMARY provider. If the user already chose the local fallback this
+  // session, skip straight to it (no re-prompting). Otherwise: if Puter isn't loaded → local; if
+  // Puter is loaded but the user isn't signed in → promptSignIn (avoids the 60s hang from a popup
+  // blocked in async context). Only when signed in do we actually call agent.ai.
   function runRemote(text, w) {
     if (aiChoice === 'fallback') { runFallback(text, w); return; }
-    // If Puter hasn't loaded (e.g. the SDK script was blocked or failed), skip silently to the
-    // local engine. No prompt spam for visitors.
     if (!(LPF.agent && LPF.agent.hasAI && LPF.agent.hasAI())) { runFallback(text, w); return; }
+    // v10.1: gate on sign-in so the call never hangs waiting for a popup that popup-blockers
+    // suppress (the call happens in an async context, not the click gesture).
+    if (LPF.ai && LPF.ai.isSignedIn && !LPF.ai.isSignedIn()) { promptSignIn(text, w); return; }
     const startedAt = Date.now();
     Promise.resolve()
       .then(() => LPF.agent.ai(text))
       .then(reply => { aiChoice = 'ai'; refreshAgentBadge(); renderAgentResult(reply, w, startedAt); })
       .catch(err => {
         console.warn('[LPF.agent] AI unavailable, prompting for fallback:', (err && err.code) || err);
-        promptAIFallback(text, w, err);
+        // auth-required/auth-cancelled → offer sign-in again; other errors → offer local fallback.
+        const code = (err && err.code) || '';
+        if (code === 'auth-required' || code === 'auth-cancelled') { promptSignIn(text, w); }
+        else { promptAIFallback(text, w, err); }
       });
   }
   function agentView(text) {

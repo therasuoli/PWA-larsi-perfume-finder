@@ -4,10 +4,22 @@
   const LPF = (window.LPF = window.LPF || {});
 
   const families = {
+    // LPF custom groupings (14)
     'Wood & Root': 'چوب و ریشه', 'White Bloom': 'شکوفه سفید', 'Petal Garden': 'باغ گلبرگ', 'Sunlit Citrus': 'مرکبات آفتابی',
     'Green Leaf': 'برگ سبز', 'Velvet Sweet': 'شیرینی مخملی', 'Spice Route': 'راه ادویه', 'Orchard Fruit': 'میوه باغی',
     'Amber & Resin': 'عنبر و رزین', 'Powder Veil': 'نقاب پودری', 'Skin Musk': 'مشک پوستی', 'Smoke & Leather': 'دود و چرم',
-    'Salt & Mineral': 'نمک و معدنی', 'Oud Court': 'دربار عود'
+    'Salt & Mineral': 'نمک و معدنی', 'Oud Court': 'دربار عود',
+    // v10.1: standard Fragrantica families (35) — professional perfumery Persian (شیپری/فُوگر/...)
+    'Oriental Woody': 'چوبی شرقی', 'Oriental Floral': 'گلی شرقی', 'Oriental Vanilla': 'وانیلی شرقی',
+    'Floral Fruity': 'گلی میوه‌ای', 'Floral': 'گلی', 'Woody Aromatic': 'چوبی معطر',
+    'Floral Woody Musk': 'گلی چوبی مشک', 'Floral Fruity Gourmand': 'گلی میوه‌ای خوراکی', 'Oriental Spicy': 'ادویه‌ای شرقی',
+    'Woody Spicy': 'چوبی ادویه‌ای', 'Oriental': 'شرقی', 'Citrus Aromatic': 'مرکباتی معطر', 'Leather': 'چرمی',
+    'Chypre Floral': 'شیپری گلی', 'Aromatic': 'معطر', 'Woody Floral Musk': 'چوبی گلی مشک', 'Woody': 'چوبی',
+    'Aromatic Fougere': 'معطر فُوگر', 'Oriental Fougere': 'شرقی فُوگر', 'Aromatic Aquatic': 'معطر آبی',
+    'Aromatic Spicy': 'معطر ادویه‌ای', 'Floral Aldehyde': 'گلی آلدهیدی', 'Aromatic Fruity': 'معطر میوه‌ای',
+    'Floral Green': 'گلی سبز', 'Woody Aquatic': 'چوبی آبی', 'Chypre Fruity': 'شیپری میوه‌ای',
+    'Aromatic Green': 'معطر سبز', 'Citrus': 'مرکباتی', 'Woody Chypre': 'چوبی شیپری', 'Chypre': 'شیپری',
+    'Floral Aquatic': 'گلی آبی', 'Citrus Gourmand': 'مرکباتی خوراکی'
   };
   // hue (0-360) per family — drives the generated bottle artwork when a photo is not available yet
   const hues = {
@@ -218,8 +230,18 @@
     'bergamot peel': 'پوست برگاموت',
     'mint leaf': 'برگ نعناع',
     'spearmint': 'نعناع سبز',
-    'peppermint': 'نعناع فلفلی'
-};
+    'peppermint': 'نعناع فلفلی',
+    // v10.1: top untranslated notes from the DB audit (case-variant / compound forms)
+    'oak moss': 'خزه بلوط', 'agarwood': 'عود', 'egyptian jasmine': 'یاسمن مصری', 'balsam fir': 'بلسان صنوبر',
+    'fruits': 'میوه‌ها', 'french labdanum': 'لابدانوم فرانسوی', 'sea salt': 'نمک دریا', 'green tea': 'چای سبز',
+    'elemi resin': 'رزین المی', 'eucalyptus': 'اوکالیپتوس', 'passionfruit': 'میوه شور', 'seaweed': 'جلبک دریایی',
+    'watermelon': 'هندوانه', 'marine notes': 'نت‌های دریایی', 'wormwood': 'درمنه', 'pomelo': 'پوملو',
+    'star anise': 'انیسون ستاره‌ای', 'herbal notes': 'نت‌های گیاهی', 'animal notes': 'نت‌های حیوانی',
+    'sweet orange': 'پرتقال شیرین', 'myrhh': 'مر', 'almond blossom': 'شکوفه بادام', 'red cedar': 'سدر قرمز',
+    'australian sandalwood': 'چوب صندل استرالیایی', 'taif rose': 'گل رز طائفی', 'bergamot': 'برگاموت',
+    'calabrian bergamot': 'برگاموت کالابریا', 'sicilian bergamot': 'برگاموت سیسیلی', 'salted caramel': 'کارامل شور',
+    'white amber': 'عنبر سفید', 'pink rose': 'گل رز صورتی', 'red rose': 'گل رز قرمز', 'yellow flower': 'گل زرد'
+  };
 
   const AR = { 'ي': 'ی', 'ك': 'ک', 'ة': 'ه', 'ۀ': 'ه', 'أ': 'ا', 'إ': 'ا', 'ؤ': 'و' };
   function norm(s) {
