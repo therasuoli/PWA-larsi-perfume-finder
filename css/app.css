@@ -1432,6 +1432,11 @@ dialog#dlgCam::backdrop { background: rgba(8,6,5,.66); backdrop-filter: blur(4px
    The footer stays on every other view; only the agent view gets a clean, focused surface. */
 body[data-view="agent"] footer.site.larsi-footer { display: none }
 body[data-view="agent"] .site-footer { display: none }
+/* v10.4: home is a dashboard-only surface — hide the floating assistant entry (#sparkleBtn) there.
+   The assistant lives in its OWN view (v-agent); the bottom-nav «دستیار» button stays the single
+   consistent entry point across views. Other views keep #sparkleBtn as a quick-jump to the agent.
+   This enforces "each section shows only its own content — no cross-section UI on home". */
+body[data-view="home"] #sparkleBtn { display: none }
 /* The agent view is a focused surface: hero → chat → chips → sticky compose. Remove the big top
    gap so the chat fills the viewport (fixes "excess whitespace at the bottom"). */
 #v-agent { display: flex; flex-direction: column; gap: 6px; min-height: calc(100vh - 140px); padding-bottom: 4px }

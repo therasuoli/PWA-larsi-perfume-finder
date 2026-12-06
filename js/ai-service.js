@@ -29,7 +29,7 @@
  *
  * PUTER API (https://docs.puter.com/AI/chat/):
  *   load:   <script src="https://js.puter.com/v2/"></script>
- *   text:   puter.ai.chat(messages|prompt, { model, temperature, max_tokens, topP, normalize, signal })
+ *   text:   puter.ai.chat(messages|prompt, { model, temperature, max_tokens, top_p, normalize, signal })
  *   vision: puter.ai.chat(prompt, mediaURL|File, { model, ... })   // 2nd positional arg = media
  *   resp:   resp.message.content  (string when normalize:true)
  *   auth:   puter.auth.isSignedIn() / puter.auth.signIn()  — surfaced automatically by chat()
@@ -111,6 +111,9 @@
     if (/sign|auth|login|permission|forbidden|unauthorized|401|403/.test(raw)) return { code: 'auth-required', message: 'برای هوش مصنوعی باید به Puter وارد شوی.' };
     if (/timeout|abort/.test(raw)) return { code: 'timeout', message: 'پاسخ هوش مصنوعی خیلی طول کشید.' };
     if (/usage|cap|limit|rate|quota|too many/.test(raw)) return { code: 'usage-cap', message: 'سقف استفادهٔ هوش مصنوعی در این نشست پر شده.' };
+    // v10.4: must come BEFORE the model-error check (which also matches "invalid") — 400/bad_request
+    // / invalid_request is a request-shape problem (unknown param, empty payload), not a model issue.
+    if (/bad_request|bad request|\b400\b|invalid_request|invalid_request_error|invalid input/.test(raw)) return { code: 'bad-request', message: 'درخواست نامعتبر به هوش مصنوعی — احتمالاً ورودی ناقص یا پارامتر ناشناخته.' };
     if (/model|not found|invalid|unsupported/.test(raw)) return { code: 'model-error', message: 'مدل هوش مصنوعی در دسترس نیست.' };
     if (/network|fetch|connect|failed to fetch/.test(raw)) return { code: 'network', message: 'خطای شبکه در رسیدن به Puter.' };
     return { code: 'unknown', message: String((e && e.message) || e || 'خطای ناشناخته').slice(0, 200) };
@@ -179,16 +182,28 @@
   /* ===================== TEXT AI ENGINE ================================ */
   // chat(messages, opts) → Promise<string>. `messages` = array of {role,content}
   // (system/user/assistant) OR a plain string prompt. opts: { model, temperature,
-  // max_tokens, topP, signal }. Returns the model's text. Throws Error(.code) on
-  // failure so agent.js can fall back to the local rule-based engine.
+  // max_tokens, topP, signal }. Callers pass `topP` (camelCase); it is forwarded to Puter
+  // as `top_p` (snake_case) — OpenAI rejects the camelCase form with 400 bad_request.
+  // Returns the model's text. Throws Error(.code) on failure so agent.js can fall back.
   async function chat(messages, opts) {
     const o = opts || {};
+    // v10.4: validate input BEFORE calling Puter — an empty messages array or falsy string prompt
+    // makes Puter return 400 bad_request. Fail fast with a clear code (no usage tick consumed).
+    if (Array.isArray(messages)) {
+      if (!messages.length || !messages.some(m => m && String(m.content || '').trim())) {
+        throw toError({ code: 'bad-request', message: 'پیام خالی برای هوش مصنوعی ارسال شد.' });
+      }
+    } else if (!String(messages || '').trim()) {
+      throw toError({ code: 'bad-request', message: 'پیام خالی برای هوش مصنوعی ارسال شد.' });
+    }
     if (!usageAllowed()) throw toError({ code: 'usage-cap', message: 'سقف استفادهٔ هوش مصنوعی در این نشست پر شده.' });
     const puter = await ready();
     usageTick();
     const cfg = (LPF.config && LPF.config.ai) || {};
     const model = o.model || cfg.textModel || null; // null → Puter's default model
-    const callOpts = { temperature: o.temperature != null ? o.temperature : 0.7, max_tokens: o.max_tokens || 600, topP: o.topP != null ? o.topP : 0.95, normalize: true };
+    // v10.4: Puter forwards opts to OpenAI, which expects snake_case. `topP` (camelCase) was an
+    // unknown param → 400 bad_request. Pass `top_p`; still accept camelCase `o.topP` from callers.
+    const callOpts = { temperature: o.temperature != null ? o.temperature : 0.7, max_tokens: o.max_tokens || 600, top_p: o.topP != null ? o.topP : 0.95, normalize: true };
     if (model) callOpts.model = model;
     // Hard timeout (vision can be slow; 60s mirrors the old Worker timeout).
     const controller = o.signal ? null : new AbortController();
@@ -235,12 +250,16 @@
   // on-device colour matcher.
   async function vision(media, prompt, opts) {
     const o = opts || {};
+    // v10.4: validate inputs BEFORE calling Puter — empty media/prompt makes Puter return 400.
+    if (!media) throw toError({ code: 'bad-request', message: 'تصویری برای شناسایی ارسال نشده است.' });
+    if (!prompt || !String(prompt).trim()) throw toError({ code: 'bad-request', message: 'درخواست شناسایی خالی است.' });
     if (!usageAllowed()) throw toError({ code: 'usage-cap', message: 'سقف استفادهٔ هوش مصنوعی در این نشست پر شده.' });
     const puter = await ready();
     usageTick();
     const cfg = (LPF.config && LPF.config.ai) || {};
     const model = o.model || cfg.visionModel || 'gpt-4o';
-    const callOpts = { model, temperature: o.temperature != null ? o.temperature : 0.2, max_tokens: o.max_tokens || 800, topP: o.topP != null ? o.topP : 0.95, normalize: true };
+    // v10.4: top_p (snake_case) — see chat(). topP camelCase caused 400 bad_request.
+    const callOpts = { model, temperature: o.temperature != null ? o.temperature : 0.2, max_tokens: o.max_tokens || 800, top_p: o.topP != null ? o.topP : 0.95, normalize: true };
     const controller = o.signal ? null : new AbortController();
     if (controller) { callOpts.signal = controller.signal; setTimeout(() => controller.abort(), 60000); }
     else if (o.signal) callOpts.signal = o.signal;

@@ -100,4 +100,31 @@ describe('chat() — call path + v10.2 string-prompt fallback', () => {
     expect(calls).toBe(2);
     expect(out).toBe('fallback-ok');
   });
+
+  // v10.4: the bad_request fix — topP camelCase was an unknown OpenAI param → 400.
+  it('forwards top_p (snake_case) to Puter, NOT topP (camelCase)', async () => {
+    let sent = null;
+    chatImpl = async (_arg, opts) => { sent = opts; return { message: { content: 'ok' } }; };
+    await AI.chat([{ role: 'user', content: 'hi' }], { topP: 0.9 });
+    expect(sent.top_p).toBe(0.9);     // snake_case forwarded to Puter/OpenAI
+    expect(sent.topP).toBeUndefined(); // camelCase must NOT leak (causes 400 bad_request)
+  });
+
+  it('rejects an empty messages array with code:"bad-request" BEFORE calling Puter', async () => {
+    chatImpl = async () => { throw new Error('should not be called'); };
+    await expect(AI.chat([])).rejects.toMatchObject({ code: 'bad-request' });
+    expect(globalThis.puter.ai.chat).not.toHaveBeenCalled();
+  });
+
+  it('rejects messages with all-empty content with code:"bad-request"', async () => {
+    chatImpl = async () => { throw new Error('should not be called'); };
+    await expect(AI.chat([{ role: 'user', content: '   ' }])).rejects.toMatchObject({ code: 'bad-request' });
+    expect(globalThis.puter.ai.chat).not.toHaveBeenCalled();
+  });
+
+  it('rejects an empty string prompt with code:"bad-request"', async () => {
+    chatImpl = async () => { throw new Error('should not be called'); };
+    await expect(AI.chat('   ')).rejects.toMatchObject({ code: 'bad-request' });
+    expect(globalThis.puter.ai.chat).not.toHaveBeenCalled();
+  });
 });
