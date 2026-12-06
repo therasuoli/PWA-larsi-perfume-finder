@@ -208,7 +208,21 @@
         throw toError(normalizeError(e));
       }
     }
-    const text = extractText(resp);
+    let text = extractText(resp);
+    // v10.2: if the messages-array form returned an unextractable shape (provider/shape
+    // difference), retry ONCE with a flattened STRING prompt — puter.ai.chat(promptString, opts)
+    // is the most documented form + avoids any messages-array/testMode signature ambiguity.
+    // The system + user content are concatenated; no behaviour change, just a safer call shape.
+    if (!text && Array.isArray(messages) && messages.length) {
+      try {
+        const flat = messages.map(m => String((m && m.content) || '')).filter(Boolean).join('\n\n');
+        if (flat) {
+          const resp2 = await puter.ai.chat(flat, callOpts);
+          text = extractText(resp2);
+          if (!text) try { console.debug('[LPF.ai] string-prompt retry also unextractable:', Object.keys(resp2 || {})); } catch (_) {}
+        }
+      } catch (e2) { try { console.debug('[LPF.ai] string-prompt retry threw:', (e2 && e2.message) || e2); } catch (_) {} }
+    }
     if (!text) throw toError({ code: 'empty', message: 'هوش مصنوعی پاسخ خالی داد.' });
     return text;
   }

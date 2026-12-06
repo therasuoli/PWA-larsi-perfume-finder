@@ -1392,15 +1392,39 @@
     const wx = LPF.wx || {};
     if (!wx.ok) { el.hidden = true; return; }
     const emoji = ({ 0: '☀️', 1: '🌤️', 2: '⛅', 3: '☁️', 45: '🌫️', 48: '🌫️', 51: '🌦️', 53: '🌦️', 55: '🌧️', 61: '🌧️', 63: '🌧️', 65: '🌧️', 71: '🌨️', 73: '🌨️', 75: '❄️', 80: '🌦️', 81: '🌧️', 82: '⛈️', 95: '⛈️', 96: '⛈️', 99: '⛈️' })[wx.c] || '🌡️';
-    const loc = wx.location ? esc(String(wx.location).split(',')[0]) : 'شهر شما';
+    // v10.2: wx.location is an OBJECT (loc), not a string — the old String(wx.location) produced
+    // '[object Object]' for the city name. Use .name/.nameEn. Also add a city <select> so the user
+    // can pick their city (Section 3: 'شهر انتخابی کاربر لحاظ شود'); the selection is saved via
+    // saveLocation + the weather re-fetches for the new city → recommendations follow the weather.
+    const locObj = (wx.location && typeof wx.location === 'object') ? wx.location : (wx.location ? { name: String(wx.location) } : null);
+    const locName = (locObj && (locObj.name || locObj.nameEn)) || 'شهر شما';
+    const cities = (LPF.location && LPF.location.DEFAULTS) || [];
+    const curName = (locObj && (locObj.nameEn || locObj.name)) || '';
+    const inDefaults = cities.some(c => (c.nameEn || c.name) === curName);
+    let opts = '';
+    if (locObj && !inDefaults && curName) opts += `<option value="${esc(curName)}" selected>${esc(locName)} (موقعیت شما)</option>`;
+    opts += cities.map(c => `<option value="${esc(c.nameEn || c.name)}" ${(c.nameEn || c.name) === curName ? 'selected' : ''}>${esc(c.name)}${c.country ? ' · ' + esc(c.country) : ''}</option>`).join('');
+    const citySelect = `<select class="ctx-city-select" id="agentCitySelect" aria-label="انتخاب شهر برای پیشنهاد آب‌وهوایی">${opts}</select>`;
     const parts = [
       `<span class="ctx-item ctx-emoji" aria-hidden="true">${emoji}</span>`,
-      `<span class="ctx-item"><b>${fa(Math.round(wx.t))}°</b> در ${loc}</span>`,
+      `<span class="ctx-item"><b>${fa(Math.round(wx.t))}°</b> در ${citySelect}</span>`,
       wx.season ? `<span class="ctx-sep" aria-hidden="true"></span><span class="ctx-item">فصل: <b>${esc(FA.season ? FA.season(wx.season) : wx.season)}</b></span>` : '',
       wx.h ? `<span class="ctx-sep" aria-hidden="true"></span><span class="ctx-item">رطوبت: <b>${fa(Math.round(wx.h))}٪</b></span>` : ''
     ].filter(Boolean);
     el.innerHTML = parts.join('');
     el.hidden = false;
+    // v10.2: wire the city selector — save → clear wx cache → re-fetch → re-render.
+    const sel = $('#agentCitySelect');
+    if (sel && !sel._bound) {
+      sel._bound = true;
+      sel.addEventListener('change', () => {
+        const city = cities.find(c => (c.nameEn || c.name) === sel.value);
+        if (!city) return;
+        LPF.location.saveLocation({ ...city, source: 'manual' });
+        try { localStorage.removeItem(LPF.location.WX_KEY); } catch {}
+        loadWeather(true).then(() => { renderAgentContext(); refreshAgentBadge(); });
+      });
+    }
   }
   // v8.4: render a structured agent reply { text, picks } as a short sentence + a horizontal
   // carousel of perfume cards (reusing cardHTML so fav/compare/open all work). Only perfumes

@@ -1494,3 +1494,19 @@ nav.bnav .nav-ai[aria-current="page"] .ai-orbit { box-shadow: 0 0 0 2px color-mi
   .agent-chips .chip { font-size: .6875rem; padding: 5px 10px }
 }
 
+/* v10.2: city selector in the agent weather-context strip */
+.ctx-city-select {
+  font: inherit; font-size: .75rem; font-family: inherit;
+  color: var(--ink); background: var(--card);
+  border: 1px solid color-mix(in srgb, var(--acc) 22%, var(--line));
+  border-radius: 8px; padding: 2px 8px 2px 8px; min-width: 0; max-width: 140px;
+  cursor: pointer; appearance: none; -webkit-appearance: none;
+  background-image: linear-gradient(45deg, transparent 50%, var(--mut) 50%), linear-gradient(135deg, var(--mut) 50%, transparent 50%);
+  background-position: calc(100% - 12px) center, calc(100% - 8px) center;
+  background-size: 4px 4px, 4px 4px; background-repeat: no-repeat;
+  padding-right: 22px;
+}
+.ctx-city-select:focus-visible { outline: 2px solid var(--acc); outline-offset: 1px }
+.ctx-city-select option { font-size: .75rem }
+@media (max-width: 480px) { .ctx-city-select { max-width: 110px; font-size: .6875rem } }
+
