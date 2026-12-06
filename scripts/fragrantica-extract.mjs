@@ -88,6 +88,7 @@ import { existsSync, appendFileSync, readFileSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
+import { parseLongevitySillage } from './lib-longevity.mjs';
 import {
   NOTES_FA, ACCORDS_FA, FAMILY_FA, GENDER_FA, CONCENTRATION_FA,
   BRAND_FA, SEASON_FA, TIME_FA,
@@ -544,23 +545,10 @@ function parseAccords(queryString) {
   return accords.sort((a, b) => b.percent - a.percent);
 }
 
-// v10.2: best-effort capture of Fragrantica's user-voted longevity + sillage. The voting section
-// labels each value (longevity: weak/moderate/long lasting/very long lasting; sillage:
-// intimate/moderate/strong/enormous). We scan a window after the 'longevity'/'sillage' label for
-// the first matching value. Low-risk: returns null if the section isn't on the page or the structure
-// differs — never throws. NOTE: a full re-extraction over the catalogue is required to populate
-// these fields for existing records (the current built data has them empty).
-function parseLongevitySillage(html) {
-  const result = { longevity: null, sillage: null };
-  if (!html) return result;
-  const longVals = ['very long lasting', 'long lasting', 'moderate', 'weak'];
-  const silVals = ['enormous', 'strong', 'moderate', 'intimate'];
-  const longBlock = (html.match(/longevity[\s\S]{0,800}/i) || [])[0] || '';
-  const silBlock = (html.match(/sillage[\s\S]{0,800}/i) || [])[0] || '';
-  for (const v of longVals) { if (new RegExp(v.replace(/ /g, '\\s+'), 'i').test(longBlock)) { result.longevity = v; break; } }
-  for (const v of silVals) { if (new RegExp(v, 'i').test(silBlock)) { result.sillage = v; break; } }
-  return result;
-}
+// v10.3: parseLongevitySillage moved to ./lib-longevity.mjs (extractable + unit-tested against a
+// realistic Fragrantica voting-section fixture; picks the MAX-voted value, not the first-priority).
+// See tests/scraper-longevity.test.js. Fragrantica is Cloudflare-blocked from the sandbox, so the
+// function is validated offline; a full re-extraction over the catalogue populates these fields.
 
 // ---------------------------------------------------------------------------
 // MAIN EXTRACTION FUNCTION — 100% field coverage
