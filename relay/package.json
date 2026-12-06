@@ -1,9 +1,0 @@
-{
-  "name": "larsi-gemini-relay",
-  "version": "1.0.0",
-  "private": true,
-  "description": "US-region Vercel relay that calls Gemini on behalf of the Cloudflare Worker (bypasses Google's geo-block on the free Cloudflare plan).",
-  "engines": {
-    "node": ">=18"
-  }
-}

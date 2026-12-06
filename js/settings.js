@@ -201,19 +201,25 @@
       S.disliked.delete(b.dataset.undislike); ST.saveDisliked(); renderDisliked();
       toastFn('این عطر دوباره در پیشنهادها دیده می‌شود');
     });
-    // v9.0: Gemini-proxy status (read-only). The Worker URL is set in config.js; there is NO
-    // browser-held token (the Worker is public + abuse-resistant: origin allowlist + per-IP rate
-    // limit). This just tells the owner whether the proxy is configured. The Gemini key lives only
-    // in the Worker secret GEMINI_API_KEY (set via the dashboard or the deploy-worker Action).
+    // v10.0: Puter AI status (read-only). Reports whether the Puter SDK loaded + whether the user
+    // is signed in to Puter (User-Pays). No key lives anywhere in the browser/repo — Puter handles
+    // auth + calls the models from its own backend. The local rule-based engine is the fallback.
     (function () {
-      const status = $('#geminiProxyStatus');
+      const status = $('#puterStatus');
       if (!status) return;
-      const workerUrl = (cfg.gemini && cfg.gemini.workerUrl) || '';
-      if (workerUrl) {
-        status.innerHTML = '<b style="color:var(--ok)">✓ Gemini فعال</b> — پروکسی Cloudflare Worker متصل است (هر پاسخ ~۰٫۵ ثانیه، بدون VPN).';
-      } else {
-        status.textContent = 'Worker پیکربندی نشده — لارسی از دستیار محلی استفاده می‌کند.';
-      }
+      const ai = LPF.ai;
+      const render = () => {
+        if (!ai || !ai.isPuterAvailable()) {
+          status.innerHTML = '<b style="color:var(--mut)">— Puter بارگذاری نشده</b> (ممکن است مسدود شده باشد). لارسی از دستیار محلی استفاده می‌کند.';
+          return;
+        }
+        const signedIn = ai.isSignedIn();
+        if (signedIn) status.innerHTML = '<b style="color:var(--ok)">✓ Puter فعال</b> — وارد شده‌ای؛ هوش مصنوعی آماده پاسخ‌گویی (بدون کلید در مرورگر، بدون محدودیت منطقه‌ای).';
+        else status.innerHTML = '<b style="color:var(--acc)">Puter بارگذاری شد</b> — برای هوش مصنوعی، اولین پیام ورود به Puter را باز می‌کند (User-Pays). دستیار محلی همیشه آماده است.';
+      };
+      render();
+      // Re-render when the AI status changes (e.g. after the user signs in to Puter).
+      window.addEventListener('larsi:ai-changed', render);
     })();
     // PWA install
     let deferred = null;

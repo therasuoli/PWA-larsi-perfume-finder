@@ -1,9 +1,9 @@
 {
   "name": "larsi-perfume-finder",
-  "version": "9.0",
+  "version": "10.0",
   "private": true,
   "type": "module",
-  "description": "Larsi Perfume Finder — PWA فارسی کشف و مقایسه عطر (بدون فریمورک، سازگار با GitHub Pages)",
+  "description": "Larsi Perfume Finder — PWA فارسی کشف و مقایسه عطر (بدون فریمورک، سازگار با GitHub Pages؛ موتور AI: Puter.js)",
   "scripts": {
     "test": "vitest run",
     "test:watch": "vitest",

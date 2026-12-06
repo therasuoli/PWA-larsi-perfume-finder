@@ -996,8 +996,7 @@
             <b style="font-size:1.1rem;color:var(--acc)">${esc(res.aiResult.brand || '')} ${esc(res.aiResult.name || '')}</b>
           </div>
           ${res.aiResult.description ? `<p class="muted" style="font-size:.8125rem">${esc(res.aiResult.description)}</p>` : ''}
-          ${Array.isArray(res.aiResult.notes) && res.aiResult.notes.length ? `<div class="chips" style="margin:8px 0">${res.aiResult.notes.map(n => `<span class="chip" style="pointer-events:none">${esc(n)}</span>`).join('')}</div>` : ''}
-          <p class="hint">می‌توانی با جستجوی دستی عطرهای مشابه را پیدا کنی.</p>
+          <p class="hint">نت‌های بویایی فقط برای عطرهای موجود در بانک لارسی نمایش داده می‌شوند. می‌توانی با جستجوی دستی عطرهای مشابه را پیدا کنی.</p>
           <div class="acts id-error-actions">
             <button class="btn pri" type="button" id="idRetry"><svg class="ic"><use href="#i-refresh"/></svg><span>تلاش دوباره</span></button>
             <button class="btn ghost" type="button" id="idManual"><svg class="ic"><use href="#i-find"/></svg><span>جستجوی دستی</span></button>
@@ -1019,7 +1018,17 @@
         ${ai.brand ? `<div class="swatch"><b style="color:var(--ink);font-size:.9375rem">برند: ${esc(ai.brand)}</b></div>` : ''}
         ${ai.name ? `<div class="swatch"><b style="color:var(--ink);font-size:.9375rem">نام: ${esc(ai.name)}</b></div>` : ''}
         ${ai.confidence ? `<div class="stat-row"><div class="stat"><b>${fa(ai.confidence)}٪</b><span>اطمینان</span></div></div>` : ''}
-        ${Array.isArray(ai.notes) && ai.notes.length ? `<div style="margin:8px 0"><small style="color:var(--mut)">نت‌های شناسایی‌شده:</small><div class="chips" style="margin:4px 0">${ai.notes.map(n => `<span class="chip" style="pointer-events:none">${esc(n)}</span>`).join('')}</div></div>` : ''}
+        ${(() => {
+          // v10.0: notes come from the MATCHED catalogue item (the DB), NOT from the AI. The vision
+          // model only reads brand+name; top/heart/base notes are authoritative data looked up here.
+          const mp = res.results[0] && res.results[0].p;
+          if (!mp) return '';
+          const groups = [['نت‌های ابتدایی', mp.top], ['نت‌های میانی', mp.heart], ['نت‌های پایانی', mp.base]];
+          const blocks = groups.map(([title, arr]) => Array.isArray(arr) && arr.length
+            ? `<div style="margin:4px 0"><small style="color:var(--mut)">${title}:</small> ${arr.map(n => `<span class="chip" style="pointer-events:none">${esc(FA.note ? (FA.note(n) || n) : n)}</span>`).join(' ')}</div>`
+            : '').filter(Boolean).join('');
+          return blocks ? `<div style="margin:8px 0"><small style="color:var(--mut)">نت‌های بویایی (از بانک لارسی):</small>${blocks}</div>` : '';
+        })()}
         ${ai.description ? `<p class="muted" style="font-size:.8125rem">${esc(ai.description)}</p>` : ''}`;
     } else {
       // Colour analysis fallback
@@ -1252,14 +1261,13 @@
 
   /* ================= agent chat view ================= */
   let agentGreeted = false;
-  // v9.0: Gemini-primary assistant. null = undecided (try Gemini), 'gemini' = Gemini answered,
+  // v10.0: AI-primary assistant (Puter). null = undecided (try Puter), 'ai' = Puter answered,
   // 'fallback' = user confirmed switching to the local rule-based engine. Set once per session so
-  // the user isn't re-prompted on every message. (Puter removed — the local engine is always ready.)
-  let geminiChoice = null;
-  // v8.14/v9.0: reset the session choice when the Gemini provisioning changes + refresh the badge.
-  // (The larsi:gemini-key event is no longer fired from settings in v9.0 — there is no key field —
-  // but the listener is kept for future use + is harmless.)
-  window.addEventListener('larsi:gemini-key', () => { geminiChoice = null; refreshAgentBadge(); });
+  // the user isn't re-prompted on every message. The local engine is always ready as a fallback.
+  let aiChoice = null;
+  // Reset the session choice when the AI provider status changes + refresh the badge. (Fired by
+  // settings when the user signs in/out of Puter; harmless if never fired.)
+  window.addEventListener('larsi:ai-changed', () => { aiChoice = null; refreshAgentBadge(); });
   function say(html, user) {
     const d = document.createElement('div'); d.className = 'msg' + (user ? ' u' : ''); d.innerHTML = html;
     $('#chat').append(d);
@@ -1267,8 +1275,8 @@
     return d;
   }
   function agentGreetingHTML() {
-    // v9.0: no Puter. Before the first message the badge shows the local engine is ready; once
-    // Gemini answers it flips to online, or to local-mode if the user chose the fallback.
+    // v10.0: Puter-primary. Before the first message the badge shows the local engine is ready;
+    // once Puter answers it flips to online, or to local-mode if the user chose the fallback.
     const state = 'offline';
     const stateText = 'حالت محلی — آماده';
     const statusDot = `<span class="ai-status" data-state="${state}" role="status" aria-live="polite"><span class="ai-status-dot"></span><span class="ai-status-text">${stateText}</span></span>`;
@@ -1276,11 +1284,11 @@
     const weatherLine = LPF.wx.ok ? `الان ${esc(cityName)} ${fa(LPF.wx.t)} درجه‌ست و ${FA.season(LPF.wx.season || monthSeason())} سراغمون رسیده. ` : '';
     return `${statusDot}<p style="margin:8px 0 0">سلام! من لارسی‌ام، دستیار خودمونیِ تو برای عطر. ${weatherLine}هر چی دوست داری بپرس — از عطر و رایحه تا چیزای دیگه؛ اگه بتونم جواب می‌دم. اگه پیشنهاد عطر بخوای، قشنگ با دلیلش بهت می‌گم. بگو دنبال چه حسی هستی؟ 🌿</p>`;
   }
-  // v9.0: refresh the agent status badge (Gemini online vs local-engine offline). Puter removed.
+  // v10.0: refresh the agent status badge (Puter online vs local-engine offline).
   function refreshAgentBadge() {
     let newState, label;
-    if (geminiChoice === 'gemini') { newState = 'online'; label = 'لارسی آنلاین · Gemini'; }
-    else if (geminiChoice === 'fallback') { newState = 'offline'; label = 'حالت محلی · الگوریتم'; }
+    if (aiChoice === 'ai') { newState = 'online'; label = 'لارسی آنلاین · هوش مصنوعی'; }
+    else if (aiChoice === 'fallback') { newState = 'offline'; label = 'حالت محلی · الگوریتم'; }
     else { newState = 'offline'; label = 'حالت محلی — آماده'; }
     document.querySelectorAll('#chat .ai-status').forEach(el => {
       if (el.dataset.state !== newState) {
@@ -1330,8 +1338,8 @@
   }
   // Runs the async remote() call into a given bubble, rendering the structured reply or a
   // Persian error with a «تلاش دوباره» button (re-runs without re-echoing the user message).
-  // v8.13: render a {text, picks} reply (or plain string) into a chat bubble. Shared by the
-  // Gemini primary path + the local fallback so both render identically.
+  // v8.13: render a {text, picks} reply (or plain string) into a chat bubble. Shared by the Puter
+  // AI primary path + the local fallback so both render identically.
   function renderAgentResult(reply, w, startedAt) {
     const minDelay = reduced() ? 60 : 400;
     const wait = Math.max(0, minDelay - (Date.now() - (startedAt || Date.now())));
@@ -1345,7 +1353,7 @@
       w.scrollIntoView({ block: 'end', behavior: reduced() ? 'auto' : 'smooth' });
     }, wait);
   }
-  // Local fallback (rule-based engine). Used after the user confirms switching from Gemini.
+  // Local fallback (rule-based engine). Used after the user confirms switching from Puter/AI.
   function runFallback(text, w) {
     const startedAt = Date.now();
     Promise.resolve()
@@ -1361,50 +1369,46 @@
         w.scrollIntoView({ block: 'end', behavior: reduced() ? 'auto' : 'smooth' });
       });
   }
-  // v8.13: Gemini unavailable → ask the user before switching to the local fallback. Maps the
-  // error code to a short Persian reason so the user understands WHY Gemini is down.
-  function promptGeminiFallback(text, w, err) {
+  // v10.0: AI (Puter) unavailable → ask the user before switching to the local fallback. Maps the
+  // error code from LPF.ai.normalizeError to a short Persian reason so the user understands WHY.
+  function promptAIFallback(text, w, err) {
     const code = (err && err.code) || 'unknown';
     const reason = ({
-      'geo-blocked': 'محدودیت منطقه‌ای — از ایران مسدود است (با VPN امتحان کن)',
-      'network': 'خطای شبکه در رسیدن به Gemini',
-      'timeout': 'پاسخ Gemini خیلی طول کشید',
-      'quota': 'سهمیهٔ Gemini تمام شده',
-      'forbidden': 'کلید Gemini نامعتبر یا مسدود شده',
-      'no-key': 'کلید Gemini تنظیم نشده',
-      'bad-model': 'نام مدل Gemini نامعتبر است',
-      'empty': 'Gemini پاسخ خالی داد',
-      'bad-response': 'پاسخ Gemini نامعتبر بود',
-      'http-400': 'درخواست نامعتبر به Gemini',
-      'http-502': 'گره Gemini خطا داد',
-      'http-503': 'سرویس Gemini در دسترس نیست',
-      'http-504': 'پاسخ Gemini تایم‌اوت شد'
+      'no-puter': 'سرویس Puter بارگذاری نشده',
+      'auth-required': 'باید به Puter وارد شوی',
+      'auth-cancelled': 'ورود به Puter لغو شد',
+      'usage-cap': 'سقف استفادهٔ هوش مصنوعی در این نشست پر شده',
+      'network': 'خطای شبکه در رسیدن به Puter',
+      'timeout': 'پاسخ هوش مصنوعی خیلی طول کشید',
+      'model-error': 'مدل در دسترس نیست',
+      'empty': 'هوش مصنوعی پاسخ خالی داد',
+      'unknown': 'خطای ناشناخته'
     }[code] || code);
     w.classList.remove('with-picks');
-    w.innerHTML = `<p class="muted">جیمنی الان در دسترس نیست (<b>${esc(reason)}</b>). ادامه با دستیار محلی لارسی (الگوریتم پیشنهاد)?</p>`;
+    w.innerHTML = `<p class="muted">هوش مصنوعی الان در دسترس نیست (<b>${esc(reason)}</b>). ادامه با دستیار محلی لارسی (الگوریتم پیشنهاد)?</p>`;
     const yes = document.createElement('button'); yes.className = 'btn pri'; yes.type = 'button'; yes.textContent = 'بله، ادامه بده';
-    yes.onclick = () => { geminiChoice = 'fallback'; refreshAgentBadge(); w.classList.remove('with-picks'); w.innerHTML = '<span class="dots"><i></i><i></i><i></i></span>'; runFallback(text, w); };
+    yes.onclick = () => { aiChoice = 'fallback'; refreshAgentBadge(); w.classList.remove('with-picks'); w.innerHTML = '<span class="dots"><i></i><i></i><i></i></span>'; runFallback(text, w); };
     const no = document.createElement('button'); no.className = 'btn ghost'; no.type = 'button'; no.textContent = 'خیر';
-    no.onclick = () => { w.classList.remove('with-picks'); w.innerHTML = '<p class="muted">باشه. وقتی جیمنی در دسترس شد دوباره امتحان کن.</p>'; w.scrollIntoView({ block: 'end', behavior: reduced() ? 'auto' : 'smooth' }); };
+    no.onclick = () => { w.classList.remove('with-picks'); w.innerHTML = '<p class="muted">باشه. وقتی هوش مصنوعی در دسترس شد دوباره امتحان کن.</p>'; w.scrollIntoView({ block: 'end', behavior: reduced() ? 'auto' : 'smooth' }); };
     const row = document.createElement('div'); row.className = 'id-upload-btns'; row.style.marginTop = '10px';
     row.append(yes, no); w.append(row);
     w.scrollIntoView({ block: 'end', behavior: reduced() ? 'auto' : 'smooth' });
   }
-  // v8.13: Gemini is the PRIMARY provider. If the user already chose the local fallback this
-  // session, skip straight to it (no re-prompting). Otherwise try Gemini; on any failure show
-  // the confirmation prompt so the user decides whether to switch.
+  // v10.0: Puter (AI) is the PRIMARY provider. If the user already chose the local fallback this
+  // session, skip straight to it (no re-prompting). Otherwise try Puter; on any failure show the
+  // confirmation prompt so the user decides whether to switch.
   function runRemote(text, w) {
-    if (geminiChoice === 'fallback') { runFallback(text, w); return; }
-    // v9.0: if the Worker URL isn't configured (e.g. running from a fork without the Worker),
-    // skip Gemini silently + use the local engine. No prompt spam for visitors.
-    if (!(LPF.agent && LPF.agent.hasGeminiProxy && LPF.agent.hasGeminiProxy())) { runFallback(text, w); return; }
+    if (aiChoice === 'fallback') { runFallback(text, w); return; }
+    // If Puter hasn't loaded (e.g. the SDK script was blocked or failed), skip silently to the
+    // local engine. No prompt spam for visitors.
+    if (!(LPF.agent && LPF.agent.hasAI && LPF.agent.hasAI())) { runFallback(text, w); return; }
     const startedAt = Date.now();
     Promise.resolve()
-      .then(() => LPF.agent.gemini(text))
-      .then(reply => { geminiChoice = 'gemini'; refreshAgentBadge(); renderAgentResult(reply, w, startedAt); })
+      .then(() => LPF.agent.ai(text))
+      .then(reply => { aiChoice = 'ai'; refreshAgentBadge(); renderAgentResult(reply, w, startedAt); })
       .catch(err => {
-        console.warn('[LPF.agent] Gemini unavailable, prompting for fallback:', (err && err.code) || err);
-        promptGeminiFallback(text, w, err);
+        console.warn('[LPF.agent] AI unavailable, prompting for fallback:', (err && err.code) || err);
+        promptAIFallback(text, w, err);
       });
   }
   function agentView(text) {

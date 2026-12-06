@@ -1,87 +1,66 @@
-# Larsi Perfume Finder — راهنمای مالک و نگهداشت (v9.0)
+# Larsi Perfume Finder — راهنمای مالک و نگهداشت (v10.0)
 
 این فایل فقط برای **مالک برنامه** است. کارهایی که در مرورگر یا کد کلاینت انجام نمی‌شوند و باید خودتان اجرا کنید.
 
-> **v9.0:** Supabase و Puter حذف شدند. کاتالوگ حالا فایل‌های JSON باندل‌شده در `data/` هستند و دستیار/شناسایی تصویر از طریق **Cloudflare Worker** به Gemini می‌رسند. هیچ رازی در مرورگر یا مخزن نیست.
+> **v10.0:** موتور هوش مصنوعی روی **Puter.js** است. Gemini، Cloudflare Worker، Vercel relay و Supabase **کاملاً حذف شدند**. کاتالوگ فایل‌های JSON باندل‌شده در `data/` است. هیچ رازی در مرورگر، مخزن، یا متغیر محیطی نیست — Puter کاربر نهایی را از طریق ورود خودش احراز هویت می‌کند (User-Pays) و مدل‌ها را از بک‌اند خودش فراخوانی می‌کند، بنابراین **محدودیت منطقه‌ای Gemini دور می‌خورد** (بدون VPN، بدون Worker، بدون کلید API).
 
-## ۱) استقرار Cloudflare Worker (پروکسی Gemini)
+## ۱) موتور هوش مصنوعی (Puter.js) — بدون استقرار سمت سرور
 
-Worker روی لبهٔ Cloudflare اجرا می‌شود (IP غیرایرانی) تا Gemini بدون VPN کار کند. کلید Gemini فقط در Secretهای Worker است. کد: `worker/index.js`؛ پیکربندی: `worker/wrangler.toml`.
+برخلاف v9.0 که نیاز به استقرار Cloudflare Worker + تنظیم کلید Gemini داشت، در v10.0 **هیچ استقرار سمت سروری لازم نیست**. SDKِ Puter از CDN (`https://js.puter.com/v2/`) در `index.html` load می‌شود و همهٔ فراخوانی‌های AI از طریق لایهٔ مرکزی `js/ai-service.js` (`LPF.ai.chat` / `LPF.ai.vision` → `puter.ai.chat`) می‌گذرد.
 
-### پیش‌نیازها
+### احراز هویت کاربر
 
-- یک اکانت Cloudflare (پلن رایگان کافی است).
-- کلید Gemini از Google AI Studio (`aistudio.google.com/apikey`).
+Puter از مدل **User-Pays** استفاده می‌کند: هر فراخوانی AI به حساب Puterِ کاربر وارد‌شده بسته می‌شود. بار اول که کاربر پیامی می‌فرستد یا تصویری شناسایی می‌کند، Puter диалог ورود را نشان می‌دهد (Popup). پس از ورود، نشست او در مرورگرش باقی می‌ماند. نیازی به اقدام مالک نیست — این جریان کاملاً خودکار است.
 
-### استقرار دستی (یک‌بار)
+- بررسی وضعیت: صفحهٔ تنظیمات → بخش «دستیار هوشمند (Puter)» نشان می‌دهد Puter load شده یا نه + آیا کاربر وارد شده.
+- کد: `LPF.ai.isPuterAvailable()` / `LPF.ai.isSignedIn()` / `LPF.ai.signIn()`.
 
-```bash
-cd worker
-npm install -g wrangler@latest   # اگر نداری
+### مقاومت در برابر سوءاستفاده (سمت کلاینت)
 
-# ۱) ساخت KV namespace برای محدودیت نرخ (یک‌بار) — id برگردانده‌شده را در wrangler.toml بگذار
-CLOUDFLARE_API_TOKEN=<token> CLOUDFLARE_ACCOUNT_ID=cf45a5506b23971a5fca97e3c13dde3e \
-  npx wrangler@latest kv namespace create RATE_LIMIT
+چون دیگر Worker‌ی با اعتبارسنجی مبدا + محدودیت نرخ per-IP وجود ندارد (معماری کاملاً کلاینت‌ساید است)، لایهٔ مقاومت در `js/ai-service.js` پیاده شده:
 
-# ۲) استقرار Worker
-CLOUDFLARE_API_TOKEN=<token> CLOUDFLARE_ACCOUNT_ID=cf45a5506b23971a5fca97e3c13dde3e \
-  npx wrangler@latest deploy
+1. **سقف استفادهٔ هر نشست** — بیشینه ۳۰ فراخوانی AI در هر پنجرهٔ ۶۰ثانیه‌ای (hard cap)؛ ۱۵ فراخوانی soft cap. از مصرف بی‌رویهٔ سهمیهٔ Puterِ کاربر جلوگیری می‌کند.
+2. **تایم‌اوت** — هر فراخوانی بعد از ۶۰ ثانیه abort می‌شود.
+3. **مدیریت خطا** — خطاها نرمال‌سازی می‌شوند (`no-puter` / `auth-required` / `auth-cancelled` / `usage-cap` / `timeout` / `network` / `model-error` / `empty`) و کاربر با پیام فارسی + گزینهٔ ادامه با دستیار محلی مواجه می‌شود.
+4. **Fallback محلی** — اگر Puter load نشود یا کاربر ورود را لغو کند، دستیار محلی مبتنی بر الگوریتم (قوانین NLU + موتور پیشنهاد) پاسخ می‌دهد — بدون شبکه، بدون AI.
 
-# ۳) تنظیم کلید Gemini به‌عنوان Secret (یک‌بار، سپس idempotent)
-echo "<کلید Gemini>" | CLOUDFLARE_API_TOKEN=<token> CLOUDFLARE_ACCOUNT_ID=cf45a5506b23971a5fca97e3c13dde3e \
-  npx wrangler@latest secret put GEMINI_API_KEY
-```
+> **حد باقی‌مانده (صادقانه):** چون فراخوانی‌ها به حساب Puterِ خود کاربر بسته می‌شود (نه مالک)، ریسک سوءاستفاده از سهمیهٔ مالک عملاً حذف شده. ریسک باقی‌مانده: کاربری که نشست Puter ندارد تا اولین ورود راه نمی‌خورد (دستیار محلی پاسخ می‌دهد).
 
-نشانی Worker در `js/config.js` → `gemini.workerUrl` قرار دارد (پیش‌فرض: `https://larsi-gemini.didav2ry.workers.dev`).
+## ۲) مدیریت کاتالوگ (بدون سرور)
 
-### استقرار خودکار (GitHub Actions)
+کاتالوگ فایل‌های JSON باندل‌شده در `data/` هستند (`perfumes-01.json` تا `perfumes-10.json` + `manifest.json`). مسیر به‌روزرسانی:
 
-workflow `.github/workflows/deploy-worker.yml` با هر push به `worker/` اجرا می‌شود. این Secretهای GitHub را لازم دارد (Settings → Secrets and variables → Actions):
-
-| Secret | مقدار |
-|---|---|
-| `CLOUDFLARE_API_TOKEN` | توکن Cloudflare با دسترسی **Workers Scripts: Edit** + **Workers KV Storage: Edit** |
-| `CLOUDFLARE_ACCOUNT_ID` | `cf45a5506b23971a5fca97e3c13dde3e` |
-| `GEMINI_API_KEY` | کلید Gemini از Google AI Studio |
-
-> **امنیت:** هرگز این مقادیر را در chat یا مخزن نگذارید. اگر توکن Cloudflare لو رفت (مثلاً در پیام عمومی فرستاده شد)، فوراً در داشبورد Cloudflare → My Profile → API Tokens آن را حذف و توکن جدید بسازید. Worker مستقرشده باقی می‌ماند — حذف توکن روی آن اثری ندارد.
-
-## ۲) لایه‌های مقاومت در برابر سوءاستفاده (Worker)
-
-Worker عمومی است (هر کاربری بدون ثبت‌نام می‌تواند صدا بزند). چون «CORS احراز هویت نیست»، این لایه‌ها در `worker/index.js` پیاده شده‌اند:
-
-1. **اعتبارسنجی مبدا (Origin allowlist)** — فقط `https://therasuoli.github.io` (و localhost برای توسعه) مجاز است؛ هم در CORS و هم سمت سرور.
-2. **محدودیت نرخ per-IP** — بیشینه ۲۰ درخواست در دقیقه از هر IP (با Cloudflare KV namespace `RATE_LIMIT`).
-3. **سقف حجم بدنه** — ۴ مگابایت (برای تصاویر Vision).
-4. **allowlist مدل** — فقط مدل‌های Gemini مجاز (`gemini-flash-latest`, `gemini-2.0-flash`, …).
-5. **اعتبارسنجی payload + تایم‌اوت بالا‌دست (۴۵s)**.
-
-> **حد باقی‌مانده (صادقانه):** یک مهاجم مصمم با IPهای چرخشی + Origin جعلی همچین می‌تواند بخشی از سهمیه را مصرف کند. این سقف طبیعی یک PWA عمومی بدون ثبت‌نام است. برای سخت‌تر کردن، **Cloudflare Turnstile** (تأیید انسانی) را اضافه کنید — کلید عمومی (site key) در مرورگر، کلید مخفی در Worker، و بررسی توکن Turnstile پیش از فراخوانی Gemini.
-
-## ۳) مدیریت کاتالوگ (بدون سرور)
-
-در v9.0 آپلود به Supabase حذف شد. کاتالوگ فایل‌های JSON باندل‌شده در `data/` هستند (`perfumes-01.json` تا `perfumes-10.json` + `manifest.json`). مسیر به‌روزرسانی:
-
-- استخراج از Fragrantica → `data/fragrantica-extracted.json` (workflow `continuous-fragrantica-sync.yml`، ساعتی/روزانه/هفتگی).
-- merge در کاتالوگ باندل‌شده → `scripts/merge-fragrantica-into-catalog.mjs` (در همان workflow اجرا می‌شود).
+- استخراج از Fragrantica → `data/fragrantica-extracted.json` (workflow `continuous-fragrantica-sync.yml`).
+- merge در کاتالوگ → `scripts/merge-fragrantica-into-catalog.mjs`.
 - ساخت چانک‌ها + manifest → `scripts/build-data.mjs` (`npm run build:data`).
-- صفحهٔ مالک (`owner.html`) هنوز **پیش‌نمایش/اعتبارسنجی محلی** فایل (JSON/CSV/XLSX) را دارد (بدون شبکه)؛ دکمهٔ «ارسال» غیرفعال است و مسیر جدید را توضیح می‌دهد. برای ثبت، خروجی build-data را commit کنید.
+- صفحهٔ مالک (`owner.html`) پیش‌نمایش/اعتبارسنجی محلی فایل (JSON/CSV/XLSX) را دارد؛ برای ثبت، خروجی build-data را commit کنید.
 
-## ۴) GitHub Pages
+## ۳) GitHub Pages
 
-سایت از شاخهٔ `main` / مسیر ریشه روی GitHub Pages سرو می‌شود. با هر push به `main`، Pages به‌صورت خودکار build + deploy می‌کند. Service Worker (`sw.js`) نسخه‌بندی‌شده است و با تغییر `VERSION` کش قدیمی را پاک می‌کند؛ `boot.js` نیز با تغییر `dataVersion` کش IndexedDB + SW را خودکار پاک می‌کند.
+سایت از شاخهٔ `main` / مسیر ریشه روی GitHub Pages سرو می‌شود. با هر push به `main`، Pages به‌صورت خودکار build + deploy می‌کند. Service Worker (`sw.js`) نسخه‌بندی‌شده است (v10.0) و با تغییر `VERSION` کش قدیمی را پاک می‌کند؛ `boot.js` نیز با تغییر `dataVersion` کش IndexedDB + SW را خودکار پاک می‌کند.
 
-## ۵) تست و اجرا
+## ۴) تست و اجرا
 
 ```bash
 npm install       # یک‌بار
-npm test          # Vitest — ۸۸ حالت
+npm test          # Vitest
 ```
 
 اجرای محلی رابط:
 ```bash
 npx http-server -p 8123 .   # سپس http://127.0.0.1:8123/
 ```
+
+## ۵) تنظیمات مدل AI (اختیاری)
+
+در `js/config.js` → `ai`:
+```js
+ai: {
+  textModel: null,        // null = مدل پیش‌فرض Puter
+  visionModel: 'gpt-4o'   // مدل بینایی؛ در صورت خطا ai-service.js خودکار به 'gpt-4o' برمی‌گردد
+}
+```
+برای تغییر مدل، این مقادیر را ویرایش کنید. `ai-service.js` تنها ماژولی است که `puter.*` را لمس می‌کند — تعویض آیندهٔ مدل/پروایدر فقط با ویرایش همین یک فایل ممکن است.
 
 ## ۶) بازگرداندن لینک فروشگاه در آینده
 

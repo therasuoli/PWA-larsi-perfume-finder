@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>لارسی | پیدا کردن عطر</title>
 <meta name="description" content="Larsi Perfume Finder؛ جستجو، مقایسه و کشف عطر بر اساس نت‌ها، خانواده بویایی و سلیقه شما — بدون ثبت‌نام.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob:; font-src 'self'; connect-src 'self' https://larsi-gemini.didav2ry.workers.dev https://api.open-meteo.com https://api.bigdatacloud.net; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://js.puter.com; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob:; font-src 'self'; connect-src 'self' https://api.puter.com https://js.puter.com https://api.open-meteo.com https://api.bigdatacloud.net; frame-src https://puter.com https://*.puter.com; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="theme-color" content="#f7f3ec">
 <meta name="color-scheme" content="dark light">
 <meta name="application-name" content="Larsi Perfume Finder">
@@ -386,11 +386,11 @@
     <button class="btn ghost set-action" type="button" id="dislikeClear">پاک‌کردن همه</button>
   </div>
 
-  <!-- دستیار هوشمند: Gemini via Cloudflare Worker (v9.0 — no browser-held key; the Worker is public + abuse-resistant) -->
+  <!-- دستیار هوشمند: Puter.js (v10.0 — no API key in the browser; Puter authenticates the end user) -->
   <div class="set-group">
-    <h3 class="set-title">دستیار هوشمند (Gemini)</h3>
-    <p class="hint">Gemini <b>بدون VPN</b> فعال است: کلید Gemini فقط در <b>Secretهای Cloudflare Worker</b> نگه داشته می‌شود (نه در کد، نه در مرورگر). اپ مستقیم Worker را صدا می‌زند؛ Worker از یک سرور Cloudflare (خارج ایران) Gemini را فراخوانی می‌کند، با محدودیت نرخ و اعتبارسنجی مبدا. هیچ توکن یا کلیدی در مرورگر ذخیره نمی‌شود. هر پاسخ ~۰٫۵ ثانیه. <a href="#v-about" data-go="about">راهنما</a></p>
-    <p class="hint" id="geminiProxyStatus" style="margin-top:8px">—</p>
+    <h3 class="set-title">دستیار هوشمند (Puter)</h3>
+    <p class="hint">هوش مصنوعی <b>بدون کلید در مرورگر</b> فعال است: موتور AI روی <b>Puter.js</b> است. کلید یا توکنی در کد یا مرورگر ذخیره نمی‌شود — Puter کاربر را از طریق ورود خودش احراز هویت می‌کند و مدل‌ها (GPT/Claude/Gemini) را از بک‌اند خودش فراخوانی می‌کند، بنابراین <b>محدودیت منطقه‌ای Gemini دور می‌خورد</b> (بدون VPN، بدون Worker). سقف استفاده به‌صورت سمت‌کلاینت محافظت می‌شود. <a href="#v-about" data-go="about">راهنما</a></p>
+    <p class="hint" id="puterStatus" style="margin-top:8px">—</p>
   </div>
 
 </section>
@@ -570,6 +570,7 @@
   </div>
 </dialog>
 
+<script src="https://js.puter.com/v2/" defer></script>
 <script src="js/lang-fa.js" defer></script>
 <script src="js/algo.js" defer></script>
 <script src="js/identify.js" defer></script>
@@ -577,11 +578,12 @@
 <script src="js/recommend.js" defer></script>
 <script src="js/store.js" defer></script>
 <script src="js/repo.js" defer></script>
-<script src="js/gemini-key.js" defer></script>
+<script src="js/ai-service.js" defer></script>
 <script src="js/agent.js" defer></script>
 <script src="js/analytics.js" defer></script>
 <script src="js/settings.js" defer></script>
 <script src="js/app.js" defer></script>
-<!-- v9.0: Puter.js removed. Gemini (text + vision) is proxied through the Cloudflare Worker (cfg.gemini.workerUrl). -->
+<!-- v10.0: Puter.js is the AI engine (loaded above from js.puter.com). Text + vision go through the
+     centralized AI Service (js/ai-service.js → puter.ai.chat). No API key in the browser, no Worker. -->
 </body>
 </html>

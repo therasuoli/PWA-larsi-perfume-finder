@@ -1,23 +1,24 @@
 /* Larsi Perfume Finder — configuration (single source of truth for version, links and endpoints)
-   SECURITY: no secrets live here. The Gemini API key stays only in the Cloudflare Worker secret
-   GEMINI_API_KEY (set via the dashboard or the deploy-worker GitHub Action) — never in the browser
-   or the repo. Supabase was removed in v9.0; the catalogue is the bundled JSON in data/. */
+   SECURITY: no secrets live here — not in the browser, not in the repo, not in any env var. The AI
+   engine is Puter.js, which authenticates the END USER via Puter's own sign-in (User-Pays) and
+   calls the models from its own backend; the PWA holds no key. The catalogue is the bundled JSON
+   in data/ (no Supabase, no Cloudflare Worker, no Vercel relay — all removed in v10.0). */
 (function () {
   'use strict';
   const LPF = (window.LPF = window.LPF || {});
   LPF.config = {
     name: 'Larsi Perfume Finder',
     nameFa: 'لارسی پرفیوم فایندر',
-    version: '9.0',
-    versionFa: '۹٫۰',
-    releaseFa: 'آذر ۱۴۰۵ · نسخه ۹٫۰: حذف Supabase و Puter، پروکسی Gemini روی Cloudflare Worker با محدودیت نرخ و اعتبارسنجی، کلید Gemini فقط در Secretهای Worker، شناسایی تصویر با Gemini Vision',
-    releaseISO: '2026-12-03',
+    version: '10.0',
+    versionFa: '۱۰٫۰',
+    releaseFa: 'آذر ۱۴۰۵ · نسخه ۱۰٫۰: حذف کامل Gemini/Cloudflare Worker/Vercel relay/Supabase؛ موتور هوش مصنوعی روی Puter.js (بدون کلید در مرورگر، بدون محدودیت منطقه‌ای)؛ لایهٔ مرکزی AI Service؛ شناسایی تصویر با Puter Vision و تطبیق نت‌ها فقط از بانک داده',
+    releaseISO: '2026-12-06',
     author: 'هادی رسولی',
     /* Store link intentionally disabled. No code path may build a store link while enabled === false. */
     store: { enabled: false, url: '' },
     /* DATA_VERSION: when this changes, boot.js clears the IndexedDB catalogue cache + all Service
      * Worker caches on next load. Bump whenever the database is rebuilt or its shape changes.
-     * Unchanged in v9.0 — removing Supabase is a transport change, not a data-shape change, so
+     * Unchanged in v10.0 — the Puter migration is an AI-engine change, not a data-shape change, so
      * returning users keep their cached catalogue (the prepared-item shape is identical). */
     dataVersion: 'olfactory-profile-2026-12',
     fonts: {
@@ -29,17 +30,17 @@
       cacheMinutes: 15,
       refreshMinutes: 30
     },
-    // v9.0: Gemini is the ONLY AI provider. The browser calls the Cloudflare Worker (no browser-held
-    // secret); the Worker holds GEMINI_API_KEY + enforces origin allowlist + per-IP rate limit +
-    // payload validation. Puter + the manual key/APP_TOKEN settings were removed. The local
-    // rule-based engine is the fallback when Gemini errors.
-    agent: { enabled: true, gemini: true },
-    // v9.0: Cloudflare Worker that proxies Gemini from Cloudflare's edge (non-Iran IP → bypasses
-    // the geo-block, no VPN). The browser POSTs a Gemini payload here (NO token); the Worker
-    // validates the Origin header, rate-limits per IP, and holds the GEMINI_API_KEY secret.
-    // Source: worker/index.js. Deploy: .github/workflows/deploy-worker.yml (wrangler).
-    gemini: {
-      workerUrl: 'https://larsi-gemini.didav2ry.workers.dev'
+    // v10.0: Puter.js is the ONLY AI provider. The browser loads the Puter SDK (js.puter.com/v2)
+    // + calls puter.ai.chat via the centralized AI Service (js/ai-service.js). No browser-held
+    // secret — Puter authenticates the end user + bills usage to their Puter account (User-Pays).
+    // The local rule-based engine is the fallback when Puter errors or the user declines sign-in.
+    agent: { enabled: true, ai: true },
+    // v10.0: Puter.js AI config. textModel null → Puter's default model (always works). visionModel
+    // is a vision-capable model; if the string is wrong/deprecated, ai-service.js retries once with
+    // 'gpt-4o' (universally vision-capable). Override here to pin a specific model.
+    ai: {
+      textModel: null,        // null = Puter default
+      visionModel: 'gpt-4o'   // vision-capable; ai-service.js falls back to this on model errors too
     },
     /* Bumped storagePrefix from v5 to v6 to force-clear all old personal data keys.
      * The store.js migrate() function copies over favourites/wardrobe/ratings. */
