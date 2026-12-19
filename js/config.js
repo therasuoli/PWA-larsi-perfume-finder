@@ -9,10 +9,10 @@
   LPF.config = {
     name: 'Larsi Perfume Finder',
     nameFa: 'لارسی پرفیوم فایندر',
-    version: '10.0',
-    versionFa: '۱۰٫۰',
-    releaseFa: 'آذر ۱۴۰۵ · نسخه ۱۰٫۰: حذف کامل Gemini/Cloudflare Worker/Vercel relay/Supabase؛ موتور هوش مصنوعی روی Puter.js (بدون کلید در مرورگر، بدون محدودیت منطقه‌ای)؛ لایهٔ مرکزی AI Service؛ شناسایی تصویر با Puter Vision و تطبیق نت‌ها فقط از بانک داده',
-    releaseISO: '2026-12-06',
+    version: '11.0',
+    versionFa: '۱۱٫۰',
+    releaseFa: 'دی ۱۴۰۵ · نسخه ۱۱٫۰: بازطراحی صفحهٔ اصلی و هیرو («آئورا آتلیه»: لکه‌های نور متحرک، شیشهٔ مات، کارت عطر روز با اسکریم خوانا و نشانگر اسلاید)، بهینه‌سازی تولبار کشف (دکمهٔ هوشمند درون نوار جستجو + گروه بخش‌نمایی فیلتر/مرتب‌سازی) و رفع ۹ خطای واقعی کد',
+    releaseISO: '2026-12-19',
     author: 'هادی رسولی',
     /* Store link intentionally disabled. No code path may build a store link while enabled === false. */
     store: { enabled: false, url: '' },

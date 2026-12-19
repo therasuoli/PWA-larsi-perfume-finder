@@ -646,12 +646,16 @@
   }
   function showHeroPotdSlide(i) {
     $$('#heroPotd .hero-slide').forEach((s, idx) => { s.toggleAttribute('data-on', idx === i); s.setAttribute('aria-hidden', idx === i ? 'false' : 'true'); });
+    // v11: keep the indicator dots in sync with the active slide
+    $$('#heroPotd .hero-dots i').forEach((d, idx) => d.classList.toggle('on', idx === i));
   }
   function renderHeroPotd() {
     const el = $('#heroPotd'); if (!el) return;
     clearInterval(heroPotdTimer); heroPotdTimer = null;
-    const badges = `<span class="hero-badge one">✦ <b>رایحه پیشنهادی</b></span><span class="hero-badge two">هوش مصنوعی · <b>همراه کشف تو</b></span>`;
-    if (!live.length) { el.classList.add('fallback'); el.innerHTML = badges + '<div class="larsi-bottle" aria-hidden="true"><span class="bottle-label">LARSI</span></div>'; return; }
+    // v11: badge is injected here (innerHTML below replaces the static markup) — single spark badge,
+    // the old overlapping second badge is gone; dots indicate the active slide instead.
+    const badge = `<span class="hero-badge one"><svg class="ic"><use href="#i-spark"/></svg> <b>رایحه پیشنهادی</b></span>`;
+    if (!live.length) { el.classList.add('fallback'); el.innerHTML = badge + '<div class="larsi-bottle" aria-hidden="true"><span class="bottle-label">LARSI</span></div>'; return; }
     // v10.1: local-calendar day seed (YYYY-MM-DD in the user's timezone) → stable throughout one
     // local day + flips at LOCAL midnight (not 03:30 UTC). Same pick across refreshes; new day → new pick.
     const todayKey = new Date().toLocaleDateString('en-CA', { timeZone: Intl.DateTimeFormat().resolvedOptions().timeZone || undefined });
@@ -669,8 +673,9 @@
       taken.add(idx); heroPotdItems.push(candidates[idx]);
     }
     el.classList.toggle('fallback', !heroPotdItems.length);
-    if (!heroPotdItems.length) { el.innerHTML = badges + '<div class="larsi-bottle" aria-hidden="true"><span class="bottle-label">LARSI</span></div>'; return; }
-    el.innerHTML = badges + heroPotdItems.map((p, i) => heroPotdSlideHTML(p, i)).join('');
+    if (!heroPotdItems.length) { el.innerHTML = badge + '<div class="larsi-bottle" aria-hidden="true"><span class="bottle-label">LARSI</span></div>'; return; }
+    el.innerHTML = badge + heroPotdItems.map((p, i) => heroPotdSlideHTML(p, i)).join('')
+      + `<div class="hero-dots" aria-hidden="true">${heroPotdItems.map((_, i) => `<i class="${i === 0 ? 'on' : ''}"></i>`).join('')}</div>`;
     heroPotdIdx = 0; showHeroPotdSlide(0);
     markReadyImages(el);
     el.onclick = e => { const s = e.target.closest('[data-id]'); if (s) openDetail(s.dataset.id); };
@@ -1895,7 +1900,10 @@
     });
     if (F.fav && !on) render();
     updateWardrobeBadge();
-    if ($('nav.bnav button[data-go="ward"]').getAttribute('aria-current') === 'page') renderWardrobe();
+    // v10.2 fix: the bottom nav has no data-go="ward" button (کمد من lives in the side menu),
+    // so the querySelector returned null and every favourite tap threw a TypeError.
+    const wardNavBtn = $('nav.bnav button[data-go="ward"]');
+    if (wardNavBtn && wardNavBtn.getAttribute('aria-current') === 'page') renderWardrobe();
     toast(on ? 'به علاقه‌مندی‌ها اضافه شد' : 'از علاقه‌مندی‌ها حذف شد');
   }
   function toggleCompare(id) {
@@ -2378,9 +2386,13 @@
     { key: 'vibe', q: 'چه حسی مدنظر است؟', opts: [['classic', 'کلاسیک و باوقار'], ['warm', 'گرم و شبانه'], ['sweet', 'شیرین'], ['fresh', 'تازه و شاداب']] },
     { key: 'season', q: 'برای چه فصلی؟', opts: [['spring', 'بهار'], ['summer', 'تابستان'], ['autumn', 'پاییز'], ['winter', 'زمستان'], ['any', 'هر وقت']] }
   ];
+  // v10.2 fix: the map used the legacy fictional Larsi labels (Petal Garden, Wood & Root…) which
+  // occur 0 times in the catalogue (real Fragrantica families only), so the family scoring in
+  // giftGuide() never fired and the gift guide ignored the who/vibe answers entirely.
+  // Rebuilt with real family names present in data/perfumes-*.json.
   const GIFT_MAP = {
-    who: { me: null, partner: ['Petal Garden', 'White Bloom', 'Velvet Sweet'], formal: ['Wood & Root', 'Smoke & Leather', 'Amber & Resin'], young: ['Sunlit Citrus', 'Orchard Fruit', 'Velvet Sweet'] },
-    vibe: { classic: ['Wood & Root', 'Powder Veil', 'Amber & Resin'], warm: ['Amber & Resin', 'Oud Court', 'Spice Route'], sweet: ['Velvet Sweet', 'Orchard Fruit'], fresh: ['Sunlit Citrus', 'Green Leaf', 'Salt & Mineral'] }
+    who: { me: null, partner: ['Floral', 'Floral Woody Musk', 'Oriental Vanilla'], formal: ['Woody Aromatic', 'Woody Spicy', 'Leather', 'Chypre'], young: ['Citrus Aromatic', 'Aromatic Fruity', 'Floral Fruity', 'Citrus'] },
+    vibe: { classic: ['Chypre', 'Woody', 'Woody Chypre', 'Leather'], warm: ['Oriental Vanilla', 'Oriental Woody', 'Oriental', 'Oriental Spicy'], sweet: ['Gourmand', 'Oriental Vanilla', 'Citrus Gourmand', 'Floral Fruity Gourmand'], fresh: ['Citrus', 'Citrus Aromatic', 'Aromatic Aquatic', 'Aromatic Green'] }
   };
   function giftGuide() {
     LPF.analytics.track('gift');

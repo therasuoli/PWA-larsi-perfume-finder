@@ -11,6 +11,12 @@
 <meta name="color-scheme" content="dark light">
 <link rel="icon" href="icons/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/app.css">
+<!-- v10.2 fix: config.js must load BEFORE boot.js. boot.js reads LPF.config.dataVersion to decide
+     whether the stored dataVersion matches; with config.js deferred to <body>, LPF.config was
+     undefined here and EXPECTED_DATA_VERSION resolved to '' — so every owner-console visit that
+     had the app's dataVersion stored wiped the IndexedDB catalogue, unregistered the service
+     worker and cleared all caches (forcing a full re-download on the next app visit). -->
+<script src="js/config.js"></script>
 <script src="js/boot.js"></script>
 </head>
 <body>
@@ -75,7 +81,6 @@
 <footer class="site-footer"><p>ایده، طراحی و توسعه برنامه‌نویسی هادی رسولی — ۲۰۲۶</p></footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="js/config.js" defer></script>
 <script src="js/lang-fa.js" defer></script>
 <script src="js/algo.js" defer></script>
 <script src="js/analytics.js" defer></script>

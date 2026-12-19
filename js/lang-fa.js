@@ -157,7 +157,7 @@
     'woodsy notes': 'نت‌های چوبی', 'tonka': 'لوبیا تونکا', 'virginia cedar': 'چوب سدر ویرجینیا', 'calabrian bergamot': 'برگاموت کالابریا',
     'madagascar vanilla': 'وانیل ماداگاسکار', 'tangerine': 'نارنگی', 'bulgarian rose': 'گل رز بلغار', 'cloves': 'میخک',
     'cacao': 'کاکائو', 'cocoa': 'کاکائو', 'brazilian rosewood': 'چوب رز برزیلی', 'may rose': 'گل رز مه',
-    'litchi': 'لیچی', 'juniper berries': 'berry عرعر', 'spices': 'ادویه‌ها', 'citron': 'سداب',
+    'litchi': 'لیچی', 'juniper berries': 'عرعر', 'spices': 'ادویه‌ها', 'citron': 'سداب',
     'fruity notes': 'نت‌های میوه‌ای', 'haitian vetiver': 'وتیور هائیتی', 'vanille': 'وانیل', 'black tea': 'چای سیاه',
     'ambrette (musk mallow)': 'آمبرت', 'whipped cream': 'خامه زده', 'vanilla absolute': 'وانیل مطلق', 'ylang ylang': 'یلانگ‌یلانگ',
     'cassis': 'انگور فرنگی سیاه', 'cypriol oil or nagarmotha': 'سیپریول', 'peru balsam': 'بلسان پرو', 'grasse rose': 'گل رز گراس',

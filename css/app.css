@@ -160,6 +160,9 @@ header.new-top { gap: 12px }
 .spark-glyph { color: var(--acc); font-size: 20px; line-height: 1 }
 .top-actions .round { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 50%; border: 1px solid var(--line); background: var(--card); flex: none }
 .side-head .brand { justify-content: flex-start; text-align: start; font-size: 1.15rem }
+/* v10.2 fix: the long "Larsi Perfume Finder" title inherited the header's nowrap+ellipsis rule and
+   clipped to "…Perfume Finder" next to the close button. Let it wrap on two lines instead. */
+.side-head .brand-text b { white-space: normal; overflow: visible; text-overflow: clip; line-height: 1.3 }
 .top-actions { display: flex; gap: 8px; flex: none }
 .round { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; border: 1px solid var(--line); background: var(--card) }
 
@@ -1514,4 +1517,135 @@ nav.bnav .nav-ai[aria-current="page"] .ai-orbit { box-shadow: 0 0 0 2px color-mi
 .ctx-city-select:focus-visible { outline: 2px solid var(--acc); outline-offset: 1px }
 .ctx-city-select option { font-size: .75rem }
 @media (max-width: 480px) { .ctx-city-select { max-width: 110px; font-size: .6875rem } }
+
+/* ==================================================================
+   v11.0 — "Aurora Atelier" hero + modern toolbar redesign
+   Layered last so it overrides the v7.9 hero and v7.9.15 toolbar with
+   equal-or-higher specificity. Same ids/classes; purely presentational.
+   ================================================================== */
+
+/* ---------- hero container ---------- */
+.hero.atelier-hero.aurora {
+  position: relative;
+  margin: 14px 0 24px;
+  min-height: 500px;
+  border-radius: 34px;
+  overflow: hidden;
+  color: #fff;
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  align-items: center;
+  gap: 20px;
+  padding: 56px 7%;
+  border: 1px solid rgba(216, 189, 141, .20);
+  box-shadow: 0 30px 80px -24px rgba(35, 24, 16, .55), inset 0 1px 0 rgba(255, 244, 224, .08);
+  background: linear-gradient(150deg, #1d1713 0%, #2b221c 42%, #17120e 100%);
+}
+.hero.atelier-hero.aurora .hero-bg { background: linear-gradient(150deg, #1d1713 0%, #2b221c 42%, #17120e 100%) }
+.hero.atelier-hero.aurora .hero-bg::before { content: none }
+
+/* aurora blobs — slow-drifting colour clouds (disabled by the global reduced-motion rule) */
+.aurora-blob { position: absolute; display: block; border-radius: 50%; filter: blur(64px); opacity: .5; pointer-events: none; will-change: transform }
+.aurora-blob.a { width: 46%; aspect-ratio: 1; inset-inline-start: -8%; top: -18%; background: radial-gradient(circle, rgba(231, 201, 143, .55), transparent 65%); animation: aurora-a 16s ease-in-out infinite alternate }
+.aurora-blob.b { width: 52%; aspect-ratio: 1.2; inset-inline-end: -14%; bottom: -24%; background: radial-gradient(circle, rgba(128, 100, 139, .50), transparent 65%); animation: aurora-b 19s ease-in-out infinite alternate }
+.aurora-blob.c { width: 30%; aspect-ratio: 1; inset-inline-end: 18%; top: -10%; background: radial-gradient(circle, rgba(176, 138, 80, .42), transparent 62%); animation: aurora-c 13s ease-in-out infinite alternate }
+@keyframes aurora-a { to { transform: translate3d(6%, 10%, 0) scale(1.15) } }
+@keyframes aurora-b { to { transform: translate3d(-8%, -8%, 0) scale(1.1) } }
+@keyframes aurora-c { to { transform: translate3d(-10%, 14%, 0) scale(.92) } }
+
+/* fine gold hairline along the top edge */
+.hero.atelier-hero.aurora::after { content: ""; position: absolute; top: 0; inset-inline: 8%; height: 1px; background: linear-gradient(90deg, transparent, rgba(232, 210, 168, .55), transparent) }
+
+/* ---------- hero content ---------- */
+.hero.atelier-hero.aurora .hero-eyebrow { border: 1px solid rgba(232, 210, 168, .28); background: rgba(255, 248, 235, .06); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); color: #ecdcbb; font-size: .72rem; padding: 8px 16px; border-radius: 99px; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08) }
+.hero.atelier-hero.aurora h1 { font-size: clamp(2rem, 5.2vw, 3.1rem); line-height: 1.22; margin: 16px 0 10px; color: #fff; letter-spacing: -.02em }
+.hero.atelier-hero.aurora .hero-accent { color: transparent; background: linear-gradient(100deg, #f2ddab 10%, #d8b87c 55%, #b98f4e 90%); -webkit-background-clip: text; background-clip: text }
+.hero.atelier-hero.aurora .hero-sub { color: #d9d2c7 }
+
+/* glass search bar */
+.hero.atelier-hero.aurora .hero-search { background: rgba(255, 250, 242, .10); border: 1px solid rgba(232, 212, 170, .30); border-radius: 18px; backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .10), 0 18px 44px rgba(10, 7, 5, .35); gap: 8px; max-width: 560px }
+.hero-search-ic { width: 20px; height: 20px; margin-inline-start: 10px; color: #e7c98f; flex: none }
+.hero.atelier-hero.aurora .hero-search input { color: #f6efe3; font-size: .9375rem; padding-inline: 10px 4px }
+.hero.atelier-hero.aurora .hero-search input::placeholder { color: #a99e8d }
+.hero-search-btn { display: inline-flex; align-items: center; justify-content: center; gap: 7px; border: 0; background: linear-gradient(135deg, #f0d9a8, #d3ab68); color: #2b1f10; border-radius: 13px; padding: 0 20px; min-height: 46px; font-size: .875rem; font-weight: 700; cursor: pointer; white-space: nowrap; flex: none; box-shadow: 0 8px 22px -8px rgba(224, 178, 106, .55); transition: transform .15s ease, box-shadow .2s ease }
+.hero-search-btn .ic { width: 17px; height: 17px }
+.hero-search-btn:hover { transform: translateY(-1px); box-shadow: 0 12px 26px -8px rgba(224, 178, 106, .65) }
+.hero-search-btn:active { transform: scale(.97) }
+.hero.atelier-hero.aurora .hero-search .clear { inset-inline-end: 118px; color: #b3a48d }
+
+/* feature chips row — glass pills with real icons (was plain ✧ ◈ ⌁ text) */
+.hero.atelier-hero.aurora .hero-foot { gap: 10px; margin-top: 16px }
+.hero.atelier-hero.aurora .hero-foot span { border: 1px solid rgba(255, 248, 235, .16); background: rgba(255, 248, 235, .06); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); color: #e6dbca; font-size: .7rem; padding: 7px 13px; border-radius: 99px; gap: 8px }
+.hero.atelier-hero.aurora .hero-foot .ic { width: 14px; height: 14px; color: #e7c98f }
+
+/* CTA buttons — gold gradient primary + glass ghost */
+.hero.atelier-hero.aurora .hero-actions { margin-top: 16px }
+.hero.atelier-hero.aurora .hero-actions .btn { border-radius: 16px; min-height: 50px; padding: 0 22px; font-weight: 700 }
+.hero.atelier-hero.aurora .hero-actions .btn.pri { background: linear-gradient(135deg, #f0d9a8, #d3ab68); color: #2b1f10; border-color: transparent; box-shadow: 0 12px 30px -10px rgba(224, 178, 106, .60) }
+.hero.atelier-hero.aurora .hero-actions .btn.ghost { background: rgba(255, 248, 235, .08); color: #f4e8cd; border-color: rgba(244, 223, 184, .35); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px) }
+
+/* ---------- perfume-of-the-day card ---------- */
+.hero.atelier-hero.aurora .hero-art { min-height: 380px }
+.hero.atelier-hero.aurora .hero-potd { width: min(340px, 100%); aspect-ratio: 3/4; border-radius: 28px; border: 1px solid rgba(232, 212, 170, .34); box-shadow: 0 34px 70px -18px rgba(8, 5, 3, .65), inset 0 0 0 1px rgba(255, 255, 255, .04); background: rgba(255, 255, 255, .05); animation: potd-float 7s ease-in-out infinite alternate }
+@keyframes potd-float { to { transform: translateY(-8px) } }
+
+/* badge — dark glass pill (replaces the two overlapping cream badges) */
+.hero-badge { background: rgba(14, 10, 8, .58); color: #f2e3c4; border: 1px solid rgba(232, 212, 170, .30); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); padding: 8px 13px; border-radius: 99px; font-size: .6875rem; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 8px 22px rgba(5, 3, 2, .40) }
+.hero-badge .ic { width: 14px; height: 14px; color: #e7c98f }
+.hero-badge b { color: #fff; font-weight: 700 }
+.hero-badge.one { top: 14px; inset-inline-start: 14px; inset-inline-end: auto }
+
+/* slide indicator dots (top-end corner, opposite the badge) */
+.hero-dots { position: absolute; top: 18px; inset-inline-end: 14px; z-index: 6; display: flex; gap: 5px; align-items: center; padding: 7px 9px; border-radius: 99px; background: rgba(14, 10, 8, .45); border: 1px solid rgba(232, 212, 170, .22); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px) }
+.hero-dots i { width: 6px; height: 6px; border-radius: 99px; background: rgba(244, 227, 196, .38); transition: width .3s ease, background .3s ease }
+.hero-dots i.on { width: 18px; background: #e7c98f }
+
+/* strong, TALL scrim: the perfume name sits at the TOP of the info panel, so the gradient
+   must already be dark there — over light studio photos the old fade left it unreadable. */
+.hero-slide-info { background: linear-gradient(to top, rgba(8, 6, 5, .95) 0%, rgba(8, 6, 5, .85) 38%, rgba(8, 6, 5, .58) 72%, rgba(8, 6, 5, .22) 100%); padding: 14px 16px 16px }
+.hero-slide-info .name { text-shadow: 0 1px 10px rgba(0, 0, 0, .5) }
+
+/* ---------- mobile hero ---------- */
+@media (max-width: 767px) {
+  .hero.atelier-hero.aurora { grid-template-columns: 1fr; min-height: 0; padding: 16px 5% 20px; border-radius: 26px; gap: 14px }
+  .hero.atelier-hero.aurora .hero-art { min-height: 0 }
+  .hero.atelier-hero.aurora .hero-potd { width: 100%; max-width: 320px; aspect-ratio: 4/5; animation: none }
+  .hero.atelier-hero.aurora h1 { font-size: clamp(1.6rem, 7vw, 2.1rem); margin: 8px 0 6px }
+  .hero.atelier-hero.aurora .hero-sub { font-size: .8125rem; max-width: 100% }
+  .hero.atelier-hero.aurora .hero-foot span { font-size: .64rem; padding: 6px 10px }
+  .hero-search-btn span { display: none }               /* icon-only search button on phones */
+  .hero.atelier-hero.aurora .hero-search .clear { inset-inline-end: 64px }
+  .aurora-blob { filter: blur(52px) }
+}
+
+/* ---------- v11 Find toolbar ---------- */
+/* one search bar (the old AI text button wrapped to its own row on mobile —
+   now it is the gold sparkle pill INSIDE the bar) */
+.find-search .search { border-radius: 18px; padding: 5px 5px 5px 14px; min-height: 54px; box-shadow: 0 6px 22px -12px rgba(40, 28, 16, .25); transition: border-color .2s ease, box-shadow .2s ease }
+.ai-spark-btn { display: inline-flex; align-items: center; gap: 6px; border: 0; cursor: pointer; flex: none; background: linear-gradient(135deg, #f0d9a8, #d3ab68); color: #2b1f10; border-radius: 13px; min-height: 44px; padding: 0 14px; font-size: .8125rem; font-weight: 700; box-shadow: 0 8px 20px -8px rgba(224, 178, 106, .50); transition: transform .15s ease, box-shadow .2s ease }
+.ai-spark-btn .ic { width: 16px; height: 16px }
+.ai-spark-btn:hover { transform: translateY(-1px) }
+.ai-spark-btn:active { transform: scale(.96) }
+@media (max-width: 480px) { .ai-spark-btn span { display: none } .ai-spark-btn { padding: 0 12px } }
+
+/* segmented [فیلترها | مرتب‌سازی] group + soft heart toggle */
+.find-controls { gap: 10px }
+.find-controls-group { flex: 1; display: inline-flex; align-items: stretch; gap: 2px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 4px; max-width: 560px }
+/* ID selectors to beat the legacy `.find-controls #filterBtn` sizing rules */
+.find-controls #filterBtn, .find-controls #sortBtn { border: 0; background: transparent; min-height: 40px; padding: 0 14px; font-size: .8125rem; border-radius: 12px; flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 8px }
+.find-controls #filterBtn:hover, .find-controls #sortBtn:hover { background: color-mix(in srgb, var(--acc) 10%, transparent) }
+.group-sep { width: 1px; background: var(--line); margin: 5px 2px; flex: none }
+.find-controls .icon-btn { width: 50px; min-height: 50px; border-radius: 16px }
+@media (min-width: 1024px) { .hero.atelier-hero.aurora .hero-potd { width: min(400px, 100%) } }
+@media (max-width: 680px) {
+  .find-controls-group { max-width: none }
+  .find-controls-group .btn { padding: 0 10px; font-size: .75rem }
+  .find-controls-group .btn .ic { width: 16px; height: 16px }
+}
+
+/* ---------- section headers ---------- */
+.section-block h2 { display: inline-flex; align-items: center; gap: 10px }
+.section-block h2::before { content: ""; width: 4px; height: 1.1em; border-radius: 99px; background: linear-gradient(180deg, #e7c98f, #b98f4e); flex: none }
+.section-head h2 { display: inline-flex; align-items: center; gap: 10px }
+.section-head h2::before { content: ""; width: 4px; height: 1.1em; border-radius: 99px; background: linear-gradient(180deg, #e7c98f, #b98f4e); flex: none }
 
