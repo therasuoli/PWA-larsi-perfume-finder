@@ -73,8 +73,10 @@
       return cached.items;
     },
     /** Drop the IndexedDB catalogue cache. Called when the manifest watermark changed (new
-     *  products extracted) so the next load fetches fresh chunks instead of serving stale. */
-    async clearCache() { return cacheClear(); },
+     *  products extracted) so the next load fetches fresh chunks instead of serving stale.
+     *  v10.2 fix: removed the duplicate method-form declaration here — the object literal
+     *  below also declares `clearCache: cacheClear` (both were identical; the duplicate
+     *  silently overrode this one and would drift if either copy were edited). */
     /** Compare the cached catalogue watermark against the live manifest watermark. Returns true
      *  only when both are non-empty AND differ — i.e. new products landed since the cache was
      *  seeded. A fresh browser (empty cached watermark) isn't stale; a network failure isn't

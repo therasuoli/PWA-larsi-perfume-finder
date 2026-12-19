@@ -22,7 +22,9 @@
     if (pref === 'sand') pref = 'dark';
     S.theme = pref; ST.saveTheme();
     // v7.9.6: mark that the user has explicitly chosen a theme, so boot.js won't migrate them again.
-    try { localStorage.setItem('lpf:v5:themeChosen', JSON.stringify(true)); } catch (e) {}
+    // v10.2 fix: was written to the retired 'lpf:v5:' namespace; the active prefix is 'lpf:v6:'
+    // (v5 keys are force-cleared by the storage bump), so use cfg.storagePrefix.
+    try { localStorage.setItem(cfg.storagePrefix + 'themeChosen', JSON.stringify(true)); } catch (e) {}
     const eff = pref === 'auto' ? (mqLight && mqLight.matches ? 'light' : 'dark') : pref;
     const root = document.documentElement;
     root.dataset.theme = eff; root.dataset.themePref = pref;

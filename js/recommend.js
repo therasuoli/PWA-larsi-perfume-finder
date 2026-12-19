@@ -87,10 +87,16 @@
     if (!items || !items.length) return [];
     const maxResults = (opts && opts.maxResults) || 10;
     const analytics = LPF.analytics ? LPF.analytics.read() : null;
+    // v10.2 fix: analytics.read().topPerfumes is a plain OBJECT (id → open count), not an array —
+    // the old `.length` guard was always falsy so this branch never ran. Convert via Object.entries
+    // (which yields the [id, count] pairs the code below expects) and sort by open count.
+    const topPerfumes = (analytics && analytics.topPerfumes)
+      ? Object.entries(analytics.topPerfumes).sort((a, b) => b[1] - a[1])
+      : [];
     // If we have analytics, use topPerfumes
-    if (analytics && analytics.topPerfumes && analytics.topPerfumes.length) {
+    if (topPerfumes.length) {
       const byId = new Map(items.map(p => [p.id, p]));
-      const results = analytics.topPerfumes
+      const results = topPerfumes
         .map(([id, opens]) => {
           const p = byId.get(id);
           if (!p || p.deleted) return null;

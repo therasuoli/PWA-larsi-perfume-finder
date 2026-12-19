@@ -241,7 +241,9 @@
     // ─── Greeting (warm, human) ─────────────────────────────────────────
     if (intent.askingAboutWeather && wx.ok) {
       const seasonName = wx.season ? state.fa.season(wx.season) : '';
-      greetings.push(`خب، الان شیراز ${state.fa.num(wx.t)} درجه‌ست و ${seasonName} سراغمون رسیده. 🌤️ `);
+      // v10.2 fix: city was hardcoded to Shiraz; use the user's detected city (falls back to Shiraz).
+      const cityName = (wx.location && wx.location.name) || 'شیراز';
+      greetings.push(`خب، الان ${cityName} ${state.fa.num(wx.t)} درجه‌ست و ${seasonName} سراغمون رسیده. 🌤️ `);
     }
 
     // ─── No results — friendly, helpful, non-robotic ────────────────────
